@@ -916,6 +916,21 @@
       "ruling": "No; the petition was partly granted and all damages were deleted. A contract of carriage arises when an airline issues a ticket confirmed for a particular flight and date; the carrier breaches it if the passenger is not so transported or is injured or killed. JAL's duty to inspect that passengers have the necessary travel documents does not extend to checking the veracity of every entry in them; it cannot vouch for a passport's authenticity. The power to admit an alien is a sovereign act that even JAL cannot interfere with, and it is outside the contract of carriage. The passengers knew they had to secure shore passes, and the JAL employee had explained that this was their responsibility. The most JAL could do was to endorse their applications, which it did, and it reserved them a room at the rest house; no rude treatment by its employees was shown. Without a breach or bad faith, no damages may be awarded, and the US$800 was paid to a separate agency. JAL's counterclaim was also properly dismissed, as the suit was filed in good faith and the right to litigate should not be penalized.",
       "keyDoctrine": "An airline's duty to inspect that its passengers have the necessary travel documents does not extend to checking the veracity of every entry in them. The denial of a shore pass by foreign immigration authorities is a sovereign act outside the contract of carriage; the carrier, which has no authority to interfere, fulfills its duty by endorsing the application, and is not liable. Moral and exemplary damages for breach of contract require fraud, bad faith or wanton conduct; a suit filed in good faith does not make the plaintiff liable for damages.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html"
+    },
+    {
+      "id": "case-0169",
+      "status": "draft",
+      "name": "Tiu v. Arriesgado",
+      "grNumber": "G.R. No. 138060",
+      "year": 2004,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "facts": "A cargo truck owned by Benjamin Condor had a tire blowout near a bridge in Compostela, Cebu, around midnight; its driver, Sergio Pedrano, parked it askew on the right side of the highway with its tail lights on, put a spare tire behind it, and left a helper to watch it while he had the tire repaired. At 4:45 a.m., a D' Rough Riders bus owned by William Tiu and driven by Virgilio Te Laspiñas, coming off the bridge, saw the truck 25 meters ahead, braked and swerved too late, and rammed its rear. Passenger Felisa Arriesgado died and her husband Pedro was injured. Pedro sued Tiu and Laspiñas for breach of contract of carriage; they filed third-party complaints against Condor, Pedrano and their insurer, Philippine Phoenix Surety. The trial court held Tiu liable; the Court of Appeals affirmed, reducing the moral and exemplary damages.",
+      "issue": "(1) Were the bus driver and the operator negligent and liable? (2) Does the doctrine of last clear chance apply? (3) Are the truck owner and driver also liable? (4) What is the insurer's liability?",
+      "ruling": "The petition was partly granted. (1) The bus driver was speeding: the damage to the truck, the 25-meter distance, the empty opposite lane and the room to swerve showed it; he exceeded the 30 kph limit on a bridge and violated Section 35 of R.A. 4136, and a driver violating a traffic regulation is presumed negligent (Art. 2185). In a breach of contract of carriage, only the contract and the failure to carry the passenger safely need be proved; the presumption of negligence at once arises, and the carrier must prove extraordinary diligence or a fortuitous event, which Tiu did not. (2) Last clear chance applies only in a suit between the owners and drivers of two colliding vehicles, not where a passenger sues the carrier on the contract; it would be inequitable to exempt the negligent carrier because the other driver was also negligent. (3) The truck driver was also negligent in parking askew without proper parking lights or flares (R.A. 4136, Sec. 34(g)), raising a presumption of his employer's negligence in supervision; a person must answer for the foreseeable consequences of his negligence. All were held jointly and severally liable, though the carrier's liability is contractual and theirs quasi-delictual. (4) The compulsory motor vehicle liability insurer is directly liable to the injured party but only up to the policy limits (₱12,000 per death), not solidarily beyond them.",
+      "keyDoctrine": "In an action for breach of contract of carriage, the passenger need prove only the contract and the failure to transport him safely; the carrier is presumed negligent and must prove extraordinary diligence or a fortuitous event. The doctrine of last clear chance applies only between the owners and drivers of colliding vehicles, not when a passenger sues the carrier on the contract. The bus operator and driver and the negligent truck owner and driver are solidarily liable to the passenger. A compulsory motor vehicle liability insurer is directly liable only up to the policy limits.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html"
     }
   ],
   "questions": [
@@ -13634,6 +13649,215 @@
         "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
         "part": "Decision, on the US$800 charge",
         "excerpt": "Neither should JAL be held liable to reimburse respondents the amount of US$800.00. It has been sufficiently proven that the amount pertained to ISC, an agency separate and distinct from JAL, in payment for the accommodations provided to respondents. The payments did not in any manner accrue to the benefit of JAL."
+      }
+    },
+    {
+      "id": "q-1609",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "A bus rammed into a truck parked askew on the highway without proper warning lights, killing a bus passenger. Sued by the passenger's husband for breach of contract of carriage, the bus operator argues that the truck driver's negligence came first and that, in any case, under the doctrine of last clear chance, the truck driver should bear the loss. Is the doctrine applicable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The principle of last clear chance applies only in a suit between the owners and drivers of two colliding vehicles. It does not arise where a passenger demands responsibility from the carrier to enforce its contractual obligations, for it would be inequitable to exempt the negligent driver and its owner on the ground that the other driver was likewise guilty of negligence. Moreover, the common law notion of last clear chance permitted a negligent plaintiff to recover if the defendant had the last clear chance to avoid the casualty; its role is doubtful in a jurisdiction that has rejected contributory negligence as an absolute bar to recovery (Art. 2179). The bus operator, which failed to rebut the presumption of negligence, cannot escape liability on this score; the truck owner and driver, also negligent, are solidarily liable with it.",
+        "legalBasis": "In Tiu v. Arriesgado, \"the principle of last clear chance is inapplicable in the instant case, as it only applies in a suit between the owners and drivers of two colliding vehicles. It does not arise where a passenger demands responsibility from the carrier to enforce its contractual obligations, for it would be inequitable to exempt the negligent driver and its owner on the ground that the other driver was likewise guilty of negligence.\"",
+        "application": "A passenger suing the carrier on the contract.",
+        "conclusion": "The doctrine does not apply. **Bar trap:** last clear chance is not a defense of a carrier against its own passenger."
+      },
+      "keyPoints": [
+        "Applies only between owners and drivers of colliding vehicles",
+        "Not when a passenger sues the carrier on the contract",
+        "Inequitable to exempt a negligent carrier",
+        "Contributory negligence not an absolute bar (Art. 2179)",
+        "Both negligent parties solidarily liable"
+      ],
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on the doctrine of last clear chance",
+        "excerpt": "Contrary to the petitioner's contention, the principle of last clear chance is inapplicable in the instant case, as it only applies in a suit between the owners and drivers of two colliding vehicles. It does not arise where a passenger demands responsibility from the carrier to enforce its contractual obligations, for it would be inequitable to exempt the negligent driver and its owner on the ground that the other driver was likewise guilty of negligence. The common law notion of last clear chance permitted courts to grant recovery to a plaintiff who has also been negligent provided that the defendant had the last clear chance to avoid the casualty and failed to do so. Accordingly, it is difficult to see what role, if any, the common law of last clear chance doctrine has to play in a jurisdiction where the common law concept of contributory negligence as an absolute bar to recovery by the plaintiff, has itself been rejected, as it has been in Article 2179 of the Civil Code."
+      }
+    },
+    {
+      "id": "q-1610",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "A bus passenger was injured when the bus hit a stalled truck. In his suit for breach of contract of carriage, the bus operator argues that the passenger has not proved exactly how its driver was negligent. (a) What must the passenger prove? (b) What must the operator prove to escape liability? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) In actions for breach of contract of carriage, only the existence of the contract and the fact that the carrier failed to transport the passenger safely to his destination need be proved. Under the contract, the carrier assumed the express obligation to transport the passenger safely and to observe extraordinary diligence with due regard for all circumstances; any injury suffered in the course of it is immediately attributable to the carrier's negligence. (b) Upon the happening of the accident, the presumption of negligence at once arises, and the carrier must prove that it observed extraordinary diligence, the utmost diligence of very cautious persons as far as human care and foresight can provide, or that the accident was caused by a fortuitous event. By requiring the highest diligence and creating this presumption, the law compels carriers to curb the recklessness of their drivers.",
+        "legalBasis": "In Tiu v. Arriesgado, \"[i]n actions for breach of contract, only the existence of such contract, and the fact that the obligor, in this case the common carrier, failed to transport his passenger safely to his destination are the matters that need to be proved,\" and \"[u]pon the happening of the accident, the presumption of negligence at once arises.\"",
+        "application": "(a) Contract and failure to carry safely. (b) Extraordinary diligence or fortuitous event.",
+        "conclusion": "(a) Contract plus failure; (b) extraordinary diligence or fortuitous event. **Bar trap:** the passenger need not prove the specific negligent act."
+      },
+      "keyPoints": [
+        "Prove only the contract and the failure to carry safely",
+        "Injury immediately attributable to the carrier",
+        "Presumption arises at once",
+        "Carrier proves extraordinary diligence or fortuitous event",
+        "Purpose: curb drivers' recklessness"
+      ],
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on what the passenger must prove and the carrier's burden",
+        "excerpt": "In actions for breach of contract, only the existence of such contract, and the fact that the obligor, in this case the common carrier, failed to transport his passenger safely to his destination are the matters that need to be proved. This is because under the said contract of carriage, the petitioners assumed the express obligation to transport the respondent and his wife to their destination safely and to observe extraordinary diligence with due regard for all circumstances. Any injury suffered by the passengers in the course thereof is immediately attributable to the negligence of the carrier. Upon the happening of the accident, the presumption of negligence at once arises, and it becomes the duty of a common carrier to prove that he observed extraordinary diligence in the care of his passengers. It must be stressed that in requiring the highest possible degree of diligence from common carriers and in creating a presumption of negligence against them, the law compels them to curb the recklessness of their drivers. While evidence may be submitted to overcome such presumption of negligence, it must be shown that the carrier observed the required extraordinary diligence, which means that the carrier must show the utmost diligence of very cautious persons as far as human care and foresight can provide, or that the accident was caused by fortuitous event."
+      }
+    },
+    {
+      "id": "q-1611",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "Ana's delivery truck broke down at night on a highway. Her driver, Ben, parked it askew across part of the lane, left only its tail lights on, and set a spare tire behind it, without parking lights or flares visible from a distance. Before dawn, a speeding passenger bus crashed into it, injuring a passenger, Carlo. Ana and Ben argue that the bus's speed, not their parking, was the proximate cause, and that only the bus company should answer to Carlo. Are Ana and Ben liable to Carlo? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Ben was negligent in leaving the truck parked askew without appropriate parking lights or flares to warn oncoming vehicles, in violation of the traffic law requiring such lights or flares visible 100 meters away when a vehicle is parked on a highway in a way that endangers traffic. His negligence gives rise to the presumption of negligence on Ana's part in the selection and supervision of her employee, which she must overcome by proving the diligence of a good father of a family. They cannot escape on the ground that the bus's speed was the proximate cause: a person must respond for the foreseeable consequences of his own negligent act or omission. Carlo may hold them and the bus company and its driver jointly and severally liable, even though the bus company's liability is on the contract of carriage and theirs on quasi-delict.",
+        "legalBasis": "In Tiu v. Arriesgado, the truck driver \"was also negligent in leaving the truck parked askew without any warning lights or reflector devices to alert oncoming vehicles, and that such failure created the presumption of negligence on the part of his employer,\" and \"[t]o accept this proposition would be to come too close to wiping out the fundamental principle of law that a man must respond for the foreseeable consequences of his own negligent act or omission.\"",
+        "application": "Improper parking without flares; foreseeable collision.",
+        "conclusion": "Ana and Ben are liable, solidarily with the bus company and its driver. **Bar trap:** the other vehicle's greater fault does not erase liability for a foreseeable risk one created."
+      },
+      "keyPoints": [
+        "Parked askew without lights or flares",
+        "Traffic law requires lights or flares visible 100 meters",
+        "Employee's negligence: presumed negligence of the employer",
+        "Liable for foreseeable consequences",
+        "Solidary with the carrier despite different sources"
+      ],
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on the negligence of the truck owner and driver",
+        "excerpt": "In this case, both the trial and the appellate courts failed to consider that respondent Pedrano was also negligent in leaving the truck parked askew without any warning lights or reflector devices to alert oncoming vehicles, and that such failure created the presumption of negligence on the part of his employer, respondent Condor, in supervising his employees properly and adequately. … (g) Lights when parked or disabled. – Appropriate parking lights or flares visible one hundred meters away shall be displayed at a corner of the vehicle whenever such vehicle is parked on highways or in places that are not well-lighted or is placed in such manner as to endanger passing traffic. … Hence, we cannot subscribe to respondents Condor and Pedrano's claim that they should be absolved from liability because, as found by the trial and appellate courts, the proximate cause of the collision was the fast speed at which petitioner Laspiñas drove the bus. To accept this proposition would be to come too close to wiping out the fundamental principle of law that a man must respond for the foreseeable consequences of his own negligent act or omission."
+      }
+    },
+    {
+      "id": "q-1612",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "A bus operator's compulsory motor vehicle liability insurance had limits of ₱12,000 per person and ₱50,000 per accident. A passenger died and her husband incurred hospital expenses in a collision caused partly by the bus driver. The total damages awarded far exceed the policy limits. (a) May the insurer simply refuse the claim? (b) Is the insurer solidarily liable with the bus operator for the full damages? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Compulsory motor vehicle liability insurance is primarily intended to provide compensation for the death or bodily injuries of innocent third parties or passengers caused by the negligent operation of motor vehicles, assuring victims of immediate financial assistance regardless of the owner's financial capacity. An insurer in an indemnity contract for third party liability is directly liable to the injured party up to the extent specified in the agreement; it should have paid the death indemnity within the per-person limit and the proven hospital expenses, which, with the other settled claims, did not exceed the per-accident limit. (b) No. Its direct liability does not make it liable in solidum with the insured beyond the policy limits: the insurer's liability is based on contract, while that of the insured carrier is based on tort, and it is liable only up to what the contract and the law provide.",
+        "legalBasis": "In Tiu v. Arriesgado, \"[a]n insurer in an indemnity contract for third party liability is directly liable to the injured party up to the extent specified in the agreement but it cannot be held solidarily liable beyond that amount,\" and quoting GSIS v. Court of Appeals, \"the liability of the insurer is based on contract; that of the insured carrier or vehicle owner is based on tort.\"",
+        "application": "(a) Within the limits, it must pay. (b) No solidary liability beyond them.",
+        "conclusion": "(a) No; (b) liable only up to the limits. **Bar trap:** direct liability of the insurer is not solidary liability for the whole judgment."
+      },
+      "keyPoints": [
+        "Purpose: immediate compensation to victims",
+        "Insurer directly liable to the injured party",
+        "Only up to the policy limits",
+        "Not solidarily liable beyond the limits",
+        "Insurer's liability is contractual"
+      ],
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on the liability of the compulsory motor vehicle liability insurer",
+        "excerpt": "An insurer in an indemnity contract for third party liability is directly liable to the injured party up to the extent specified in the agreement but it cannot be held solidarily liable beyond that amount. … Indeed, the nature of Compulsory Motor Vehicle Liability Insurance is such that it is primarily intended to provide compensation for the death or bodily injuries suffered by innocent third parties or passengers as a result of the negligent operation and use of motor vehicles. The victims and/or their dependents are assured of immediate financial assistance, regardless of the financial capacity of motor vehicle owners. … However, although the victim may proceed directly against the insurer for indemnity, the third party liability is only up to the extent of the insurance policy and those required by law. While it is true that where the insurance contract provides for indemnity against liability to third persons, and such persons can directly sue the insurer, the direct liability of the insurer under indemnity contracts against third party liability does not mean that the insurer can be held liable in solidum with the insured and/or the other parties found at fault. For the liability of the insurer is based on contract; that of the insured carrier or vehicle owner is based on tort."
+      }
+    },
+    {
+      "id": "q-1613",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "In Tiu v. Arriesgado, the bus driver admitted driving at 40 to 50 kph just after crossing a bridge, where the maximum speed allowed by law is 30 kph. Under Article 2185 of the Civil Code, as applied in the case,",
+      "choices": {
+        "A": "a person driving a vehicle is presumed negligent if at the time of the mishap he was violating any traffic regulation.",
+        "B": "speeding is excused if there was no oncoming traffic.",
+        "C": "only the owner, not the driver, is presumed negligent.",
+        "D": "the presumption arises only in criminal cases."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"Under Article 2185 of the Civil Code, a person driving a vehicle is presumed negligent if at the time of the mishap, he was violating any traffic regulation.\" The driver also violated Section 35 of R.A. 4136 on careful and prudent speed. **B, C and D are wrong.** **Bar trap:** an empty opposite lane made his failure to swerve harder to excuse, not easier.",
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on the presumption from traffic violations",
+        "excerpt": "Under Article 2185 of the Civil Code, a person driving a vehicle is presumed negligent if at the time of the mishap, he was violating any traffic regulation."
+      }
+    },
+    {
+      "id": "q-1614",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "In Tiu v. Arriesgado, who were held jointly and severally liable to the passenger's husband for indemnity, actual, moral and exemplary damages and attorney's fees?",
+      "choices": {
+        "A": "The bus operator only.",
+        "B": "The bus operator and its driver, and the truck owner and its driver.",
+        "C": "The insurer only.",
+        "D": "The truck driver only, as he had the last clear chance."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"The petitioners, as well as the respondents Benjamin Condor and Sergio Pedrano are jointly and severally liable for said amount,\" following Fabre, Jr. v. Court of Appeals: it makes no difference that the bus owner's liability springs from contract and the other vehicle's owner's from quasi-delict. **A and D are wrong.** **C is wrong:** the insurer was liable only within its policy limits. **Bar trap:** last clear chance did not apply.",
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on solidary liability",
+        "excerpt": "The petitioners, as well as the respondents Benjamin Condor and Sergio Pedrano are jointly and severally liable for said amount, conformably with the following pronouncement of the Court in Fabre, Jr. vs. Court of Appeals:"
+      }
+    },
+    {
+      "id": "q-1615",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Extraordinary Diligence and Last Clear Chance",
+      "prompt": "In Tiu v. Arriesgado, quoting Kapalaran Bus Line v. Coronado, the Court explained that the standard of extraordinary diligence benefits",
+      "choices": {
+        "A": "only the passengers of the common carrier.",
+        "B": "only the carrier's insurer.",
+        "C": "not only passengers and cargo owners but also pedestrians and passengers of other vehicles who are entitled to the safe use of roads.",
+        "D": "only the government."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[I]f common carriers carefully observed the statutory standard of extraordinary diligence in respect of their own passengers, they cannot help but simultaneously benefit pedestrians and the passengers of other vehicles.\" This supported the award of exemplary damages. **A, B and D are wrong.** **Bar trap:** Article 2231 allows exemplary damages in quasi-delicts for gross negligence.",
+      "caseIds": [
+        "case-0169"
+      ],
+      "source": {
+        "caseTitle": "Tiu v. Arriesgado",
+        "grNumber": "G.R. No. 138060",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
+        "part": "The Court's Ruling, on exemplary damages",
+        "excerpt": "While the immediate beneficiaries of the standard of extraordinary diligence are, of course, the passengers and owners of cargo carried by a common carrier, they are not the only persons that the law seeks to benefit. For if common carriers carefully observed the statutory standard of extraordinary diligence in respect of their own passengers, they cannot help but simultaneously benefit pedestrians and the passengers of other vehicles who are equally entitled to the safe and convenient use of our roads and highways."
       }
     }
   ]
