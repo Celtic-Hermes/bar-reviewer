@@ -931,6 +931,21 @@
       "ruling": "The petition was partly granted. (1) The bus driver was speeding: the damage to the truck, the 25-meter distance, the empty opposite lane and the room to swerve showed it; he exceeded the 30 kph limit on a bridge and violated Section 35 of R.A. 4136, and a driver violating a traffic regulation is presumed negligent (Art. 2185). In a breach of contract of carriage, only the contract and the failure to carry the passenger safely need be proved; the presumption of negligence at once arises, and the carrier must prove extraordinary diligence or a fortuitous event, which Tiu did not. (2) Last clear chance applies only in a suit between the owners and drivers of two colliding vehicles, not where a passenger sues the carrier on the contract; it would be inequitable to exempt the negligent carrier because the other driver was also negligent. (3) The truck driver was also negligent in parking askew without proper parking lights or flares (R.A. 4136, Sec. 34(g)), raising a presumption of his employer's negligence in supervision; a person must answer for the foreseeable consequences of his negligence. All were held jointly and severally liable, though the carrier's liability is contractual and theirs quasi-delictual. (4) The compulsory motor vehicle liability insurer is directly liable to the injured party but only up to the policy limits (₱12,000 per death), not solidarily beyond them.",
       "keyDoctrine": "In an action for breach of contract of carriage, the passenger need prove only the contract and the failure to transport him safely; the carrier is presumed negligent and must prove extraordinary diligence or a fortuitous event. The doctrine of last clear chance applies only between the owners and drivers of colliding vehicles, not when a passenger sues the carrier on the contract. The bus operator and driver and the negligent truck owner and driver are solidarily liable to the passenger. A compulsory motor vehicle liability insurer is directly liable only up to the policy limits.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html"
+    },
+    {
+      "id": "case-0170",
+      "status": "draft",
+      "name": "Central Shipping Company, Inc. v. Insurance Company of North America",
+      "grNumber": "G.R. No. 150751",
+      "year": 2004,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "facts": "In July 1990, Central Shipping's M/V Central Bohol loaded 376 round apitong logs at Puerto Princesa for Alaska Lumber in Manila; about 360 were stowed in the lower hold, unlashed because they supposedly fitted from floor to ceiling, and 16 on deck lashed with cable wire. During the voyage the vessel met two southwest monsoon disturbances with heavy rain and rough seas; it withstood the first, but during the second the logs in the hold shifted, seawater entered, the ship listed and sank, and the cargo was lost. Another motor launch in the same weather reached El Nido safely. The insurer, ICNA, paid the consignee and sued as subrogee. The carrier claimed a tropical storm was the sole cause, that the vessel was seaworthy, and that its liability was limited. The trial court and the Court of Appeals held it liable.",
+      "issue": "(1) Was the loss caused by a storm or fortuitous event that exempts the carrier? (2) Does the doctrine of limited liability apply?",
+      "ruling": "The petition was denied. (1) The carrier itself admitted that the cause was the southwest monsoon and could not retreat from that. Monsoons, with strong winds, are normally expected on sea voyages; a storm under PAGASA's standard has winds of 48 to 55 knots (Beaufort 10 to 11), while the vessel met force 7 to 8; no typhoon was observed. Such winds are ordinary vicissitudes of a sea voyage. Even if it were a natural disaster under Article 1739, the carrier failed to show that it was the proximate and only cause: human agency must be entirely excluded, and the defense fails when the loss could have been avoided by human precaution. The loss was also caused by the shifting of the logs, which could be due only to improper stowage: round logs of different lengths were left unlashed in the hold. Since monsoons were common in July, the crew should have taken extra precautions in stowing; the carrier took a calculated risk and lost. (2) Limited liability under Article 587 of the Code of Commerce does not apply where the loss is due to the concurrent negligence of the shipowner and the captain; closer supervision by the shipowner could have prevented the improper stowage.",
+      "keyDoctrine": "Winds below storm strength (48 to 55 knots) accompanying a monsoon are ordinary vicissitudes of a sea voyage, not a storm under Article 1734(1). For a natural disaster to exempt the carrier, it must be the proximate and only cause, with human agency entirely excluded; the defense fails when the loss could have been avoided by human precaution, such as proper stowage. Knowing that monsoons are common, the crew must take extra precautions in stowing the cargo. Limited liability under Article 587 does not apply where the shipowner and captain were concurrently negligent.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html"
     }
   ],
   "questions": [
@@ -13858,6 +13873,215 @@
         "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_138060_2004.html",
         "part": "The Court's Ruling, on exemplary damages",
         "excerpt": "While the immediate beneficiaries of the standard of extraordinary diligence are, of course, the passengers and owners of cargo carried by a common carrier, they are not the only persons that the law seeks to benefit. For if common carriers carefully observed the statutory standard of extraordinary diligence in respect of their own passengers, they cannot help but simultaneously benefit pedestrians and the passengers of other vehicles who are equally entitled to the safe and convenient use of our roads and highways."
+      }
+    },
+    {
+      "id": "q-1616",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "A vessel carrying round logs met a southwest monsoon in July with strong winds of force 7 to 8 on the Beaufort scale, heavy rain and rough seas. It survived the first disturbance, but in the second the unlashed logs in its hold shifted, seawater entered, and it sank. Another boat in the same weather reached port safely. The carrier argues that the loss was due solely to a storm, a natural disaster under Article 1734(1). Is the carrier exempt? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The weather was not a \"storm\" within the absolutory causes of the law: under PAGASA's standard, a storm has winds of 48 to 55 knots (10 to 11 on the Beaufort scale), while the vessel met force 7 to 8. Such monsoon winds, normally expected on sea voyages, are the ordinary vicissitudes of a sea voyage. Even if the weather were deemed a natural disaster under Article 1739, the carrier must show that it was the proximate and only cause of the loss; human agency must be entirely excluded, and the defense cannot succeed when the loss could have been avoided by human precaution. Here the loss was also caused by the shifting of the logs, which was due to improper stowage. Since strong monsoons were common in July, the crew should have taken extra precaution in stowing the logs; the carrier took a calculated risk and cannot escape liability.",
+        "legalBasis": "In Central Shipping Co. v. Insurance Company of North America, \"[h]uman agency must be entirely excluded from the cause of injury or loss ... The defense of fortuitous event or natural disaster cannot be successfully made when the injury could have been avoided by human precaution.\"",
+        "application": "Below storm strength; improper stowage contributed.",
+        "conclusion": "The carrier is not exempt. **Bar trap:** a carrier that blames the weather must still show its own handling played no part in the loss."
+      },
+      "keyPoints": [
+        "Storm: 48 to 55 knots, Beaufort 10 to 11",
+        "Monsoon winds are ordinary vicissitudes",
+        "Art. 1739: proximate and only cause",
+        "Human agency entirely excluded",
+        "Loss avoidable by precaution: no exemption"
+      ],
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, First Issue, on storm, fortuitous event and human agency",
+        "excerpt": "According to PAGASA, a storm has a wind force of 48 to 55 knots, equivalent to 55 to 63 miles per hour or 10 to 11 in the Beaufort Scale. The second mate of the vessel stated that the wind was blowing around force 7 to 8 on the Beaufort Scale. Consequently, the strong winds accompanying the southwestern monsoon could not be classified as a \"storm.\" Such winds are the ordinary vicissitudes of a sea voyage. Even if the weather encountered by the ship is to be deemed a natural disaster under Article 1739 of the Civil Code, petitioner failed to show that such natural disaster or calamity was the proximate and only cause of the loss. Human agency must be entirely excluded from the cause of injury or loss. In other words, the damaging effects blamed on the event or phenomenon must not have been caused, contributed to, or worsened by the presence of human participation. The defense of fortuitous event or natural disaster cannot be successfully made when the injury could have been avoided by human precaution. Hence, if a common carrier fails to exercise due diligence -- or that ordinary care that the circumstances of the particular case demand -- to prevent or minimize the loss before, during and after the occurrence of the natural disaster, the carrier shall be deemed to have been negligent."
+      }
+    },
+    {
+      "id": "q-1617",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "A shipowner whose vessel sank with its cargo invokes the doctrine of limited liability under Article 587 of the Code of Commerce, arguing that any fault was the captain's in stowing the cargo. The court finds that the cargo was improperly stowed and that closer supervision by the shipowner could have prevented it. Does the doctrine apply? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The doctrine of limited liability under Article 587 of the Code of Commerce does not apply where the loss or injury is due to the concurrent negligence of the shipowner and the captain. Where the sinking was caused by the fault of the captain and crew in improperly stowing the cargo, and closer supervision by the shipowner could have prevented that miscalculation, the shipowner is equally negligent and cannot escape liability by invoking the limited liability rule.",
+        "legalBasis": "In Central Shipping Co. v. Insurance Company of North America, \"[t]his rule does not apply to situations in which the loss or the injury is due to the concurrent negligence of the shipowner and the captain,\" and \"[c]loser supervision on the part of the shipowner could have prevented this fatal miscalculation.\"",
+        "application": "Improper stowage plus lack of supervision: concurrent negligence.",
+        "conclusion": "The doctrine does not apply. **Bar trap:** limited liability is lost when the shipowner shares in the fault, as through lax supervision."
+      },
+      "keyPoints": [
+        "Art. 587 of the Code of Commerce",
+        "Not applicable with concurrent negligence",
+        "Improper stowage by captain and crew",
+        "Closer supervision could have prevented it",
+        "Shipowner equally negligent"
+      ],
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, Second Issue, on the doctrine of limited liability",
+        "excerpt": "The doctrine of limited liability under Article 587 of the Code of Commerce is not applicable to the present case. This rule does not apply to situations in which the loss or the injury is due to the concurrent negligence of the shipowner and the captain. It has already been established that the sinking of M/V Central Bohol had been caused by the fault or negligence of the ship captain and the crew, as shown by the improper stowage of the cargo of logs. \"Closer supervision on the part of the shipowner could have prevented this fatal miscalculation.\" As such, the shipowner was equally negligent. It cannot escape liability by virtue of the limited liability rule."
+      }
+    },
+    {
+      "id": "q-1618",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "Ana's shipping line carried round logs of different lengths in July, a month when strong monsoons are common on its route. (a) On one voyage, her crew left the logs in the lower hold unlashed because they seemed to fit tightly; in rough monsoon seas, the logs shifted and the ship sank. (b) On another voyage, her crew lashed every pile with cable wire fastened to the sides of the hold, and the ship sank only when sudden storm-strength winds of 52 knots, which no one could have foreseen, tore through the area, with nothing in the crew's handling contributing to the loss. May Ana's line invoke natural disaster in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Round logs, being prone to shifting, should not be stowed with nothing to hold them securely in place; each pile should be lashed and the wire fastened to the side of the hold. Since strong monsoons were common in July, the officers and crew should have anticipated heavy rains, strong winds and rough seas and taken extra precaution in stowing the logs, in line with their duty of extraordinary diligence. The defense of natural disaster fails when the loss could have been avoided by human precaution and human participation contributed to it. (b) It may. Winds of 52 knots fall within PAGASA's storm range, and, under Article 1739, a natural disaster exempts the carrier when it is the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize the loss; here the cargo was properly secured and human agency did not contribute, which Ana's line must prove.",
+        "legalBasis": "In Central Shipping Co. v. Insurance Company of North America, \"strong southwest monsoons were common occurrences during the month of July. Thus, the officers and crew ... should have reasonably anticipated heavy rains, strong winds and rough seas. They should then have taken extra precaution in stowing the logs.\"",
+        "application": "(a) Unlashed logs in foreseeable weather. (b) Proper stowage and a real storm.",
+        "conclusion": "(a) No; (b) yes, if proved. **Bar trap:** foreseeable seasonal weather raises the care required in stowing the cargo."
+      },
+      "keyPoints": [
+        "Round logs prone to shifting must be secured",
+        "Lash piles and fasten to the hold",
+        "Foreseeable monsoons call for extra precaution",
+        "Storm: 48 to 55 knots",
+        "Exemption only if the disaster is the sole cause and the carrier was diligent"
+      ],
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, First Issue, on improper stowage and foreseeable weather",
+        "excerpt": "It is obvious, as a matter of common sense, that the manner of stowage in the lower hold was not sufficient to secure the logs in the event the ship should roll in heavy weather. Notably, they were of different lengths ranging from 3.7 to 12.7 meters. Being clearly prone to shifting, the round logs should not have been stowed with nothing to hold them securely in place. Each pile of logs should have been lashed together by cable wire, and the wire fastened to the side of the hold. … The evidence indicated that strong southwest monsoons were common occurrences during the month of July. Thus, the officers and crew of M/V Central Bohol should have reasonably anticipated heavy rains, strong winds and rough seas. They should then have taken extra precaution in stowing the logs in the hold, in consonance with their duty of observing extraordinary diligence in safeguarding the goods. But the carrier took a calculated risk in improperly securing the cargo. Having lost that risk, it cannot now escape responsibility for the loss."
+      }
+    },
+    {
+      "id": "q-1619",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "In its answer to a cargo insurer's complaint, a carrier admitted that its ship sank because of \"the strong southwest monsoon\" and that it listed \"due to the shifting of logs in the hold.\" On appeal, it argues that the weather was a storm and that the logs could not have shifted because they fitted tightly. May the carrier take these new positions? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Having represented in its answer that the sinking was caused by the strong southwest monsoon, the carrier cannot be allowed to retreat and claim that the monsoon was a \"storm.\" Likewise, it categorically admitted the allegation that the vessel listed due to the shifting of the logs in the hold, and even averred that a thud was heard and the logs were felt to have shifted; it cannot later claim that the logs could not have shifted. The evidence also supported the finding: the vessel survived the first disturbance and began to list only in the second, right after the logs shifted and seawater entered; another vessel in the same weather reached port.",
+        "legalBasis": "In Central Shipping Co. v. Insurance Company of North America, \"[e]ven petitioner admitted in its Answer that the sinking of M/V Central Bohol had been caused by the strong southwest monsoon. Having made such factual representation, it cannot now be allowed to retreat and claim that the southwestern monsoon was a 'storm.'\"",
+        "application": "Its own admissions on the monsoon and the shifting logs.",
+        "conclusion": "It may not. **Bar trap:** a party is bound by the factual admissions in its own pleadings."
+      },
+      "keyPoints": [
+        "Admitted the cause was the southwest monsoon",
+        "Cannot retreat to claim a storm",
+        "Admitted the logs shifted",
+        "Vessel survived the first disturbance",
+        "Another vessel reached port in the same weather"
+      ],
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, First Issue, on admissions in the answer",
+        "excerpt": "Even petitioner admitted in its Answer that the sinking of M/V Central Bohol had been caused by the strong southwest monsoon. Having made such factual representation, it cannot now be allowed to retreat and claim that the southwestern monsoon was a \"storm.\" … The above conclusion is supported by the fact that the vessel proceeded through the first southwestern monsoon without any mishap, and that it began to list only during the second monsoon immediately after the logs had shifted and seawater had entered the hold. In the hold, the sloshing of tons of water back and forth had created pressures that eventually caused the ship to sink. Had the logs not shifted, the ship could have survived and reached at least the port of El Nido. In fact, there was another motor launch that had been buffeted by the same weather condition within the same area, yet it was able to arrive safely at El Nido. In its Answer, petitioner categorically admitted the allegation of respondent in paragraph 5 of the latter's Complaint \"[t]hat at about 0125 hours on 26 July 1990, while enroute to Manila, the M/V 'Central Bohol' listed about 10 degrees starboardside, due to the shifting of logs in the hold.\""
+      }
+    },
+    {
+      "id": "q-1620",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "According to Central Shipping Co. v. Insurance Company of North America, if a common carrier fails to exercise due diligence to prevent or minimize the loss before, during and after a natural disaster,",
+      "choices": {
+        "A": "it is still exempt because the disaster occurred.",
+        "B": "its liability is reduced by half.",
+        "C": "the shipper must share the loss.",
+        "D": "the carrier shall be deemed to have been negligent, and the loss is not, in a legal sense, due to a natural disaster."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[I]f a common carrier fails to exercise due diligence ... to prevent or minimize the loss before, during and after the occurrence of the natural disaster, the carrier shall be deemed to have been negligent. The loss or injury is not, in a legal sense, due to a natural disaster under Article 1734(1).\" **A, B and C are wrong.** **Bar trap:** human participation defeats the defense.",
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, First Issue, on the effect of failing to exercise due diligence",
+        "excerpt": "Hence, if a common carrier fails to exercise due diligence -- or that ordinary care that the circumstances of the particular case demand -- to prevent or minimize the loss before, during and after the occurrence of the natural disaster, the carrier shall be deemed to have been negligent. The loss or injury is not, in a legal sense, due to a natural disaster under Article 1734(1)."
+      }
+    },
+    {
+      "id": "q-1621",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "In Central Shipping Co. v. Insurance Company of North America, why were the strong winds of the southwest monsoon not considered a \"storm\" under Article 1734(1)?",
+      "choices": {
+        "A": "Because the winds, around force 7 to 8 on the Beaufort scale, were below PAGASA's storm range of 48 to 55 knots (force 10 to 11), and are ordinary vicissitudes of a sea voyage.",
+        "B": "Because the vessel had a certificate of inspection.",
+        "C": "Because the voyage was at night.",
+        "D": "Because the cargo was logs."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"According to PAGASA, a storm has a wind force of 48 to 55 knots ... or 10 to 11 in the Beaufort Scale. The second mate of the vessel stated that the wind was blowing around force 7 to 8 ... Such winds are the ordinary vicissitudes of a sea voyage.\" **B, C and D** are not the reason. **Bar trap:** monsoons are normally expected on sea voyages.",
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, First Issue, on the monsoon",
+        "excerpt": "According to PAGASA, a storm has a wind force of 48 to 55 knots, equivalent to 55 to 63 miles per hour or 10 to 11 in the Beaufort Scale. The second mate of the vessel stated that the wind was blowing around force 7 to 8 on the Beaufort Scale. Consequently, the strong winds accompanying the southwestern monsoon could not be classified as a \"storm.\" Such winds are the ordinary vicissitudes of a sea voyage."
+      }
+    },
+    {
+      "id": "q-1622",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "According to Central Shipping Co. v. Insurance Company of North America, the doctrine of limited liability under Article 587 of the Code of Commerce does not apply where",
+      "choices": {
+        "A": "the cargo was insured.",
+        "B": "the loss or injury is due to the concurrent negligence of the shipowner and the captain.",
+        "C": "the vessel sank in Philippine waters.",
+        "D": "the shipper was a corporation."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"This rule does not apply to situations in which the loss or the injury is due to the concurrent negligence of the shipowner and the captain.\" **A, C and D** are not the exception. **Bar trap:** lack of supervision over stowage makes the shipowner concurrently negligent.",
+      "caseIds": [
+        "case-0170"
+      ],
+      "source": {
+        "caseTitle": "Central Shipping Company, Inc. v. Insurance Company of North America",
+        "grNumber": "G.R. No. 150751",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
+        "part": "The Court's Ruling, Second Issue, on limited liability",
+        "excerpt": "This rule does not apply to situations in which the loss or the injury is due to the concurrent negligence of the shipowner and the captain."
       }
     }
   ]
