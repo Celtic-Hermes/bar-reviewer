@@ -691,6 +691,21 @@
       "ruling": "No. The judgment was reversed and the complaint dismissed. Articles 1733 and 1755 qualify the extraordinary diligence required for the safety of passengers by \"all the circumstances of each case.\" In measuring the carrier's duty, allowance must be given to the reliance reposed on the sense of responsibility of all passengers for their common safety: a passenger is presumed not to carry anything dangerous. Each passenger also has a right to privacy and cannot be subjected to an unusual search when he protests the innocuousness of his baggage and nothing indicates the contrary. Inquiry may be made verbally about baggage whose nature is not outwardly perceptible, but beyond that constitutional boundaries are in danger of being transgressed; when there are sufficient indications that the passenger's representations may be untrue, police help may be sought to investigate consistent with the passenger's rights. Liability in such cases rests on the employee's failure to act in the face of circumstances giving cause for apprehension. The company rebutted the presumption of negligence, so the Court found it unnecessary to rule on fortuitous event.",
       "keyDoctrine": "The extraordinary diligence of common carriers is measured \"according to all the circumstances of each case.\" A carrier may rely on passengers' sense of responsibility and presume they carry nothing dangerous; it may verbally ask about baggage whose nature is not outwardly perceptible, but need not open it when the passenger declares it harmless and nothing indicates otherwise, given the passenger's right to privacy. A carrier is liable for injuries caused by dangerous articles brought by other passengers only if its employees failed to act on circumstances indicating cause for apprehension.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html"
+    },
+    {
+      "id": "case-0154",
+      "status": "draft",
+      "name": "Baritua v. Mercader",
+      "grNumber": "G.R. No. 136048",
+      "year": 2001,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "facts": "Dominador Mercader, a dry-goods trader, boarded Jose Baritua's JB Line bus in Pasay City bound for Northern Samar. While crossing the Bugko Bailey Bridge in Mondragon, the bus fell into the river, and Mercader died of asphyxia from drowning. His heirs sued for breach of the contract of carriage, alleging the driver drove recklessly and fast. Baritua answered that the bridge collapsed because government officials failed to repair it, that his driver was careful, and that the complaint stated no specific amounts of damages, so the correct docket fees were not paid. The trial court awarded damages, and the Court of Appeals affirmed, reducing the lost earnings to ₱798,000.",
+      "issue": "(1) Did the trial court lack jurisdiction because the correct docket fees were not paid? (2) Were the carrier's procedural rights violated, and did the courts fail to state the facts and law, in holding it liable?",
+      "ruling": "The petition was denied. (1) The Manchester ruling that a court acquires jurisdiction only upon payment of the prescribed docket fee, and its requirement that the amount of damages be specified in the pleading, became final in 1987 and has no retroactive effect; it cannot be invoked against a complaint filed in 1984. Jurisdiction, once it attaches, continues until the case ends. (2) The motion for a bill of particulars was filed late and was moot, the carrier having already answered. On the merits, both courts clearly stated their bases: a contract of carriage existed, and the carrier failed to carry Mercader safely. A common carrier must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, and is presumed negligent when a passenger dies or is injured unless it proves extraordinary diligence. The carrier did not: it presented no evidence on the driver's skill or expertise or the bus's condition; the bus was overloaded, with people standing; and it was overspeeding, having overtaken several buses and accelerated toward the bridge. The lost-earnings award was computed on net earnings.",
+      "keyDoctrine": "When a passenger dies or is injured, the common carrier is presumed at fault unless it proves extraordinary diligence; it fails to do so when it presents no evidence of its driver's skill or expertise or the vehicle's condition, and the vehicle was overloaded and overspeeding. The Manchester rule on docket fees has no retroactive effect.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html"
     }
   ],
   "questions": [
@@ -10274,6 +10289,215 @@
         "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
         "part": "Decision, on fortuitous event",
         "excerpt": "Appellant further invokes Article 1174 of the Civil Code which relieves all obligors, including, of course, common carriers like appellant, from the consequence of fortuitous events. … Since We hold that appellant has succeeded in rebutting the presumption of negligence by showing that it has exercised extraordinary diligence for the safety of its passengers, \"according to the circumstances of the (each) case\", We deem it unnecessary to rule whether or not there was any fortuitous event in this case."
+      }
+    },
+    {
+      "id": "q-1504",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "A passenger bus fell into a river while crossing an old bridge, and a passenger drowned. In the heirs' suit for breach of contract of carriage, the bus operator argued that the bridge collapsed because the government had neglected to repair it. At trial, the operator presented no evidence about its driver's skill or the bus's condition. Witnesses testified that the bus carried standing passengers and had overtaken several buses and sped up before reaching the bridge. Is the operator liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A common carrier, by the nature of its business and for reasons of public policy, is bound to carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, with due regard for all the circumstances. In case of death or injuries to passengers, it is presumed to have been at fault or to have acted negligently, unless it proves that it observed extraordinary diligence. The operator did not prove this. It presented no evidence on the skill or expertise of the driver or the condition of the bus at the time; the bus was overloaded, with people standing; and it was overspeeding, having overtaken several buses and accelerated toward the bridge. Blaming the bridge does not rebut the presumption when the carrier's own diligence is unproved.",
+        "legalBasis": "In Baritua v. Mercader, \"petitioners did not present evidence on the skill or expertise of the driver of Bus No. 142 or the condition of that vehicle at the time of the incident,\" \"the bus was overloaded at the time,\" and \"the bus was overspeeding.\" A common carrier \"is presumed to have been at fault or to have acted negligently, unless it proves that it observed extraordinary diligence as prescribed in Articles 1733 and 1755 of the Civil Code.\"",
+        "application": "No proof of driver skill or vehicle condition; overloading; overspeeding.",
+        "conclusion": "The operator is liable. **Bar trap:** the presumption is against the carrier; it must prove its own extraordinary diligence, not just point to another cause."
+      },
+      "keyPoints": [
+        "Carry passengers safely as far as human care and foresight can provide",
+        "Utmost diligence of very cautious persons",
+        "Presumption of fault on death or injury",
+        "No evidence of driver's skill or vehicle condition",
+        "Overloading and overspeeding"
+      ],
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, Second Issue, on extraordinary diligence",
+        "excerpt": "It must be noted that a common carrier, by the nature of its business and for reasons of public policy, is bound to carry passengers safely as far as human care and foresight can provide. It is supposed to do so by using the utmost diligence of very cautious persons, with due regard for all the circunistances. In case of death or injuries to passengers, it is presumed to have been at fault or to have acted negligently, unless it proves that it observed extraordinary diligence as prescribed in Articles 1733 and 1755 of the Civil Code. … First, petitioners did not present evidence on the skill or expertise of the driver of Bus No. 142 or the condition of that vehicle at the time of the incident. Second, the bus was overloaded at the time. In fact, several individuals were standing when the incident occurred. Third, the bus was overspeeding. Its conductor testified that it had overtaken several buses before it reached the Bugko Bailey Bridge. Moreover, prior to crossing the bridge, it had accelerated and maintained its speed towards the bridge."
+      }
+    },
+    {
+      "id": "q-1505",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "A complaint for damages was filed in 1984 without stating specific amounts for several items of damages. Years later, the defendant argued that the trial court never acquired jurisdiction because the correct docket fees were not paid, citing the rule in Manchester Development Corporation v. Court of Appeals. Is the defendant correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The Manchester ruling, which requires the amount of damages to be specified in the pleading and holds that the court acquires jurisdiction only upon payment of the prescribed docket fee, became final in 1987 and has no retroactive application; it cannot be invoked against a complaint filed in 1984. Generally, the jurisdiction of a court is determined by the statute in force at the commencement of the action, unless the statute provides for retroactive application, and once jurisdiction attaches, it continues until the case is finally terminated; it cannot be ousted by subsequent happenings, even those that would have prevented jurisdiction from attaching in the first place.",
+        "legalBasis": "In Baritua v. Mercader, \"[t]he Manchester ruling, which became final in 1987, has no retroactive application and cannot be invoked in the subject Complaint filed in 1984.\"",
+        "application": "The complaint was filed before Manchester took effect.",
+        "conclusion": "The defendant is wrong. **Bar trap:** Manchester applies only to cases filed after its finality; Manchester's own word was \"henceforth.\""
+      },
+      "keyPoints": [
+        "Manchester: jurisdiction upon payment of docket fee",
+        "Amount of damages must be specified (henceforth)",
+        "Became final in 1987; no retroactive application",
+        "Jurisdiction determined at commencement",
+        "Once attached, jurisdiction continues"
+      ],
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, First Issue, on docket fees and jurisdiction",
+        "excerpt": "Generally, the jurisdiction of a court is determined by the statute in force at the commencement of the action, unless such statute provides for its retroactive application. Once the jurisdiction of a court attaches, it continues until the case is finally terminated. The trial court cannot be ousted therefrom by subsequent happenings or events, although of a character that would have prevented jurisdiction from attaching in the first instance. The Manchester ruling, which became final in 1987, has no retroactive application and cannot be invoked in the subject Complaint filed in 1984. The Court explicitly declared: \"To put a stop to this irregularity, henceforth all complaints, petitions, answers and other similar pleadings should specify the amount of damages being prayed for not only in the body of the pleading but also in the prayer, and said damages shall be considered in the assessment of the filing fees in any case."
+      }
+    },
+    {
+      "id": "q-1506",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "Ana's bus line faces two suits. (a) In the first, a passenger died when one of its buses, packed with standing passengers, overtook other vehicles and sped across a bridge that gave way; Ana's only evidence is that the bridge was old and the government had not repaired it. (b) In the second, a passenger was injured in another crash; Ana proves her driver's long training and clean record, the bus's inspection and maintenance just before the trip, that it carried only seated passengers, and that it was running within the speed limit. In which suit has Ana's line failed to overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). When a passenger dies or is injured, the common carrier is presumed to have been at fault or to have acted negligently, unless it proves extraordinary diligence, that is, that it carried the passenger safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons. In (a), Ana presented no evidence on her driver's skill or expertise or the bus's condition, and the evidence shows the bus was overloaded and overspeeding, the same failings for which a carrier was held liable; pointing to the government's neglect of the bridge does not prove her own diligence. In (b), Ana offers the very kinds of proof whose absence was fatal in (a): the driver's skill and the vehicle's condition, a bus not overloaded and not overspeeding. Whether that suffices still depends on all the circumstances of the crash, which the court must weigh.",
+        "legalBasis": "In Baritua v. Mercader, the carrier failed to prove extraordinary diligence because it \"did not present evidence on the skill or expertise of the driver of Bus No. 142 or the condition of that vehicle at the time of the incident,\" the bus \"was overloaded,\" and it \"was overspeeding.\"",
+        "application": "(a) No proof and clear lack of prudence. (b) Proof on each point.",
+        "conclusion": "(a) Fails; (b) offers the proof the law looks for. **Bar trap:** the carrier bears the burden; silence on the driver and the vehicle leaves the presumption standing."
+      },
+      "keyPoints": [
+        "Presumption of negligence on death or injury",
+        "Burden on the carrier to prove extraordinary diligence",
+        "Evidence of the driver's skill and expertise",
+        "Evidence of the vehicle's condition",
+        "Overloading and overspeeding show lack of prudence"
+      ],
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, Second Issue, on proof of extraordinary diligence",
+        "excerpt": "In case of death or injuries to passengers, it is presumed to have been at fault or to have acted negligently, unless it proves that it observed extraordinary diligence as prescribed in Articles 1733 and 1755 of the Civil Code. We sustain the ruling of the CA that petitioners failed to prove that they had observed extraordinary diligence. First, petitioners did not present evidence on the skill or expertise of the driver of Bus No. 142 or the condition of that vehicle at the time of the incident. Second, the bus was overloaded at the time. In fact, several individuals were standing when the incident occurred. Third, the bus was overspeeding."
+      }
+    },
+    {
+      "id": "q-1507",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In a damages suit against a bus operator, the court gave the operator's counsel ten days to file a motion for a bill of particulars. Counsel filed it eleven days after the deadline, after the operator had already filed its answer and other pleadings. On appeal, the operator complains that the trial court never ruled squarely on the motion. Does the complaint have merit? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The motion was filed beyond the period the trial court set. Moreover, it was already moot and academic, because before filing it the operator had already filed its answer and several other pleadings. Under Section 1, Rule 12 of the Rules of Court, a motion for a bill of particulars is made before responding to a pleading, to obtain a more definite statement of any matter not averred with sufficient definiteness to enable the party to prepare his responsive pleading. Having already responded, the operator no longer needed the particulars to prepare its answer.",
+        "legalBasis": "In Baritua v. Mercader, petitioners' counsel \"filed the aforesaid motion only on April 2, 1985 or eleven days past the deadline set by the trial court,\" and \"such motion was already moot and academic because, prior to its filing, petitioners had already filed their answer and several other pleadings to the amended Complaint.\" Rule 12, Section 1: \"Before responding to a pleading, a party may move for a more definite statement or for a bill of particulars.\"",
+        "application": "Late, and after the answer.",
+        "conclusion": "No merit. **Bar trap:** a bill of particulars is asked for before responding; filing an answer first makes it moot."
+      },
+      "keyPoints": [
+        "Filed beyond the court's deadline",
+        "Moot after the answer was filed",
+        "Rule 12, Sec. 1: before responding to a pleading",
+        "Purpose: to prepare the responsive pleading",
+        "No error in not ruling on it"
+      ],
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, Second Issue, on the bill of particulars",
+        "excerpt": "He, however, filed the aforesaid motion only on April 2, 1985 or eleven days past the deadline set by the trial court. Moreover, such motion was already moot and academic because, prior to its filing, petitioners had already filed their answer and several other pleadings to the amended Complaint. Section 1, Rule 12 of the Rules of Court, provides: \"Section 1. When applied for; purpose. -- Before responding to a pleading, a party may move for a more definite statement or for a bill of particulars of any matter which is not averred with sufficient definiteness or particularity to enable him properly to prepare his responsive pleading."
+      }
+    },
+    {
+      "id": "q-1508",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In Baritua v. Mercader, which of the following was NOT among the reasons the Court gave for holding that the bus operator failed to prove extraordinary diligence?",
+      "choices": {
+        "A": "No evidence was presented on the skill or expertise of the driver or the condition of the bus.",
+        "B": "The bus was overloaded, with several individuals standing.",
+        "C": "The bus was overspeeding, having overtaken several buses and accelerated toward the bridge.",
+        "D": "The bus had no franchise to operate on that route."
+      },
+      "correct": "D",
+      "explanation": "**D is correct** because it was not a reason given. The Court cited **A**, **B** and **C**: \"First, petitioners did not present evidence on the skill or expertise of the driver ... Second, the bus was overloaded ... Third, the bus was overspeeding.\" **Bar trap:** the carrier must prove its own diligence; blaming the bridge was not enough.",
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, Second Issue, on proof of extraordinary diligence",
+        "excerpt": "First, petitioners did not present evidence on the skill or expertise of the driver of Bus No. 142 or the condition of that vehicle at the time of the incident. Second, the bus was overloaded at the time. In fact, several individuals were standing when the incident occurred. Third, the bus was overspeeding."
+      }
+    },
+    {
+      "id": "q-1509",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "According to Baritua v. Mercader, the Manchester ruling on the payment of docket fees",
+      "choices": {
+        "A": "applies to all pending cases, whenever filed.",
+        "B": "has no retroactive application and cannot be invoked against a complaint filed before it became final in 1987.",
+        "C": "was abandoned in 2001.",
+        "D": "applies only to criminal cases."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"The Manchester ruling, which became final in 1987, has no retroactive application and cannot be invoked in the subject Complaint filed in 1984.\" **A is wrong:** it applies only to cases filed after its finality. **C and D** have no basis in the decision. **Bar trap:** jurisdiction, once attached, continues until the case ends.",
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, First Issue, on the Manchester ruling",
+        "excerpt": "The Manchester ruling, which became final in 1987, has no retroactive application and cannot be invoked in the subject Complaint filed in 1984."
+      }
+    },
+    {
+      "id": "q-1510",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In Baritua v. Mercader, the Court did not fault the Court of Appeals' computation of the lost earnings of the deceased passenger because it",
+      "choices": {
+        "A": "used the deceased's gross income.",
+        "B": "used the minimum wage.",
+        "C": "effectively computed only net earnings, in accordance with existing jurisprudence.",
+        "D": "doubled the trial court's award."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[W]e cannot fault the appellate court in its computation of the damages and lost earnings, since it effectively computed only net earnings in accordance with existing jurisprudence.\" **A is wrong:** net, not gross, earnings are used. **B** has no basis. **D is wrong:** the Court of Appeals reduced the award to ₱798,000. **Bar trap:** loss of earning capacity is based on net earnings.",
+      "caseIds": [
+        "case-0154"
+      ],
+      "source": {
+        "caseTitle": "Baritua v. Mercader",
+        "grNumber": "G.R. No. 136048",
+        "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
+        "part": "The Court's Ruling, Second Issue, on the computation of lost earnings",
+        "excerpt": "Finally, we cannot fault the appellate court in its computation of the damages and lost earnings, since it effectively computed only net earnings in accordance with existing jurisprudence."
       }
     }
   ]
