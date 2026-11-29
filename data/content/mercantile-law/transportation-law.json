@@ -961,6 +961,21 @@
       "ruling": "(1) No: there was no identity of parties, subject matter (hull insurance on the vessel vs. loss of the cargo) or cause of action; only matters actually adjudicated there (seaworthiness, notice of loss, constructive total loss) are conclusive. (2) No. Caso fortuito must be an event impossible to foresee or to avoid; this typhoon was neither, as the other vessels moved to safety. To be exempt under Article 1739, the natural disaster must be the proximate and only cause, with no contributory negligence of the carrier; a tug unnecessarily exposing its tow to the peril is not excused. The tugboat left the engineless barge at the mercy of the storm and the representative ignored the request to transfer it; this blatant negligence was the proximate cause. (3) No. Ordinarily the insured's negligence is no defense to the insurer, since insurance protects against one's own negligence; but negligence so gross as to amount to a willful act or misconduct releases the insurer. ANCO's employees' blatant negligence was of that character, so the third-party complaint against FGU was dismissed.",
       "keyDoctrine": "A fortuitous event must be impossible to foresee or to avoid; a typhoon whose signs were manifest and from which other vessels sheltered is neither. Under Article 1739, the carrier is exempt only if the natural disaster was the proximate and only cause, with no contributory negligence; a tugboat that leaves an engineless barge to the storm is not excused. Res judicata requires identity of parties, subject matter and cause of action. An insurer is not freed by the insured's ordinary negligence, but gross negligence amounting to a willful act releases it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html"
+    },
+    {
+      "id": "case-0172",
+      "status": "draft",
+      "name": "Bernales v. Northwest Airlines",
+      "grNumber": "G.R. No. 182395",
+      "year": 2015,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "facts": "Marito Bernales, a lawyer and provincial board member, was flying economy on Northwest Airlines from Manila to Honolulu via Narita with a Bicol trade delegation. Typhoon Higos, one of the most powerful to hit Japan, struck that evening, and NWA cancelled his connecting flight, as more than 200 flights were cancelled. NWA wait-listed the delayed passengers on a later Honolulu flight; Bernales was last on the list. An NWA agent took him off the shuttle to the plane because no seat was left; Bernales claimed he was shouted at and forced off, while NWA said the agent asked politely and found a volunteer within minutes. He was given a dummy boarding pass and was insulted by the seat's other occupant. The flight then missed the airport's 1:00 a.m. curfew, and he spent the night in the terminal with 1,500 stranded passengers, as hotels were full; NWA gave blankets, snacks and food coupons. He reached Honolulu the next day, missing his appointments. The trial court awarded ₱12.53 million in damages; the Court of Appeals dismissed the complaint.",
+      "issue": "Is Northwest Airlines liable for moral and exemplary damages for breach of the contract of carriage?",
+      "ruling": "No; the petition was denied. Since the trial court and the Court of Appeals differed on the facts, the Court reviewed them. Moral damages for breach of contract of carriage are recoverable only where a passenger dies or the carrier is guilty of fraud or bad faith; bad faith is not simple negligence or bad judgment but a conscious design to do wrong for a dishonest purpose. The primary cause of the delay was the unusually strong typhoon; pushing through would have endangered lives, so the real and proximate cause of the breach was a fortuitous event, and the second flight's failure was caused by the airport curfew. NWA showed good faith in trying to accommodate the passengers. Bernales's account of the agent's abuse was contrary to ordinary experience, and the agent's commendations were admissible to show habit and tendencies. The airline is not responsible for a fellow passenger's remark, and a simple mistake with the dummy boarding pass is not bad faith. Failing to find hotels when all were booked, while giving all 1,500 stranded passengers basic comforts, was not bad faith. A carrier is not liable for a breach resulting from a fortuitous event.",
+      "keyDoctrine": "A carrier is not liable for a breach of the contract of carriage caused by a fortuitous event, such as an extraordinary and unavoidable typhoon that forces flight cancellations. Moral damages for breach of contract of carriage require the passenger's death or the carrier's fraud or bad faith; bad faith means a conscious design to do wrong, not simple negligence or a mistake. A carrier that exerts its best efforts to accommodate and comfort stranded passengers acts in good faith.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html"
     }
   ],
   "questions": [
@@ -14306,6 +14321,215 @@
         "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
         "part": "Decision, on Article 1739",
         "excerpt": "Art. 1739. In order that the common carrier may be exempted from responsibility, the natural disaster must have been the proximate and only cause of the loss. However, the common carrier must exercise due diligence to prevent or minimize loss before, during and after the occurrence of flood, storm, or other natural disaster in order that the common carrier may be exempted from liability for the loss, destruction, or deterioration of the goods . . ."
+      }
+    },
+    {
+      "id": "q-1630",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "An airline cancelled a passenger's connecting flight from a foreign airport because one of the most powerful typhoons to hit that country struck that evening, cancelling more than 200 flights. The airline put him on a wait-list for a later flight, which then missed the airport's curfew. He spent the night in the terminal with 1,500 stranded passengers, since all nearby hotels were full, and the airline gave them blankets, snacks and food coupons. He arrived a day late and sued for moral and exemplary damages. Is the airline liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The primary cause of the airline's delay in performing its obligation was the unusually strong typhoon; pushing through would have endangered the lives of the passengers and crew, so the real and proximate cause of the breach was a fortuitous event, an extraordinary and unavoidable occurrence that made it impossible to bring the passenger to his destination on time. A carrier cannot be held liable for a breach resulting from a fortuitous event. Nor was there bad faith: the airline exerted its best efforts to accommodate the passengers on a later flight, whose failure was caused by the airport curfew; it could not find hotel rooms that other airlines had already booked; and it did not single the passenger out, giving all stranded passengers the comforts available. Moral and exemplary damages therefore have no basis.",
+        "legalBasis": "In Bernales v. Northwest Airlines, \"[t]he arrival of Typhoon Higos was an extraordinary and unavoidable event. Its occurrence made it impossible for NWA to bring the petitioner to Honolulu in time for his commitments. We cannot hold the respondent liable for a breach of contract resulting from a fortuitous event.\"",
+        "application": "An extraordinary typhoon caused the delay; the airline acted in good faith.",
+        "conclusion": "The airline is not liable. **Bar trap:** a fortuitous event excuses the delay, and good-faith efforts to help stranded passengers negate bad faith."
+      },
+      "keyPoints": [
+        "Typhoon was the primary cause",
+        "Pushing through would endanger lives",
+        "Breach from a fortuitous event: no liability",
+        "Best efforts to accommodate show good faith",
+        "All stranded passengers treated alike"
+      ],
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on the typhoon as a fortuitous event and the carrier's good faith",
+        "excerpt": "The primary cause of NWA's delay in the fulfillment of its obligation was the unusually strong typhoon that struck Japan that evening. We take notice that this was Typhoon Higos, one of the most powerful typhoons to hit Japan as of that date. Typhoon Higos resulted in the cancellation of more than 200 flights. From this perspective, we cannot attribute bad faith or ill motives on NWA for cancelling Flight No. 10. Pushing through would have recklessly endangered the lives of the passengers and the crew. Evidently, the real and proximate cause of NWA's breach of contract was a fortuitous event. … The arrival of Typhoon Higos was an extraordinary and unavoidable event. Its occurrence made it impossible for NWA to bring the petitioner to Honolulu in time for his commitments. We cannot hold the respondent liable for a breach of contract resulting from a fortuitous event. Moreover, we find that NWA did not act in bad faith or in a wanton, fraudulent, reckless, or oppressive manner. On the contrary, it exerted its best efforts to accommodate the petitioner on Flight No. 22 and to lessen the petitioner's discomfort when he and the other passengers were left to pass the night at the terminal."
+      }
+    },
+    {
+      "id": "q-1631",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "When may moral damages be recovered for breach of a contract of carriage of passengers? What is bad faith in this context, and does an airline's mistake in issuing a passenger a \"dummy\" boarding pass bearing another person's name, which led a fellow passenger to insult him, amount to it? Explain.",
+      "suggestedAnswer": {
+        "answer": "Moral damages predicated upon a breach of a contract of carriage are recoverable only where the mishap results in the death of a passenger, or where the carrier is guilty of fraud or bad faith. Bad faith is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose. The mistake in issuing the dummy boarding pass, issued out of necessity for lack of time, is at most a simple mistake, and moral damages cannot be awarded for simple mistakes absent bad faith. Moreover, the airline cannot be held responsible for the insulting remark of another passenger.",
+        "legalBasis": "In Bernales v. Northwest Airlines, \"[m]oral damages predicated upon a breach of a carriage contract is only recoverable in instances where the mishap results in the death of a passenger, or where the carrier is guilty of fraud or bad faith. Bad faith is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose.\"",
+        "application": "A necessary, hurried dummy pass is a simple mistake; a co-passenger's remark is not the airline's act.",
+        "conclusion": "Not bad faith; no moral damages. **Bar trap:** inconvenience and mistakes are not bad faith."
+      },
+      "keyPoints": [
+        "Moral damages: death of a passenger",
+        "Or fraud or bad faith of the carrier",
+        "Bad faith: conscious design to do wrong",
+        "Simple negligence or bad judgment is not bad faith",
+        "Carrier not liable for another passenger's remark"
+      ],
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on moral damages and bad faith",
+        "excerpt": "Moral damages predicated upon a breach of a carriage contract is only recoverable in instances where the mishap results in the death of a passenger, or where the carrier is guilty of fraud or bad faith. Bad faith is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose.. … On the insulting remark from Eddie Tanno, we cannot possibly hold NWA responsible for the actions of the other passengers. The RTC blames the mistake of NWA's agents in the issuance of the dummy boarding pass for putting the petitioner in that situation. Moral damages, however, cannot be awarded for simple mistakes in the absence of bad faith."
+      }
+    },
+    {
+      "id": "q-1632",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "Ana was a passenger of an airline on two trips. (a) Her flight was cancelled because a super typhoon closed the airport, and the airline rebooked her on the earliest available flight and gave stranded passengers meals and blankets. (b) On another trip, in clear weather, the airline cancelled her flight because it had overbooked and gave her seat to a later-arriving passenger, telling her only to \"try tomorrow\" and offering no help. Is the airline liable for damages in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. A typhoon that is extraordinary and unavoidable and makes it impossible to carry the passenger on time is a fortuitous event, and a carrier cannot be held liable for a breach of contract resulting from it. Rebooking her and providing comforts show good faith, so moral and exemplary damages have no basis. (b) The fortuitous event defense is unavailable, since the breach was caused by the airline's own act, not an extraordinary and unavoidable event. The airline breached its contract and is liable for damages; whether moral damages are also recoverable depends on whether its conduct amounted to fraud or bad faith (a conscious design to do wrong), which Ana must prove, since moral damages for breach of contract of carriage are allowed only in case of death or the carrier's fraud or bad faith.",
+        "legalBasis": "In Bernales v. Northwest Airlines, \"[w]e cannot hold the respondent liable for a breach of contract resulting from a fortuitous event,\" and \"[m]oral damages predicated upon a breach of a carriage contract is only recoverable in instances where the mishap results in the death of a passenger, or where the carrier is guilty of fraud or bad faith.\"",
+        "application": "(a) Fortuitous event and good faith. (b) The airline's own act caused the breach.",
+        "conclusion": "(a) Not liable; (b) liable for the breach, with moral damages only if bad faith is proved. **Bar trap:** a fortuitous event must be the real and proximate cause of the breach."
+      },
+      "keyPoints": [
+        "Fortuitous event: extraordinary and unavoidable",
+        "No liability for breach caused by it",
+        "Good-faith efforts negate bad faith",
+        "Breach from the carrier's own act: no fortuitous event",
+        "Moral damages need death, fraud or bad faith"
+      ],
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on fortuitous event versus the carrier's own conduct",
+        "excerpt": "Moral damages predicated upon a breach of a carriage contract is only recoverable in instances where the mishap results in the death of a passenger, or where the carrier is guilty of fraud or bad faith. … The arrival of Typhoon Higos was an extraordinary and unavoidable event. Its occurrence made it impossible for NWA to bring the petitioner to Honolulu in time for his commitments. We cannot hold the respondent liable for a breach of contract resulting from a fortuitous event."
+      }
+    },
+    {
+      "id": "q-1633",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "A passenger claimed that an airline agent shouted at him and forced him off a shuttle bus; the airline presented the agent's commendation letters and said he acted politely. The trial court believed the passenger; the Court of Appeals believed the airline. (a) May the Supreme Court review these facts in a Rule 45 petition? (b) May the agent's commendations be considered? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Ordinarily, a Rule 45 petition raises only questions of law, and the Court of Appeals' factual findings are conclusive, since the Supreme Court is not a trier of facts. But one recognized exception is when the findings of the Court of Appeals are contrary to those of the trial court; where the lower courts differ in their factual conclusions, the Court may review the facts. (b) Yes, for a limited purpose. Under the rules of evidence, a person's previous acts are not admissible to prove how he behaved on a particular occasion, but previous conduct may be received to prove specific intent, habit and tendencies. The agent's good track record could thus be considered, and it contradicted the portrayal of him as unreasonably rude; together with the passenger's account being contrary to ordinary human experience, the airline's version was more credible.",
+        "legalBasis": "In Bernales v. Northwest Airlines, \"[c]onsidering that the lower courts differ in their factual conclusions, this case qualifies as an exception to the general rule,\" and \"under the rules of evidence, his previous acts are not admissible to prove how Ohashi behaved during the incident. But ... previous conduct may be received as evidence to prove specific intent, habit, and tendencies.\"",
+        "application": "(a) Conflicting findings. (b) Habit and tendencies.",
+        "conclusion": "(a) Yes; (b) yes, to show habit and tendencies. **Bar trap:** prior acts cannot prove conduct on a specific occasion, but may show habit."
+      },
+      "keyPoints": [
+        "Rule 45: questions of law only",
+        "Exception: CA findings contrary to the trial court's",
+        "Previous acts not admissible to prove conduct on an occasion",
+        "Admissible for specific intent, habit and tendencies",
+        "Account contrary to human experience"
+      ],
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on review of facts and evidence of previous conduct",
+        "excerpt": "At the outset, we also note that the petitioner only raised questions of fact, which are not proper in a petition for review on certiorari. Under Section 1 of Rule 45, such petition shall only raise questions of law. … In the present case, the RTC believed the petitioner's version of events while the CA believed the respondent. Considering that the lower courts differ in their factual conclusions, this case qualifies as an exception to the general rule. … Moreover, Ohashi has a good track record in customer service and was the recipient of several commendation letters that were presented in court. We agree with the petitioner that under the rules of evidence, his previous acts are not admissible to prove how Ohashi behaved during the incident. But as the respondent pointed out, previous conduct may be received as evidence to prove specific intent, habit, and tendencies. Ohashi's track record contradicts the petitioner's portrayal of him as an unreasonably rude person."
+      }
+    },
+    {
+      "id": "q-1634",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "According to Bernales v. Northwest Airlines, bad faith",
+      "choices": {
+        "A": "includes any negligence of the carrier.",
+        "B": "is presumed whenever a flight is cancelled.",
+        "C": "exists whenever a passenger is inconvenienced.",
+        "D": "is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Bad faith is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose.\" **A, B and C are wrong.** **Bar trap:** moral damages for breach of carriage need death, fraud or bad faith.",
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on the definition of bad faith",
+        "excerpt": "Bad faith is not simple negligence or bad judgment; it involves ill intentions and a conscious design to do a wrongful act for a dishonest purpose.."
+      }
+    },
+    {
+      "id": "q-1635",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "In Bernales v. Northwest Airlines, the later flight on which the delayed passengers were placed failed to leave because",
+      "choices": {
+        "A": "the airline cancelled it to save fuel.",
+        "B": "it failed to depart in time to beat the airport's curfew.",
+        "C": "the passengers refused to board.",
+        "D": "the crew went on strike."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"While Flight No. 22 also failed to leave, the failure was caused by the ... Narita curfew. Again, we cannot attribute malice on NWA for the cancellation.\" **A, C and D are wrong.** **Bar trap:** the airline's attempt to fly them on a later flight showed good faith.",
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on the cause of the second flight's failure",
+        "excerpt": "Moreover, NWA demonstrated good faith when it exerted its best efforts to accommodate the delayed Flight No. 10 passengers on Flight No. 22. While Flight No. 22 also failed to leave, the failure was caused by the 1:00 p.m. Narita curfew. Again, we cannot attribute malice on NWA for the cancellation of Flight No. 22."
+      }
+    },
+    {
+      "id": "q-1636",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "In Bernales v. Northwest Airlines, why was the airline's failure to house the stranded passengers in a hotel not bad faith?",
+      "choices": {
+        "A": "Because hotel rooms had understandably been booked by other airlines after many cancellations, all 1,500 stranded passengers shared the same discomfort, and the airline provided blankets, snacks and other comforts.",
+        "B": "Because the passenger was in economy class.",
+        "C": "Because the passenger had no hotel voucher.",
+        "D": "Because airlines never owe stranded passengers anything."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It was understandable that hotel rooms had been booked by other airlines; the airline \"did not maliciously single him out\" and \"did the next best thing it could and provided the passengers with blankets, snacks, and other comforts.\" **B, C and D are wrong.** **Bar trap:** good-faith efforts under the circumstances negate bad faith.",
+      "caseIds": [
+        "case-0172"
+      ],
+      "source": {
+        "caseTitle": "Bernales v. Northwest Airlines",
+        "grNumber": "G.R. No. 182395",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
+        "part": "Our Ruling, on the failure to provide hotel rooms",
+        "excerpt": "Finally, we also cannot impute bad faith on NWA's failure to house the passengers in any nearby hotels. Flight No. 22 was cancelled at around 1 a.m. Considering the number of flights cancelled earlier that evening, it is understandable that hotel rooms had already been booked by the other airlines also billeting their passengers."
       }
     }
   ]
