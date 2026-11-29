@@ -151,6 +151,21 @@
       "ruling": "Schmitz and TVI were held solidarily liable; Black Sea was absolved. (1) Not a fortuitous event: the act of God doctrine requires that the loss be caused solely by nature; where human participation, through intervention or neglect, enters the cause, the occurrence is humanized. Unloading outside the breakwater was not negligent, as the sea was moderate then, but the failure to promptly tow the loaded barge back to the pier was the proximate cause. (2) Schmitz is a common carrier: it undertook to transport the cargo from shipside to the warehouse, and it does not matter that it hired the barge rather than owning one. Its being the consignee's broker-agent did not excuse it, because in transporting the cargo it was discharging its own obligation under a contract of carriage. Under Article 1739 it had to prove diligence before, during and after the storm; its checkers saw that no tug came, yet it did not summon one. TVI, a private carrier, still owed ordinary diligence and failed it by leaving a heavily loaded barge without power in the open sea for hours. Their liability was solidary, a contract breached by tort. Black Sea had constructively delivered the cargo to the consignee, through Schmitz, at shipside under its bill of lading. The attorney's fees and adjustment fees were deleted, and interest ran from the trial court's decision.",
       "keyDoctrine": "The act of God doctrine requires that the loss be occasioned solely by the violence of nature; human participation, by active intervention or neglect, humanizes the occurrence. A customs broker that undertakes to transport cargo is a common carrier, whether or not it owns the vehicle it uses, and in carrying the cargo it discharges its own obligation, not merely its principal's. A common carrier that uses an independent contractor is not relieved of its responsibilities. A private carrier still owes ordinary diligence. A carrier's duty lasts until actual or constructive delivery, and the parties may define delivery in the bill of lading. Attorney's fees are not awarded merely because a party was compelled to litigate.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html"
+    },
+    {
+      "id": "case-0118",
+      "status": "draft",
+      "name": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+      "grNumber": "G.R. No. 161833",
+      "year": 2005,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Heavy machines (a lathe, a surface grinder and a milling machine) were shipped from Pusan to Manila on the M/V National Honor in a sealed wooden crate with no markings except the consignee's name. Under its bill of lading, the shipper warranted that the goods were properly packed and agreed to disclose in writing any condition that might cause damage. At the Manila International Container Terminal, the arrastre operator ICTSI's stevedore placed two sling cables at each end of the crate, its usual practice when no arrows marked where slings should go. As the crate was hoisted, the mid-portion of its wooden flooring snapped, and the machines crashed down. The middle batten had a knot hole. The insurer paid the consignee and sued the vessel's owner, its agent NSCP and ICTSI. The trial court and the Court of Appeals dismissed the complaint, finding the loss due to defective packing.",
+      "issue": "Are the carrier and the arrastre operator liable for the damage, or is the loss due to defects in the packing under Article 1734(4)?",
+      "ruling": "The petition was denied. A common carrier must observe extraordinary diligence over the goods from the time they are unconditionally placed in its possession until delivered to, or until the lapse of a reasonable time for acceptance by, the person entitled to receive them; if they are lost or damaged, it is presumed negligent, and there need not be an express finding of negligence. But Article 1734's list of exempting causes, a closed list, includes defects in the packing or in the containers. The carrier must prove the exempting cause by a preponderance of evidence; if it does, the burden shifts to the shipper to prove the carrier's negligence. A defect is the want of something essential to completeness or to the proper use of a thing; inferiority is not the same as defectiveness. The crate's middle batten had a knot hole that weakened it, the crate was sealed so its contents could not be seen, and nothing showed that the respondents knew or should have known of the weakness. The shipper warranted the packing in the bill of lading and put no sign calling for a sling at the mid-portion, so ICTSI was not obliged to place one. A bill of lading's statement of apparent good condition creates a prima facie presumption only as to the external condition, not as to what is not open to inspection.",
+      "keyDoctrine": "A common carrier's duty lasts from the unconditional surrender of the goods until delivery to, or the lapse of a reasonable time for acceptance by, the person entitled to them. Loss or damage raises a presumption of negligence without need of an express finding. Article 1734's exempting causes are a closed list; the carrier must prove one by a preponderance of evidence, after which the burden shifts to the shipper to prove the carrier's negligence. A defect is the want of something essential to completeness or proper use; inferiority is not defectiveness. A bill of lading's statement of apparent good order creates a prima facie presumption only as to the external condition, not what is not open to inspection.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html"
     }
   ],
   "questions": [
@@ -2222,6 +2237,213 @@
         "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
         "part": "Decision, on the award of attorney's fees and adjustment fees",
         "excerpt": "While Industrial Insurance was compelled to litigate its rights, such fact by itself does not justify the award of attorney's fees under Article 2208 of the Civil Code. … The adjustment fees and expense of divers were incurred by Industrial Insurance in its voluntary but unsuccessful efforts to locate and retrieve the lost cargo. They do not constitute actual damages."
+      }
+    },
+    {
+      "id": "q-1252",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "(a) How long does a common carrier's duty to observe the required diligence over goods last? (b) When goods arrive damaged, what is presumed, and how may the carrier escape liability under Article 1734 of the Civil Code? Who then bears the burden of evidence?",
+      "suggestedAnswer": {
+        "answer": "(a) From the time the goods are surrendered to or unconditionally placed in the possession of, and received by, the carrier for transportation until delivered to, or until the lapse of a reasonable time for their acceptance by, the person entitled to receive them. (b) A presumption arises against the carrier that it failed to observe that diligence, and there need not be an express finding of negligence to hold it liable; to overcome it, the carrier must prove that it exercised extraordinary diligence. The presumption does not apply to the causes in Article 1734, which is a closed list. To rely on one, the carrier must prove it by a preponderance of evidence; if it succeeds, the burden of evidence shifts to the shipper to prove that the carrier was negligent.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" \"[w]hen the goods shipped are either lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable.\" \"[T]he enumeration in Article 1734 ... is a closed list. To exculpate itself ... the common carrier is burdened to prove any of the aforecited causes claimed by it by a preponderance of evidence. If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent.\"",
+        "application": "The rules govern every claim for goods lost or damaged in a common carrier's custody.",
+        "conclusion": "**Bar trap:** proving an exempting cause does not end the case; the shipper may still win by proving the carrier's negligence."
+      },
+      "keyPoints": [
+        "Duty: from unconditional receipt until delivery or lapse of reasonable time for acceptance",
+        "Presumption of negligence; no express finding needed",
+        "Overcome by proof of extraordinary diligence",
+        "Art. 1734 is a closed list, proved by preponderance of evidence",
+        "Then the burden shifts to the shipper"
+      ],
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on the common carrier's duty, the presumption and Art. 1734",
+        "excerpt": "The common carrier's duty to observe the requisite diligence in the shipment of goods lasts from the time the articles are surrendered to or unconditionally placed in the possession of, and received by, the carrier for transportation until delivered to, or until the lapse of a reasonable time for their acceptance, by the person entitled to receive them. When the goods shipped are either lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable. To overcome the presumption of negligence in the case of loss, destruction or deterioration of the goods, the common carrier must prove that it exercised extraordinary diligence. … It bears stressing that the enumeration in Article 1734 of the New Civil Code which exempts the common carrier for the loss or damage to the cargo is a closed list. To exculpate itself from liability for the loss/damage to the cargo under any of the causes, the common carrier is burdened to prove any of the aforecited causes claimed by it by a preponderance of evidence. If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent."
+      }
+    },
+    {
+      "id": "q-1253",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Heavy machines were shipped in a sealed wooden crate whose contents could not be seen, with no markings showing where sling cables should go. The shipper had warranted in the bill of lading that the goods were properly packed and had agreed to disclose in writing any condition that might cause damage. When the arrastre operator lifted the crate with slings at both ends, its usual practice for unmarked crates, the middle batten of the flooring, which had a knot hole, snapped and the machines were destroyed. The insurer argues that because the crate arrived safely from abroad, the operator must have mishandled it. Are the carrier and the operator liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The loss falls under Article 1734(4), defects in the packing or in the containers. A defect is the want or absence of something essential to completeness or to the proper use of a thing; the knot hole weakened the middle batten that carried much of the weight. The crate was sealed and its contents could not be seen, so although it held machinery, it cannot be concluded that the respondents knew or should have known that the batten had a hole or was not strong enough. The shipper represented and warranted in the bill of lading that the goods were properly packed, and absent any signs requiring a sling cable at the mid-portion, the operator was not obliged to place one.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" \"it cannot thereby be concluded that the respondents knew or should have known that the middle wooden batten had a hole, or that it was not strong enough to bear the weight of the shipment.\" \"[U]nder Bill of Lading No. NSGPBSML512565 ... the latter represented and warranted that the goods were properly packed ... Absent any signs on the shipment requiring the placement of a sling cable in the mid-portion of the crate, the respondent ICTSI was not obliged to do so.\"",
+        "application": "A hidden knot hole, a sealed crate, a packing warranty by the shipper and no sling marks.",
+        "conclusion": "No liability; the defective packing exempts them. **Bar trap:** a safe sea voyage does not prove sound packing; the crate fell from only about five feet."
+      },
+      "keyPoints": [
+        "Art. 1734(4): defects in the packing or containers",
+        "Defect: want of something essential to proper use",
+        "Sealed crate: weakness not known or knowable",
+        "Shipper warranted proper packing in the bill of lading",
+        "No signs: no duty to sling the mid-portion"
+      ],
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on defects in the packing and the bill of lading",
+        "excerpt": "The petitioner failed to adduce any evidence to counter that of respondent ICTSI. The petitioner failed to rebut the testimony of Dauz, that the crates were sealed and that the contents thereof could not be seen from the outside. While it is true that the crate contained machineries and spare parts, it cannot thereby be concluded that the respondents knew or should have known that the middle wooden batten had a hole, or that it was not strong enough to bear the weight of the shipment. There is no showing in the Bill of Lading that the shipment was in good order or condition when the carrier received the cargo, or that the three wooden battens under the flooring of the cargo were not defective or insufficient or inadequate. On the other hand, under Bill of Lading No. NSGPBSML512565 issued by the respondent NSCP and accepted by the petitioner, the latter represented and warranted that the goods were properly packed, and disclosed in writing the \"condition, nature, quality or characteristic that may cause damage, injury or detriment to the goods.\" Absent any signs on the shipment requiring the placement of a sling cable in the mid-portion of the crate, the respondent ICTSI was not obliged to do so."
+      }
+    },
+    {
+      "id": "q-1254",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's company unloads cargo at a port. Its stevedores place sling cables only where the arrows marked on a crate show, and on unmarked crates only at both ends. (a) A sealed, unmarked crate of heavy equipment broke in the middle while being lifted with slings at both ends, because its floor had a hidden knot hole. (b) Another sealed crate had arrows painted at both ends and in the middle, but the stevedore, in a hurry, placed slings only at the ends, and the crate broke in the middle. Is Ana's company liable in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The damage was due to a defect in the packing, an exempting cause under Article 1734(4); the crate was sealed, so it cannot be concluded that the company knew or should have known that the flooring had a hole, and absent any signs requiring a sling cable in the mid-portion, it was not obliged to place one. (b) Yes. The middle arrows were the very sign that called for a sling at the mid-portion, and the stevedore ignored it; the loss was then caused by the company's own failure in handling, not solely by the packing, so it cannot rely on the exempting cause.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" \"it cannot thereby be concluded that the respondents knew or should have known that the middle wooden batten had a hole,\" and \"[a]bsent any signs on the shipment requiring the placement of a sling cable in the mid-portion of the crate, the respondent ICTSI was not obliged to do so.\" Its stevedore testified that the slings are placed where the arrows are drawn.",
+        "application": "(a) No middle arrows and a hidden defect. (b) Middle arrows ignored.",
+        "conclusion": "(a) Not liable; (b) liable. **Bar trap:** the operator's duty follows the marks on the crate; ignoring a mark turns a packing defect case into a handling case."
+      },
+      "keyPoints": [
+        "Hidden defect in a sealed crate: not known or knowable",
+        "No sign: no duty to sling the mid-portion",
+        "Art. 1734(4) exempts in (a)",
+        "Ignoring the marks is the handler's own fault"
+      ],
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on defects in the packing and the sling cables",
+        "excerpt": "Q: Now, Mr. Witness, if there are no arrows, would you place slings on the parts where there are no arrows? A: You can not place slings if there are no arrows, Ma'am.\" … While it is true that the crate contained machineries and spare parts, it cannot thereby be concluded that the respondents knew or should have known that the middle wooden batten had a hole, or that it was not strong enough to bear the weight of the shipment. … Absent any signs on the shipment requiring the placement of a sling cable in the mid-portion of the crate, the respondent ICTSI was not obliged to do so."
+      }
+    },
+    {
+      "id": "q-1255",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben shipped a sealed crate of machine parts. The carrier's bill of lading states that the cargo was received in \"apparent good order and condition.\" When the crate broke on unloading because its inner floor was weak, Ben argued that the bill of lading's statement proves the crate was sound when the carrier received it, so the carrier must be liable. Is Ben correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A statement in the bill of lading that the shipment was in apparent good condition creates a prima facie presumption only as to the external condition of the goods, and not as to what is not open to inspection. The weakness of the inner floor of a sealed crate is not open to inspection. And a defect, the want of something essential to the proper use of a thing, in the packing or the container is an exempting cause under Article 1734(4), which the carrier may prove; once it does, the burden of evidence shifts to the shipper to prove the carrier's negligence.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" \"[c]ase law has it that such statement will create a prima facie presumption only as to the external condition and not to that not open to inspection.\" \"If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent.\"",
+        "application": "The defect was inside a sealed crate, not visible from outside.",
+        "conclusion": "Ben is not correct. **Bar trap:** \"apparent good order\" speaks of what is apparent, the outside, not of hidden defects."
+      },
+      "keyPoints": [
+        "Apparent good condition: prima facie only as to external condition",
+        "Not as to what is not open to inspection",
+        "Hidden packing defect: Art. 1734(4)",
+        "Burden then shifts to the shipper"
+      ],
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on the statement in the bill of lading",
+        "excerpt": "To exculpate itself from liability for the loss/damage to the cargo under any of the causes, the common carrier is burdened to prove any of the aforecited causes claimed by it by a preponderance of evidence. If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent. \"Defect\" is the want or absence of something necessary for completeness or perfection; a lack or absence of something essential to completeness; a deficiency in something essential to the proper use for the purpose for which a thing is to be used. … Case law has it that such statement will create a prima facie presumption only as to the external condition and not to that not open to inspection."
+      }
+    },
+    {
+      "id": "q-1256",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" the enumeration in Article 1734 of the Civil Code of the causes that exempt a common carrier from liability",
+      "choices": {
+        "A": "is merely illustrative, and courts may add similar causes.",
+        "B": "includes any event the carrier could not foresee.",
+        "C": "applies only to carriage by sea.",
+        "D": "is a closed list."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[T]he enumeration in Article 1734 of the New Civil Code which exempts the common carrier for the loss or damage to the cargo is a closed list.\" **A and B are wrong** for that reason. **C is wrong:** Article 1734 applies to common carriers generally. **Bar trap:** a cause outside the five listed does not bring the carrier under Article 1734.",
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on Art. 1734",
+        "excerpt": "It bears stressing that the enumeration in Article 1734 of the New Civil Code which exempts the common carrier for the loss or damage to the cargo is a closed list."
+      }
+    },
+    {
+      "id": "q-1257",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" the Court distinguished a \"defect\" from \"inferiority.\" Which statement is correct?",
+      "choices": {
+        "A": "A thing may be of inferior quality but not necessarily defective.",
+        "B": "A thing of inferior quality is always defective.",
+        "C": "Defectiveness and inferiority are synonymous.",
+        "D": "Only inferior packing can exempt the carrier."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"A thing may be of inferior quality but not necessarily defective. In other words, 'defectiveness' is not synonymous with 'inferiority.'\" A defect is \"a deficiency in something essential to the proper use for the purpose for which a thing is to be used.\" **B and C are the opposite.** **D is wrong:** Article 1734(4) speaks of \"defects in the packing.\" **Bar trap:** second-rate packing is not automatically defective packing.",
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on defects in the packing",
+        "excerpt": "\"Defect\" is the want or absence of something necessary for completeness or perfection; a lack or absence of something essential to completeness; a deficiency in something essential to the proper use for the purpose for which a thing is to be used. On the other hand, inferior means of poor quality, mediocre, or second rate. A thing may be of inferior quality but not necessarily defective. In other words, \"defectiveness\" is not synonymous with \"inferiority.\""
+      }
+    },
+    {
+      "id": "q-1258",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Philippine Charter Insurance Corp. v. Unknown Owner of the Vessel M/V \"National Honor,\" once a common carrier proves an exempting cause under Article 1734 by a preponderance of evidence,",
+      "choices": {
+        "A": "the carrier is absolutely free from liability.",
+        "B": "the carrier must still prove extraordinary diligence.",
+        "C": "the burden of evidence shifts to the shipper to prove that the carrier is negligent.",
+        "D": "the court must divide the loss equally."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent.\" **A is wrong:** the shipper may still prove negligence. **B is wrong:** the exempting cause removes the presumption of negligence. **D** is not the rule. **Bar trap:** the presumption flips, but the carrier's own proven negligence can still make it liable.",
+      "caseIds": [
+        "case-0118"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Unknown Owner of the Vessel M/V \"National Honor,\" et al.",
+        "grNumber": "G.R. No. 161833",
+        "url": "https://lawphil.net/judjuris/juri2005/jul2005/gr_161833_2005.html",
+        "part": "Decision, on the burden of evidence",
+        "excerpt": "To exculpate itself from liability for the loss/damage to the cargo under any of the causes, the common carrier is burdened to prove any of the aforecited causes claimed by it by a preponderance of evidence. If the carrier succeeds, the burden of evidence is shifted to the shipper to prove that the carrier is negligent."
       }
     }
   ]
