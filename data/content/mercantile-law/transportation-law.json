@@ -856,6 +856,21 @@
       "ruling": "Yes; the petition was denied. Fire is not one of the causes in Article 1734 that exempt a carrier from liability. Since the peril of fire is not within those exceptions, the carrier is presumed at fault or negligent unless it proves extraordinary diligence. Even if fire were treated as a natural disaster, Article 1739 requires that it be the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss before, during and after the occurrence. The carrier's duty lasts from receipt of the goods until delivery or the lapse of a reasonable time for their acceptance; when goods are lost or damaged, the presumption arises, and no express finding of negligence is needed. The petitioners offered no proof of extraordinary diligence.",
       "keyDoctrine": "Fire is not among the exempting causes of Article 1734; when goods are lost by fire, the carrier is presumed negligent unless it proves extraordinary diligence. Even if fire were a natural disaster, Article 1739 requires that it be the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss before, during and after it. No express finding of negligence is needed to hold the carrier liable.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html"
+    },
+    {
+      "id": "case-0165",
+      "status": "draft",
+      "name": "Transimex Co. v. Mafre Asian Insurance Corp.",
+      "grNumber": "G.R. No. 190271",
+      "year": 2016,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "facts": "M/V Meryem Ana loaded 21,857 metric tons of prilled urea fertilizer at Odessa, Ukraine, for Fertiphil at Poro Point, La Union, and Tabaco, Albay. The Tabaco delivery was short by 349.65 metric tons. Mafre Asian Insurance paid Fertiphil ₱1,617,527.37 and sued Transimex, the ship's local agent, as subrogee. Transimex at first denied any shortage, claiming an overage. The trial court and the Court of Appeals held it liable. Before the Supreme Court, it no longer disputed the shortage but blamed bad weather: on the voyage, the vessel met winds of up to 40 knots and high swells, and seawater washed over the decks and entered a hatch, melting the fertilizer. It invoked \"storm\" under Article 1734 and \"perils of the sea\" under COGSA. Its motion for reconsideration in the Court of Appeals was filed late.",
+      "issue": "(1) Was the Court of Appeals decision final? (2) Does the Civil Code or COGSA govern? (3) Is the carrier exempt because the loss was caused by a storm or a peril of the sea?",
+      "ruling": "The petition was denied. (1) The decision had become final: the postmaster's certification of the date of receipt is presumed regular, and counsel's unsupported explanation did not overcome it; the Court nonetheless reviewed the merits in the interest of justice. (2) Under Article 1753, the law of the country of destination governs the carrier's liability; the Civil Code is the primary law, with the Code of Commerce and COGSA applying suppletorily. (3) Not all bad weather is a \"storm\" or \"peril of the sea\"; it must reach a threshold of severity. Under PAGASA's standard cited in Central Shipping, a storm has winds of 48 to 55 knots; winds of up to 40 knots fall short and are ordinary vicissitudes of a sea voyage. Perils of the sea, per persuasive US rulings on COGSA, are weather so unusual, unexpected and catastrophic as to be beyond reasonable expectation; the carrier did not show the weather was unusual for that area and time. Even if there were a storm, the carrier did not prove that it was the proximate and only cause of the loss or that it exercised due diligence to prevent or minimize it; it relied only on denial. The Court suggested that Congress set standards for storms and perils of the sea.",
+      "keyDoctrine": "Not all bad weather is a \"storm\" under Article 1734(1) or a \"peril of the sea\" under COGSA. A storm requires winds of 48 to 55 knots (PAGASA); lesser winds are ordinary vicissitudes of a sea voyage. A peril of the sea is weather so unusual, unexpected and catastrophic as to be beyond reasonable expectation. Even with a storm, the carrier is exempt only if it was the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize it. The Civil Code, as the law of the country of destination, governs, with COGSA suppletory.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html"
     }
   ],
   "questions": [
@@ -12738,6 +12753,215 @@
         "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
         "part": "Decision, on the presumption",
         "excerpt": "When the goods shipped either are lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable."
+      }
+    },
+    {
+      "id": "q-1581",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "A vessel carrying fertilizer from Ukraine to Albay met winds of up to 40 knots and high swells; seawater washed over the decks and into a hatch, melting part of the cargo. Sued for the shortage, the carrier argues that the weather was a \"storm\" under Article 1734(1) of the Civil Code and a \"peril of the sea\" under COGSA. It offers no evidence of what it did to protect the cargo. Is the carrier exempt? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Not all bad weather is a \"storm\" or \"peril of the sea\"; to be an absolutory cause, it must reach a threshold of severity. Under the PAGASA standard the Court has applied, a storm has a wind force of 48 to 55 knots; winds of up to 40 knots fall short and are the ordinary vicissitudes of a sea voyage. \"Perils of the sea\" are limited to weather so unusual, unexpected and catastrophic as to be beyond reasonable expectation; strong winds and waves are not perils of the sea if they are not unusual for that area at that time or could have been foreseen, and the carrier did not show otherwise. Moreover, even if there were a storm, the carrier must prove that it was the proximate and only cause of the loss and that it exercised due diligence to prevent or minimize the loss. Offering no evidence of either, it remains presumed negligent and liable.",
+        "legalBasis": "In Transimex Co. v. Mafre Asian Insurance Corp., \"not all instances of bad weather may be categorized as 'storms' or 'perils of the sea' within the meaning of the provisions of the Civil Code and COGSA on common carriers. To be considered absolutory causes under either statute, bad weather conditions must reach a certain threshold of severity.\"",
+        "application": "40-knot winds fall short of a storm; nothing shows unusual or catastrophic weather; no proof of diligence.",
+        "conclusion": "The carrier is not exempt. **Bar trap:** rough seas and strong winds are ordinary risks of a sea voyage, not automatically a storm or peril of the sea."
+      },
+      "keyPoints": [
+        "Bad weather must reach a threshold of severity",
+        "Storm: 48 to 55 knots (PAGASA)",
+        "Lesser winds: ordinary vicissitudes of a voyage",
+        "Peril of the sea: unusual, unexpected, catastrophic",
+        "Still needs proximate and only cause plus diligence"
+      ],
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on whether a storm or peril of the sea was established",
+        "excerpt": "It must be emphasized that not all instances of bad weather may be categorized as \"storms\" or \"perils of the sea\" within the meaning of the provisions of the Civil Code and COGSA on common carriers. To be considered absolutory causes under either statute, bad weather conditions must reach a certain threshold of severity. … The phrase \"perils of the sea\" carries the same connotation. Although the term has not been definitively defined in Philippine jurisprudence, courts in the United States of America generally limit the application of the phrase to weather that is \"so unusual, unexpected and catastrophic as to be beyond reasonable expectation.\" Accordingly, strong winds and waves are not automatically deemed perils of the sea, if these conditions are not unusual for that particular sea area at that specific time, or if they could have been reasonably anticipated or foreseen. … In this case, the documentary and testimonial evidence cited by petitioner indicate that M/V Meryem Ana faced winds of only up to 40 knots while at sea. This wind force clearly fell short of the 48 to 55 knots required for \"storms\" under Article 1734(1) of the Civil Code based on the threshold established by PAGASA."
+      }
+    },
+    {
+      "id": "q-1582",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "Goods were shipped from a foreign port to a Philippine port and arrived short. The carrier argues that only the Carriage of Goods by Sea Act (COGSA) governs its liability, since the carriage was in foreign trade. Which law governs? Explain.",
+      "suggestedAnswer": {
+        "answer": "The Civil Code primarily, with COGSA suppletory. Article 1753 of the Civil Code provides that the law of the country to which the goods are to be transported governs the liability of the common carrier for their loss, destruction or deterioration. Since the goods were bound for the Philippines, the carrier's liability is determined under the Civil Code provisions on common carriers, which take precedence as the primary law over the rights and obligations of common carriers, with the Code of Commerce and COGSA applying suppletorily.",
+        "legalBasis": "In Transimex Co. v. Mafre Asian Insurance Corp., quoting Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., \"the law of the country to which the goods are to be transported shall govern the liability of the common carrier for their loss, destruction or deterioration. The Code takes precedence as the primary law over the rights and obligations of common carriers with the Code of Commerce and COGSA applying suppletorily.\"",
+        "application": "Destination is the Philippines.",
+        "conclusion": "The Civil Code, with COGSA suppletory. **Bar trap:** foreign trade does not displace the Civil Code when the destination is the Philippines."
+      },
+      "keyPoints": [
+        "Art. 1753: law of the country of destination",
+        "Destination in the Philippines: Civil Code",
+        "Civil Code is the primary law",
+        "Code of Commerce and COGSA suppletory",
+        "Applies to loss, destruction or deterioration"
+      ],
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on the applicable law",
+        "excerpt": "As expressly provided in Article 1753 of the Civil Code, \"[t]he law of the country to which the goods are to be transported shall govern the liability of the common carrier for their loss, destruction or deterioration.\" Since the cargo in this case was transported from Odessa, Ukraine, to Tabaco, Albay, the liability of petitioner for the alleged shortage must be determined in accordance with the provisions of the Civil Code on common carriers. In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., the Court declared: According to the New Civil Code, the law of the country to which the goods are to be transported shall govern the liability of the common carrier for their loss, destruction or deterioration. The Code takes precedence as the primary law over the rights and obligations of common carriers with the Code of Commerce and COGSA applying suppletorily."
+      }
+    },
+    {
+      "id": "q-1583",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "Ana's shipping line lost cargo at sea on two voyages. (a) On the first, a tropical system brought winds measured at 50 knots, which were the only cause of the loss; Ana's line had monitored weather bulletins, secured the hatches and cargo, and taken precautions throughout. (b) On the second, the vessel met winds of 35 knots and the usual monsoon swells for that route and season; water entered a poorly sealed hatch. May Ana's line invoke \"storm\" under Article 1734(1) in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes, if proved. A storm, under the PAGASA standard the Court applies, has a wind force of 48 to 55 knots, so 50-knot winds qualify. But a storm exempts the carrier only if it was the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize the loss; a carrier must be vigilant in monitoring weather disturbances and take precautionary measures, which Ana's line did. (b) No. Winds of 35 knots fall short of the storm threshold and are the ordinary vicissitudes of a sea voyage; swells usual for that route and season could have been anticipated and are not perils of the sea either. Besides, a poorly sealed hatch shows that human precaution could have avoided the loss, so the weather was not the only cause.",
+        "legalBasis": "In Transimex Co. v. Mafre Asian Insurance Corp., a storm has a wind force of 48 to 55 knots, and \"a common carrier is not liable for loss only when (1) the fortuitous event was the only and proximate cause of the loss and (2) it exercised due diligence to prevent or minimize the loss.\"",
+        "application": "(a) Storm-level winds, sole cause, diligence proved. (b) Ordinary weather and a poorly sealed hatch.",
+        "conclusion": "(a) May invoke it; (b) may not. **Bar trap:** even a real storm does not exempt a carrier whose own lack of precaution contributed to the loss."
+      },
+      "keyPoints": [
+        "Storm: 48 to 55 knots",
+        "Below that: ordinary vicissitudes of a voyage",
+        "Weather usual for the area and season is foreseeable",
+        "Storm must be the proximate and only cause",
+        "Carrier must monitor weather and take precautions"
+      ],
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on the storm threshold and the other requisites for exemption",
+        "excerpt": "According to PAGASA, a storm has a wind force of 48 to 55 knots, equivalent to 55 to 63 miles per hour or 10 to 11 in the Beaufort Scale. The second mate of the vessel stated that the wind was blowing around force 7 to 8 on the Beaufort Scale. Consequently, the strong winds accompanying the southwestern monsoon could not be classified as a \"storm.\" Such winds are the ordinary vicissitudes of a sea voyage. … As pointed out by this Court in Lea Mer Industries, Inc. v. Malayan Insurance, Inc., a common carrier is not liable for loss only when (1) the fortuitous event was the only and proximate cause of the loss and (2) it exercised due diligence to prevent or minimize the loss. The second element is absent here. As a common carrier, petitioner should have been more vigilant in monitoring weather disturbances within the country and their (possible) effect on its routes and destination."
+      }
+    },
+    {
+      "id": "q-1584",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "The post office certified that the Court of Appeals' decision was delivered to the building where Ben's lawyer holds office on a certain date. Ben's lawyer filed a motion for reconsideration fifteen days after the date he says he personally got the decision, claiming that a building guard received it ten days earlier and gave it to him late. He offered no statement from the guard or anyone in his office. Was the motion timely? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A certification by the postmaster on the date of receipt is entitled to full faith and credence; absent contradictory evidence, the postmaster is presumed to have regularly performed his duty. The party challenging the official statement has the burden of proving its assertions with countervailing evidence; unfounded allegations will not suffice. The lawyer's account that a guard received the decision and handed it over late was unsupported, though the guard or an office employee could easily have substantiated it. The period is counted from the receipt shown by the postmaster's certification, so the motion was filed late and the decision became final. (The Supreme Court may still, in the interest of justice, review the merits of a case, as it did in a similar case.)",
+        "legalBasis": "In Transimex Co. v. Mafre Asian Insurance Corp., \"[t]he Certification issued by the Office of the Postmaster of Makati ... is entitled to full faith and credence. In the absence of contradictory evidence, the presumption is that the postmaster has regularly performed his duty,\" and \"[u]nfounded allegations would not suffice.\"",
+        "application": "The postmaster's certification stands against unsupported allegations.",
+        "conclusion": "Not timely. **Bar trap:** the burden is on the party disputing the postmaster's certification to prove otherwise with evidence."
+      },
+      "keyPoints": [
+        "Postmaster's certification: full faith and credence",
+        "Presumption of regular performance of duty",
+        "Burden on the challenger",
+        "Unsupported allegations insufficient",
+        "Late motion: decision becomes final"
+      ],
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on the finality of the Court of Appeals decision",
+        "excerpt": "The Court agrees. The Certification issued by the Office of the Postmaster of Makati, which states that the Decision was received by respondent's counsel on 4 September 2009, is entitled to full faith and credence. In the absence of contradictory evidence, the presumption is that the postmaster has regularly performed his duty. … This Court notes that the foregoing account remains unsupported by evidence. The guard on duty or any employee of the law firm could have easily substantiated the explanation offered by counsel for petitioner, but no statement from any of them was ever submitted. Since petitioner was challenging the official statement of the Office of the Postmaster of Makati on the matter, the former had the burden of proving its assertions and presenting countervailing evidence. Unfounded allegations would not suffice. In any event, this Court has decided to review the merits of this case in the interest of justice."
+      }
+    },
+    {
+      "id": "q-1585",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "In Transimex Co. v. Mafre Asian Insurance Corp., quoting Central Shipping Co. v. Insurance Company of North America, the Court stated that according to PAGASA a storm has a wind force of",
+      "choices": {
+        "A": "20 to 30 knots.",
+        "B": "30 to 40 knots.",
+        "C": "48 to 55 knots.",
+        "D": "any wind strong enough to wet the cargo."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"According to PAGASA, a storm has a wind force of 48 to 55 knots, equivalent to 55 to 63 miles per hour or 10 to 11 in the Beaufort Scale.\" The vessel's winds of up to 40 knots fell short. **A, B and D are wrong.** **Bar trap:** lesser winds are ordinary vicissitudes of a sea voyage.",
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on the definition of a storm",
+        "excerpt": "According to PAGASA, a storm has a wind force of 48 to 55 knots, equivalent to 55 to 63 miles per hour or 10 to 11 in the Beaufort Scale."
+      }
+    },
+    {
+      "id": "q-1586",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "In Transimex Co. v. Mafre Asian Insurance Corp., the Court found persuasive the U.S. view that \"perils of the sea\" under COGSA is limited to weather that is",
+      "choices": {
+        "A": "so unusual, unexpected and catastrophic as to be beyond reasonable expectation.",
+        "B": "any rain at sea.",
+        "C": "strong enough to delay the voyage.",
+        "D": "recorded in the ship's log."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** U.S. courts \"generally limit the application of the phrase to weather that is 'so unusual, unexpected and catastrophic as to be beyond reasonable expectation.'\" These rulings are persuasive because COGSA was originally an American statute. **B, C and D are wrong.** **Bar trap:** winds and waves usual for that area and season are not perils of the sea.",
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on perils of the sea",
+        "excerpt": "The phrase \"perils of the sea\" carries the same connotation. Although the term has not been definitively defined in Philippine jurisprudence, courts in the United States of America generally limit the application of the phrase to weather that is \"so unusual, unexpected and catastrophic as to be beyond reasonable expectation.\""
+      }
+    },
+    {
+      "id": "q-1587",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Storm or Peril of the Sea",
+      "prompt": "In Transimex Co. v. Mafre Asian Insurance Corp., why could the carrier not prove that the loss was caused solely by bad weather or that it exercised diligence?",
+      "choices": {
+        "A": "Because it presented too many witnesses.",
+        "B": "Because it limited itself before the trial court to a defense of denial, claiming even an overage, so it presented no evidence on the cause of the loss or its diligence.",
+        "C": "Because the shipper admitted fault.",
+        "D": "Because COGSA barred the defense."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Before the trial court, petitioner limited itself to the defense of denial ... No other evidence was presented to demonstrate either the proximate and exclusive cause of the loss or the extraordinary diligence of the carrier.\" **A, C and D are wrong.** **Bar trap:** a carrier that only denies the loss forfeits the chance to prove an exempting cause.",
+      "caseIds": [
+        "case-0165"
+      ],
+      "source": {
+        "caseTitle": "Transimex Co. v. Mafre Asian Insurance Corp.",
+        "grNumber": "G.R. No. 190271",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_190271_2016.html",
+        "part": "Our Ruling, on the carrier's evidence",
+        "excerpt": "In the instant case, there is absolutely no evidence that petitioner satisfied the two requisites. Before the trial court, petitioner limited itself to the defense of denial. The latter refused to admit that the shipment sustained any loss or damage and even alleged overage of the cargo delivered. As a result, the evidence it submitted was severely limited, i.e., the testimony of a witness that supposedly confirmed the alleged excess in the quantity of the fertilizer delivered to the consignee in Albay. No other evidence was presented to demonstrate either the proximate and exclusive cause of the loss or the extraordinary diligence of the carrier."
       }
     }
   ]
