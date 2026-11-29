@@ -1006,6 +1006,21 @@
       "ruling": "The petition was denied, with double costs. (1) The Article 366 defense was raised in the answers; UCPB grossly misrepresented that it was not. (2) Aboitiz was not liable: by UCPB's own admission the damage existed when the cargo was unloaded in Manila, before transshipment, and there was no evidence of further damage in transit; even extraordinary diligence could not undo damage already there. (3) Under Article 366, which applies to overland, river and maritime transport, a claim for damage not ascertainable from the outside must be made within 24 hours from receipt; this is a condition precedent to the accrual of a right of action, which the claimant must allege and prove, and its purpose is to let the carrier investigate while the matter is fresh. The claim, dated three months after receipt, was late. Knowledge of the damage by Eagle Express, the freight consolidator's agent and not the carrier's, did not dispense with the notice, nor did the inspection in its presence waive written notice under the COGSA's joint-survey provision, which UCPB raised only late. The customs broker, which never handled the cargo, was also absolved.",
       "keyDoctrine": "A carrier is not liable for damage that already existed before the goods came into its custody; extraordinary diligence cannot undo damage already there. Under Article 366 of the Code of Commerce, a claim for damage not apparent from the outside must be made within 24 hours from receipt; this is a condition precedent the claimant must prove. Knowledge of the damage by the agent of a freight consolidator, not of the carrier, does not dispense with the notice to the carrier, and an inspection with such an agent is not a joint survey with the carrier under COGSA Section 3(6).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html"
+    },
+    {
+      "id": "case-0175",
+      "status": "draft",
+      "name": "Federal Express Corporation v. Antonino",
+      "grNumber": "G.R. No. 199455",
+      "year": 2018,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "facts": "Luwalhati Antonino sent, through FedEx, a package of Citibank checks payable to a condominium manager and the New York County Department of Finance, addressed to Veronica Sison in New York, to pay the dues and taxes on her daughter Eliza's condominium unit; she declared the contents as \"documents.\" Sison never received the package, the obligations went unpaid and the unit was foreclosed. When Sison asked, FedEx first said it would trace the package, then that it had been left with a neighbor, who denied receiving it; FedEx showed no signed receipt, only an alphanumeric code \"LGAA 385507.\" The Antoninos sent a demand letter and then sued. FedEx argued that they failed to file a written claim within 45 days as its air waybill required, and that the waybill prohibited shipping \"money (including but not limited to ... negotiable instruments equivalent to cash such as endorsed stocks and bonds).\" The trial court awarded moral and exemplary damages and attorney's fees; the Court of Appeals affirmed.",
+      "issue": "Is FedEx liable for failing to deliver the checks to the consignee?",
+      "ruling": "Yes; the petition was denied. (1) A stipulation requiring a formal claim within a set period is valid and a condition precedent to suit, but the shipper's diligent follow-ups and FedEx's evasive run-around meant that the 45-day requirement was substantially complied with; under Article 1186, a condition is deemed fulfilled when the obligor voluntarily prevents its fulfillment (as in PAL v. CA). The two-year period to sue was also met. (2) A common carrier's extraordinary responsibility lasts until delivery to the consignee or the person who has a right to receive the goods; it must ascertain the recipient's identity, and failing to deliver to the designated recipient is a failure to deliver, so the goods are deemed lost. Delivery to an unidentified neighbor shown only by an internal code is no proof of extraordinary diligence. (3) The waybill's prohibition is on money; negotiable instruments are only examples, and checks with named payees, being order instruments needing indorsement, are not legal tender nor \"negotiable instruments equivalent to cash.\" The air waybill is a contract of adhesion whose ambiguities are construed strictly against the carrier, so shipping the checks did not breach it.",
+      "keyDoctrine": "A stipulated period for filing a formal claim is a valid condition precedent, but it is deemed fulfilled (substantial compliance) when the carrier's own run-around prevents timely filing (Art. 1186). A carrier's extraordinary responsibility lasts until delivery to the consignee or the person who has a right to receive the goods; it must ascertain the recipient's identity, and delivery to anyone else is a failure to deliver, making the goods lost. Ambiguities in an air waybill, a contract of adhesion, are construed against the carrier; checks payable to named payees are not \"money\" or \"negotiable instruments equivalent to cash.\"",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html"
     }
   ],
   "questions": [
@@ -14978,6 +14993,215 @@
         "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
         "part": "Decision, on the timeliness of the claim",
         "excerpt": "The shipment in this case was received by SMC on August 2, 1991. However, as found by the Court of Appeals, the claims were dated October 30, 1991, more than three (3) months from receipt of the shipment and, at that, even after the extent of the loss had already been determined by SMC's surveyor. The claim was, therefore, clearly filed beyond the 24-hour time frame prescribed by Art. 366 of the Code of Commerce."
+      }
+    },
+    {
+      "id": "q-1651",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "A courier's air waybill required written notice of a claim within 45 days and suit within two years. When a package went missing, the shipper and the addressee repeatedly followed it up; the courier first said it would trace it, then that it was left with a neighbor (who denied it), and then cut a call short. The shipper sent a formal demand letter only after the 45 days, and sued within two years. The courier argues that the 45-day period is a condition precedent that was not met. Is the shipper's suit barred? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A stipulation in a contract of carriage requiring a formal claim within a specified period is valid, and compliance with it is a condition precedent to an action for loss of the shipment; its purpose is to inform the carrier of the claim and let it investigate while the matter is fresh. But where the shipper zealously follows up the claim and the carrier tosses it around and gives evasive responses, any failure to file the formal claim within the period is due to the carrier's own doing. Under Article 1186 of the Civil Code, a condition is deemed fulfilled when the obligor voluntarily prevents its fulfillment; on grounds of equity, there is substantial compliance with the claim requirement. The two-year period to sue was also met.",
+        "legalBasis": "In Federal Express Corp. v. Antonino, \"respondents' inability to expediently file a formal claim can only be attributed to petitioner hampering its fulfillment. Thus, respondents must be deemed to have substantially complied with the requisite 45-day period for filing a formal claim,\" applying Article 1186, under which \"[t]he condition shall be deemed fulfilled when the obligor voluntarily prevents its fulfillment.\"",
+        "application": "The shipper's diligent follow-ups; the courier's run-around.",
+        "conclusion": "Not barred. **Bar trap:** the claim period is valid, but a carrier cannot invoke a delay it caused."
+      },
+      "keyPoints": [
+        "Formal claim period is a valid condition precedent",
+        "Purpose: let the carrier investigate",
+        "Shipper's zealous follow-ups",
+        "Carrier's run-around prevented timely filing",
+        "Art. 1186: condition deemed fulfilled; substantial compliance"
+      ],
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on substantial compliance with the formal claim requirement",
+        "excerpt": "A provision in a contract of carriage requiring the filing of a formal claim within a specified period is a valid stipulation. Jurisprudence maintains that compliance with this provision is a legitimate condition precedent to an action for damages arising from loss of the shipment: … This is pursuant to Article 1186 of the New Civil Code which provides that \"[t]he condition shall be deemed fulfilled when the obligor voluntarily prevents its fulfillment\": … Petitioner has been unable to persuasively refute Luwalhati's recollection of the efforts that she and Sison exerted, and of the responses it gave them. It instead insists that the 45-day period stated in its Air Waybill is sacrosanct. This Court is unable to bring itself to sustaining petitioner's appeal to a convenient reprieve. It is one with the Regional Trial Court and the Court of Appeals in stressing that respondents' inability to expediently file a formal claim can only be attributed to petitioner hampering its fulfillment. Thus, respondents must be deemed to have substantially complied with the requisite 45-day period for filing a formal claim."
+      }
+    },
+    {
+      "id": "q-1652",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "A courier claims it delivered a package addressed to a named consignee by leaving it with her neighbor, without the consignee's signature. Its only proof of receipt is an internal alphanumeric code. The neighbor denies receiving it. Is the courier liable for loss of the package? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A common carrier's extraordinary responsibility lasts from the time the goods are unconditionally placed in its possession until they are delivered to the consignee or to the person who has a right to receive them. Part of that responsibility is to ensure that shipments are received by none but the person who has a right to receive them; the carrier must ascertain the identity of the recipient. Failing to deliver to the designated recipient amounts to a failure to deliver, so the shipment is considered lost and the carrier is liable. An internal alphanumeric code does not represent a definite, readily identifiable person; relying on it is relying on the carrier's bare, self-serving allegation, which cannot satisfy extraordinary diligence. Having admitted delivering to a neighbor it could not identify, the courier is liable.",
+        "legalBasis": "In Federal Express Corp. v. Antonino, \"part of the extraordinary responsibility of common carriers is the duty to ensure that shipments are received by none but 'the person who has a right to receive them.' Common carriers must ascertain the identity of the recipient. Failing to deliver shipment to the designated recipient amounts to a failure to deliver. The shipment shall then be considered lost, and liability for this loss ensues.\"",
+        "application": "Delivery to an unidentified neighbor shown only by an internal code.",
+        "conclusion": "The courier is liable. **Bar trap:** delivery to someone other than the consignee or an authorized person is no delivery at all."
+      },
+      "keyPoints": [
+        "Responsibility lasts until delivery to the person entitled",
+        "Must ascertain the recipient's identity",
+        "Delivery to the wrong person = failure to deliver",
+        "Shipment deemed lost",
+        "Internal code is self-serving, not proof"
+      ],
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on delivery to the person who has a right to receive the goods",
+        "excerpt": "The responsibility of common carriers to exercise extraordinary diligence lasts from the time the goods are unconditionally placed in their possession until they are delivered \"to the consignee, or to the person who has a right to receive them.\" Thus, part of the extraordinary responsibility of common carriers is the duty to ensure that shipments are received by none but \"the person who has a right to receive them.\" Common carriers must ascertain the identity of the recipient. Failing to deliver shipment to the designated recipient amounts to a failure to deliver. The shipment shall then be considered lost, and liability for this loss ensues. … \"LGAA 385507\" is nothing but an alphanumeric code that outside of petitioner's personnel and internal systems signifies nothing. This code does not represent a definite, readily identifiable person, contrary to how commonly accepted identifiers, such as numbers attached to official, public, or professional identifications like social security numbers and professional license numbers, function. Reliance on this code is tantamount to reliance on nothing more than petitioner's bare, self-serving allegations."
+      }
+    },
+    {
+      "id": "q-1653",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Ana's courier's waybill says: \"We do not accept transportation of money (including but not limited to coins or negotiable instruments equivalent to cash such as endorsed stocks and bonds).\" (a) Ben shipped, as \"documents,\" checks payable to a named company, which the courier then lost. (b) Carlo shipped, as \"documents,\" a bundle of peso bills, which the courier also lost. May the courier rely on the clause to deny liability in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The prohibition has a single object: money; the words in parentheses beginning \"including but not limited to\" are illustrative examples, not separate prohibited items. Checks are negotiable instruments and only substitutes for money; they are not legal tender, more so when they name a payee. Checks payable to a named payee are order instruments that must be indorsed before negotiation, so they are not \"negotiable instruments equivalent to cash.\" The waybill is a contract of adhesion prepared solely by the courier, and any ambiguity in it is construed strictly against the party that prepared it, so the clause is read restrictively against the courier; shipping the checks did not violate it. (b) Yes. Notes issued by the Bangko Sentral are legal tender, which is money, the very object of the prohibition; the clause excludes liability for such items accepted by mistake, so Carlo's case falls squarely within it.",
+        "legalBasis": "In Federal Express Corp. v. Antonino, \"[t]he prohibition has a singular object: money,\" checks \"are only substitutes for money and are not legal tender,\" and \"any ambiguity in a contract of adhesion is construed strictly against the party that prepared it.\"",
+        "application": "(a) Order checks are not money. (b) Bank notes are legal tender.",
+        "conclusion": "(a) No; (b) yes. **Bar trap:** \"negotiable instruments\" in the clause are only examples, and only those equivalent to cash."
+      },
+      "keyPoints": [
+        "Prohibition's object is money",
+        "Parenthetical items are illustrative",
+        "Checks are not legal tender",
+        "Order checks need indorsement: not equivalent to cash",
+        "Ambiguity construed against the drafter of an adhesion contract"
+      ],
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on the prohibited-items clause and contracts of adhesion",
+        "excerpt": "The prohibition has a singular object: money. What follows the phrase \"transportation of money\" is a phrase enclosed in parentheses, and commencing with the words \"including but not limited to.\" The additional phrase, enclosed as it is in parentheses, is not the object of the prohibition, but merely a postscript to the word \"money.\" … It is settled in jurisprudence that checks, being only negotiable instruments, are only substitutes for money and are not legal tender; more so when the check has a named payee and is not payable to bearer. … This Court thinks not. An order instrument, which has to be endorsed by the payee before it may be negotiated, cannot be a negotiable instrument equivalent to cash. … The contract between petitioner and respondents is a contract of adhesion; it was prepared solely by petitioner for respondents to conform to. Although not automatically void, any ambiguity in a contract of adhesion is construed strictly against the party that prepared it."
+      }
+    },
+    {
+      "id": "q-1654",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "A courier's air waybill provides that claims must be made in writing within strict time limits, that the right to damages is extinguished unless an action is brought within two years from the date of delivery or the date the shipment should have been delivered, and that within 45 days after notification the claim must be documented. Dina shipped a package that was never delivered. What must Dina satisfy for her claim to prosper, and is the stipulated notice requirement valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "Dina must surpass two hurdles: first, the filing of her formal claim within the stipulated 45 days; second, the filing of her action within two years from the date the shipment should have been delivered. A provision in a contract of carriage requiring the filing of a formal claim within a specified period is a valid stipulation, and compliance with it is a legitimate condition precedent to an action for damages for loss of the shipment. Its purpose is not to relieve the carrier from just liability but to inform it of the loss and let it investigate while the matter is fresh, safeguarding it from false and fraudulent claims. (If the carrier itself prevents timely filing, the condition may be deemed fulfilled.)",
+        "legalBasis": "In Federal Express Corp. v. Antonino, \"[f]or their claim to prosper, respondents must, thus, surpass two (2) hurdles: first, the filing of their formal claim within 45 days; and second, the subsequent filing of the action within two (2) years,\" and \"[a] provision in a contract of carriage requiring the filing of a formal claim within a specified period is a valid stipulation.\"",
+        "application": "Formal claim within 45 days; suit within two years.",
+        "conclusion": "Both periods; the stipulation is valid. **Bar trap:** the notice period and the period to sue are separate requirements."
+      },
+      "keyPoints": [
+        "Hurdle 1: formal claim within 45 days",
+        "Hurdle 2: action within two years",
+        "Notice stipulation is valid",
+        "Condition precedent to suit",
+        "Purpose: fresh investigation, prevent fraud"
+      ],
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on the two hurdles in the air waybill",
+        "excerpt": "A provision in a contract of carriage requiring the filing of a formal claim within a specified period is a valid stipulation. Jurisprudence maintains that compliance with this provision is a legitimate condition precedent to an action for damages arising from loss of the shipment: More particularly, where the contract of shipment contains a reasonable requirement of giving notice of loss of or injury to the goods, the giving of such notice is a condition precedent to the action for loss or injury or the right to enforce the carrier's liability. … For their claim to prosper, respondents must, thus, surpass two (2) hurdles: first, the filing of their formal claim within 45 days; and second, the subsequent filing of the action within two (2) years."
+      }
+    },
+    {
+      "id": "q-1655",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "According to Federal Express Corp. v. Antonino, when a common carrier fails to deliver a shipment to the designated recipient,",
+      "choices": {
+        "A": "the shipper bears the loss.",
+        "B": "it amounts to a failure to deliver, the shipment is considered lost, and liability for the loss ensues.",
+        "C": "the carrier is liable only if it acted in bad faith.",
+        "D": "the consignee must sue the person who received it."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Failing to deliver shipment to the designated recipient amounts to a failure to deliver. The shipment shall then be considered lost, and liability for this loss ensues.\" **A, C and D are wrong.** **Bar trap:** the carrier must ascertain the recipient's identity.",
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on failure to deliver to the designated recipient",
+        "excerpt": "Failing to deliver shipment to the designated recipient amounts to a failure to deliver. The shipment shall then be considered lost, and liability for this loss ensues."
+      }
+    },
+    {
+      "id": "q-1656",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "In Federal Express Corp. v. Antonino, the Court held that checks payable to named payees",
+      "choices": {
+        "A": "are legal tender.",
+        "B": "are bearer instruments.",
+        "C": "are money within the meaning of the waybill's prohibition.",
+        "D": "are only substitutes for money, not legal tender, and as order instruments are not \"negotiable instruments equivalent to cash.\""
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Checks \"are only substitutes for money and are not legal tender; more so when the check has a named payee,\" and \"[a]n order instrument, which has to be endorsed by the payee before it may be negotiated, cannot be a negotiable instrument equivalent to cash.\" **A, B and C are wrong.** **Bar trap:** checks are still negotiable instruments, just not cash equivalents.",
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on checks and legal tender",
+        "excerpt": "It is settled in jurisprudence that checks, being only negotiable instruments, are only substitutes for money and are not legal tender; more so when the check has a named payee and is not payable to bearer."
+      }
+    },
+    {
+      "id": "q-1657",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "In Federal Express Corp. v. Antonino, how did the Court treat ambiguity in the air waybill?",
+      "choices": {
+        "A": "It construed the ambiguity strictly against the carrier that prepared the contract of adhesion.",
+        "B": "It declared the whole waybill void.",
+        "C": "It construed the ambiguity against the shipper.",
+        "D": "It ignored the waybill entirely."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The waybill \"is a contract of adhesion ... Although not automatically void, any ambiguity in a contract of adhesion is construed strictly against the party that prepared it.\" **B is wrong:** it is not automatically void. **C and D are wrong.** **Bar trap:** the prohibition on money was read restrictively against the carrier.",
+      "caseIds": [
+        "case-0175"
+      ],
+      "source": {
+        "caseTitle": "Federal Express Corporation v. Antonino",
+        "grNumber": "G.R. No. 199455",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
+        "part": "Decision, on contracts of adhesion",
+        "excerpt": "Although not automatically void, any ambiguity in a contract of adhesion is construed strictly against the party that prepared it. Accordingly, the prohibition against transporting money must be restrictively construed against petitioner and liberally for respondents."
       }
     }
   ]
