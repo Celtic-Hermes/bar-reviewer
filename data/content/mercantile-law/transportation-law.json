@@ -286,6 +286,21 @@
       "ruling": "Yes; the Court of Appeals was affirmed and the complaint dismissed. In determining the nature of a contract, courts are not bound by the name the parties give it; the decisive factor is their intention, shown by their conduct, words, actions and deeds before, during and immediately after executing it. The charter's terms (operational control, the master under the charterer's orders, all instructions and sailing directions from the charterer) and the captain's testimony that the orders came from the charterer showed that Fortune Sea had completely and exclusively relinquished possession, command and navigation of the vessel, making the charterer owner pro hac vice. Since the agreement was not limited to the ship but extended to the control of its crew, it was in reality a bareboat charter, and the vessel became a private carrier. That the master and crew remained the shipowner's did not change this, as they were all subject to the charterer's direct control and supervision.",
       "keyDoctrine": "Courts are not bound by the name the parties give a contract; its nature is determined by their intention, shown by their conduct, words, actions and deeds before, during and immediately after its execution. A charter called a \"time charter\" is in reality a bareboat or demise charter, converting the vessel into a private carrier, where it extends to the control of the crew and the owner completely and exclusively relinquishes possession, command and navigation to the charterer, who becomes owner pro hac vice, even if the master and crew remain the shipowner's.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html"
+    },
+    {
+      "id": "case-0127",
+      "status": "draft",
+      "name": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+      "grNumber": "G.R. No. 194121",
+      "year": 2016,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Sony engaged Torres-Madrid Brokerage (TMBI) to clear its imported electronic goods and deliver them from the Port of Manila to its warehouse in Biñan, Laguna. TMBI, which owned no trucks, subcontracted the delivery to BMT Trucking Services, with Sony's knowledge. One of BMT's four trucks never arrived; it was found abandoned, and its driver and the cargo were missing. TMBI filed a complaint with the NBI against the driver, which recommended prosecution for qualified theft. FEB Mitsui, Sony's insurer, paid ₱7,293,386.23 and sued TMBI as subrogee; TMBI impleaded BMT for reimbursement. The trial court and the Court of Appeals held TMBI and BMT solidarily liable. TMBI argued that it was not a common carrier and that the hijacking was a fortuitous event.",
+      "issue": "(1) Is a customs broker that subcontracts the delivery a common carrier liable for the loss? (2) Was the hijacking a fortuitous event? (3) Are the broker and the trucker solidarily liable to the insurer?",
+      "ruling": "TMBI was held liable to Mitsui and BMT was ordered to reimburse TMBI. (1) A customs broker is a common carrier if it also undertakes to deliver the goods; delivery was an integral, though ancillary, part of TMBI's services, available to anyone willing to pay, and it does not matter that it hired the trucks. Under Article 1736 its responsibility lasted until delivery, and the cargo's loss while in its subcontractor's custody did not end it; under Article 1735 it was presumed at fault. (2) Theft or robbery is not a fortuitous event; the carrier is presumed negligent unless it proves extraordinary diligence, though under Article 1745 as read in De Guzman a robbery with grave or irresistible threat, violence or force is one. TMBI's theory of force was unproved and contradicted its own charges against the driver, and it could not change its theory on appeal. (3) Not solidary: Article 2194 applies to quasi-delicts, and TMBI's liability was contractual. In culpa contractual the plaintiff need only prove the contract and its non-performance; in culpa aquiliana the plaintiff must prove the defendant's negligence, and the employer may prove a good father's diligence. Mitsui had no contract with BMT and proved no negligence on its part. But BMT, as TMBI's own contracting carrier, was presumed at fault and liable to reimburse TMBI.",
+      "keyDoctrine": "A customs broker that undertakes to deliver its clients' goods is a common carrier even if it subcontracts the trucking; its responsibility lasts until delivery, and loss in its subcontractor's custody is presumed its fault. Theft or robbery is not a fortuitous event unless committed with grave or irresistible threat, violence or force (Art. 1745, De Guzman). A carrier liable in contract and a subcontractor are not solidarily liable under Article 2194, which applies only to quasi-delicts. In culpa contractual the plaintiff proves only the contract and non-performance; in culpa aquiliana the plaintiff must prove negligence, and the employer may prove a good father's diligence. The subcontracting carrier is liable to the principal carrier on their own contract of carriage.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html"
     }
   ],
   "questions": [
@@ -4227,6 +4242,215 @@
         "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
         "part": "Ruling of the Court, on the master and crew remaining the shipowner's",
         "excerpt": "Moreover, although the master and crew of the vessel were those of the shipowner, records show that at the time of the execution of the charter party, Fortune Sea had completely relinquished possession, command, and navigation of M/V Ricky Rey to Northern Transport. As such, the master and all the crew of the ship were all made subject to the direct control and supervision of the charterer."
+      }
+    },
+    {
+      "id": "q-1315",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "An importer engaged a customs brokerage to clear its shipment and deliver it from the port to the importer's warehouse. The brokerage, which owns no trucks, subcontracted the delivery to a trucking company, with the importer's knowledge. The cargo disappeared in transit while in the trucking company's custody. The brokerage argues that it is not a common carrier, because it owns no trucks and its service was really only the paperwork, and that in any event the loss happened while the trucker, not it, had the goods. Is the brokerage liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A customs broker whose principal business is preparing customs declarations and shipping documents is still a common carrier if it also undertakes to deliver the goods for its customers; the law does not distinguish carriage done only as an ancillary activity. That it owns no trucks and subcontracts the delivery is immaterial: as long as an entity holds itself out to the public for the transport of goods as a business, it is a common carrier whether it owns or hires the vehicle. Under Article 1736, its extraordinary responsibility lasts from the time the goods are unconditionally placed in its possession until they are actually or constructively delivered to the consignee. The cargo's disappearance while in its subcontractor's custody did not diminish or terminate that responsibility, and under Article 1735 it is presumed at fault.",
+        "legalBasis": "In Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., \"[t]hat TMBI does not own trucks and has to subcontract the delivery of its clients' goods, is immaterial.\" \"That the cargo disappeared during transit while under the custody of BMT – TMBI's subcontractor – did not diminish nor terminate TMBI's responsibility over the cargo. Article 1735 of the Civil Code presumes that it was at fault.\"",
+        "application": "Delivery was part of the brokerage's service; the cargo was lost before delivery.",
+        "conclusion": "The brokerage is liable. **Bar trap:** subcontracting the delivery, even with the shipper's consent, does not transfer the carrier's responsibility."
+      },
+      "keyPoints": [
+        "Broker that undertakes delivery is a common carrier",
+        "Ancillary carriage counts",
+        "Owning or hiring the trucks is immaterial",
+        "Art. 1736: responsibility lasts until delivery",
+        "Loss in the subcontractor's custody: carrier presumed at fault"
+      ],
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on a brokerage as a common carrier and its subcontract",
+        "excerpt": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, we held that a customs broker – whose principal business is the preparation of the correct customs declaration and the proper shipping documents – is still considered a common carrier if it also undertakes to deliver the goods for its customers. The law does not distinguish between one whose principal business activity is the carrying of goods and one who undertakes this task only as an ancillary activity. … That TMBI does not own trucks and has to subcontract the delivery of its clients' goods, is immaterial. As long as an entity holds itself to the public for the transport of goods as a business, it is considered a common carrier regardless of whether it owns the vehicle used or has to actually hire one. … Despite the subcontract, TMBI remained responsible for the cargo. Under Article 1736, a common carrier's extraordinary responsibility over the shipper's goods lasts from the time these goods are unconditionally placed in the possession of, and received by, the carrier for transportation, until they are delivered, actually or constructively, by the carrier to the consignee. That the cargo disappeared during transit while under the custody of BMT – TMBI's subcontractor – did not diminish nor terminate TMBI's responsibility over the cargo. Article 1735 of the Civil Code presumes that it was at fault."
+      }
+    },
+    {
+      "id": "q-1316",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A shipper's goods were lost while carried by a trucking company that a brokerage, the shipper's carrier, had subcontracted. The shipper's insurer paid and, as subrogee, sued only the brokerage, which impleaded the trucker for reimbursement. The trial court held the brokerage and the trucker solidarily liable to the insurer as joint tortfeasors. Is this correct? What are the proper liabilities? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Article 2194, which makes the responsibility of two or more persons liable for quasi-delict solidary, does not apply, because the brokerage's liability to the insurer stems not from a quasi-delict but from its breach of contract, the contract of carriage with the shipper to which the insurer was subrogated. Nor is the trucker directly liable to the insurer: there was no contract between them, so the insurer's cause of action against the trucker could arise only from quasi-delict, which requires proof of the trucker's fault or negligence; the insurer did not sue the trucker or prove any negligence on its part. The proper result: the brokerage is liable to the insurer for breach of the contract of carriage, and the trucker, presumed at fault under Article 1735 in its own contract of carriage with the brokerage and having failed to prove extraordinary diligence, must reimburse the brokerage.",
+        "legalBasis": "In Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., \"TMBI's liability to Mitsui does not stem from a quasi-delict (culpa aquiliana) but from its breach of contract (culpa contractual) ... The legal reality that results from this contractual tie precludes the application of quasi-delict based Article 2194.\" \"By subcontracting the cargo delivery to BMT, TMBI entered into its own contract of carriage with a fellow common carrier.\"",
+        "application": "Contract links shipper (insurer) to brokerage, and brokerage to trucker; no contract links insurer to trucker.",
+        "conclusion": "Not solidary; the brokerage pays, and the trucker reimburses the brokerage. **Bar trap:** solidary liability under Art. 2194 is for joint tortfeasors, not for a carrier sued on its contract."
+      },
+      "keyPoints": [
+        "Art. 2194 applies only to quasi-delicts",
+        "Brokerage liable to the insurer in contract",
+        "No contract between insurer and trucker: only quasi-delict, with proof of negligence",
+        "Trucker liable to brokerage on their own contract of carriage",
+        "Trucker presumed at fault (Art. 1735)"
+      ],
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on solidary liability and on culpa contractual and culpa aquiliana",
+        "excerpt": "Notably, TMBI's liability to Mitsui does not stem from a quasi-delict (culpa aquiliana) but from its breach of contract (culpa contractual). The tie that binds TMBI with Mitsui is contractual, albeit one that passed on to Mitsui as a result of TMBI's contract of carriage with Sony to which Mitsui had been subrogated as an insurer who had paid Sony's insurance claim. The legal reality that results from this contractual tie precludes the application of quasi-delict based Article 2194. … While it is undisputed that the cargo was lost under the actual custody of BMT (whose employee is the primary suspect in the hijacking or robbery of the shipment), no direct contractual relationship existed between Sony/Mitsui and BMT. If at all, Sony/Mitsui's cause of action against BMT could only arise from quasi-delict, as a third party suffering damage from the action of another due to the latter's fault or negligence, pursuant to Article 2176 of the Civil Code. … We do not hereby say that TMBI must absorb the loss. By subcontracting the cargo delivery to BMT, TMBI entered into its own contract of carriage with a fellow common carrier. The cargo was lost after its transfer to BMT' s custody based on its contract of carriage with TMBI. Following Article 1735, BMT is presumed to be at fault. Since BMT failed to prove that it observed extraordinary diligence in the performance of its obligation to TMBI, it is liable to TMBI for breach of their contract of carriage."
+      }
+    },
+    {
+      "id": "q-1317",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's trucking company, a common carrier, was carrying a client's appliances. (a) Three armed men stopped one truck on the highway, held the driver at gunpoint, tied him up and drove away with the cargo; this is proved by credible evidence. (b) Another truck was found abandoned by the road; its driver and the cargo were never found, and there is no evidence that anyone used force or threats. Ana's company had earlier filed a theft complaint against that driver. Is Ana's company liable for the loss in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) It may be excused. Theft or robbery is generally not a fortuitous event, but a robbery attended by grave or irresistible threat, violence or force is one that absolves the common carrier from liability (Article 1745, as interpreted in De Guzman v. Court of Appeals); armed robbers holding the driver at gunpoint, if proved, meet that standard. (b) Yes, liable. For cases other than the exempting causes, such as theft or robbery, the common carrier is presumed at fault unless it proves that it observed extraordinary diligence. A claim that force must have been used, without evidence, is mere speculation, and the carrier's own theft complaint against its driver is an admission that the driver stole the cargo; it cannot change that theory later.",
+        "legalBasis": "In Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., \"the theft or the robbery of the goods is not considered a fortuitous event or a force majeure,\" while \"De Guzman v. Court of Appeals interpreted Article 1745 to mean that a robbery attended by 'grave or irresistible threat, violence or force' is a fortuitous event that absolves the common carrier from liability.\" The broker's own charges against the driver \"constitute direct and binding admissions that Lapesura stole the cargo.\"",
+        "application": "(a) Proven armed robbery. (b) An unexplained disappearance and the carrier's own theft charge.",
+        "conclusion": "(a) Not liable, on proof; (b) liable. **Bar trap:** \"hijacking\" is just a label; only proven grave or irresistible force excuses."
+      },
+      "keyPoints": [
+        "Theft or robbery is generally not a fortuitous event",
+        "Robbery with grave or irresistible threat, violence or force excuses",
+        "Otherwise presumed negligent unless extraordinary diligence",
+        "Unproved claims of force are speculation",
+        "Own theft complaint is an admission; no change of theory"
+      ],
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on theft, robbery and fortuitous events",
+        "excerpt": "For all other cases - such as theft or robbery – a common carrier is presumed to have been at fault or to have acted negligently, unless it can prove that it observed extraordinary diligence. Simply put, the theft or the robbery of the goods is not considered a fortuitous event or a force majeure. … De Guzman v. Court of Appeals interpreted Article 1745 to mean that a robbery attended by \"grave or irresistible threat, violence or force\" is a fortuitous event that absolves the common carrier from liability. … First, TMBI alleged in its Third Party Complaint against BMT that Lapesura was responsible for hijacking the shipment. Further, Victor Torres filed a criminal complaint against Lapesura with the NBI. These actions constitute direct and binding admissions that Lapesura stole the cargo. Justice and fair play dictate that TMBI should not be allowed to change its legal theory on appeal. Second, neither TMBI nor BMT succeeded in substantiating this theory through evidence. Thus, the theory remained an unsupported allegation no better than speculations and conjectures."
+      }
+    },
+    {
+      "id": "q-1318",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben shipped goods through Carla's forwarding company, which hired Dan's trucking firm for the land leg; Ben had no contract with Dan. The goods were lost while in Dan's trucks, apparently taken by Dan's driver. (a) If Ben sues Carla's company, what must he prove, and how may it free itself? (b) If Ben sues Dan's firm directly, what must he prove, and what defense is open to Dan's firm? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Ben's action is on the contract (culpa contractual). He need only establish the existence of the contract and Carla's company's failure to perform; he need not prove or even allege fault, since Article 1735 presumes the common carrier negligent. Carla's company can free itself only by proving that it observed extraordinary diligence, and it cannot discharge its liability by shifting the blame to its agents or servants. (b) With no contract between them, Ben's action against Dan's firm can only be for quasi-delict (culpa aquiliana) under Article 2176. Ben must clearly establish Dan's firm's fault or negligence, as this is the very basis of the action; and since the loss resulted from the act of its employee, Dan's firm may absolve itself by proving that it observed the diligence of a good father of a family to prevent the damage.",
+        "legalBasis": "In Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., \"[i]n culpa contractual, the plaintiff only needs to establish the existence of the contract and the obligor's failure to perform his obligation ... The common carrier can only free itself from liability by proving that it observed extraordinary diligence. It cannot discharge this liability by shifting the blame on its agents or servants.\" \"[T]he plaintiff in culpa aquiliana must clearly establish the defendant's fault or negligence ... the defendant may absolve himself by proving that he observed the diligence of a good father of a family to prevent the damage.\"",
+        "application": "(a) Ben has a contract with Carla. (b) Ben has none with Dan.",
+        "conclusion": "**Bar trap:** suing the party with whom you have a contract is easier; against a stranger you must prove negligence, and the good-father defense comes back."
+      },
+      "keyPoints": [
+        "Contract: prove the contract and non-performance only",
+        "Carrier presumed negligent (Art. 1735)",
+        "Carrier cannot shift blame to its agents",
+        "Quasi-delict: plaintiff must prove the defendant's negligence",
+        "Employer may prove a good father's diligence"
+      ],
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on culpa contractual and culpa aquiliana",
+        "excerpt": "In culpa contractual, the plaintiff only needs to establish the existence of the contract and the obligor's failure to perform his obligation. It is not necessary for the plaintiff to prove or even allege that the obligor's non-compliance was due to fault or negligence because Article 1735 already presumes that the common carrier is negligent. The common carrier can only free itself from liability by proving that it observed extraordinary diligence. It cannot discharge this liability by shifting the blame on its agents or servants. On the other hand, the plaintiff in culpa aquiliana must clearly establish the defendant's fault or negligence because this is the very basis of the action. Moreover, if the injury to the plaintiff resulted from the act or omission of the defendant's employee or servant, the defendant may absolve himself by proving that he observed the diligence of a good father of a family to prevent the damage."
+      }
+    },
+    {
+      "id": "q-1319",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., when goods in a common carrier's custody are stolen,",
+      "choices": {
+        "A": "the theft is a fortuitous event that always excuses the carrier.",
+        "B": "the shipper must prove the carrier's negligence.",
+        "C": "the carrier is liable only if its own employee was the thief.",
+        "D": "the carrier is presumed to have been at fault, unless it proves that it observed extraordinary diligence."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"For all other cases - such as theft or robbery – a common carrier is presumed to have been at fault or to have acted negligently, unless it can prove that it observed extraordinary diligence.\" **A is wrong:** \"the theft or the robbery of the goods is not considered a fortuitous event,\" except a robbery with grave or irresistible threat, violence or force. **B is wrong:** the presumption works against the carrier. **C is wrong.** **Bar trap:** a stipulation excusing the carrier for thieves who use no grave or irresistible force is void (Art. 1745).",
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on theft and robbery",
+        "excerpt": "For all other cases - such as theft or robbery – a common carrier is presumed to have been at fault or to have acted negligently, unless it can prove that it observed extraordinary diligence. Simply put, the theft or the robbery of the goods is not considered a fortuitous event or a force majeure."
+      }
+    },
+    {
+      "id": "q-1320",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., the cargo disappeared while in the custody of the broker's trucking subcontractor. The Court held that",
+      "choices": {
+        "A": "the broker's responsibility ended when it turned the cargo over to the subcontractor.",
+        "B": "the loss did not diminish or terminate the broker's responsibility, which lasts until delivery to the consignee, and the broker is presumed at fault.",
+        "C": "only the subcontractor is liable to the shipper.",
+        "D": "the shipper's consent to the subcontract released the broker."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Under Article 1736 the carrier's responsibility lasts \"until they are delivered, actually or constructively, by the carrier to the consignee,\" and the loss \"while under the custody of BMT – TMBI's subcontractor – did not diminish nor terminate TMBI's responsibility over the cargo.\" **A, C and D are wrong:** Sony knew of the subcontract, yet the broker remained liable. **Bar trap:** the subcontractor answers to the broker on their own contract, not directly to the shipper absent proven negligence.",
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on the subcontract",
+        "excerpt": "Despite the subcontract, TMBI remained responsible for the cargo. Under Article 1736, a common carrier's extraordinary responsibility over the shipper's goods lasts from the time these goods are unconditionally placed in the possession of, and received by, the carrier for transportation, until they are delivered, actually or constructively, by the carrier to the consignee. That the cargo disappeared during transit while under the custody of BMT – TMBI's subcontractor – did not diminish nor terminate TMBI's responsibility over the cargo."
+      }
+    },
+    {
+      "id": "q-1321",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., in an action against a common carrier for breach of contract (culpa contractual), the plaintiff",
+      "choices": {
+        "A": "only needs to establish the existence of the contract and the obligor's failure to perform its obligation.",
+        "B": "must prove the carrier's actual negligence.",
+        "C": "must prove that the carrier's employee acted within the scope of his duties.",
+        "D": "must first sue the carrier's subcontractor."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"In culpa contractual, the plaintiff only needs to establish the existence of the contract and the obligor's failure to perform his obligation. It is not necessary for the plaintiff to prove or even allege that the obligor's non-compliance was due to fault or negligence because Article 1735 already presumes that the common carrier is negligent.\" **B** is the rule in culpa aquiliana. **C and D are wrong.** **Bar trap:** in contract the carrier \"cannot discharge this liability by shifting the blame on its agents or servants.\"",
+      "caseIds": [
+        "case-0127"
+      ],
+      "source": {
+        "caseTitle": "Torres-Madrid Brokerage, Inc. v. FEB Mitsui Marine Insurance Co., Inc., et al.",
+        "grNumber": "G.R. No. 194121",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_194121_2016.html",
+        "part": "The Court's Ruling, on culpa contractual",
+        "excerpt": "In culpa contractual, the plaintiff only needs to establish the existence of the contract and the obligor's failure to perform his obligation. It is not necessary for the plaintiff to prove or even allege that the obligor's non-compliance was due to fault or negligence because Article 1735 already presumes that the common carrier is negligent."
       }
     }
   ]
