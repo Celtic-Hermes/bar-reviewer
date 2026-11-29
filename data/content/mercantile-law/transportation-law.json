@@ -1171,6 +1171,21 @@
       "ruling": "The decision was affirmed. (1) The driver did not slow down but kept running at 40 kph side by side with the truck toward a bridge too narrow for both; had he slackened his speed, there would have been no contact. He should have foreseen that the vehicles could not cross the bridge at the same time. (2) Because there was a contract of carriage with the passenger, Articles 1733, 1755 and 1766 apply, requiring extraordinary diligence; the hazards of modern transportation demand it, and a common carrier is vested with public interest. Once a passenger is injured or does not reach his destination safely, the carrier and driver are presumed at fault. (3) The sideswiping was not a fortuitous event, since it could have been avoided given the narrowness of the bridge, and the driver contributed to the mishap.",
       "keyDoctrine": "When a passenger is injured, the carrier cannot reduce its duty to the diligence of a good father of a family under Article 1763 by blaming a stranger, where its own driver contributed to the accident; the contract of carriage requires extraordinary diligence (Arts. 1733, 1755), and the carrier and driver are presumed at fault. A sideswipe that the carrier's driver could have avoided (by slowing down before a narrow bridge) is not a fortuitous event.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html"
+    },
+    {
+      "id": "case-0186",
+      "status": "draft",
+      "name": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+      "grNumber": "G.R. No. 208802",
+      "year": 2015,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "facts": "Romeo Battung, Jr. rode a G.V. Florida bus from Isabela to Manila, seated in the first row behind the driver, and fell asleep. Earlier, four men had boarded at San Jose City; the driver saw them and noted their clothes, and the conductor collected their fares, noticing nothing suspicious. When the driver stopped in Muñoz, Nueva Ecija, to check the tires, one of the men stood up, shot Battung in the head, and left with a companion; Battung was dead on arrival. His heirs sued the bus company, driver and conductor for breach of contract of carriage. The trial court and the Court of Appeals held them liable, the latter citing Fortune Express and the company's failure to take measures against passengers carrying weapons.",
+      "issue": "Is the bus company liable for the death of a passenger shot by a co-passenger?",
+      "ruling": "No; the complaint was dismissed. A common carrier must observe extraordinary diligence, and Article 1756 presumes it at fault when a passenger dies, but the law does not make it an insurer of its passengers' absolute safety (Mariano v. Callejas). Where the injury is in no way due to a defect in the means or method of transport, or to the negligent or willful acts of the carrier's employees, but arises wholly from causes created by strangers that the carrier could not control or prevent, the presumption does not apply (Pilapil). The death was wholly caused by a co-passenger, so Article 1763 governs, which requires only the diligence of a good father of a family: the carrier is liable if its employees could have prevented or stopped the act. Unlike in Fortune Express, where the carrier ignored intelligence reports of a planned hijacking, no danger was shown here, and the killers did nothing suspicious; carriers may presume passengers will not bring anything dangerous unless something indicates a more stringent inspection is needed (Nocum). The driver and conductor saw the men and noticed nothing, so there was no need for a bodily search.",
+      "keyDoctrine": "Where a passenger's death is caused wholly by a co-passenger's act, not by any defect in the means or method of transport or by the carrier's employees, the Article 1756 presumption does not apply; Article 1763 governs, and the carrier is liable only if its employees, by the diligence of a good father of a family, could have prevented or stopped the act. A carrier with no warning of danger and no suspicious behavior to act on need not conduct bodily searches (contrast Fortune Express, where the carrier ignored hijacking intelligence).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html"
     }
   ],
   "questions": [
@@ -17442,6 +17457,215 @@
         "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
         "part": "Decision, on the fortuitous event defense",
         "excerpt": "But, We repeat that the alleged fortuitous event in this case - the sideswiping of the jeepney by the cargo truck, was something which could have been avoided considering the narrowness of the Sumasap Bridge which was not wide enough to admit two vehicles. As found by the Court of Appeals, Montefalcon contributed to the occurrence of the mishap."
+      }
+    },
+    {
+      "id": "q-1728",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "A bus passenger, asleep in his seat, was shot dead by a co-passenger who had boarded earlier and later fled. The driver and conductor had seen the man board and collected his fare without noticing anything suspicious; there had been no warnings of danger on the route. The victim's heirs sue the bus company for breach of contract of carriage, invoking the presumption of negligence under Article 1756 of the Civil Code. Is the company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Although common carriers must observe extraordinary diligence and Article 1756 presumes them at fault when a passenger dies, the law does not make them insurers of their passengers' absolute safety. Where the death is in no way due to a defect in the means or method of transport, or to the negligent or willful acts of the carrier's employees, but arises wholly from causes created by strangers over which the carrier had no control or knowledge, the presumption does not apply. Since the death was caused by a co-passenger, Article 1763 governs: the carrier is liable only if its employees, through the diligence of a good father of a family, could have prevented or stopped the act. With no danger shown and nothing suspicious about the killer's behavior, the crew had no reason to conduct a more stringent search, so the company did not fail in that diligence.",
+        "legalBasis": "In G.V. Florida Transport, Inc. v. Heirs of Battung, \"since Battung's death was caused by a copassenger, the applicable provision is Article 1763 of the Civil Code ... Notably, for this obligation, the law provides a lesser degree of diligence, i.e., diligence of a good father of a family,\" and \"the presumption of fault/negligence against petitioner under Article 1756 in relation to Articles 1733 and 1755 of the Civil Code should not apply.\"",
+        "application": "Death wholly caused by a co-passenger; no warning signs.",
+        "conclusion": "The company is not liable. **Bar trap:** for a co-passenger's act, the standard is the diligence of a good father of a family, not extraordinary diligence."
+      },
+      "keyPoints": [
+        "Carrier is not an insurer of absolute safety",
+        "No defect in transport or employees' acts",
+        "Art. 1756 presumption does not apply",
+        "Art. 1763: diligence of a good father of a family",
+        "No suspicious behavior: no need for bodily search"
+      ],
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the presumption of negligence and Article 1763",
+        "excerpt": "In this case, Battung's death was neither caused by any defect in the means of transport or in the method of transporting, or to the negligent or willful acts of petitioner's employees, namely, that of Duplio and Daraoay, in their capacities as driver and conductor, respectively. Instead, the case involves the death of Battung wholly caused by the surreptitious act of a copassenger who, after consummating such crime, hurriedly alighted from the vehicle. Thus, there is no proper issue on petitioner's duty to observe extraordinary diligence in ensuring the safety of the passengers transported by it, and the presumption of fault/negligence against petitioner under Article 1756 in relation to Articles 1733 and 1755 of the Civil Code should not apply. II. On the other hand, since Battung's death was caused by a copassenger, the applicable provision is Article 1763 of the Civil Code, which states that \"a common carrier is responsible for injuries suffered by a passenger on account of the willful acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission.\" Notably, for this obligation, the law provides a lesser degree of diligence, i.e., diligence of a good father of a family, in assessing the existence of any culpability on the common carrier's part."
+      }
+    },
+    {
+      "id": "q-1729",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Ana's bus company and Ben's bus company each lost a passenger to armed men posing as passengers. (a) Ana's company had received reports from law enforcement agents that armed groups planned to hijack its buses on that route but took no added precautions; days later, one of its buses was hijacked and a passenger killed. (b) Ben's company had no such warning; the attackers boarded normally, paid their fares, and acted unsuspiciously until they shot a passenger and fled. Is each company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Ana's company is liable. Under Article 1763, a carrier is responsible for injuries caused by the willful acts of other passengers or strangers if its employees, through the diligence of a good father of a family, could have prevented or stopped the act. A carrier that receives intelligence reports of a planned attack and fails to take precautionary measures does not exercise that diligence, as held in Fortune Express. (b) Ben's company is not liable. With no danger shown that would impel heightened security, and no suspicious actions by the attackers to forewarn the crew, there was no need for a more stringent search; carriers may assume passengers will not bring anything dangerous unless something indicates otherwise.",
+        "legalBasis": "In G.V. Florida Transport, Inc. v. Heirs of Battung, Fortune Express was distinguished because there \"the common carrier had already received intelligence reports from law enforcement agents that certain lawless elements were planning to hijack and burn some of its buses; and yet, it failed to implement the necessary precautions,\" while here \"no similar danger was shown to exist.\"",
+        "application": "(a) A warning ignored. (b) No warning, no suspicious behavior.",
+        "conclusion": "(a) Liable; (b) not liable. **Bar trap:** liability under Article 1763 turns on what the carrier knew or should have noticed."
+      },
+      "keyPoints": [
+        "Art. 1763 standard: good father of a family",
+        "Fortune Express: ignored intelligence reports",
+        "Failure to take precautions after warning: liable",
+        "No danger shown: no heightened security needed",
+        "No suspicious acts: no stringent search needed"
+      ],
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, distinguishing Fortune Express",
+        "excerpt": "In Fortune, the common carrier had already received intelligence reports from law enforcement agents that certain lawless elements were planning to hijack and burn some of its buses; and yet, it failed to implement the necessary precautions to ensure the safety of its buses and its passengers. A few days later, one of the company's buses was indeed hijacked and burned by the lawless elements pretending as mere passengers, resulting in the death of one of the bus passengers. Accordingly, the Court held that the common carrier's failure to take precautionary measures to protect the safety of its passengers despite warnings from law enforcement agents showed that it failed to exercise the diligence of a good father of a family in preventing the attack against one of its buses; thus, the common carrier was rightfully held liable for the death of the aforementioned passenger. In contrast, no similar danger was shown to exist in this case so as to impel petitioner or its employees to implement heightened security measures to ensure the safety of its passengers. There was also no showing that during the course of the trip, Battung's killer made suspicious actions which would have forewarned petitioner's employees of the need to conduct thorough checks on him or any of the passengers."
+      }
+    },
+    {
+      "id": "q-1730",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "What is the \"diligence of a good father of a family,\" and how is it tested? Apply it to a bus crew that saw armed men board the bus, took note of their clothes, collected their fares, and saw nothing suspicious, before one of them shot a passenger.",
+      "suggestedAnswer": {
+        "answer": "The diligence of a good father of a family connotes reasonable care consistent with what an ordinarily prudent person would have observed when confronted with a similar situation. The test of negligence is whether the defendant, in doing the alleged negligent act, used the reasonable care and caution that an ordinarily prudent person would have used in the same situation; if not, he is negligent. Applied here, the driver saw the men board and noted their clothing, and the conductor approached them to collect fares; neither observed anything that would rouse suspicion that they were armed or about to commit a crime. With no such indication, there was no need for a more stringent (bodily) search, so the crew did not fail to exercise the diligence of a good father of a family under Article 1763.",
+        "legalBasis": "In G.V. Florida Transport, Inc. v. Heirs of Battung, the diligence of a good father of a family \"connotes reasonable care consistent with that which an ordinarily prudent person would have observed when confronted with a similar situation,\" and \"[w]ith no such indication, there was no need for them to conduct a more stringent search (i.e., bodily search) on the aforesaid men.\"",
+        "application": "The crew observed the men and saw nothing suspicious.",
+        "conclusion": "Reasonable care of an ordinarily prudent person; the crew met it. **Bar trap:** a bodily search is required only when something indicates danger."
+      },
+      "keyPoints": [
+        "Reasonable care of an ordinarily prudent person",
+        "Test: what a prudent person would have done",
+        "Crew saw the men board and collect fares",
+        "Nothing suspicious observed",
+        "No need for bodily search"
+      ],
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the diligence of a good father of a family",
+        "excerpt": "Case law states that the concept of diligence of a good father of a family \"connotes reasonable care consistent with that which an ordinarily prudent person would have observed when confronted with a similar situation. The test to determine whether negligence attended the performance of an obligation is: did the defendant in doing the alleged negligent act use that reasonable care and caution which an ordinarily prudent person would have used in the same situation? If not, then he is guilty of negligence.\" … In this case, records reveal that when the bus stopped at San Jose City to let four (4) men ride petitioner's bus (two [2] of which turned out to be Battung's murderers), the bus driver, Duplio, saw them get on the bus and even took note of what they were wearing. Moreover, Duplio made the bus conductor, Daraoay, approach these men and have them pay the corresponding fare, which Daraoay did. During the foregoing, both Duplio and Daraoay observed nothing which would rouse their suspicion that the men were armed or were to carry out an unlawful activity. With no such indication, there was no need for them to conduct a more stringent search (i.e., bodily search) on the aforesaid men. By all accounts, therefore, it cannot be concluded that petitioner or any of its employees failed to employ the diligence of a good father of a family in relation to its responsibility under Article 1763 of the Civil Code."
+      }
+    },
+    {
+      "id": "q-1731",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Carlo argues: \"Under the Civil Code, whenever a passenger dies during a trip, the common carrier is liable, because it must exercise extraordinary diligence and is presumed negligent.\" Is Carlo correct? Explain, with reference to the nature of the presumption and when it does not apply.",
+      "suggestedAnswer": {
+        "answer": "No. While the law requires the highest degree of diligence from common carriers and creates a presumption of negligence against them, it does not make the carrier an insurer of the absolute safety of its passengers. The presumption under Article 1756 is disputable: it merely stands in place of evidence for the time being and is rebutted by proof of extraordinary diligence or that the injury was solely due to a fortuitous event. The carrier's liability rests on its negligence. Moreover, where the injury is in no way due to a defect in the means or method of transport or to the negligent or willful acts of the carrier's employees, but arises wholly from causes created by strangers over which the carrier had no control or knowledge, the presumption does not apply; to rule otherwise would make the carrier an insurer, which is not the lawmakers' intention.",
+        "legalBasis": "In G.V. Florida Transport, Inc. v. Heirs of Battung, quoting Pilapil v. CA, \"with the injury arising wholly from causes created by strangers over which the carrier had no control or even knowledge or could not have prevented, the presumption is rebutted and the carrier is not and ought not to be held liable. To rule otherwise would make the common carrier the insurer of the absolute safety of its passengers which is not the intention of the lawmakers.\"",
+        "application": "Liability rests on negligence, not on the mere fact of death.",
+        "conclusion": "Carlo is wrong. **Bar trap:** the presumption is disputable and does not apply to injuries wholly caused by strangers."
+      },
+      "keyPoints": [
+        "Not an insurer of absolute safety",
+        "Presumption is disputable",
+        "Rebutted by extraordinary diligence or fortuitous event",
+        "Liability rests on negligence",
+        "No presumption where strangers wholly caused the injury"
+      ],
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the carrier not being an insurer",
+        "excerpt": "While the law requires the highest degree of diligence from common carriers in the safe transport of their passengers and creates a presumption of negligence against them, it does not, however, make the carrier an insurer of the absolute safety of its passengers. … First, as stated earlier, the presumption of fault or negligence against the carrier is only a disputable presumption. [The presumption] gives in where contrary facts are established proving either that the carrier had exercised the degree of diligence required by law or the injury suffered by the passenger was due to a fortuitous event. Where, as in the instant case, the injury sustained by the petitioner was in no way due to any defect in the means of transport or in the method of transporting or to the negligent or wilful acts of [the common carrier's] employees, and therefore involving no issue of negligence in its duty to provide safe and suitable [care] as well as competent employees, with the injury arising wholly from causes created by strangers over which the carrier had no control or even knowledge or could not have prevented, the presumption is rebutted and the carrier is not and ought not to be held liable. To rule otherwise would make the common carrier the insurer of the absolute safety of its passengers which is not the intention of the lawmakers."
+      }
+    },
+    {
+      "id": "q-1732",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "In G.V. Florida Transport, Inc. v. Heirs of Battung, since the passenger's death was caused by a co-passenger, the Court held that the applicable provision was",
+      "choices": {
+        "A": "Article 1756 only.",
+        "B": "Article 1734.",
+        "C": "Article 1763, which requires the diligence of a good father of a family.",
+        "D": "Article 2180 on employers."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[S]ince Battung's death was caused by a copassenger, the applicable provision is Article 1763 of the Civil Code ... the law provides a lesser degree of diligence, i.e., diligence of a good father of a family.\" **A is wrong:** the Article 1756 presumption did not apply. **B and D are wrong.** **Bar trap:** the lower standard applies only to acts of strangers and co-passengers.",
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the governing provision",
+        "excerpt": "On the other hand, since Battung's death was caused by a copassenger, the applicable provision is Article 1763 of the Civil Code, which states that \"a common carrier is responsible for injuries suffered by a passenger on account of the willful acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission.\" Notably, for this obligation, the law provides a lesser degree of diligence, i.e., diligence of a good father of a family, in assessing the existence of any culpability on the common carrier's part."
+      }
+    },
+    {
+      "id": "q-1733",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "According to G.V. Florida Transport, Inc. v. Heirs of Battung, a party claiming against a common carrier must show that the injury or death of the passenger",
+      "choices": {
+        "A": "occurred during the trip, nothing more.",
+        "B": "arose from the negligence of the common carrier and/or its employees in providing safe transport.",
+        "C": "was insured.",
+        "D": "was reported to the police within 24 hours."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[I]t is imperative for a party claiming against a common carrier under the above-said provisions to show that the injury or death to the passenger/s arose from the negligence of the common carrier and/or its employees in providing safe transport to its passengers.\" **A is wrong:** the carrier is not an insurer. **C and D** have no basis. **Bar trap:** this is why the presumption did not apply to a co-passenger's act.",
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the claimant's burden",
+        "excerpt": "Therefore, it is imperative for a party claiming against a common carrier under the above-said provisions to show that the injury or death to the passenger/s arose from the negligence of the common carrier and/or its employees in providing safe transport to its passengers."
+      }
+    },
+    {
+      "id": "q-1734",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "What was the result in G.V. Florida Transport, Inc. v. Heirs of Battung?",
+      "choices": {
+        "A": "The petition was granted, and the complaint for damages was dismissed.",
+        "B": "The carrier was held liable for moral damages only.",
+        "C": "The case was remanded for trial.",
+        "D": "The driver alone was held liable."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he petition is GRANTED ... the complaint for damages filed by respondents heirs of Romeo L. Battung, Jr. is DISMISSED for lack of merit.\" **B, C and D are wrong.** **Bar trap:** the lower courts had misapplied Fortune Express.",
+      "caseIds": [
+        "case-0186"
+      ],
+      "source": {
+        "caseTitle": "G.V. Florida Transport, Inc. v. Heirs of Romeo L. Battung, Sr.",
+        "grNumber": "G.R. No. 208802",
+        "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
+        "part": "Decision, on the outcome",
+        "excerpt": "WHEREFORE, the petition is GRANTED. Accordingly, the Decision dated May 31, 2013 and the Resolution dated August 23, 2013 of the Court of Appeals in CA-G.R. CV No. 97757 are hereby REVERSED and SET ASIDE. Accordingly, the complaint for damages filed by respondents heirs of Romeo L. Battung, Jr. is DISMISSED for lack of merit."
       }
     }
   ]
