@@ -556,6 +556,21 @@
       "ruling": "The judgment was reversed, and Cangco was awarded ₱3,290.25. (1) The foundation of the company's liability is the contract of carriage: its liability is direct and immediate, unlike the presumptive liability of an employer for its servants' negligence under article 1903 of the Civil Code (as then in force), which can be rebutted by proof of due care in selection and supervision and applies only to culpa aquiliana, not culpa contractual. In contract, proof of the contract and its non-performance is prima facie enough, and the defendant cannot escape by showing that its servants were at fault; otherwise those acting through servants, especially juridical persons, would be better off than those acting personally. The two fields are concentric: the same act may break a contract and be a source of extra-contractual liability. The contract to carry Cangco implied the duty to carry him safely and to provide safe means of entering and leaving the trains. (2) Alighting from a moving train is not negligence per se. The test is whether an ordinarily prudent person of the passenger's age, sex and condition would have acted as he did; whether anything should have warned a person of average prudence that alighting was dangerous. The train was barely moving, the platform was level, high and familiar to him, he was young and agile, and he could assume the platform was clear; so he was not contributorily negligent.",
       "keyDoctrine": "The foundation of a carrier's liability to its passenger is the contract of carriage, which implies the duty to carry the passenger safely and to provide safe means of boarding and alighting; this liability is direct and immediate, and the carrier cannot escape it by proving diligence in selecting and supervising its employees, a defense available only in culpa aquiliana. In a contract action, proof of the contract and its non-performance is prima facie sufficient. The same act may be both a breach of contract and a quasi-delict. Alighting from a moving train is not negligence per se; the test is the care of an ordinarily prudent person of the passenger's age, sex and condition under the circumstances.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1918/oct1918/gr_l-12191_1918.html"
+    },
+    {
+      "id": "case-0145",
+      "status": "draft",
+      "name": "Solidbank Corporation v. Spouses Tan",
+      "grNumber": "G.R. No. 167346",
+      "year": 2007,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "facts": "The Tans' representative deposited ten checks worth ₱455,962 with Solidbank's teller no. 8, who verified them against the deposit slips and returned the duplicate. When the Tans retrieved their passbook, one ₱250,000 Metrobank check had not been posted; it had cleared after being deposited by a stranger in another bank. Solidbank showed them a deposit slip marked \"teller no. 7\" listing only nine checks, claimed the slips used were spurious, and accused the Tans of a scheme to extort money. It never produced the original of the \"teller no. 7\" slip, whose handwriting differed markedly from the other slips. The trial court held the bank liable for the ₱250,000 plus moral and exemplary damages and attorney's fees, citing among others the Civil Code provisions on common carriers; the Court of Appeals affirmed.",
+      "issue": "(1) Was the bank negligent and liable for the lost check? (2) Were moral and exemplary damages proper? (3) Did the trial court err in referring to the provisions on common carriers?",
+      "ruling": "The petition was denied. (1) The lower courts' findings that the bank was negligent and responsible for the lost check, affirmed on appeal, were conclusive. (2) The bank was not guilty of mere simple negligence: by refusing to produce the original deposit slip, the best evidence of its claim, it raised the presumption that it withheld it for fraudulent purposes, and by presenting a false deposit slip to feign innocence, its bad faith was apparent. Bad faith imports a dishonest purpose, moral obliquity or a conscious doing of wrong partaking of fraud. Exemplary damages were proper for the public good, since banking is impressed with public interest and the public relies on a bank's profession of diligence. (3) The trial court based negligence on Article 1173, and cited the common carrier provisions only to show the diligence required: like a common carrier, whose business is also imbued with public interest, the bank should have exercised extraordinary diligence. The Court has applied the doctrine of last clear chance, commonly used in transportation cases, to banks, which must exercise more than a good father's diligence; banks must observe the highest degree of diligence, integrity and performance in dealing with the public.",
+      "keyDoctrine": "Like common carriers, banks are in a business imbued with public interest and must exercise the highest degree of diligence, more than that of a good father of a family, when dealing with the public; reference to the common carrier provisions to describe that diligence is not error. Suppressing the best evidence raises the presumption that it was withheld for fraudulent purposes. Bad faith imports a dishonest purpose, moral obliquity or a conscious doing of wrong partaking of fraud, and supports moral damages. Exemplary damages may be imposed for the public good against a bank, given the public interest in banking.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html"
     }
   ],
   "questions": [
@@ -8258,6 +8273,215 @@
         "url": "https://lawphil.net/judjuris/juri1918/oct1918/gr_l-12191_1918.html",
         "part": "Decision, on proof in a contract action",
         "excerpt": "Proof of the contract and of its nonperformance is sufficient prima facie to warrant a recovery."
+      }
+    },
+    {
+      "id": "q-1441",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "A bank lost a depositor's check. In holding it liable, the trial court cited not only Article 1173 of the Civil Code but also the Civil Code provisions requiring common carriers to observe extraordinary diligence. The bank argues that it is not a common carrier, so those provisions were wrongly applied. Is the bank correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The trial court anchored its finding of negligence on Article 1173; in citing the provisions on common carriers, it merely referred to the kind of diligence the bank should have exercised. Like a common carrier, whose business is also imbued with public interest, a bank should exercise extraordinary diligence to negate its liability. Even assuming the common carrier provisions were used to fix the bank's liability, there is no reason to disallow it, if only to emphasize that banking institutions have the duty to exercise the highest degree of diligence when transacting with the public; by the nature of their business they must observe the highest standards of integrity and performance and utmost assiduousness. The Court has even applied the doctrine of last clear chance, commonly used in transportation cases, to a bank, holding that the diligence required of banks is more than that of a good father of a family.",
+        "legalBasis": "In Solidbank Corp. v. Spouses Tan, \"like a common carrier whose business is also imbued with public interest, petitioner should have exercised extraordinary diligence to negate its liability to respondents.\" \"We find no compelling reason to disallow the application of the provisions on common carriers to this case if only to emphasize the fact that banking institutions (like petitioner) have the duty to exercise the highest degree of diligence when transacting with the public.\"",
+        "application": "The bank's business, like a carrier's, is imbued with public interest.",
+        "conclusion": "The bank is wrong; it is held to the highest degree of diligence. **Bar trap:** a bank is not a common carrier, but the standard of care is borrowed to stress how high its duty is."
+      },
+      "keyPoints": [
+        "Negligence anchored on Art. 1173",
+        "Common carrier provisions cited for the degree of diligence",
+        "Banking, like carriage, imbued with public interest",
+        "Banks must exercise the highest degree of diligence",
+        "Last clear chance has been applied to banks"
+      ],
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on the reference to the provisions on common carriers",
+        "excerpt": "On the last issue, we hold that the trial court did not commit any error. A cursory reading of its decision reveals that it anchored its conclusion that petitioner was negligent on Article 1173 of the Civil Code. In citing the different provisions of the Civil Code on common carriers, the trial court merely made reference to the kind of diligence that petitioner should have performed under the circumstances. In other words, like a common carrier whose business is also imbued with public interest, petitioner should have exercised extraordinary diligence to negate its liability to respondents. … In one case, the Court did not hesitate to apply the doctrine of last clear chance (commonly used in transportation laws involving common carriers) to a banking transaction where it adjudged the bank responsible for the encashment of a forged check. There, we enunciated that the degree of diligence required of banks is more than that of a good father of a family in keeping with their responsibility to exercise the necessary care and prudence in handling their clients' money. We find no compelling reason to disallow the application of the provisions on common carriers to this case if only to emphasize the fact that banking institutions (like petitioner) have the duty to exercise the highest degree of diligence when transacting with the public. By the nature of their business, they are required to observe the highest standards of integrity and performance, and utmost assiduousness as well."
+      }
+    },
+    {
+      "id": "q-1442",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "A bank that lost a depositor's check argued that, being guilty at most of simple negligence, it could not be made to pay moral damages, and that exemplary damages need a wanton, fraudulent or oppressive act. The record shows that the bank refused to produce the original deposit slip in its possession, which could have proved its claim, and presented a deposit slip that turned out to be false. Were moral and exemplary damages proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Whatever may be said of simple negligence, the bank cannot insist that it was all it was guilty of. By refusing to produce the original deposit slip, the best evidence that could have bolstered its claim, it gave rise to the presumption that it withheld the evidence for fraudulent purposes; and in presenting a false deposit slip to feign innocence, its bad faith was apparent and unmistakable. Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud, so moral damages were warranted. Exemplary damages are allowed by way of example for the public good; the business of banking is impressed with public interest, and great reliance is placed on a bank's profession of diligence and meticulousness, so the bank's failure to account for the lost check justified them.",
+        "legalBasis": "In Solidbank Corp. v. Spouses Tan, \"in suppressing the best evidence that could have bolstered its claim and confirmed its innocence, the presumption now arises that it withheld the same for fraudulent purposes.\" \"Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud.\"",
+        "application": "Suppressed original slip and a false slip.",
+        "conclusion": "Moral and exemplary damages were proper. **Bar trap:** the damages rest on the bank's bad faith in covering up, not merely on losing the check."
+      },
+      "keyPoints": [
+        "Not mere simple negligence",
+        "Suppressing the best evidence: presumption of fraudulent purpose",
+        "False deposit slip: apparent bad faith",
+        "Bad faith defined: dishonest purpose, moral obliquity",
+        "Exemplary damages for the public good; banking impressed with public interest"
+      ],
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on moral and exemplary damages",
+        "excerpt": "While petitioner may argue that simple negligence does not warrant the award of moral damages, it nonetheless cannot insist that that was all it was guilty of. It refused to produce the original copy of the deposit slip which could have proven its claim that it did not receive respondents' missing check. Thus, in suppressing the best evidence that could have bolstered its claim and confirmed its innocence, the presumption now arises that it withheld the same for fraudulent purposes. Moreover, in presenting a false deposit slip in its attempt to feign innocence, petitioner's bad faith was apparent and unmistakable. Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud. As to the award of exemplary damages, the law allows it by way of example for the public good. The business of banking is impressed with public interest and great reliance is made on the bank's sworn profession of diligence and meticulousness in giving irreproachable service."
+      }
+    },
+    {
+      "id": "q-1443",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Ana deposited checks at her bank, and one was lost through the teller's carelessness. (a) In one branch, the bank promptly admitted the error, investigated, and was found negligent but acted honestly throughout. (b) In another branch, after a similar loss, the bank denied receiving the check, presented a fabricated deposit slip to cover up, and accused Ana of trying to extort money. In each case, may Ana recover moral damages in addition to the value of the check? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Ana recovers the value of the check, since the bank, which must exercise the highest degree of diligence, was negligent; but moral damages are doubtful, because the bank's argument that simple negligence does not warrant moral damages was not what defeated it in the decided case; the Court relied on bad faith, which is absent here. (b) Yes. Presenting a false deposit slip to feign innocence shows apparent and unmistakable bad faith, which imports a dishonest purpose or some moral obliquity or conscious doing of a wrong partaking of the nature of fraud; it supports moral damages, and exemplary damages may also be imposed for the public good, since banking is impressed with public interest.",
+        "legalBasis": "In Solidbank Corp. v. Spouses Tan, \"[w]hile petitioner may argue that simple negligence does not warrant the award of moral damages, it nonetheless cannot insist that that was all it was guilty of ... in presenting a false deposit slip in its attempt to feign innocence, petitioner's bad faith was apparent and unmistakable.\"",
+        "application": "(a) Honest negligence. (b) A cover-up with a false document.",
+        "conclusion": "(a) Value of the check; moral damages doubtful without bad faith; (b) moral and exemplary damages. **Bar trap:** liability for the loss and liability for moral damages are separate questions; the second turns on bad faith."
+      },
+      "keyPoints": [
+        "Bank liable for the loss through negligence",
+        "Moral damages in the case rested on bad faith",
+        "False slip to feign innocence: bad faith",
+        "Bad faith: dishonest purpose, moral obliquity",
+        "Exemplary damages for the public good"
+      ],
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on moral damages and bad faith",
+        "excerpt": "While petitioner may argue that simple negligence does not warrant the award of moral damages, it nonetheless cannot insist that that was all it was guilty of. … Moreover, in presenting a false deposit slip in its attempt to feign innocence, petitioner's bad faith was apparent and unmistakable. Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud. As to the award of exemplary damages, the law allows it by way of example for the public good. The business of banking is impressed with public interest and great reliance is made on the bank's sworn profession of diligence and meticulousness in giving irreproachable service."
+      }
+    },
+    {
+      "id": "q-1444",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Ben claims his bank lost a check he deposited. The bank says it never received the check and relies on a deposit slip listing only the other checks, but it presents only a photocopy; the original, which only the bank keeps, is never produced despite Ben's demands, and the handwriting on the photocopy differs markedly from Ben's other slips. What inference may the court draw? Explain.",
+      "suggestedAnswer": {
+        "answer": "The court may presume that the evidence, if produced, would be adverse to the bank, and even that it was withheld for fraudulent purposes. The original deposit slip was the best evidence that could have bolstered the bank's claim and confirmed its innocence, and it was in the bank's exclusive possession; by suppressing it, the bank raised the presumption that evidence willfully suppressed would be adverse if produced. The marked difference in handwriting further supports the inference that the slip was prepared by the bank itself to cover up the lost check.",
+        "legalBasis": "In Solidbank Corp. v. Spouses Tan, the trial court noted that \"[t]here is a presumption in law that evidence willfully suppressed would be adverse if produced,\" and the Court held that \"in suppressing the best evidence that could have bolstered its claim and confirmed its innocence, the presumption now arises that it withheld the same for fraudulent purposes.\"",
+        "application": "The original was in the bank's sole possession and was withheld.",
+        "conclusion": "The presumption of adverse (indeed fraudulent) suppression arises. **Bar trap:** compare Crisostomo, where no presumption arose because the witness was abroad and equally available to both parties; here the bank alone had the original."
+      },
+      "keyPoints": [
+        "Best evidence in the bank's sole possession",
+        "Willful suppression: presumption that it is adverse",
+        "Here, presumption of fraudulent purpose",
+        "Marked handwriting difference supports a cover-up",
+        "Contrast evidence equally available to both parties"
+      ],
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on the suppression of evidence",
+        "excerpt": "Serious doubt [was] engendered by the fact that [petitioner] did not present the original of the deposit slip marked with \"Teller No. 7\" and on which the entry as to Metrobank Check No. 403954 did not appear. Even the most cursory look at the handwriting thereon reveal[ed] a very marked difference with that in the other deposit slips filled up [by Frias] on December 2, 1991. Said circumstances spawn[ed] the belief thus, the said deposit slip was prepared by [petitioner] itself to cover up for the lost check. … It refused to produce the original copy of the deposit slip which could have proven its claim that it did not receive respondents' missing check. Thus, in suppressing the best evidence that could have bolstered its claim and confirmed its innocence, the presumption now arises that it withheld the same for fraudulent purposes."
+      }
+    },
+    {
+      "id": "q-1445",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "According to Solidbank Corp. v. Spouses Tan, the degree of diligence required of banks in dealing with the public is",
+      "choices": {
+        "A": "the highest degree of diligence, more than that of a good father of a family, as their business, like that of common carriers, is imbued with public interest.",
+        "B": "ordinary diligence only.",
+        "C": "the diligence agreed in the deposit contract.",
+        "D": "slight diligence, since deposits are loans."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[B]anking institutions ... have the duty to exercise the highest degree of diligence when transacting with the public,\" and \"the degree of diligence required of banks is more than that of a good father of a family.\" **B, C and D are wrong.** **Bar trap:** the Court borrowed the common carrier standard to make this point.",
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on the diligence required of banks",
+        "excerpt": "There, we enunciated that the degree of diligence required of banks is more than that of a good father of a family in keeping with their responsibility to exercise the necessary care and prudence in handling their clients' money. We find no compelling reason to disallow the application of the provisions on common carriers to this case if only to emphasize the fact that banking institutions (like petitioner) have the duty to exercise the highest degree of diligence when transacting with the public."
+      }
+    },
+    {
+      "id": "q-1446",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Solidbank Corp. v. Spouses Tan defines bad faith as",
+      "choices": {
+        "A": "any mistake in judgment.",
+        "B": "simple negligence.",
+        "C": "a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud.",
+        "D": "failure to answer a demand letter."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud.\" **A, B and D are wrong.** **Bar trap:** presenting a false deposit slip showed bad faith, supporting moral damages.",
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on bad faith",
+        "excerpt": "Bad faith imports a dishonest purpose or some moral obliquity or conscious doing of a wrong that partakes of the nature of fraud."
+      }
+    },
+    {
+      "id": "q-1447",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Solidbank Corp. v. Spouses Tan noted that the Court has applied to a banking transaction a doctrine commonly used in transportation cases involving common carriers. Which doctrine?",
+      "choices": {
+        "A": "Res ipsa loquitur.",
+        "B": "Stare decisis.",
+        "C": "Respondeat superior.",
+        "D": "Last clear chance."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[T]he Court did not hesitate to apply the doctrine of last clear chance (commonly used in transportation laws involving common carriers) to a banking transaction where it adjudged the bank responsible for the encashment of a forged check.\" **A, B and C** are not the doctrine mentioned. **Bar trap:** the point was to show that banks owe more than a good father's diligence.",
+      "caseIds": [
+        "case-0145"
+      ],
+      "source": {
+        "caseTitle": "Solidbank Corporation v. Spouses Tan",
+        "grNumber": "G.R. No. 167346",
+        "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_167346_2007.html",
+        "part": "Decision, on the doctrine of last clear chance",
+        "excerpt": "In one case, the Court did not hesitate to apply the doctrine of last clear chance (commonly used in transportation laws involving common carriers) to a banking transaction where it adjudged the bank responsible for the encashment of a forged check."
       }
     }
   ]
