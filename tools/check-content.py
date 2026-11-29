@@ -391,8 +391,9 @@ def check_full_text(where, text, footnotes):
         if len(parts) == 2:
             body, notes = parts
             # A footnote number is glued to the word before it ("Certiorari[1]"); a bracketed number after a
-            # space (like "one hundred eighty [180] days" in Steelcase) is the decision's own wording.
-            used = set(re.findall(r"(?<=\S)\[(\d+)\]", body))
+            # space (like "one hundred eighty [180] days" in Steelcase) is the decision's own wording, and so
+            # is a number starting with 0 (like the centavos in "[P]100,000.[00]" in Philam v. Heung-A).
+            used = set(re.findall(r"(?<=\S)\[([1-9]\d*)\]", body))
             have = set(re.findall(r"^\s*\[(\d+)\]", notes, flags=re.MULTILINE))
             missing = sorted(used - have, key=int)
             if missing:
