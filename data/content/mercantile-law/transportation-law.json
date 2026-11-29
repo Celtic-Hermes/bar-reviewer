@@ -1066,6 +1066,21 @@
       "ruling": "No; the petition was dismissed. The ticket is a valid contract of carriage, but its printed conditions are contracts of adhesion, whose validity depends on the circumstances of each case and the nature of the terms; courts must be vigilant to protect the weaker party. Condition No. 14 is void because (1) it is not just and fair to bind passengers to fine-print conditions on the back of tickets bought at crowded counters, given the shortage of inter-island vessels, the shipping companies' virtual monopoly under their franchises, and the fact that most passengers are from low-income groups; the passengers had no say in its preparation and no real chance to consider it; and (2) it subverts the public policy on transfer of venue, whose purpose is the convenience of plaintiffs and the ends of justice: passengers outside Cebu would likely not sue at all, while the carrier has offices in its ports of call and can litigate there. It would make the courts inaccessible to those who need them.",
       "keyDoctrine": "Conditions printed on passage tickets are contracts of adhesion, whose validity depends on the circumstances of each case and the terms involved. A fine-print condition limiting the venue of actions against an inter-island shipping company to a single city is void and unenforceable: it is unjust to bind passengers who had no real chance to consider it, and it is contrary to public policy because it would practically negate passengers' claims and make the courts inaccessible to them.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html"
+    },
+    {
+      "id": "case-0179",
+      "status": "draft",
+      "name": "Servando v. Philippine Steam Navigation Co.",
+      "grNumber": "G.R. Nos. L-36481-2",
+      "year": 1982,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "Clara Uy Bico and Amparo Servando shipped rice and general merchandise on Philippine Steam Navigation's vessel from Manila to Pulupandan, Negros Occidental. On arrival, the cargo was discharged complete and in good order into the Bureau of Customs warehouse. The carrier had notified the shippers of the arrival and demanded withdrawal, and Uy Bico had already taken 907 cavans of rice, but that afternoon a fire of unknown origin razed the warehouse and destroyed the rest. Clause 14 of the bills of lading, printed on the back, said the carrier would not be responsible for loss caused by force majeure or fire, among others. The trial court held the carrier liable, reasoning that delivery to the customs warehouse was not delivery to the consignee.",
+      "issue": "Is the carrier liable for the cargo destroyed by fire in the customs warehouse?",
+      "ruling": "No; the judgment was set aside. The stipulation in Clause 14 is valid; nothing in it is contrary to law, morals or public policy. That it was printed in fine letters on the back of the bills of lading and not signed does not matter: following Ong Yiu v. Court of Appeals, such provisions are part of the contract of carriage, binding even without the shipper's signature, and contracts of adhesion are not entirely prohibited, since the one who adheres is free to reject them. Besides, the clause merely reiterates Article 1174: no one is responsible for events that could not be foreseen or, though foreseen, were inevitable. The fire was an extraordinary event independent of the carrier's will, which it could not foresee. The carrier was not in delay (it had notified the consignees and demanded withdrawal) nor negligent: storage in the government-owned customs warehouse was with the shippers' knowledge and consent, and the carrier had no control over it; there was no proof that the fire was due to its negligence.",
+      "keyDoctrine": "A bill of lading stipulation relieving the carrier from liability for loss due to force majeure, including fire not due to its negligence, is valid and not contrary to law, morals or public policy; a contract of adhesion binds even without the shipper's signature, since one who adheres is free to reject it. Caso fortuito requires (1) a cause independent of the human will, (2) an event impossible to foresee or, if foreseen, to avoid, (3) that it make normal performance impossible, and (4) that the obligor be free from participation in the injury. A carrier not in delay or negligent is not liable for goods destroyed by a fire of unknown origin in a government customs warehouse.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html"
     }
   ],
   "questions": [
@@ -15874,6 +15889,215 @@
         "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
         "part": "Decision, on the purpose of venue rules",
         "excerpt": "The philosophy underlying the provisions on transfer of venue of actions is the convenience of the plaintiffs as well as his witnesses and to promote the ends of justice."
+      }
+    },
+    {
+      "id": "q-1679",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A bill of lading, printed in fine letters on its back and not signed by the shipper, provides that the carrier shall not be responsible for loss or damage caused by force majeure, including fire, unless due to its negligence. The shipper argues that she is not bound because she never signed or read the condition. Is the stipulation valid and binding? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. There is nothing in such a stipulation that is contrary to law, morals or public policy. That it was printed in fine letters and not signed does not prevent it from binding the shipper: provisions of a ticket or bill of lading have been held to be part of the contract of carriage, valid and binding regardless of the other party's lack of knowledge or assent. It is a contract of adhesion, but contracts of adhesion are not entirely prohibited; the one who adheres is in reality free to reject the contract entirely, and if he adheres, he gives his consent. Moreover, the clause merely reiterates Article 1174 of the Civil Code, under which no one is responsible for events that could not be foreseen or that, though foreseen, were inevitable.",
+        "legalBasis": "In Servando v. Philippine Steam Navigation Co., \"We sustain the validity of the above stipulation; there is nothing therein that is contrary to law, morals or public policy,\" and, quoting Ong Yiu v. Court of Appeals, contracts of adhesion \"are contracts not entirely prohibited. The one who adheres to the contract is in reality free to reject it entirely; if he adheres, he gives his consent.\"",
+        "application": "The clause only restates the force majeure rule.",
+        "conclusion": "Valid and binding. **Bar trap:** fine print and lack of signature do not by themselves avoid a stipulation that is not against public policy."
+      },
+      "keyPoints": [
+        "Not contrary to law, morals or public policy",
+        "Binding though unsigned",
+        "Contracts of adhesion not entirely prohibited",
+        "Adherent is free to reject; adhering is consent",
+        "Reiterates Art. 1174"
+      ],
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on the validity of the stipulation and contracts of adhesion",
+        "excerpt": "We sustain the validity of the above stipulation; there is nothing therein that is contrary to law, morals or public policy. Appellees would contend that the above stipulation does not bind them because it was printed in fine letters on the back-of the bills of lading; and that they did not sign the same. This argument overlooks the pronouncement of this Court in Ong Yiu vs. Court of Appeals, promulgated June 29, 1979, where the same issue was resolved in this wise: While it may be true that petitioner had not signed the plane ticket (Exh. '12'), he is nevertheless bound by the provisions thereof. 'Such provisions have been held to be a part of the contract of carriage, and valid and binding upon the passenger regardless of the latter's lack of knowledge or assent to the regulation'. It is what is known as a contract of 'adhesion', in regards which it has been said that contracts of adhesion wherein one party imposes a ready made form of contract on the other, as the plane ticket in the case at bar, are contracts not entirely prohibited. The one who adheres to the contract is in reality free to reject it entirely; if he adheres, he gives his consent."
+      }
+    },
+    {
+      "id": "q-1680",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A carrier discharged a shipment of rice, complete and in good order, into a government customs warehouse at the port of destination, with the consignee's knowledge, and notified the consignee to withdraw it; the consignee had already withdrawn part of it. That afternoon, a fire of unknown origin razed the warehouse. Is the carrier liable for the rice destroyed? Explain, stating the characteristics of caso fortuito.",
+      "suggestedAnswer": {
+        "answer": "No. Where a fortuitous event is the immediate and proximate cause of the loss, the obligor is exempt from liability. Caso fortuito has these characteristics: (1) the cause must be independent of the human will; (2) it must be impossible to foresee the event, or if foreseen, impossible to avoid; (3) it must render it impossible for the debtor to fulfill his obligation normally; and (4) the obligor must be free from any participation in aggravating the injury. The burning of the customs warehouse was an extraordinary event independent of the carrier's will that it could not have foreseen. The carrier was not in delay, having notified the consignee and demanded withdrawal. Nor was it negligent: storage in the government warehouse was with the consignee's knowledge and consent, and the carrier had no control over the warehouse; there was no proof that the fire was due to its negligence. A valid bill of lading clause excusing loss by fire not due to the carrier's negligence also applied.",
+        "legalBasis": "In Servando v. Philippine Steam Navigation Co., \"the burning of the customs warehouse was an extraordinary event which happened independently of the will of the appellant. The latter could not have foreseen the event,\" and \"[s]ince the warehouse belonged to and was maintained by the government, it would be unfair to impute negligence to the appellant, the latter having no control whatsoever over the same.\"",
+        "application": "An unforeseeable fire in a government warehouse; no delay; no negligence.",
+        "conclusion": "Not liable. **Bar trap:** fire is not itself an exempting cause; what excused the carrier was the absence of its fault, its lack of delay and the valid stipulation."
+      },
+      "keyPoints": [
+        "Four characteristics of caso fortuito",
+        "Fire independent of the carrier's will and unforeseeable",
+        "No delay: consignee notified to withdraw",
+        "No negligence: government warehouse, no control",
+        "Storage with the consignee's consent"
+      ],
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on caso fortuito and the carrier's lack of delay and negligence",
+        "excerpt": "In its dissertation of the phrase 'caso fortuito' the Enciclopedia Juridicada Espanola says: \"In a legal sense and, consequently, also in relation to contracts, a 'caso fortuito' presents the following essential characteristics: (1) the cause of the unforeseen and unexpected occurrence, or of the failure of the debtor to comply with his obligation, must be independent of the human will; (2) it must be impossible to foresee the event which constitutes the 'caso fortuito', or if it can be foreseen, it must be impossible to avoid; (3) the occurrence must be such as to render it impossible for the debtor to fulfill his obligation in a normal manner; and (4) the obligor must be free from any participation in the aggravation of the injury resulting to the creditor.\" In the case at bar, the burning of the customs warehouse was an extraordinary event which happened independently of the will of the appellant. The latter could not have foreseen the event. There is nothing in the record to show that appellant carrier ,incurred in delay in the performance of its obligation. It appears that appellant had not only notified appellees of the arrival of their shipment, but had demanded that the same be withdrawn. … Nor can the appellant or its employees be charged with negligence. The storage of the goods in the Customs warehouse pending withdrawal thereof by the appellees was undoubtedly made with their knowledge and consent. Since the warehouse belonged to and was maintained by the government, it would be unfair to impute negligence to the appellant, the latter having no control whatsoever over the same."
+      }
+    },
+    {
+      "id": "q-1681",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana's shipping line has a bill of lading clause excusing it from loss caused by fire unless due to its negligence. (a) Its crew, while carelessly loading cans of gasoline, started a fire that destroyed a shipper's cargo on the pier. (b) A fire of unknown origin destroyed cargo already discharged into a government customs warehouse after Ana's line had notified the consignee to withdraw it. Is Ana's line liable in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A clause excusing the carrier from loss by fire is valid only insofar as it reiterates the rule that no one is liable for unforeseeable or inevitable events; it does not cover a fire caused by the negligence of the carrier's own employees, and by its own terms it excludes loss due to the carrier's negligence. Liability was imposed in a case where a fire was caused by the negligence of the defendant's employees while loading gasoline and petroleum products. (b) No. Where there is not a shred of proof that the fire was attributable to the carrier's negligence, the carrier was not in delay, and the goods were in a government warehouse over which it had no control, with the consignee's knowledge, the fire is a fortuitous event, and the valid clause and Article 1174 excuse the carrier.",
+        "legalBasis": "In Servando v. Philippine Steam Navigation Co., the Court distinguished Yu Biao Sontua v. Ossorio, \"where this Court held the defendant liable for damages arising from a fire caused by the negligence of the defendant's employees while loading cases of gasoline and petroleon products,\" noting that \"there is not a shred of proof in the present case that the cause of the fire ... was in any way attributable to the negligence of the appellant or its employees.\"",
+        "application": "(a) A fire caused by the crew's negligence. (b) A fire of unknown origin with no fault.",
+        "conclusion": "(a) Liable; (b) not liable. **Bar trap:** a force majeure or fire clause never shields the carrier from its own negligence."
+      },
+      "keyPoints": [
+        "Fire clause valid as a restatement of Art. 1174",
+        "Does not cover the carrier's own negligence",
+        "Negligent loading of gasoline: liable",
+        "Fire of unknown origin, no fault: not liable",
+        "No delay and no control over the warehouse"
+      ],
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, distinguishing a fire caused by the carrier's negligence",
+        "excerpt": "The lower court in its decision relied on the ruling laid down in Yu Biao Sontua vs. Ossorio, where this Court held the defendant liable for damages arising from a fire caused by the negligence of the defendant's employees while loading cases of gasoline and petroleon products. But unlike in the said case, there is not a shred of proof in the present case that the cause of the fire that broke out in the Custom's warehouse was in any way attributable to the negligence of the appellant or its employees. Under the circumstances, the appellant is plainly not responsible."
+      }
+    },
+    {
+      "id": "q-1682",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ben's shipping line delivered a consignee's goods to the port of destination three weeks late, without justification, and stored them in a government warehouse, where a fire of unknown origin destroyed them the next day. Ben's line invokes a fortuitous event and its bill of lading clause excusing loss by fire. Would the result be the same as for a carrier that was on time, notified the consignee and demanded withdrawal before the fire? Explain.",
+      "suggestedAnswer": {
+        "answer": "Not necessarily. Caso fortuito excuses the obligor only if, among others, the obligor is free from any participation in the aggravation of the injury to the creditor; and a carrier that was not in delay and was not negligent is not responsible for an unforeseeable fire. In the leading case, the Court stressed that there was nothing to show that the carrier incurred delay: it had notified the consignees of the arrival and demanded withdrawal, and part of the cargo had already been withdrawn. Where the carrier was unjustifiably late, its own delay is a circumstance that may defeat the defense, since the obligor must be free of participation in the injury; the on-time carrier in the leading case was excused precisely because none of this was present.",
+        "legalBasis": "In Servando v. Philippine Steam Navigation Co., one essential characteristic of caso fortuito is that \"the obligor must be free from any participation in the aggravation of the injury resulting to the creditor,\" and \"[t]here is nothing in the record to show that appellant carrier ,incurred in delay in the performance of its obligation.\"",
+        "application": "Unjustified delay versus timely delivery and notice.",
+        "conclusion": "Not necessarily the same result. **Bar trap:** the absence of delay and negligence was part of why the carrier was excused."
+      },
+      "keyPoints": [
+        "Obligor must be free from participation in the injury",
+        "No delay in the leading case",
+        "Consignee notified and asked to withdraw",
+        "Part of the cargo already withdrawn",
+        "Delay may defeat the fortuitous event defense"
+      ],
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on delay and the obligor's participation",
+        "excerpt": "(4) the obligor must be free from any participation in the aggravation of the injury resulting to the creditor.\" In the case at bar, the burning of the customs warehouse was an extraordinary event which happened independently of the will of the appellant. The latter could not have foreseen the event. There is nothing in the record to show that appellant carrier ,incurred in delay in the performance of its obligation. It appears that appellant had not only notified appellees of the arrival of their shipment, but had demanded that the same be withdrawn. In fact, pursuant to such demand, appellee Uy Bico had taken delivery of 907 cavans of rice before the burning of the warehouse."
+      }
+    },
+    {
+      "id": "q-1683",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Servando v. Philippine Steam Navigation Co., the Court said that the bill of lading clause excusing the carrier from loss by force majeure and fire is a mere iteration of",
+      "choices": {
+        "A": "Article 1174 of the Civil Code, under which no person is responsible for events that could not be foreseen, or which, though foreseen, were inevitable.",
+        "B": "Article 1733 on extraordinary diligence.",
+        "C": "Article 1745 on prohibited stipulations.",
+        "D": "the Carriage of Goods by Sea Act."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he agreement contained in the above quoted Clause 14 is a mere iteration of the basic principle of law written in Article 1 1 7 4 of the Civil Code.\" **B, C and D are wrong.** **Bar trap:** the clause does not cover loss due to the carrier's negligence.",
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on Article 1174",
+        "excerpt": "Besides, the agreement contained in the above quoted Clause 14 is a mere iteration of the basic principle of law written in Article 1 1 7 4 of the Civil Code: Article 1174. Except in cases expressly specified by the law, or when it is otherwise declared by stipulation, or when the nature of the obligation requires the assumption of risk, no person shall be responsible for those events which could not be foreseen, or which, though foreseen, were inevitable."
+      }
+    },
+    {
+      "id": "q-1684",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Servando v. Philippine Steam Navigation Co., the Partidas, the antecedent of Article 1174, defines caso fortuito as",
+      "choices": {
+        "A": "any loss at sea.",
+        "B": "an event that takes place by accident and could not have been foreseen, such as destruction of houses, unexpected fire, shipwreck and violence of robbers.",
+        "C": "any act of a government agency.",
+        "D": "a loss for which the shipper is insured."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Partidas defines it as \"an event that takes place by accident and could not have been foreseen. Examples of this are destruction of houses, unexpected fire, shipwreck, violence of robbers.\" **A, C and D are wrong.** **Bar trap:** the obligor must still be free of participation in the injury.",
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on caso fortuito under the Partidas",
+        "excerpt": "The Partidas, the antecedent of Article 1174 of the Civil Code, defines 'caso fortuito' as 'an event that takes place by accident and could not have been foreseen. Examples of this are destruction of houses, unexpected fire, shipwreck, violence of robbers.'"
+      }
+    },
+    {
+      "id": "q-1685",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Servando v. Philippine Steam Navigation Co., why was it unfair to impute negligence to the carrier for the fire in the customs warehouse?",
+      "choices": {
+        "A": "Because the shippers were insured.",
+        "B": "Because the cargo was rice.",
+        "C": "Because the fire happened at night.",
+        "D": "Because the warehouse belonged to and was maintained by the government, the carrier had no control over it, and storage there was with the shippers' knowledge and consent."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"The storage of the goods in the Customs warehouse pending withdrawal thereof by the appellees was undoubtedly made with their knowledge and consent. Since the warehouse belonged to and was maintained by the government, it would be unfair to impute negligence to the appellant.\" **A and B** are irrelevant; **C is wrong:** the fire was about 2:00 p.m. **Bar trap:** there was no proof the fire was due to the carrier's negligence.",
+      "caseIds": [
+        "case-0179"
+      ],
+      "source": {
+        "caseTitle": "Servando v. Philippine Steam Navigation Co.",
+        "grNumber": "G.R. Nos. L-36481-2",
+        "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
+        "part": "Decision, on why the carrier was not negligent",
+        "excerpt": "Nor can the appellant or its employees be charged with negligence. The storage of the goods in the Customs warehouse pending withdrawal thereof by the appellees was undoubtedly made with their knowledge and consent. Since the warehouse belonged to and was maintained by the government, it would be unfair to impute negligence to the appellant, the latter having no control whatsoever over the same."
       }
     }
   ]
