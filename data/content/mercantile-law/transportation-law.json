@@ -661,6 +661,21 @@
       "ruling": "The petition was granted, and Felman was ordered to pay ₱755,250 with legal interest. (1) The proximate cause of the sinking was the vessel's being top-heavy: about 2,500 cases were stowed on deck, as shown by the empty cases recovered near the site, although the vessel was not designed to carry substantial deck cargo; the deck cargo lowered its metacentric height and made it unstable. Carrying deck cargo raises a presumption of unseaworthiness unless it is shown that the deck cargo will not interfere with the proper management of the ship. The winds and waves were only the ordinary vicissitudes of a sea voyage. (2) Article 587 limits the ship agent's liability for the captain's negligence through abandonment, but it applies only where the fault is solely the captain's; where the shipowner is also at fault, the Civil Code on common carriers applies. Closer supervision by the owner could have prevented the overloading of the deck, so it could not escape liability. (3) In marine insurance the assured impliedly warrants seaworthiness (Insurance Code Sec. 113), a ship being seaworthy when reasonably fit to perform the service and encounter the ordinary perils of the voyage (Sec. 114). But the warranty may be excluded in writing in the clearest language, and where the policy admits seaworthiness as between assured and insurer, the insurer cannot raise it without showing concealment or misrepresentation; by such a clause it accepted the risk of unseaworthiness. Its payment subrogated it under Article 2207.",
       "keyDoctrine": "Carrying deck cargo raises a presumption of unseaworthiness unless the deck cargo is shown not to interfere with the proper management of the ship; a vessel made top-heavy by deck cargo it was not designed for is unseaworthy, and wind and waves are ordinary perils of the voyage. The limitation of liability by abandonment under Article 587 of the Code of Commerce applies only where the fault is solely the captain's; where the shipowner is also at fault, the Civil Code on common carriers applies. In marine insurance the assured impliedly warrants seaworthiness, but a policy clause admitting seaworthiness as between assured and insurer means the insurer assumes the risk of unseaworthiness and is subrogated upon payment.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html"
+    },
+    {
+      "id": "case-0152",
+      "status": "draft",
+      "name": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+      "grNumber": "G.R. No. 143133",
+      "year": 2002,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "facts": "CMC Trading shipped 242 coils of cold-rolled steel sheets from Hamburg to Manila on the M/V Anangel Sky for the consignee Philippine Steel Trading Corporation. The bill of lading noted that the coils were received in good order but that their \"metal envelopes [were] rust stained and slightly dented\"; it also bore a letter of credit number. On arrival, an inspection report signed by both sides before unloading showed four coils with broken steel bands, buckled and rusty envelopes, and rusty contents; a laboratory found them wet with fresh water. The consignee declared them a total loss. Philippine First Insurance paid ₱506,086.50 and sued the carrier and its agent as subrogee. The carrier blamed pre-shipment damage and the packing as noted in the bill of lading, argued that the consignee's notice of claim was late under COGSA, and invoked the US$500 per package limit. The trial court dismissed the complaint; the Court of Appeals held the carriers liable for the full value, treating the letter of credit number as a declaration of value.",
+      "issue": "(1) Did the carriers overcome the presumption of negligence or prove an exempting cause? (2) Was the claim barred for late notice? (3) Was the US$500 per package limit applicable?",
+      "ruling": "The petition was partly granted, and liability was reduced to US$2,000. (1) Common carriers must render service with the greatest skill and foresight, using all reasonable means to ascertain the nature of the goods and exercising due care in their handling and stowage; the strict rule is justified because the public merely adheres to contracts prepared by carriers. Delivery in good order and arrival in bad order make a prima facie case of negligence, and the carriers gave no adequate explanation. Even with the bill of lading's notation, they showed no diligence to forestall or lessen the loss; the experienced master should have known that rust-stained metal envelopes would deteriorate if not properly stored in transit and should have taken precautionary measures. Article 1734(4) covers natural decay of perishables, fermentation or evaporation, natural wear, defects in packages and the propensities of animals, none of which was shown, and a carrier that accepts goods knowing of improper packing is not relieved of liability. (2) Under COGSA, no notice of claim is needed when the goods were jointly inspected on receipt, and failure to give notice within three days does not bar a suit filed within one year, which also applies to the insurer; the suit was timely. (3) A bill of lading is both a receipt and a contract. A letter of credit number is not a declaration of value, as the contract of carriage is independent of the letter of credit; absent a declared value, COGSA's US$500 per package applies, and each disclosed coil is a package.",
+      "keyDoctrine": "Common carriers must use all reasonable means to ascertain the nature of the goods and exercise due care in their handling and stowage; knowing the cargo's condition (rust-stained, dented envelopes), the master must take precautionary measures so it does not deteriorate from improper storage. Delivery in good order and arrival in bad order make a prima facie case of negligence. Article 1734(4) covers natural decay, fermentation, evaporation, natural wear, defects in packages and animals' propensities; a carrier that accepts goods despite known improper packing is not relieved. Under COGSA, no notice of loss is needed after a joint inspection, and failure to give notice does not bar a suit within one year. A letter of credit number is not a declaration of value; absent one, liability is US$500 per disclosed package.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html"
     }
   ],
   "questions": [
@@ -9826,6 +9841,215 @@
         "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
         "part": "Decision, on the clause admitting seaworthiness",
         "excerpt": "The result of the admission of seaworthiness by the assurer PHILAMGEN may mean one or two things: (a) that the warranty of the seaworthiness is to be taken as fulfilled; or, (b) that the risk of unseaworthiness is assumed by the insurance company."
+      }
+    },
+    {
+      "id": "q-1490",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "A carrier accepted coils of steel sheets for a long sea voyage, noting on the bill of lading that their \"metal envelopes [were] rust stained and slightly dented.\" Four coils arrived with broken bands, buckled envelopes and rusty, water-soaked contents. The carrier argues that the defect it noted in the packing exempts it under Article 1734(4) of the Civil Code. Is the carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Delivery of goods in good order and their arrival in bad order make a prima facie case of fault against the carrier, which must give an adequate explanation and prove extraordinary diligence. Even with the notation, the carrier showed no diligence to forestall or lessen the loss: an experienced master should have known that metal envelopes in that state would deteriorate if not properly stored in transit, and should have taken precautionary measures, but none was taken. Nor does Article 1734(4) apply: it refers to loss in transit from the natural decay of perishables, fermentation or evaporation, the necessary and natural wear of goods, defects in packages, or the natural propensities of animals, and the damage was not shown to result from the noted condition. Moreover, a carrier that accepts goods knowing of improper packing, or where it is apparent on ordinary observation, is not relieved of liability for the resulting loss.",
+        "legalBasis": "In Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., \"[h]aving been in the service for several years, the master of the vessel should have known at the outset that metal envelopes in the said state would eventually deteriorate when not properly stored while in transit. Equipped with the proper knowledge of the nature of steel sheets in coils and of the proper way of transporting them, the master of the vessel and his crew should have undertaken precautionary measures to avoid possible deterioration of the cargo.\"",
+        "application": "The carrier knew of the condition, took no precautions, and accepted the goods.",
+        "conclusion": "The carrier is liable. **Bar trap:** noting a defect in the bill of lading does not excuse a carrier that then fails to store the goods so they will not deteriorate."
+      },
+      "keyPoints": [
+        "Good order in, bad order out: prima facie negligence",
+        "Master must know the cargo and take precautions",
+        "Proper storage to prevent deterioration",
+        "Art. 1734(4) covers natural decay, wear, packing defects, animals",
+        "Accepting known defects does not relieve the carrier"
+      ],
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, First Issue, on proof of negligence and Article 1734(4)",
+        "excerpt": "True, the words \"metal envelopes rust stained and slightly dented\" were noted on the Bill of Lading; however, there is no showing that petitioners exercised due diligence to forestall or lessen the loss. Having been in the service for several years, the master of the vessel should have known at the outset that metal envelopes in the said state would eventually deteriorate when not properly stored while in transit. Equipped with the proper knowledge of the nature of steel sheets in coils and of the proper way of transporting them, the master of the vessel and his crew should have undertaken precautionary measures to avoid possible deterioration of the cargo. But none of these measures was taken. … From the evidence on record, it cannot be reasonably concluded that the damage to the four coils was due to the condition noted on the Bill of Lading. The aforecited exception refers to cases when goods are lost or damaged while in transit as a result of the natural decay of perishable goods or the fermentation or evaporation of substances liable therefor, the necessary and natural wear of goods in transport, defects in packages in which they are shipped, or the natural propensities of animals. None of these is present in the instant case. Further, even if the fact of improper packing was known to the carrier or its crew or was apparent upon ordinary observation, it is not relieved of liability for loss or injury resulting therefrom, once it accepts the goods notwithstanding such condition."
+      }
+    },
+    {
+      "id": "q-1491",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Steel coils shipped from Germany to Manila arrived damaged. Before unloading, representatives of the carrier and the consignee jointly inspected the cargo and signed a report of its condition. The consignee filed its notice of claim six weeks after discharge, and the insurer sued eleven months after discharge. The bill of lading listed the number of coils and bore a letter of credit number, but no declared value. (a) Is the claim barred for lack of timely notice? (b) Is the carrier's liability limited, and how? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Under Section 3(6) of COGSA, notice of claim need not be given if the state of the goods at the time of their receipt has been the subject of a joint inspection or survey, as here. In any case, failure to file a notice of claim within three days does not bar recovery if suit is filed within one year, and that period applies also to the insurer; the suit was filed within the year. (b) Yes, to US$500 per package. A stipulation limiting the carrier's liability unless a greater value is declared is valid if reasonable, just and freely agreed; and the Civil Code, which fixes no per-package limit, is supplemented by COGSA, which limits liability absent a declared value. A letter of credit number in the bill of lading is not a declaration of the value of the goods; it is only for the convenience of the shipper and the bank, and the contract of carriage is independent of the letter of credit. Since the bill of lading disclosed the number of coils, each coil is a package.",
+        "legalBasis": "In Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., \"the notice of claim need not be given if the state of the goods, at the time of their receipt, has been the subject of a joint inspection or survey,\" and \"a failure to file a notice of claim within three days will not bar recovery if it is nonetheless filed within one year.\" \"[A] notation in the Bill of Lading which indicated the amount of the Letter of Credit obtained by the shipper ... did not effect a declaration of the value of the goods.\"",
+        "application": "(a) A joint inspection and a suit within a year. (b) No declared value; coils disclosed.",
+        "conclusion": "(a) Not barred; (b) US$500 per coil. **Bar trap:** a letter of credit reference is not a declaration of value."
+      },
+      "keyPoints": [
+        "No notice needed after a joint inspection",
+        "Late notice does not bar a suit within one year",
+        "One-year period applies to the insurer",
+        "Letter of credit number is not a declared value",
+        "US$500 per disclosed package (each coil)"
+      ],
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, Second and Third Issues, on notice of loss and package limitation",
+        "excerpt": "We are not persuaded. First, the above-cited provision of COGSA provides that the notice of claim need not be given if the state of the goods, at the time of their receipt, has been the subject of a joint inspection or survey. As stated earlier, prior to unloading the cargo, an Inspection Report as to the condition of the goods was prepared and signed by representatives of both parties. Second, as stated in the same provision, a failure to file a notice of claim within three days will not bar recovery if it is nonetheless filed within one year. This one-year prescriptive period also applies to the shipper, the consignee, the insurer of the goods or any legal holder of the bill of lading. … First, a notation in the Bill of Lading which indicated the amount of the Letter of Credit obtained by the shipper for the importation of steel sheets did not effect a declaration of the value of the goods as required by the bill. That notation was made only for the convenience of the shipper and the bank processing the Letter of Credit. … Considering, therefore, the ruling in Eastern Shipping Lines and the fact that the Bill of Lading clearly disclosed the contents of the containers, the number of units, as well as the nature of the steel sheets, the four damaged coils should be considered as the shipping unit subject to the US$500 limitation."
+      }
+    },
+    {
+      "id": "q-1492",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Ana's shipping line carried two cargoes. (a) Ripe mangoes, properly stowed in a ventilated hold and handled with care throughout a voyage of normal length, partly spoiled on arrival through their natural ripening and decay. (b) Bales of paper, whose wrappers were noted as torn on loading, were stowed in a hold where fresh water leaked in during the voyage and soaked them; the crew never checked the hold. May Ana's line invoke the character of the goods or defects in the packing (Article 1734(4)) in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) It may. Article 1734(4) refers to loss or damage in transit resulting from the natural decay of perishable goods, the fermentation or evaporation of substances liable to it, the necessary and natural wear of goods in transport, defects in packages, or the natural propensities of animals; natural decay of fruit that was properly stowed and handled falls within it, if the carrier proves this was the cause. (b) It may not. The damage came from water entering the hold, not from the torn wrappers or the character of the paper; the carrier, knowing the wrappers were torn, had to take precautionary measures to store the goods properly and avoid deterioration, and having accepted them in that condition, it is not relieved of liability for the resulting loss.",
+        "legalBasis": "In Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., the exception \"refers to cases when goods are lost or damaged while in transit as a result of the natural decay of perishable goods or the fermentation or evaporation of substances liable therefor, the necessary and natural wear of goods in transport, defects in packages in which they are shipped, or the natural propensities of animals,\" and \"even if the fact of improper packing was known to the carrier ... it is not relieved of liability for loss or injury resulting therefrom, once it accepts the goods notwithstanding such condition.\"",
+        "application": "(a) Natural decay despite proper care. (b) Water damage from poor storage of goods known to be vulnerable.",
+        "conclusion": "(a) Exempt, on proof; (b) liable. **Bar trap:** the exempting cause must be the actual cause of the loss, not just a condition noted at loading."
+      },
+      "keyPoints": [
+        "Art. 1734(4): natural decay, fermentation, evaporation, wear",
+        "Defects in packages; animals' natural propensities",
+        "Must be the actual cause of the loss",
+        "Known poor packing calls for precautions",
+        "Accepting known defects does not relieve the carrier"
+      ],
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, First Issue, on Article 1734(4)",
+        "excerpt": "The aforecited exception refers to cases when goods are lost or damaged while in transit as a result of the natural decay of perishable goods or the fermentation or evaporation of substances liable therefor, the necessary and natural wear of goods in transport, defects in packages in which they are shipped, or the natural propensities of animals. None of these is present in the instant case. Further, even if the fact of improper packing was known to the carrier or its crew or was apparent upon ordinary observation, it is not relieved of liability for loss or injury resulting therefrom, once it accepts the goods notwithstanding such condition."
+      }
+    },
+    {
+      "id": "q-1493",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Ben's ship regularly carries cargoes of steel coils. On one voyage, it loaded coils whose metal wrappings were already rusted and dented, as its officers noted. The coils were stowed without protection from moisture and without checks during the trip, and arrived badly rusted. Ben argues that the shipper's poor wrapping, not his crew, caused the rust. Is Ben's line liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Common carriers must render service with the greatest skill and foresight, use all reasonable means to ascertain the nature and characteristics of the goods, and exercise due care in their handling and stowage, including such methods as their nature requires. A master experienced in carrying steel coils should know that wrappings already rusted and dented will deteriorate if not properly stored in transit, and, knowing the nature of the cargo and how to transport it, should take precautionary measures to avoid deterioration. Having taken none, and having accepted the goods in that condition, Ben's line has not proved the extraordinary diligence required and cannot escape liability by blaming the wrapping.",
+        "legalBasis": "In Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., common carriers must \"use all reason[a]ble means to ascertain the nature and characteristics of the goods tendered for shipment, and to exercise due care in the handling and stowage, including such methods as their nature requires,\" and the master \"should have undertaken precautionary measures to avoid possible deterioration of the cargo.\"",
+        "application": "Known vulnerable cargo, no moisture protection, no checks.",
+        "conclusion": "Ben's line is liable. **Bar trap:** a known weakness in the goods increases, not lessens, the care the carrier must take in storing them."
+      },
+      "keyPoints": [
+        "Greatest skill and foresight",
+        "Ascertain the nature of the goods",
+        "Due care in handling and stowage suited to the goods",
+        "Precautionary measures against deterioration",
+        "No precautions: extraordinary diligence not proved"
+      ],
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, First Issue, on precautionary measures and proper storage",
+        "excerpt": "Thus, common carriers are required to render service with the greatest skill and foresight and \"to use all reason[a]ble means to ascertain the nature and characteristics of the goods tendered for shipment, and to exercise due care in the handling and stowage, including such methods as their nature requires.\" … Having been in the service for several years, the master of the vessel should have known at the outset that metal envelopes in the said state would eventually deteriorate when not properly stored while in transit. Equipped with the proper knowledge of the nature of steel sheets in coils and of the proper way of transporting them, the master of the vessel and his crew should have undertaken precautionary measures to avoid possible deterioration of the cargo. But none of these measures was taken. Having failed to discharge the burden of proving that they have exercised the extraordinary diligence required by law, petitioners cannot escape liability for the damage to the four coils."
+      }
+    },
+    {
+      "id": "q-1494",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "According to Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., why are common carriers held to the strict requirement of extraordinary diligence?",
+      "choices": {
+        "A": "Because the riding public enters into a contract of transportation without a hand or a voice in its preparation and merely adheres to the agreement prepared by the carrier.",
+        "B": "Because carriers are always insured.",
+        "C": "Because shippers must inspect the vessel.",
+        "D": "Because carriers are government agencies."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"This strict requirement is justified by the fact that, without a hand or a voice in the preparation of such contract, the riding public enters into a contract of transportation with common carriers ... Hence, it merely adheres to the agreement prepared by them.\" **B, C and D are wrong.** **Bar trap:** this is why carriers are presumed negligent when goods are lost or damaged.",
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, First Issue, on the reason for the strict rule",
+        "excerpt": "This strict requirement is justified by the fact that, without a hand or a voice in the preparation of such contract, the riding public enters into a contract of transportation with common carriers. Even if it wants to, it cannot submit its own stipulations for their approval. Hence, it merely adheres to the agreement prepared by them."
+      }
+    },
+    {
+      "id": "q-1495",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co. states that a bill of lading serves two functions. What are they?",
+      "choices": {
+        "A": "A letter of credit and an insurance policy.",
+        "B": "A declaration of value and a customs permit.",
+        "C": "A receipt for the goods shipped, and a contract by which the shipper, carrier and consignee undertake specific responsibilities.",
+        "D": "A document of title only."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"First, it is a receipt for the goods shipped. Second, it is a contract by which three parties -- namely, the shipper, the carrier, and the consignee -- undertake specific responsibilities and assume stipulated obligations.\" **A and B are wrong:** a letter of credit number in it is not a declaration of value. **D is incomplete.** **Bar trap:** COGSA's limit is part of the bill as though written in it.",
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, Third Issue, on the bill of lading",
+        "excerpt": "A bill of lading serves two functions. First, it is a receipt for the goods shipped. Second, it is a contract by which three parties -- namely, the shipper, the carrier, and the consignee -- undertake specific responsibilities and assume stipulated obligations."
+      }
+    },
+    {
+      "id": "q-1496",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Under Section 3(6) of COGSA, as applied in Belgian Overseas Chartering and Shipping N.V. v. Philippine First Insurance Co., notice of claim need not be given if",
+      "choices": {
+        "A": "the goods are steel.",
+        "B": "the carrier is a foreign corporation.",
+        "C": "the consignee is insured.",
+        "D": "the state of the goods at the time of their receipt has been the subject of a joint inspection or survey."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[T]he notice of claim need not be given if the state of the goods, at the time of their receipt, has been the subject of a joint inspection or survey.\" **A, B and C** are not grounds. **Bar trap:** even without notice, a suit within one year is not barred.",
+      "caseIds": [
+        "case-0152"
+      ],
+      "source": {
+        "caseTitle": "Belgian Overseas Chartering and Shipping N.V., et al. v. Philippine First Insurance Co., Inc.",
+        "grNumber": "G.R. No. 143133",
+        "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
+        "part": "Decision, Second Issue, on notice of loss",
+        "excerpt": "First, the above-cited provision of COGSA provides that the notice of claim need not be given if the state of the goods, at the time of their receipt, has been the subject of a joint inspection or survey."
       }
     }
   ]
