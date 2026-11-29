@@ -45,6 +45,14 @@
       ]
     },
     {
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "file": "data/content/mercantile-law/transportation-law.json",
+      "subtopics": [
+        {"name": "Common Carriage", "rule": "G.R. No. L-47822", "essay": ["q-1182", "q-1183", "q-1184", "q-1185"], "mcq": ["q-1186", "q-1187", "q-1188"], "fillblank": []}
+      ]
+    },
+    {
       "subject": "Remedial Law",
       "topic": "Special Proceedings",
       "file": "data/content/remedial-law/special-proceedings.json",
@@ -177,7 +185,8 @@
     {"id": "case-0104", "name": "De Leon, et al. v. Court of Appeals, et al.", "grNumber": "G.R. No. L-31931", "year": 1988, "subject": "Civil Law", "topic": "Damages", "subtopic": "Exemplary or Corrective Damages", "status": "draft", "questions": ["q-1119", "q-1120", "q-1121", "q-1122", "q-1123", "q-1124", "q-1125", "q-1126", "q-1127"]},
     {"id": "case-0105", "name": "Octot v. Ybañez, et al.", "grNumber": "G.R. No. L-48643", "year": 1982, "subject": "Civil Law", "topic": "Damages", "subtopic": "Exemplary or Corrective Damages", "status": "draft", "questions": ["q-1128", "q-1129", "q-1130", "q-1131", "q-1132", "q-1133", "q-1134", "q-1135", "q-1136"]},
     {"id": "case-0106", "name": "Baño, et al. v. Bachelor Express, Inc./Ceres Liner, Inc., et al.", "grNumber": "G.R. No. 191703", "year": 2012, "subject": "Civil Law", "topic": "Damages", "subtopic": "Exemplary or Corrective Damages", "status": "draft", "questions": ["q-1137", "q-1138", "q-1139", "q-1140", "q-1141", "q-1142", "q-1143", "q-1144", "q-1145"]},
-    {"id": "case-0107", "name": "Inhelder Corporation v. Court of Appeals, et al.", "grNumber": "G.R. No. L-52358", "year": 1983, "subject": "Civil Law", "topic": "Damages", "subtopic": "Assessment of Damages", "status": "draft", "questions": ["q-1146", "q-1147", "q-1148", "q-1149", "q-1150", "q-1151", "q-1152", "q-1153", "q-1154"]}
+    {"id": "case-0107", "name": "Inhelder Corporation v. Court of Appeals, et al.", "grNumber": "G.R. No. L-52358", "year": 1983, "subject": "Civil Law", "topic": "Damages", "subtopic": "Assessment of Damages", "status": "draft", "questions": ["q-1146", "q-1147", "q-1148", "q-1149", "q-1150", "q-1151", "q-1152", "q-1153", "q-1154"]},
+    {"id": "case-0108", "name": "De Guzman v. Court of Appeals, et al.", "grNumber": "G.R. No. L-47822", "year": 1988, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Common Carriage", "status": "draft", "questions": ["q-1182", "q-1183", "q-1184", "q-1185", "q-1186", "q-1187", "q-1188"]}
   ],
   "rules": [
     {"id": "rule-0001", "title": "The Rule on the Writ of Amparo", "number": "A.M. No. 07-9-12-SC", "status": "draft", "subject": "Remedial Law", "topic": "Special Proceedings"},
