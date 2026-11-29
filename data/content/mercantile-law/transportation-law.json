@@ -841,6 +841,21 @@
       "ruling": "The dismissal was upheld, with separation pay. (1) The weight standards are continuing qualifications for the job; failing to meet them is an analogous cause under Article 282(e) of the Labor Code. His obesity, which he could reduce with discipline, was not shown to be a disease; it may be unintended but is voluntary. (2) A bona fide occupational qualification is valid if it reflects an inherent quality reasonably necessary for satisfactory job performance. A common carrier is bound to extraordinary diligence for its passengers' safety, and PAL's weight standards show its effort to comply with that exacting obligation: their primary objective is flight safety. The most important task of cabin crew is passenger safety and evacuation in emergencies, which requires strength, agility and stamina in cramped cabins with narrow aisles and exits; an overweight attendant may impede evacuation, where seconds count. He was also in estoppel, having known the standards before employment. (3) He did not prove discrimination by merely naming other overweight employees; and the equal protection clause cannot be invoked against private acts. (4) The option of actual or payroll reinstatement belongs to the employer. Though validly dismissed, he was granted separation pay of one-half month's pay per year of service as a measure of social justice, since the dismissal was not for serious misconduct and did not reflect on his moral character.",
       "keyDoctrine": "Because a common carrier is bound to extraordinary diligence for its passengers' safety, an airline's reasonable weight standards for cabin crew, aimed at flight safety and the speedy evacuation of passengers in emergencies, are a valid bona fide occupational qualification and continuing qualification of employment; failing to meet them is an analogous just cause for dismissal under Article 282(e) of the Labor Code. Separation pay may still be given to a validly dismissed employee as social justice when the dismissal was not for serious misconduct and does not reflect on moral character.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2008/oct2008/gr_168081_2008.html"
+    },
+    {
+      "id": "case-0164",
+      "status": "draft",
+      "name": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+      "grNumber": "G.R. No. 135377",
+      "year": 2003,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "facts": "Berde Plants delivered 632 artificial trees to C.F. Sharp, the general ship agent of DSR-Senator Lines, for carriage from Manila to a consignee in Riyadh, Saudi Arabia, under an international bill of lading. At Khor Fakkan the cargo was transferred to DSR-Senator's feeder vessel, which caught fire in transit and sank with all its cargo. Federal Phoenix, which had insured the cargo against all risks, paid Berde Plants ₱941,429.61 and, as subrogee, sued DSR-Senator and C.F. Sharp. They denied liability on the ground that the fire extinguished it. The trial court and the Court of Appeals held them jointly and severally liable, the latter adding that the ship agent's liability lasted until delivery to the consignee.",
+      "issue": "Are the carrier and its ship agent liable for cargo lost when the vessel caught fire and sank?",
+      "ruling": "Yes; the petition was denied. Fire is not one of the causes in Article 1734 that exempt a carrier from liability. Since the peril of fire is not within those exceptions, the carrier is presumed at fault or negligent unless it proves extraordinary diligence. Even if fire were treated as a natural disaster, Article 1739 requires that it be the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss before, during and after the occurrence. The carrier's duty lasts from receipt of the goods until delivery or the lapse of a reasonable time for their acceptance; when goods are lost or damaged, the presumption arises, and no express finding of negligence is needed. The petitioners offered no proof of extraordinary diligence.",
+      "keyDoctrine": "Fire is not among the exempting causes of Article 1734; when goods are lost by fire, the carrier is presumed negligent unless it proves extraordinary diligence. Even if fire were a natural disaster, Article 1739 requires that it be the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss before, during and after it. No express finding of negligence is needed to hold the carrier liable.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html"
     }
   ],
   "questions": [
@@ -12514,6 +12529,215 @@
         "url": "https://lawphil.net/judjuris/juri2008/oct2008/gr_168081_2008.html",
         "part": "Decision, on the option of reinstatement",
         "excerpt": "The law is very clear. Although an award or order of reinstatement is self-executory and does not require a writ of execution, the option to exercise actual reinstatement or payroll reinstatement belongs to the employer. It does not belong to the employee, to the labor tribunals, or even to the courts."
+      }
+    },
+    {
+      "id": "q-1574",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "A feeder vessel carrying a shipment of artificial plants caught fire in transit and sank with all its cargo. Sued by the cargo insurer as subrogee, the carrier argues that the fire extinguished its liability and that the insurer must prove how the fire started and that the carrier was negligent. Is the carrier correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Article 1734, common carriers are responsible for the loss, destruction or deterioration of goods unless due to one of the listed causes only: natural disaster or calamity, act of the public enemy in war, act or omission of the shipper, the character of the goods or defects in packing, or order of competent public authority. Fire is not one of them. Since the peril of fire is not within the exceptions, the carrier is presumed to have been at fault or negligent, and it must prove extraordinary diligence to escape liability; there need not be an express finding of negligence. Even if fire were considered a natural disaster, Article 1739 requires that it be the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss before, during or after it. The carrier offered no such proof.",
+        "legalBasis": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., \"[f]ire is not one of those enumerated under the above provision which exempts a carrier from liability for loss or destruction of the cargo,\" and \"since the peril of fire is not comprehended within the exceptions in Article 1734, then the common carrier shall be presumed to have been at fault or to have acted negligently, unless it proves that it has observed the extraordinary diligence required by law.\"",
+        "application": "Loss by fire; no proof of extraordinary diligence.",
+        "conclusion": "The carrier is liable. **Bar trap:** fire is not an exempting cause; the burden is on the carrier, not the shipper or insurer."
+      },
+      "keyPoints": [
+        "Art. 1734 lists the exempting causes only",
+        "Fire is not among them",
+        "Presumption of negligence; carrier must prove extraordinary diligence",
+        "Art. 1739: proximate and only cause; due diligence to minimize",
+        "No express finding of negligence needed"
+      ],
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on fire and Articles 1734 and 1739",
+        "excerpt": "Fire is not one of those enumerated under the above provision which exempts a carrier from liability for loss or destruction of the cargo. In Eastern Shipping Lines, Inc. vs. Intermediate Appellate Court, we ruled that since the peril of fire is not comprehended within the exceptions in Article 1734, then the common carrier shall be presumed to have been at fault or to have acted negligently, unless it proves that it has observed the extraordinary diligence required by law. Even if fire were to be considered a natural disaster within the purview of Article 1734, it is required under Article 1739 of the same Code that the natural disaster must have been the proximate and only cause of the loss, and that the carrier has exercised due diligence to prevent or minimize the loss before, during or after the occurrence of the disaster."
+      }
+    },
+    {
+      "id": "q-1575",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "Explain (a) how long a common carrier's duty to observe the required diligence over goods lasts, and (b) what arises when the goods are lost or arrive damaged, including whether the shipper must obtain an express finding of negligence.",
+      "suggestedAnswer": {
+        "answer": "(a) A common carrier's duty to observe the requisite diligence in the shipment of goods lasts from the time the goods are surrendered to or unconditionally placed in the possession of, and received by, the carrier for transportation, until they are delivered to, or until the lapse of a reasonable time for their acceptance by, the person entitled to receive them. (b) When the goods are lost or arrive damaged, a presumption arises against the carrier that it failed to observe that diligence, and there need not be an express finding of negligence to hold it liable. The carrier is presumed at fault unless the case falls among the few instances enumerated in Article 1734, where the presumption does not attach; otherwise, the carrier must prove extraordinary diligence to overcome it.",
+        "legalBasis": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., \"[w]hen the goods shipped either are lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable.\"",
+        "application": "The duty runs from receipt to delivery; loss triggers the presumption.",
+        "conclusion": "(a) From receipt until delivery or a reasonable time for acceptance; (b) a presumption of negligence, with no express finding needed. **Bar trap:** the Article 1734 causes are the few instances where the presumption does not attach."
+      },
+      "keyPoints": [
+        "From receipt by the carrier",
+        "Until delivery or reasonable time for acceptance",
+        "Loss or damage raises a presumption",
+        "No express finding of negligence needed",
+        "Art. 1734: few instances where no presumption attaches"
+      ],
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on the duration of the carrier's duty and the presumption",
+        "excerpt": "We have held that a common carrier's duty to observe the requisite diligence in the shipment of goods lasts from the time the articles are surrendered to or unconditionally placed in the possession of, and received by, the carrier for transportation until delivered to or until the lapse of a reasonable time for their acceptance by the person entitled to receive them. When the goods shipped either are lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable. … Common carriers are obliged to observe extraordinary diligence in the vigilance over the goods transported by them. Accordingly, they are presumed to have been at fault or to have acted negligently if the goods are lost, destroyed or deteriorated. There are very few instances when the presumption of negligence does not attach and these instances are enumerated in Article 1734. In those cases where the presumption is applied, the common carrier must prove that it exercised extraordinary diligence in order to overcome the presumption."
+      }
+    },
+    {
+      "id": "q-1576",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "Ana's cargo ship carried sacks of rice. (a) A fire broke out in the engine room from an unknown cause and destroyed the cargo; Ana's company offers no evidence of what its crew did to prevent or fight the fire. (b) In another voyage, a sudden typhoon struck; Ana's company proves the typhoon was the only cause of the loss and that it secured the cargo and took every step to minimize the damage before, during and after the storm. May Ana's company escape liability in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Fire is not among the exempting causes of Article 1734, so the carrier is presumed negligent and must prove extraordinary diligence; offering no evidence of what it did, it cannot overcome the presumption. Even if fire were treated as a natural disaster, Article 1739 would still require proof that it was the proximate and only cause of the loss and that the carrier exercised due diligence to prevent or minimize the loss, which is missing. (b) Yes, if proved. A storm is among the natural disasters listed in Article 1734(1); under Article 1739, such a disaster exempts the carrier only if it was the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize the loss before, during and after it, which Ana's company proves.",
+        "legalBasis": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., \"[e]ven if fire were to be considered a natural disaster within the purview of Article 1734, it is required under Article 1739 of the same Code that the natural disaster must have been the proximate and only cause of the loss, and that the carrier has exercised due diligence to prevent or minimize the loss before, during or after the occurrence of the disaster.\"",
+        "application": "(a) Fire, no proof of diligence. (b) A listed natural disaster, the only cause, with diligence proved.",
+        "conclusion": "(a) Liable; (b) exempt. **Bar trap:** even a listed natural disaster exempts only if it is the proximate and only cause and the carrier was diligent."
+      },
+      "keyPoints": [
+        "Fire not an Art. 1734 cause",
+        "Presumption of negligence for loss by fire",
+        "Storm is a listed natural disaster",
+        "Art. 1739: proximate and only cause",
+        "Due diligence to prevent or minimize the loss"
+      ],
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on fire, natural disasters and Article 1739",
+        "excerpt": "Art. 1734. Common carriers are responsible for the loss, destruction, or deterioration of the goods, unless the same is due to any of the following causes only: (1)Flood, storm, earthquake, lightning, or other natural disaster or calamity; … Fire is not one of those enumerated under the above provision which exempts a carrier from liability for loss or destruction of the cargo. … Even if fire were to be considered a natural disaster within the purview of Article 1734, it is required under Article 1739 of the same Code that the natural disaster must have been the proximate and only cause of the loss, and that the carrier has exercised due diligence to prevent or minimize the loss before, during or after the occurrence of the disaster."
+      }
+    },
+    {
+      "id": "q-1577",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "Ben's cargo was lost when the vessel carrying it was gutted by fire and sank. In Ben's suit, the carrier's only evidence is a certification from its own agent that the ship burned and sank, and it argues that this proves the loss was beyond its control. Has the carrier overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Common carriers are obliged to observe extraordinary diligence in the vigilance over the goods and are presumed at fault when the goods are lost, destroyed or deteriorated. Fire is not among the few causes in Article 1734 where the presumption does not attach, so the carrier must prove that it exercised extraordinary diligence. A certification that the vessel burned and sank proves only the fact of the loss, not what the carrier did to prevent it; with no sufficient proof of extraordinary diligence, the presumption stands and the carrier is liable.",
+        "legalBasis": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., \"[i]n those cases where the presumption is applied, the common carrier must prove that it exercised extraordinary diligence in order to overcome the presumption,\" and the petitioners \"failed to overcome it by sufficient proof of extraordinary diligence.\"",
+        "application": "Proof of the fire, but none of diligence.",
+        "conclusion": "The presumption is not overcome. **Bar trap:** proving that a fire happened is not proving that the carrier was diligent."
+      },
+      "keyPoints": [
+        "Extraordinary diligence over the goods",
+        "Presumed at fault for loss",
+        "Fire not an Art. 1734 cause",
+        "Carrier must prove extraordinary diligence",
+        "Proof of the loss is not proof of diligence"
+      ],
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on the carrier's burden",
+        "excerpt": "Common carriers are obliged to observe extraordinary diligence in the vigilance over the goods transported by them. Accordingly, they are presumed to have been at fault or to have acted negligently if the goods are lost, destroyed or deteriorated. There are very few instances when the presumption of negligence does not attach and these instances are enumerated in Article 1734. In those cases where the presumption is applied, the common carrier must prove that it exercised extraordinary diligence in order to overcome the presumption. Respondent Federal Phoenix Assurance raised the presumption of negligence against petitioners. However, they failed to overcome it by sufficient proof of extraordinary diligence."
+      }
+    },
+    {
+      "id": "q-1578",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., the Court held that fire",
+      "choices": {
+        "A": "is a natural disaster that always exempts the carrier.",
+        "B": "is an act of the public enemy.",
+        "C": "is not one of the causes enumerated in Article 1734 that exempt a carrier from liability.",
+        "D": "is a defect in the packing."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"Fire is not one of those enumerated under the above provision which exempts a carrier from liability for loss or destruction of the cargo.\" **A is wrong:** even if it were treated as a natural disaster, Article 1739's conditions would apply. **B and D are wrong.** **Bar trap:** loss by fire raises the presumption of negligence.",
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on Article 1734",
+        "excerpt": "Fire is not one of those enumerated under the above provision which exempts a carrier from liability for loss or destruction of the cargo."
+      }
+    },
+    {
+      "id": "q-1579",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "According to DSR-Senator Lines v. Federal Phoenix Assurance Co., for a natural disaster to exempt a carrier under Article 1739, it is required that",
+      "choices": {
+        "A": "the natural disaster was the proximate and only cause of the loss, and the carrier exercised due diligence to prevent or minimize the loss before, during or after it.",
+        "B": "the shipper was notified within 24 hours.",
+        "C": "the cargo was insured.",
+        "D": "the vessel was less than ten years old."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Article 1739 requires \"that the natural disaster must have been the proximate and only cause of the loss, and that the carrier has exercised due diligence to prevent or minimize the loss before, during or after the occurrence of the disaster.\" **B, C and D** are not requirements. **Bar trap:** a listed cause is not enough if the carrier was also negligent.",
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on Article 1739",
+        "excerpt": "Even if fire were to be considered a natural disaster within the purview of Article 1734, it is required under Article 1739 of the same Code that the natural disaster must have been the proximate and only cause of the loss, and that the carrier has exercised due diligence to prevent or minimize the loss before, during or after the occurrence of the disaster."
+      }
+    },
+    {
+      "id": "q-1580",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fire as Cause",
+      "prompt": "In DSR-Senator Lines v. Federal Phoenix Assurance Co., the Court stated that when goods shipped are lost or arrive damaged,",
+      "choices": {
+        "A": "the shipper must prove the carrier's negligence by clear evidence.",
+        "B": "the loss is presumed a fortuitous event.",
+        "C": "the carrier is liable only for gross negligence.",
+        "D": "a presumption arises against the carrier, and there need not be an express finding of negligence to hold it liable."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"When the goods shipped either are lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable.\" **A, B and C are wrong.** **Bar trap:** the burden shifts to the carrier.",
+      "caseIds": [
+        "case-0164"
+      ],
+      "source": {
+        "caseTitle": "DSR-Senator Lines v. Federal Phoenix Assurance Co., Inc.",
+        "grNumber": "G.R. No. 135377",
+        "url": "https://lawphil.net/judjuris/juri2003/oct2003/gr_135377_2003.html",
+        "part": "Decision, on the presumption",
+        "excerpt": "When the goods shipped either are lost or arrive in damaged condition, a presumption arises against the carrier of its failure to observe that diligence, and there need not be an express finding of negligence to hold it liable."
       }
     }
   ]
