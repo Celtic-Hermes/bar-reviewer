@@ -136,6 +136,21 @@
       "ruling": "The petition failed. (1) Certiorari cannot substitute for a lost appeal; the Court of Appeals' decision had become final when no petition for review was filed within 15 days, and the alleged error was one of judgment, not jurisdiction. (2) Even on the merits, the broker is a common carrier: its manager testified that its services include delivering the goods to the importer's warehouse, and Article 1732 does not distinguish carriage done only as an ancillary activity. It suffices that it undertakes to deliver goods for pecuniary consideration. It received the cargo in good order and delivered part of it in bad order, so it is presumed negligent. Article 1734(4) did not exempt it: a carrier that accepts goods without protest despite improper packing it knows of or can see is not relieved of liability, and the broker noted no protest or reservation on PSI's receipt, did not go back for bad-order documents, and had no documentary proof that the goods were wet when received. The rain during transit was the more likely cause. The presumption of negligence under Article 1735 remained unrebutted.",
       "keyDoctrine": "A customs broker that also delivers its clients' goods for compensation is a common carrier; it suffices that it undertakes to deliver goods for pecuniary consideration, even if carriage is only ancillary to its main business (Art. 1732). Goods received in good order and delivered in bad order raise the presumption of negligence (Art. 1735). A carrier that accepts goods without protest or reservation despite improper packing known to it or apparent upon ordinary observation is not relieved of liability under Article 1734(4). Certiorari is not a substitute for a lost appeal, and errors of judgment are corrected by appeal.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html"
+    },
+    {
+      "id": "case-0117",
+      "status": "draft",
+      "name": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+      "grNumber": "G.R. No. 150255",
+      "year": 2005,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Steel coils shipped from Russia on Black Sea Shipping's vessel arrived in Manila. The consignee, Little Giant, engaged Schmitz Transport, a customs broker, to secure clearances, receive the cargo at shipside and deliver it to its Cainta warehouse. Schmitz, which owned no barges, hired Transport Venture (TVI) to provide a barge and tugboat. After 37 coils were loaded on the barge outside the breakwater by 12:30 a.m., with typhoon signal No. 1 up and the weather turning bad, no tugboat towed the barge back to the pier. At 5:30 a.m. big waves capsized the barge and the coils sank. The insurer paid Little Giant and sued Schmitz, TVI and Black Sea. The lower courts held all three solidarily liable.",
+      "issue": "(1) Was the loss due to a fortuitous event? (2) Who is liable: the shipowner, the broker, or the barge operator?",
+      "ruling": "Schmitz and TVI were held solidarily liable; Black Sea was absolved. (1) Not a fortuitous event: the act of God doctrine requires that the loss be caused solely by nature; where human participation, through intervention or neglect, enters the cause, the occurrence is humanized. Unloading outside the breakwater was not negligent, as the sea was moderate then, but the failure to promptly tow the loaded barge back to the pier was the proximate cause. (2) Schmitz is a common carrier: it undertook to transport the cargo from shipside to the warehouse, and it does not matter that it hired the barge rather than owning one. Its being the consignee's broker-agent did not excuse it, because in transporting the cargo it was discharging its own obligation under a contract of carriage. Under Article 1739 it had to prove diligence before, during and after the storm; its checkers saw that no tug came, yet it did not summon one. TVI, a private carrier, still owed ordinary diligence and failed it by leaving a heavily loaded barge without power in the open sea for hours. Their liability was solidary, a contract breached by tort. Black Sea had constructively delivered the cargo to the consignee, through Schmitz, at shipside under its bill of lading. The attorney's fees and adjustment fees were deleted, and interest ran from the trial court's decision.",
+      "keyDoctrine": "The act of God doctrine requires that the loss be occasioned solely by the violence of nature; human participation, by active intervention or neglect, humanizes the occurrence. A customs broker that undertakes to transport cargo is a common carrier, whether or not it owns the vehicle it uses, and in carrying the cargo it discharges its own obligation, not merely its principal's. A common carrier that uses an independent contractor is not relieved of its responsibilities. A private carrier still owes ordinary diligence. A carrier's duty lasts until actual or constructive delivery, and the parties may define delivery in the bill of lading. Attorney's fees are not awarded merely because a party was compelled to litigate.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html"
     }
   ],
   "questions": [
@@ -1999,6 +2014,214 @@
         "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
         "part": "Decision, on the defense of improper packing (Art. 1734(4))",
         "excerpt": "If the claim of petitioner that some of the cartons were already damaged upon delivery to it were true, then it should naturally have received the cargo under protest or with reservations duly noted on the receipt issued by PSI. But it made no such protest or reservation."
+      }
+    },
+    {
+      "id": "q-1245",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Cargo was loaded onto an unpowered barge at shipside during moderate seas, with a storm approaching. No tugboat came to tow the loaded barge back to the pier, and hours later big waves capsized it and the cargo was lost. The carriers argue that the storm was a fortuitous event. (a) What are the requisites of a fortuitous event? (b) Was the loss due to an act of God? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) (1) The cause of the unforeseen and unexpected occurrence, or of the debtor's failure to comply with the obligation, must be independent of human will; (2) it must be impossible to foresee the event, or if it can be foreseen, impossible to avoid; (3) the occurrence must render it impossible for the debtor to fulfill the obligation in any manner; and (4) the obligor must be free from any participation in the aggravation of the injury to the creditor. (b) No. The act of God doctrine strictly requires that the act be occasioned solely by the violence of nature; when the effect is in part the result of human participation, whether by active intervention or neglect or failure to act, the whole occurrence is humanized and removed from the rules on acts of God. Had the barge been promptly towed back to the pier, the loss could have been avoided; the failure to do so was the proximate cause.",
+        "legalBasis": "Article 1174 of the Civil Code and Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc.: \"When the effect is found to be in part the result of the participation of man, whether due to his active intervention or neglect or failure to act, the whole occurrence is then humanized and removed from the rules applicable to the acts of God.\" \"Had the barge been towed back promptly to the pier, the deteriorating sea conditions notwithstanding, the loss could have been avoided.\"",
+        "application": "The barge was left floating in the open sea for hours without a tug.",
+        "conclusion": "Not a fortuitous event. **Bar trap:** a real storm is not enough; human neglect that let the storm do the damage removes the case from the act of God doctrine."
+      },
+      "keyPoints": [
+        "Independent of human will",
+        "Unforeseeable, or foreseeable but inevitable",
+        "Renders performance impossible",
+        "Obligor free from participation in aggravating the injury",
+        "Human neglect humanizes the occurrence"
+      ],
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on whether the loss was due to a fortuitous event",
+        "excerpt": "In order, to be considered a fortuitous event, however, (1) the cause of the unforeseen and unexpected occurrence, or the failure of the debtor to comply with his obligation, must be independent of human will; (2) it must be impossible to foresee the event which constitute the caso fortuito, or if it can be foreseen it must be impossible to avoid; (3) the occurrence must be such as to render it impossible for the debtor to fulfill his obligation in any manner; and (4) the obligor must be free from any participation in the aggravation of the injury resulting to the creditor. [T]he principle embodied in the act of God doctrine strictly requires that the act must be occasioned solely by the violence of nature. Human intervention is to be excluded from creating or entering into the cause of the mischief. When the effect is found to be in part the result of the participation of man, whether due to his active intervention or neglect or failure to act, the whole occurrence is then humanized and removed from the rules applicable to the acts of God. … Had the barge been towed back promptly to the pier, the deteriorating sea conditions notwithstanding, the loss could have been avoided. But the barge was left floating in open sea until big waves set in at 5:30 a.m., causing it to sink along with the cargoes. The loss thus falls outside the \"act of God doctrine.\""
+      }
+    },
+    {
+      "id": "q-1246",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A consignee engaged a customs broker to clear its imported cargo and to transport it from the ship's side to the consignee's warehouse. The cargo was lost while on a barge the broker had hired. (a) The broker argues that it acted only as the consignee's agent, so its negligence is the consignee's. (b) The ocean carrier argues that its bill of lading called for delivery \"to the port of discharge or so near thereto as she may safely get, always afloat,\" and that it delivered the cargo at shipside to the broker. Are these defenses valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The broker was the consignee's broker-agent in securing the release of the cargo, but in transporting it from shipside to the warehouse it was discharging its own personal obligation under a contract of carriage. (b) Yes. A common carrier's duty extends from the time the goods are unconditionally placed in its possession and received for transportation until they are delivered, actually or constructively, to the consignee, and the parties may agree on a definition of delivery that extends the carrier's services. Under the bill of lading, delivery was at shipside into barges, so the ocean carrier, having constructively delivered the cargo to the consignee through the broker, had discharged its duty.",
+        "legalBasis": "In Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., \"[i]n effecting the transportation of the cargoes from the shipside and into Little Giant's warehouse, however, petitioner was discharging its own personal obligation under a contact of carriage.\" \"Parties to a contract of carriage may, however, agree upon a definition of delivery that extends the services rendered by the carrier ... Since Black Sea had constructively delivered the cargoes to Little Giant, through petitioner, it had discharged its duty.\"",
+        "application": "(a) The broker itself undertook the carriage. (b) The bill of lading fixed delivery at shipside, and the cargo was received there by the consignee's broker.",
+        "conclusion": "(a) The broker is liable; (b) the ocean carrier is not. **Bar trap:** one firm can be an agent for one task (customs clearance) and a principal carrier for another (transport)."
+      },
+      "keyPoints": [
+        "Broker-agent for clearance, carrier for transport",
+        "Own obligation under a contract of carriage",
+        "Carrier's duty lasts until actual or constructive delivery",
+        "Parties may define delivery in the bill of lading",
+        "Constructive delivery at shipside discharged the ocean carrier"
+      ],
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on the liability of petitioner and of Black Sea",
+        "excerpt": "True, petitioner was the broker-agent of Little Giant in securing the release of the cargoes. In effecting the transportation of the cargoes from the shipside and into Little Giant's warehouse, however, petitioner was discharging its own personal obligation under a contact of carriage. … As for Black Sea, its duty as a common carrier extended only from the time the goods were surrendered or unconditionally placed in its possession and received for transportation until they were delivered actually or constructively to consignee Little Giant. Parties to a contract of carriage may, however, agree upon a definition of delivery that extends the services rendered by the carrier. In the case at bar, Bill of Lading No. 2 covering the shipment provides that delivery be made \"to the port of discharge or so near thereto as she may safely get, always afloat.\" The delivery of the goods to the consignee was not from \"pier to pier\" but from the shipside of \"M/V Alexander Saveliev\" and into barges, for which reason the consignee contracted the services of petitioner. Since Black Sea had constructively delivered the cargoes to Little Giant, through petitioner, it had discharged its duty."
+      }
+    },
+    {
+      "id": "q-1247",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's freight company contracted to carry a client's cargo from a ship to the client's warehouse. Owning no barge, she hired Ben's barge firm, which acted only as a private carrier for her. Ben's firm loaded the cargo but left the unpowered barge in the open sea for hours at night, as the weather worsened, to avoid paying a tug crew overtime. The barge sank. (a) Is Ana liable to the client although the barge was Ben's? (b) Is Ben's firm liable, though it is a private carrier? (c) How would their liability be described? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. In the discharge of its obligation, a common carrier may avail itself of the services of an outsider or an independent firm, but it is not relieved of its responsibilities under the contract of carriage. (b) Yes. A private carrier is under no duty to observe extraordinary diligence, but it must still observe ordinary diligence to ensure the proper and careful handling, care and discharge of the goods. A man of ordinary prudence would not leave a heavily loaded barge with no power of its own floating for hours in the open sea at a precarious time, and saving on overtime pay is no excuse. (c) Solidary: when the same act or omission causes the injury, one resulting in culpa contractual and the other in culpa aquiliana, the liability is solidary.",
+        "legalBasis": "In Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., the carrier \"may choose to hire its own employees or avail itself of the services of an outsider or an independent firm ... In either case, the common carrier is not relieved of its responsibilities under the contract of carriage.\" TVI, \"while it acted as a private carrier ... was still required to observe ordinary diligence.\" \"A man of ordinary prudence would not leave a heavily loaded barge floating for a considerable number of hours ... That it was nighttime and, therefore, the members of the crew of a tugboat would be charging overtime pay did not excuse TVI.\"",
+        "application": "Ana used Ben's barge to perform her own contract; Ben's firm abandoned the loaded barge to save money.",
+        "conclusion": "Both are liable, solidarily. **Bar trap:** hiring an independent firm does not shift a common carrier's duty, and being a private carrier lowers the diligence required but does not remove it."
+      },
+      "keyPoints": [
+        "Common carrier not relieved by using an independent firm",
+        "Private carrier still owes ordinary diligence",
+        "Leaving a loaded barge adrift for hours is not ordinary prudence",
+        "Overtime cost is no excuse",
+        "Same act: culpa contractual and culpa aquiliana, solidary"
+      ],
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on the liability of TVI and the solidary liability",
+        "excerpt": "In the case of TVI, while it acted as a private carrier for which it was under no duty to observe extraordinary diligence, it was still required to observe ordinary diligence to ensure the proper and careful handling, care and discharge of the carried goods. … A man of ordinary prudence would not leave a heavily loaded barge floating for a considerable number of hours, at such a precarious time, and in the open sea, knowing that the barge does not have any power of its own and is totally defenseless from the ravages of the sea. That it was nighttime and, therefore, the members of the crew of a tugboat would be charging overtime pay did not excuse TVI from calling for one such tugboat. … In the discharge of its commitment to ensure the safety of passengers, a carrier may choose to hire its own employees or avail itself of the services of an outsider or an independent firm to undertake the task. In either case, the common carrier is not relieved of its responsibilities under the contract of carriage. … It would be solidary. A contractual obligation can be breached by tort and when the same act or omission causes the injury, one resulting in culpa contractual and the other in culpa aquiliana, Article 2194 of the Civil Code can well apply."
+      }
+    },
+    {
+      "id": "q-1248",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Carla's brokerage firm offers clients, as part of its business, the transport of their cargo from the pier to their warehouses, using trucks and barges it rents from others. (a) Sued for cargo lost on a rented barge, Carla argues that she is not a common carrier because she owns no barge. (b) She also argues that she was diligent because she placed checkers and a supervisor on the ship to watch the operation, although, when they saw that no tug came for the loaded barge as a storm approached, they did nothing. Are her arguments valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. As long as a person or corporation holds itself out to the public for the purpose of transporting goods as a business, it is already considered a common carrier, regardless of whether it owns the vehicle to be used or has to hire one. (b) No. To be relieved of liability under Article 1739, she must prove that she exercised due diligence to prevent or minimize the loss before, during and after the storm. Sending checkers and a supervisor is not enough if she failed to take all available and reasonable precautions: after noting that no tug had come despite deteriorating seas, she should have summoned the same or another tugboat, but did not.",
+        "legalBasis": "In Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., \"as long as a person or corporation holds [itself] to the public for the purpose of transporting goods as [a] business, [it] is already considered a common carrier regardless if [it] owns the vehicle to be used or has to hire one.\" \"[F]ollowing Article 1739 of the Civil Code, [it should] prove that it exercised due diligence to prevent or minimize the loss, before, during and after the occurrence of the storm.\"",
+        "application": "(a) She offers transport as a business with rented equipment. (b) Her checkers saw the danger and did nothing.",
+        "conclusion": "Both arguments fail. **Bar trap:** having people on site is not diligence if they do not act on the danger they see."
+      },
+      "keyPoints": [
+        "Holding out transport as a business makes a common carrier",
+        "Owning the vehicle is not required",
+        "Art. 1739: diligence before, during and after the storm",
+        "Checkers present but no tug summoned: not diligent"
+      ],
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on whether petitioner is a common carrier and its diligence under Art. 1739",
+        "excerpt": "As the appellate court put it, \"as long as a person or corporation holds [itself] to the public for the purpose of transporting goods as [a] business, [it] is already considered a common carrier regardless if [it] owns the vehicle to be used or has to hire one.\" … As for petitioner, for it to be relieved of liability, it should, following Article 1739 of the Civil Code, prove that it exercised due diligence to prevent or minimize the loss, before, during and after the occurrence of the storm in order that it may be exempted from liability for the loss of the goods. While petitioner sent checkers and a supervisor on board the vessel to counter-check the operations of TVI, it failed to take all available and reasonable precautions to avoid the loss. After noting that TVI failed to arrange for the prompt towage of the barge despite the deteriorating sea conditions, it should have summoned the same or another tugboat to extend help, but it did not."
+      }
+    },
+    {
+      "id": "q-1249",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under the act of God doctrine as stated in Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., when the effect is found to be in part the result of human participation,",
+      "choices": {
+        "A": "the carrier's liability is reduced by half.",
+        "B": "the whole occurrence is humanized and removed from the rules applicable to acts of God.",
+        "C": "the doctrine still applies if a storm signal was raised.",
+        "D": "the shipper bears the loss."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"When the effect is found to be in part the result of the participation of man, whether due to his active intervention or neglect or failure to act, the whole occurrence is then humanized and removed from the rules applicable to the acts of God.\" **A** is not the rule. **C is wrong:** typhoon signal No. 1 was up, yet the doctrine did not apply. **D is wrong.** **Bar trap:** neglect or a failure to act counts as human participation, not only active acts.",
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on whether the loss was due to a fortuitous event",
+        "excerpt": "When the effect is found to be in part the result of the participation of man, whether due to his active intervention or neglect or failure to act, the whole occurrence is then humanized and removed from the rules applicable to the acts of God."
+      }
+    },
+    {
+      "id": "q-1250",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., the barge operator acted as a private carrier. What diligence did it owe?",
+      "choices": {
+        "A": "Extraordinary diligence, like any common carrier.",
+        "B": "None, since it had no contract with the consignee.",
+        "C": "Ordinary diligence, to ensure the proper and careful handling, care and discharge of the carried goods.",
+        "D": "Only the diligence stipulated in its service contract."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[W]hile it acted as a private carrier for which it was under no duty to observe extraordinary diligence, it was still required to observe ordinary diligence to ensure the proper and careful handling, care and discharge of the carried goods.\" **A is wrong:** a private carrier owes no extraordinary diligence. **B is wrong:** the consignee, though not a party to the service contract, \"can maintain a cause of action for negligence.\" **D is wrong:** absent a standard, Article 1173 requires a good father's diligence. **Bar trap:** \"private carrier\" does not mean \"no liability.\"",
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on the liability of TVI",
+        "excerpt": "Not being a party to the service contract, Little Giant cannot directly sue TVI based thereon but it can maintain a cause of action for negligence. In the case of TVI, while it acted as a private carrier for which it was under no duty to observe extraordinary diligence, it was still required to observe ordinary diligence to ensure the proper and careful handling, care and discharge of the carried goods."
+      }
+    },
+    {
+      "id": "q-1251",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Schmitz Transport & Brokerage Corp. v. Transport Venture, Inc., the insurer spent adjustment fees and paid divers in a voluntary but unsuccessful effort to locate and retrieve the lost cargo. These expenses",
+      "choices": {
+        "A": "do not constitute actual damages.",
+        "B": "are recoverable as actual damages.",
+        "C": "are recoverable as attorney's fees.",
+        "D": "are recoverable only as exemplary damages."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The adjustment fees and expense of divers were incurred by Industrial Insurance in its voluntary but unsuccessful efforts to locate and retrieve the lost cargo. They do not constitute actual damages.\" **B is the opposite.** **C is wrong:** the attorney's fees award was itself deleted, since being \"compelled to litigate ... by itself does not justify the award.\" **D is wrong.** **Bar trap:** winning the case does not by itself earn attorney's fees.",
+      "caseIds": [
+        "case-0117"
+      ],
+      "source": {
+        "caseTitle": "Schmitz Transport & Brokerage Corporation v. Transport Venture, Inc., et al.",
+        "grNumber": "G.R. No. 150255",
+        "url": "https://lawphil.net/judjuris/juri2005/apr2005/gr_150255_2005.html",
+        "part": "Decision, on the award of attorney's fees and adjustment fees",
+        "excerpt": "While Industrial Insurance was compelled to litigate its rights, such fact by itself does not justify the award of attorney's fees under Article 2208 of the Civil Code. … The adjustment fees and expense of divers were incurred by Industrial Insurance in its voluntary but unsuccessful efforts to locate and retrieve the lost cargo. They do not constitute actual damages."
       }
     }
   ]
