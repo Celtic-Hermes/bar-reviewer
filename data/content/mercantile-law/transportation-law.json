@@ -181,6 +181,21 @@
       "ruling": "The petition was denied. (1) Lea Mer is a common carrier: it offers to the public its business of transporting goods through its vessels. A charter is either a demise (bareboat), where the owner completely and exclusively relinquishes possession, command and navigation to the charterer, who becomes owner pro hac vice, or a contract of affreightment (time or voyage charter). Only a demise makes the undertaking private, governed mainly by the parties' stipulations. Since Lea Mer's crew manned the tug and controlled the barge, the contract was one of affreightment. To be excused by a fortuitous event, the carrier must show that it was free from fault: the event must be the proximate and only cause, and the carrier must have exercised due diligence before, during and after it. Lea Mer showed no effort to minimize the loss, and the barge had holes in its hull that might have caused or aggravated the sinking, which it did not rebut. A Coast Guard certificate of inspection is only disputably presumed regular and may not reflect the vessel's condition when the voyage began. (2) The report was hearsay as proof of its contents, but it was properly considered as an independently relevant statement, its existence being testified to by witnesses who used it; in any event, the presumption of fault stood without it.",
       "keyDoctrine": "A charter is a demise (bareboat) only if the owner completely and exclusively relinquishes possession, command and navigation of the vessel to the charterer, who becomes owner pro hac vice; anything short of that is a contract of affreightment (time or voyage charter), and the carrier remains a common carrier. To be fully excused, a fortuitous event must be the proximate and only cause of the loss, and the carrier must have exercised due diligence to prevent or minimize the loss before, during and after it. A Coast Guard certificate of inspection does not conclusively prove seaworthiness. A report is admissible as an independently relevant statement to prove its tenor, not its truth.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/sep2005/gr_161745_2005.html"
+    },
+    {
+      "id": "case-0120",
+      "status": "draft",
+      "name": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+      "grNumber": "G.R. No. 157481",
+      "year": 2006,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Loadstar, owner and operator of M/V Weasel, entered into a voyage charter with Northern Mindanao Transport to carry 65,000 bags of cement from Iligan City to Manila. 67,500 bags were loaded. The vessel left in good weather, but early the next morning its master ordered it forced aground, and the whole shipment was ruined by sea water. Pioneer Asia Insurance paid the consignee and sued Loadstar as subrogee. Loadstar claimed that the voyage charter made it a private carrier, that a stipulation in the charter freed it from liability, and that the loss was due to force majeure. The records showed that tropical storm Asiang had moved away and that the sea was calm; the vessel had taken a shortcut instead of the usual route. The trial court and the Court of Appeals held Loadstar liable, the Court of Appeals reducing attorney's fees to 10% of the claim.",
+      "issue": "(1) Did the voyage charter make Loadstar a private carrier? (2) Was the loss due to a fortuitous event? (3) Were the attorney's fees proper?",
+      "ruling": "The petition was denied. (1) Loadstar, engaged in transporting cargo by water for compensation and offering its services to the public, is a common carrier. Following Planters Products, a common carrier remains one despite the charter of all or part of a vessel, so long as the charter is limited to the ship only, as in a time or voyage charter; only a charter of both the vessel and its crew, a bareboat or demise, makes it private as to that voyage. Home Insurance and Valenzuela Hardwood did not apply: they involved private carriers and the validity of a stipulation absolving a private carrier, not the effect of a voyage charter on a common carrier. (2) As a common carrier, Loadstar was presumed negligent and had to prove extraordinary diligence. Its fortuitous-event defense was unsubstantiated: the sea and weather were calm, and it took a shortcut instead of the usual route, exposing the voyage to unexpected hazard; the loss was due to its gross negligence. (3) Attorney's fees of 10% of the claim, as the parties' contract stipulated, were just and equitable.",
+      "keyDoctrine": "A common carrier remains a common carrier notwithstanding the charter of the whole or a portion of a vessel, if the charter is limited to the ship only, as in a time or voyage charter; only a charter of both the vessel and its crew (bareboat or demise) makes it private, at least as to that voyage. A shipowner in a time or voyage charter retains possession and control of the ship. A carrier that takes a shortcut instead of the usual route in calm weather and loses the cargo cannot claim a fortuitous event.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html"
     }
   ],
   "questions": [
@@ -2667,6 +2682,211 @@
         "url": "https://lawphil.net/judjuris/juri2005/sep2005/gr_161745_2005.html",
         "part": "Decision, second issue, on independently relevant statements",
         "excerpt": "Well-settled is the rule that, unless the affiant is presented as a witness, an affidavit is considered hearsay. An exception to the foregoing rule is that on \"independently relevant statements.\" A report made by a person is admissible if it is intended to prove the tenor, not the truth, of the statements. Independent of the truth or the falsity of the statement given in the report, the fact that it has been made is relevant."
+      }
+    },
+    {
+      "id": "q-1266",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A shipping corporation that transports cargo by water for the public entered into a voyage charter of its whole vessel with a trading company for one shipment of cement. The cement was lost. The corporation argues that (1) the voyage charter converted it into a private carrier, so no presumption of negligence applies, and (2) cases holding that a charter makes the carrier private, and that a stipulation absolving it is valid, govern. Is it correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A public carrier remains as such notwithstanding the charter of the whole or a portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in a time charter or voyage charter. Only when the charter includes both the vessel and its crew, as in a bareboat or demise, does a common carrier become private, at least as to the particular voyage covered by the charter party; a shipowner in a time or voyage charter retains possession and control of the ship. The cases it invokes involved a private carrier, and their issue was not the effect of a voyage charter on a common carrier but the validity of a stipulation absolving a private carrier from liability for loss caused by its negligence.",
+        "legalBasis": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., applying Planters Products: \"It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned.\" Home Insurance and Valenzuela Hardwood \"involved a private carrier, not a common carrier.\"",
+        "application": "The charter was a voyage charter of the ship only; the corporation's crew kept control.",
+        "conclusion": "It remains a common carrier, presumed negligent. **Bar trap:** chartering the whole vessel is not the test; whether the crew went with it is."
+      },
+      "keyPoints": [
+        "Charter limited to the ship only: still a common carrier",
+        "Time or voyage charter: owner keeps possession and control",
+        "Bareboat or demise (vessel and crew): private as to that voyage",
+        "Home Insurance and Valenzuela involved private carriers"
+      ],
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on whether petitioner is a common or a private carrier",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned. Indubitably, a shipowner in a time or voyage charter retains possession and control of the ship, although her holds may, for the moment, be the property of the charterer. … Petitioner heavily relies on Home Insurance Co. v. American Steamship Agencies, Inc. and Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals. The said cases involved a private carrier, not a common carrier. Moreover, the issue in both cases is not the effect of a voyage-charter on a common carrier, but the validity of a stipulation absolving the private carrier from liability in case of loss of the cargo attributable to the negligence of the private carrier."
+      }
+    },
+    {
+      "id": "q-1267",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A carrier's vessel left port in good weather with a cargo of cement. Hours later its master ordered it forced aground, and the cargo was ruined by sea water. The carrier invokes a tropical storm as force majeure, but the weather bureau's report shows that the storm had moved away and that the sea was calm; the vessel had taken a shortcut instead of its usual route. Is the carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. As a common carrier, it must observe extraordinary diligence in the vigilance over the goods; when they are lost, it is presumed to have been at fault, and it bears the burden of proving that it observed extraordinary diligence, or that the loss was due to accident or some other circumstance inconsistent with its liability. Its claim of a fortuitous event under Article 1734(1) is not substantiated: the sea and weather were calm, and by taking a shortcut instead of the usual route it exposed the voyage to unexpected hazard. It has only itself to blame for its misjudgment; the loss was due to its gross negligence.",
+        "legalBasis": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., \"the sea and weather conditions in the vicinity of Negros Occidental were calm. The records reveal that petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard. Petitioner has only itself to blame for its misjudgment.\" A common carrier \"has the burden of proving that it observed extraordinary diligence in order to avoid responsibility for the lost cargo.\"",
+        "application": "Calm seas, no storm in the area, and a risky shortcut.",
+        "conclusion": "The carrier is liable. **Bar trap:** a storm somewhere in the region is not a fortuitous event for a loss that happened in calm seas."
+      },
+      "keyPoints": [
+        "Presumption of negligence on loss",
+        "Burden on the carrier to prove extraordinary diligence",
+        "Storm had moved away; sea calm",
+        "Shortcut instead of the usual route: misjudgment, gross negligence"
+      ],
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on the claim of fortuitous event",
+        "excerpt": "As a common carrier, petitioner is required to observe extraordinary diligence in the vigilance over the goods it transports. When the goods placed in its care are lost, petitioner is presumed to have been at fault or to have acted negligently. Petitioner therefore has the burden of proving that it observed extraordinary diligence in order to avoid responsibility for the lost cargo. … Petitioner claims that the loss of the goods was due to a fortuitous event under paragraph 1. Yet, its claim is not substantiated. On the contrary, we find supported by evidence on record the conclusion of the trial court and the Court of Appeals that the loss of the entire shipment of cement was due to the gross negligence of petitioner. Records show that in the evening of June 24, 1984, the sea and weather conditions in the vicinity of Negros Occidental were calm. The records reveal that petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard. Petitioner has only itself to blame for its misjudgment."
+      }
+    },
+    {
+      "id": "q-1268",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben's company owns a cargo ship and carries goods for the public. (a) Ana's company charters half of the ship's holds for one voyage. (b) Carla's company charters the whole ship for a three-month period; Ben's captain and crew still sail it. (c) Dan's company charters the ship together with its crew, taking over the vessel and its crew for one voyage. Is Ben's company a common or a private carrier in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Common carrier. (b) Common carrier. A public carrier remains as such notwithstanding the charter of the whole or a portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in a time charter or voyage charter; in both (a) and (b) Ben's company retains possession and control of the ship, although the holds may for the moment be the property of the charterer. (c) Private carrier, at least as to that voyage. Only when the charter includes both the vessel and its crew, as in a bareboat or demise, does a common carrier become private, at least insofar as the particular voyage covered by the charter party is concerned.",
+        "legalBasis": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., quoting Planters Products: \"a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private.\"",
+        "application": "(a) Part of the ship, Ben's crew. (b) Whole ship for a period, Ben's crew. (c) Ship and crew together.",
+        "conclusion": "(a) and (b) common; (c) private for that voyage. **Bar trap:** neither the size of the charter (part or whole) nor its kind (voyage or time) makes it private; only a charter of vessel and crew does."
+      },
+      "keyPoints": [
+        "Charter of part or whole of a vessel: still common",
+        "Time or voyage charter: owner keeps possession and control",
+        "Charter of vessel and crew (bareboat or demise): private",
+        "Private only as to that voyage"
+      ],
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on whether petitioner is a common or a private carrier",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned. Indubitably, a shipowner in a time or voyage charter retains possession and control of the ship, although her holds may, for the moment, be the property of the charterer."
+      }
+    },
+    {
+      "id": "q-1269",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's shipping line, a common carrier, carried a cargo of rice. To save time, its captain left the usual sea lane and took an unfamiliar shortcut through shallow waters on a calm night; the ship ran aground and the rice was soaked and lost. Ana argues that the grounding was an unforeseen accident that she could not have prevented. Will her defense prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A common carrier whose goods are lost is presumed at fault and must prove that it observed extraordinary diligence, or that the loss was due to accident or some other circumstance inconsistent with its liability. Extraordinary diligence requires the carrier to know and follow the precautions needed to avoid damage, and to render service with the greatest skill and foresight. On a calm night, taking a shortcut instead of the usual route exposed the voyage to unexpected hazard; the carrier has only itself to blame for its misjudgment, and the loss is due to its negligence, not a fortuitous event.",
+        "legalBasis": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., quoting Compania Maritima, \"it is incumbent upon the common carrier to prove that the loss, deterioration or destruction was due to accident or some other circumstances inconsistent with its liability,\" and extraordinary diligence \"requires common carriers to render service with the greatest skill and foresight.\" \"[P]etitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard. Petitioner has only itself to blame for its misjudgment.\"",
+        "application": "Calm weather and a captain's choice to leave the usual route.",
+        "conclusion": "Ana's line is liable. **Bar trap:** an accident caused by the carrier's own choice of route is not \"inconsistent with its liability\"; it is the carrier's misjudgment."
+      },
+      "keyPoints": [
+        "Presumption of fault on loss",
+        "Carrier must prove extraordinary diligence or a cause inconsistent with liability",
+        "Greatest skill and foresight",
+        "Shortcut instead of the usual route: the carrier's misjudgment"
+      ],
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on the claim of fortuitous event",
+        "excerpt": "… it is incumbent upon the common carrier to prove that the loss, deterioration or destruction was due to accident or some other circumstances inconsistent with its liability. . . . The extraordinary diligence in the vigilance over the goods tendered for shipment requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of the goods entrusted to it for safe carriage and delivery. It requires common carriers to render service with the greatest skill and foresight … The records reveal that petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard. Petitioner has only itself to blame for its misjudgment."
+      }
+    },
+    {
+      "id": "q-1270",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., when does a common carrier become a private carrier by reason of a charter?",
+      "choices": {
+        "A": "When the whole vessel is chartered by one person.",
+        "B": "When the charter is a voyage charter.",
+        "C": "When the charter includes both the vessel and its crew, as in a bareboat or demise.",
+        "D": "When the charter is a time charter for more than one voyage."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned.\" **A, B and D are wrong:** a public carrier remains one \"notwithstanding the charter of the whole or portion of a vessel ... provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter.\" **Bar trap:** \"whole vessel\" sounds private but is not enough.",
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on whether petitioner is a common or a private carrier",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned."
+      }
+    },
+    {
+      "id": "q-1271",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., why did the Court refuse to apply Home Insurance Co. v. American Steamship Agencies and Valenzuela Hardwood v. Court of Appeals?",
+      "choices": {
+        "A": "Because those cases involved a private carrier, and their issue was the validity of a stipulation absolving the private carrier from liability, not the effect of a voyage charter on a common carrier.",
+        "B": "Because those cases had been expressly overturned.",
+        "C": "Because those cases involved carriage of passengers.",
+        "D": "Because those cases involved foreign vessels."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The said cases involved a private carrier, not a common carrier. Moreover, the issue in both cases is not the effect of a voyage-charter on a common carrier, but the validity of a stipulation absolving the private carrier from liability in case of loss of the cargo attributable to the negligence of the private carrier.\" **B, C and D** are not the reasons given. **Bar trap:** a rule about stipulations in private carriage does not turn a common carrier into a private one.",
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on the cases relied on by petitioner",
+        "excerpt": "The said cases involved a private carrier, not a common carrier. Moreover, the issue in both cases is not the effect of a voyage-charter on a common carrier, but the validity of a stipulation absolving the private carrier from liability in case of loss of the cargo attributable to the negligence of the private carrier."
+      }
+    },
+    {
+      "id": "q-1272",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Loadstar Shipping Co. v. Pioneer Asia Insurance Corp., the carrier's claim that the loss was due to a fortuitous event failed mainly because",
+      "choices": {
+        "A": "the shipper had not insured the cargo.",
+        "B": "the sea and weather were calm, and the carrier took a shortcut instead of the usual route, exposing the voyage to unexpected hazard.",
+        "C": "fortuitous events never excuse common carriers.",
+        "D": "the voyage charter forbade the defense."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[T]he sea and weather conditions in the vicinity of Negros Occidental were calm ... petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard.\" **A is wrong:** the cargo was insured. **C is wrong:** a natural disaster is an exempting cause under Article 1734(1), if proved. **D is wrong.** **Bar trap:** the defense exists, but it must be proved, and the carrier's own misjudgment defeats it.",
+      "caseIds": [
+        "case-0120"
+      ],
+      "source": {
+        "caseTitle": "Loadstar Shipping Co., Inc. v. Pioneer Asia Insurance Corp.",
+        "grNumber": "G.R. No. 157481",
+        "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
+        "part": "Decision, on the claim of fortuitous event",
+        "excerpt": "Petitioner claims that the loss of the goods was due to a fortuitous event under paragraph 1. Yet, its claim is not substantiated. … Records show that in the evening of June 24, 1984, the sea and weather conditions in the vicinity of Negros Occidental were calm. The records reveal that petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard."
       }
     }
   ]
