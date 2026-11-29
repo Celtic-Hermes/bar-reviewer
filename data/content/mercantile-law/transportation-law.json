@@ -196,6 +196,21 @@
       "ruling": "The petition was denied. (1) Loadstar, engaged in transporting cargo by water for compensation and offering its services to the public, is a common carrier. Following Planters Products, a common carrier remains one despite the charter of all or part of a vessel, so long as the charter is limited to the ship only, as in a time or voyage charter; only a charter of both the vessel and its crew, a bareboat or demise, makes it private as to that voyage. Home Insurance and Valenzuela Hardwood did not apply: they involved private carriers and the validity of a stipulation absolving a private carrier, not the effect of a voyage charter on a common carrier. (2) As a common carrier, Loadstar was presumed negligent and had to prove extraordinary diligence. Its fortuitous-event defense was unsubstantiated: the sea and weather were calm, and it took a shortcut instead of the usual route, exposing the voyage to unexpected hazard; the loss was due to its gross negligence. (3) Attorney's fees of 10% of the claim, as the parties' contract stipulated, were just and equitable.",
       "keyDoctrine": "A common carrier remains a common carrier notwithstanding the charter of the whole or a portion of a vessel, if the charter is limited to the ship only, as in a time or voyage charter; only a charter of both the vessel and its crew (bareboat or demise) makes it private, at least as to that voyage. A shipowner in a time or voyage charter retains possession and control of the ship. A carrier that takes a shortcut instead of the usual route in calm weather and loses the cargo cannot claim a fortuitous event.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html"
+    },
+    {
+      "id": "case-0121",
+      "status": "draft",
+      "name": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+      "grNumber": "G.R. No. 150403",
+      "year": 2007,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Cebu Salvage Corporation, as carrier, entered into a voyage charter with Maria Cristina Chemicals Industries (MCCII) to carry silica quartz from Negros Occidental to Misamis Oriental. Its own vessels having broken down, it proposed and used the M/T Espiritu Santo, owned by ALS Timber Enterprises; the voyage charter named Cebu Salvage the \"owner/operator.\" The vessel sank and the cargo was lost. MCCII's insurer, Philippine Home Assurance, paid the claim and sued Cebu Salvage as subrogee. Cebu Salvage argued that it did not own or control the vessel, that the contract of carriage was between MCCII and ALS as shown by the bill of lading ALS issued, and that the charter made cargo insurance for MCCII's account. The trial court and the Court of Appeals held Cebu Salvage liable.",
+      "issue": "May a carrier be held liable for the loss of cargo resulting from the sinking of a ship it does not own?",
+      "ruling": "Yes; the petition was denied. A voyage charter is a contract of affreightment: the ship is leased for a single voyage for the carriage of goods, the shipowner retaining possession, command and navigation, and the charterer merely using the space. Cebu Salvage contracted with MCCII, solicited the account, chose the vessel and represented itself as a common carrier; not owning the vessel did not negate its character and duties as such. A shipper cannot be expected to inquire who owns the vessel, and allowing non-ownership as a defense would undermine the duty of extraordinary diligence and invite collusion and the shifting of liability to someone unable to pay. The bill of lading ALS issued was only a receipt; in a charter of the entire vessel, the contract is the charter party. The clause putting cargo insurance on the charterer's account only meant that the charterer would insure the goods; it could not exempt the carrier from liability for breach of the contract of carriage. Since the cargo was loaded and lost and the carrier did not prove extraordinary diligence or force majeure, it was liable.",
+      "keyDoctrine": "A voyage charter is a contract of affreightment: the shipowner (or carrier) retains possession, command and navigation, and the charterer merely uses the space. A carrier that contracts to transport goods is liable for their loss even if it does not own the vessel it chose to use; non-ownership is no defense. In a charter of the entire vessel, the bill of lading is only a receipt and document of title; the charter party is the contract. A stipulation that cargo insurance is for the charterer's account does not exculpate the carrier.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html"
     }
   ],
   "questions": [
@@ -2887,6 +2902,213 @@
         "url": "https://lawphil.net/judjuris/juri2006/jan2006/gr_157481_2006.html",
         "part": "Decision, on the claim of fortuitous event",
         "excerpt": "Petitioner claims that the loss of the goods was due to a fortuitous event under paragraph 1. Yet, its claim is not substantiated. … Records show that in the evening of June 24, 1984, the sea and weather conditions in the vicinity of Negros Occidental were calm. The records reveal that petitioner took a shortcut route, instead of the usual route, which exposed the voyage to unexpected hazard."
+      }
+    },
+    {
+      "id": "q-1273",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A shipping company that carries goods for the public contracted with a manufacturer to transport its cargo. Its own vessels having broken down, it used a vessel owned by another firm, which the manufacturer never dealt with. The vessel sank. Sued, the company argues that since it did not own the vessel and had no control over its master and crew, it cannot be liable, and the manufacturer should sue the vessel's owner. Is the company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The company contracted with the manufacturer for the transport of the cargo, had control over what vessel it would use, and represented itself as a common carrier. The fact that it did not own the vessel it decided to use to consummate the contract of carriage did not negate its character and duties as a common carrier. The shipper cannot reasonably be expected to inquire about the ownership of the vessels the carrier offers to use; it is very difficult, often impossible, for the public to enforce its rights under a contract of carriage if it must know who actually owns the vessel. To allow non-ownership as a defense would radically derogate from the carrier's duty of extraordinary diligence and open the door to collusion and the shifting of liability to one without the financial capability to answer.",
+        "legalBasis": "In Cebu Salvage Corp. v. Philippine Home Assurance Corp., \"[t]he fact that it did not own the vessel it decided to use to consummate the contract of carriage did not negate its character and duties as a common carrier.\" \"[T]o permit a common carrier to escape its responsibility for the goods it agreed to transport (by the expedient of alleging non-ownership of the vessel it employed) would radically derogate from the carrier's duty of extraordinary diligence.\"",
+        "application": "The company made the contract, picked the vessel and held itself out as the carrier.",
+        "conclusion": "The company is liable. **Bar trap:** the contract of carriage, not ownership of the vessel, decides who answers to the shipper."
+      },
+      "keyPoints": [
+        "Carrier contracted, chose the vessel and held itself out as carrier",
+        "Non-ownership does not negate its duties",
+        "Shipper need not inquire into ownership",
+        "Allowing the defense would invite collusion and shift liability"
+      ],
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the carrier's liability despite not owning the vessel",
+        "excerpt": "Petitioner was the one which contracted with MCCII for the transport of the cargo. It had control over what vessel it would use. All throughout its dealings with MCCII, it represented itself as a common carrier. The fact that it did not own the vessel it decided to use to consummate the contract of carriage did not negate its character and duties as a common carrier. The MCCII (respondent's subrogor) could not be reasonably expected to inquire about the ownership of the vessels which petitioner carrier offered to utilize. As a practical matter, it is very difficult and often impossible for the general public to enforce its rights of action under a contract of carriage if it should be required to know who the actual owner of the vessel is. … Certainly, to permit a common carrier to escape its responsibility for the goods it agreed to transport (by the expedient of alleging non-ownership of the vessel it employed) would radically derogate from the carrier's duty of extraordinary diligence. It would also open the door to collusion between the carrier and the supposed owner and to the possible shifting of liability from the carrier to one without any financial capability to answer for the resulting damages."
+      }
+    },
+    {
+      "id": "q-1274",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "What is a voyage charter, who keeps possession, command and navigation of the ship under it, and what is the shipowner's liability for the goods? What must be shown for the carrier under a voyage charter to answer for goods lost at sea?",
+      "suggestedAnswer": {
+        "answer": "A voyage charter, also known as a contract of affreightment, is one where the ship is leased for a single voyage for the conveyance of goods, in consideration of the payment of freight. The shipowner retains the possession, command and navigation of the ship; the charterer or freighter merely has use of the space in the vessel in return for the freight. An owner who retains possession of the ship remains liable as carrier and must answer for loss or non-delivery of the goods received for transportation. The carrier answers for the loss where a contract of carriage of goods is shown to exist, the cargo was loaded on board, loss or non-delivery is proven, and the carrier fails to prove that it exercised extraordinary diligence to prevent the loss or that the loss was due to some casualty or force majeure.",
+        "legalBasis": "In Cebu Salvage Corp. v. Philippine Home Assurance Corp., \"[u]nder a voyage charter, the shipowner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of freight. An owner who retains possession of the ship remains liable as carrier and must answer for loss or non-delivery of the goods received for transportation.\"",
+        "application": "The rules apply to any single-voyage charter of the ship's space.",
+        "conclusion": "**Bar trap:** a voyage charter gives the charterer space, not control; the carrier's liability stays."
+      },
+      "keyPoints": [
+        "Voyage charter: contract of affreightment for a single voyage",
+        "Shipowner keeps possession, command and navigation",
+        "Charterer only uses the space, for freight",
+        "Owner remains liable as carrier",
+        "Contract, loading, loss and no proof of diligence or force majeure"
+      ],
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the voyage charter",
+        "excerpt": "Petitioner and MCCII entered into a \"voyage charter,\" also known as a contract of affreightment wherein the ship was leased for a single voyage for the conveyance of goods, in consideration of the payment of freight. Under a voyage charter, the shipowner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of freight. An owner who retains possession of the ship remains liable as carrier and must answer for loss or non-delivery of the goods received for transportation. … To summarize, a contract of carriage of goods was shown to exist; the cargo was loaded on board the vessel; loss or non-delivery of the cargo was proven; and petitioner failed to prove that it exercised extraordinary diligence to prevent such loss or that it was due to some casualty or force majeure."
+      }
+    },
+    {
+      "id": "q-1275",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's shipping company, a common carrier, signed a voyage charter with Ben's milling company to carry Ben's corn. One clause said: \"Cargo insurance for the charterer's account.\" The ship sank and the corn was lost; Ana could not prove that she exercised extraordinary diligence. Ana argues that under the clause, Ben agreed to bear the loss himself and must look to his insurer. Is Ana correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The clause simply means that the charterer would take care of having the goods insured. It cannot exculpate the carrier from liability for the breach of its contract of carriage; the law in fact prohibits such an exemption and condemns it as unjust and contrary to public policy. Since a contract of carriage existed, the corn was loaded and lost, and Ana did not prove extraordinary diligence or force majeure, she is liable, and Ben's insurer, upon paying him, may recover from her as subrogee.",
+        "legalBasis": "In Cebu Salvage Corp. v. Philippine Home Assurance Corp., the stipulation that cargo insurance was for the charterer's account \"simply meant that the charterer would take care of having the goods insured. It could not exculpate the carrier from liability for the breach of its contract of carriage. The law, in fact, prohibits it and condemns it as unjust and contrary to public policy.\"",
+        "application": "The clause allocates who buys insurance, not who bears the carrier's liability.",
+        "conclusion": "Ana is liable. **Bar trap:** \"insurance for the shipper's account\" is not an exemption clause; read it for what it says."
+      },
+      "keyPoints": [
+        "Clause only means the charterer insures the goods",
+        "Cannot exculpate the carrier",
+        "Such an exemption is contrary to public policy",
+        "Carrier liable absent proof of extraordinary diligence"
+      ],
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the cargo insurance stipulation",
+        "excerpt": "Finally, petitioner asserts that MCCII should be held liable for its own loss since the voyage charter stipulated that cargo insurance was for the charterer's account. This deserves scant consideration. This simply meant that the charterer would take care of having the goods insured. It could not exculpate the carrier from liability for the breach of its contract of carriage. The law, in fact, prohibits it and condemns it as unjust and contrary to public policy. To summarize, a contract of carriage of goods was shown to exist; the cargo was loaded on board the vessel; loss or non-delivery of the cargo was proven; and petitioner failed to prove that it exercised extraordinary diligence to prevent such loss or that it was due to some casualty or force majeure."
+      }
+    },
+    {
+      "id": "q-1276",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Carla's trading company chartered the entire cargo ship of Dan's shipping line for a voyage under a written charter party that made Dan's line liable for the cargo. When the cargo was loaded, the ship's supercargo handed Carla's representative a bill of lading, signed only by the supercargo, with different terms. The cargo was lost. Dan's line argues that the bill of lading, not the charter party, is the contract of carriage. Is it correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. While a bill of lading may serve as the contract of carriage between the parties, where goods are shipped under a charter party and the charterer is also the holder of the bill of lading, the bill of lading operates as the receipt for the goods and as a document of title passing the property in the goods, but not as varying the contract between the charterer and the shipowner. In a charter of the entire vessel, the bill of lading becomes only a receipt; the contract is the charter party, which is the law between the parties, provided its terms are not contrary to law, morals, good customs, public order and public policy.",
+        "legalBasis": "In Cebu Salvage Corp. v. Philippine Home Assurance Corp., \"[t]he Bill of Lading becomes, therefore, only a receipt and not the contract of carriage in a charter of the entire vessel, for the contract is the Charter Party, and is the law between the parties who are bound by its terms and condition provided that these are not contrary to law, morals, good customs, public order and public policy.\"",
+        "application": "Carla chartered the entire ship, and the bill of lading was only signed by the supercargo when the cargo was received.",
+        "conclusion": "The charter party governs between Carla and Dan's line. **Bar trap:** between charterer and shipowner, the bill of lading is a receipt; it cannot quietly change the charter's terms."
+      },
+      "keyPoints": [
+        "A bill of lading may be the contract of carriage, but not here",
+        "Charterer who holds the bill: it is a receipt and document of title",
+        "It does not vary the charter party",
+        "In a charter of the entire vessel, the charter party is the contract",
+        "Subject to law, morals, good customs, public order and public policy"
+      ],
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the bill of lading",
+        "excerpt": "The bill of lading was merely a receipt issued by ALS to evidence the fact that the goods had been received for transportation. It was not signed by MCCII, as in fact it was simply signed by the supercargo of ALS. This is consistent with the fact that MCCII did not contract directly with ALS. While it is true that a bill of lading may serve as the contract of carriage between the parties, it cannot prevail over the express provision of the voyage charter that MCCII and petitioner executed: [I]n cases where a Bill of Lading has been issued by a carrier covering goods shipped aboard a vessel under a charter party, and the charterer is also the holder of the bill of lading, \"the bill of lading operates as the receipt for the goods, and as document of title passing the property of the goods, but not as varying the contract between the charterer and the shipowner.\" The Bill of Lading becomes, therefore, only a receipt and not the contract of carriage in a charter of the entire vessel, for the contract is the Charter Party, and is the law between the parties who are bound by its terms and condition provided that these are not contrary to law, morals, good customs, public order and public policy."
+      }
+    },
+    {
+      "id": "q-1277",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "As described in Cebu Salvage Corp. v. Philippine Home Assurance Corp., under a voyage charter",
+      "choices": {
+        "A": "the charterer takes over the vessel's command and navigation.",
+        "B": "the charterer becomes the owner pro hac vice.",
+        "C": "the carrier becomes a private carrier.",
+        "D": "the shipowner retains possession, command and navigation of the ship, and the charterer merely uses the space in return for freight."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Under a voyage charter, the shipowner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of freight.\" **A and B** describe a demise or bareboat charter. **C is wrong:** \"[a]n owner who retains possession of the ship remains liable as carrier.\" **Bar trap:** a voyage charter is a contract of affreightment.",
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the voyage charter",
+        "excerpt": "Under a voyage charter, the shipowner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of freight. An owner who retains possession of the ship remains liable as carrier and must answer for loss or non-delivery of the goods received for transportation."
+      }
+    },
+    {
+      "id": "q-1278",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In a charter of the entire vessel where the charterer also holds the bill of lading, Cebu Salvage Corp. v. Philippine Home Assurance Corp. holds that the bill of lading",
+      "choices": {
+        "A": "replaces the charter party as the contract of carriage.",
+        "B": "operates only as a receipt for the goods and a document of title, not as varying the contract between charterer and shipowner.",
+        "C": "is void.",
+        "D": "binds the charterer even if the charterer did not sign it."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[T]he bill of lading operates as the receipt for the goods, and as document of title passing the property of the goods, but not as varying the contract between the charterer and the shipowner.\" **A is the opposite:** \"the contract is the Charter Party.\" **C is wrong:** it remains a valid receipt. **D is wrong:** it cannot prevail over the charter party. **Bar trap:** a bill of lading may be the contract in ordinary carriage, but not between charterer and owner in a charter of the entire vessel.",
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the bill of lading",
+        "excerpt": "\"the bill of lading operates as the receipt for the goods, and as document of title passing the property of the goods, but not as varying the contract between the charterer and the shipowner.\" The Bill of Lading becomes, therefore, only a receipt and not the contract of carriage in a charter of the entire vessel, for the contract is the Charter Party"
+      }
+    },
+    {
+      "id": "q-1279",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A voyage charter stipulated that cargo insurance was for the charterer's account. Under Cebu Salvage Corp. v. Philippine Home Assurance Corp., this stipulation",
+      "choices": {
+        "A": "only meant that the charterer would have the goods insured, and could not exculpate the carrier from liability for breach of the contract of carriage.",
+        "B": "freed the carrier from liability for loss of the cargo.",
+        "C": "made the carrier a private carrier.",
+        "D": "barred the insurer from being subrogated."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"This simply meant that the charterer would take care of having the goods insured. It could not exculpate the carrier from liability for the breach of its contract of carriage. The law, in fact, prohibits it and condemns it as unjust and contrary to public policy.\" **B is the opposite.** **C is wrong.** **D is wrong:** the insurer recovered as subrogee. **Bar trap:** who buys insurance and who is liable are separate questions.",
+      "caseIds": [
+        "case-0121"
+      ],
+      "source": {
+        "caseTitle": "Cebu Salvage Corporation v. Philippine Home Assurance Corporation",
+        "grNumber": "G.R. No. 150403",
+        "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
+        "part": "Decision, on the cargo insurance stipulation",
+        "excerpt": "This simply meant that the charterer would take care of having the goods insured. It could not exculpate the carrier from liability for the breach of its contract of carriage. The law, in fact, prohibits it and condemns it as unjust and contrary to public policy."
       }
     }
   ]
