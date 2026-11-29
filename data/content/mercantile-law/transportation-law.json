@@ -376,6 +376,21 @@
       "ruling": "Yes; the petition was denied. Since Seven Brothers was a private carrier, Article 1745 and the Civil Code's other provisions on common carriers do not apply unless the parties expressly stipulate them. In private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, even for loss caused by the captain's negligence; such a stipulation is valid under Article 1306, being freely entered into and not contrary to law, morals, good customs, public order or public policy, and it is not a contract of adhesion. Following Home Insurance, the public policy on common carriers has no force where the general public is not involved: the riding public merely adheres to a carrier's terms, but a charterer can freely negotiate, and the stipulated liabilities determine the charter price. The charterer's rights under Articles 586 and 587 of the Code of Commerce are patrimonial and were waived under Article 6. Articles 1170 and 1173 apply only to an obligor, and the obligation to bear the loss had been validly shifted to the charterer; the ordinary diligence of Article 362 of the Code of Commerce may be modified in private carriage. An insurer's payment does not by itself bar the insured from recovering any deficiency from the wrongdoer (Art. 2207).",
       "keyDoctrine": "In a contract of private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, exempting the shipowner from liability even for loss caused by the captain's negligence; Article 1745 and the Civil Code's provisions on common carriers do not apply unless expressly stipulated. The reason for the strict rules (protecting the public that merely adheres to a carrier's terms) is absent in private carriage. The charterer's rights under Articles 586 and 587 of the Code of Commerce are patrimonial and may be waived. If the insurer's payment does not fully cover the loss, the insured may recover the deficiency from the wrongdoer (Art. 2207).",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html"
+    },
+    {
+      "id": "case-0133",
+      "status": "draft",
+      "name": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+      "grNumber": "G.R. No. 141910",
+      "year": 2002,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "facts": "G.P. Sarmiento Trucking (GPS), the exclusive hauler of Concepcion Industries since 1988, undertook to deliver 30 refrigerators from Alabang to Dagupan City. Its truck, driven by Lambert Eroles, collided with an unidentified truck and fell into a canal, damaging the cargo. FGU Insurance paid Concepcion and, as subrogee, sued GPS and its driver for damages and breach of contract of carriage. After FGU presented its evidence, GPS filed a demurrer to evidence, arguing that FGU had not proved GPS was a common carrier. The trial court granted the demurrer, and the Court of Appeals affirmed, holding GPS a private carrier against which no presumption of negligence arose.",
+      "issue": "(1) Is an exclusive hauler a common carrier? (2) Is it liable for the damaged cargo even if it is not? (3) Is the driver liable, and does res ipsa loquitur apply?",
+      "ruling": "GPS was held liable; the driver was absolved. (1) GPS is not a common carrier: common carriers offer their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis; GPS served only Concepcion. (2) Still, GPS cannot escape liability. In culpa contractual, proof of the contract and of its non-performance justifies relief prima facie; a failure to deliver the goods in one's custody gives rise to a presumption of lack of care on the part of the contractual obligor, who must prove due diligence or a fortuitous event, which GPS did not do. Having lost its demurrer on appeal, GPS was deemed to have waived its right to present evidence. (3) The driver, not a party to the contract of carriage, could be liable only for quasi-delict, which requires proof of his negligence. Res ipsa loquitur is a mode of proof, not a ground of liability, and requires that the event be one that does not ordinarily occur without negligence, that other responsible causes be sufficiently eliminated, and that the negligence be within the defendant's duty; since the collision could have been caused by the other truck, it did not apply to the driver. In culpa contractual, by contrast, the presumption of negligence attaches immediately upon the breach.",
+      "keyDoctrine": "Common carriers offer their services to the public, whether in general or to a limited clientele, but never on an exclusive basis; an exclusive hauler for one company is a private carrier. Even so, in culpa contractual, proof of the contract and its breach justifies relief prima facie, and the obligor's failure to deliver goods in its custody raises a presumption of lack of care that it must rebut. A driver who is not a party to the contract can be liable only for quasi-delict, on proof of negligence. Res ipsa loquitur is a mode of proof requiring that the event ordinarily does not occur without negligence, that other causes be eliminated, and that the negligence be within the defendant's duty. A party whose granted demurrer is reversed on appeal waives the right to present evidence.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html"
     }
   ],
   "questions": [
@@ -5570,6 +5585,215 @@
         "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
         "part": "The Court's Ruling, on Article 1745",
         "excerpt": "Art. 1745. Any of the following or similar stipulations shall be considered unreasonable, unjust and contrary to public policy: (1) That the goods are transported at the risk of the owner or shipper; (2) That the common carrier will not be liable for any loss, destruction, or deterioration of the goods; (3) That the common carrier need not observe any diligence in the custody of the goods;"
+      }
+    },
+    {
+      "id": "q-1357",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "A trucking company has hauled goods exclusively for one manufacturer for years and offers its services to no one else. One of its trucks, carrying the manufacturer's appliances, fell into a canal after colliding with an unidentified truck. Sued by the manufacturer's insurer, the trucking company argues that, being a private carrier, it is not presumed negligent, and the insurer, which presented no proof of negligence, must lose. (a) Is the trucking company a common carrier? (b) Is it liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Common carriers offer their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis; an exclusive contractor and hauler that serves no other individual or entity is not a common carrier. (b) Yes. The insurer's action, as subrogee, rests on culpa contractual, where mere proof of the existence of the contract and the failure of its compliance justifies, prima facie, a corresponding right of relief. The trucking company admits the contract of carriage and that the goods were damaged in its custody; its failure to deliver the goods to their destination gives rise to a presumption of lack of care on its part as the contractual obligor, and the burden is on it to show due diligence (normally that of a good father of a family) or a fortuitous event. Having shown neither, it is liable.",
+        "legalBasis": "In FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., common carriers offer their services \"to the public in general or to a limited clientele in particular, but never on an exclusive basis.\" \"In culpa contractual ... the mere proof of the existence of the contract and the failure of its compliance justify, prima facie, a corresponding right of relief ... a default on, or failure of compliance with, the obligation ... gives rise to a presumption of lack of care and corresponding liability on the part of the contractual obligor the burden being on him to establish otherwise.\"",
+        "application": "An exclusive hauler, but it admitted the contract and the loss in its custody.",
+        "conclusion": "(a) Private carrier; (b) still liable. **Bar trap:** being a private carrier removes the Art. 1735 presumption, but not the contractual presumption that arises from failing to deliver."
+      },
+      "keyPoints": [
+        "Common carriers serve the public or a limited clientele, never exclusively",
+        "Exclusive hauler: private carrier",
+        "Culpa contractual: contract and breach give prima facie relief",
+        "Failure to deliver: presumption of lack of care on the obligor",
+        "Obligor must prove due diligence or fortuitous event"
+      ],
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on the first issue (common carrier) and the liability of GPS",
+        "excerpt": "GPS, being an exclusive contractor and hauler of Concepcion Industries, Inc., rendering or offering its services to no other individual or entity, cannot be considered a common carrier. Common carriers are persons, corporations, firms or associations engaged in the business of carrying or transporting passengers or goods or both, by land, water, or air, for hire or compensation, offering their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis. … The above conclusion nothwithstanding, GPS cannot escape from liability. In culpa contractual, upon which the action of petitioner rests as being the subrogee of Concepcion Industries, Inc., the mere proof of the existence of the contract and the failure of its compliance justify, prima facie, a corresponding right of relief. … Respondent trucking corporation recognizes the existence of a contract of carriage between it and petitioner's assured, and admits that the cargoes it has assumed to deliver have been lost or damaged while in its custody. In such a situation, a default on, or failure of compliance with, the obligation – in this case, the delivery of the goods in its custody to the place of destination - gives rise to a presumption of lack of care and corresponding liability on the part of the contractual obligor the burden being on him to establish otherwise. GPS has failed to do so."
+      }
+    },
+    {
+      "id": "q-1358",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "(a) What is the doctrine of res ipsa loquitur, and what are its requisites? (b) A truck driver, not a party to the contract of carriage, is sued by the cargo owner's insurer after the truck collided with an unidentified truck and fell into a canal. No evidence of the driver's negligence was presented. May the driver be held liable, by res ipsa loquitur or otherwise? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Res ipsa loquitur holds a defendant liable where the thing that caused the injury was under its management and the accident is such that, in the ordinary course of things, it would not happen if those in control used proper care; it affords reasonable evidence, absent explanation, that the accident arose from want of care. It is not a rule of substantive law and creates no independent ground of liability; it is a mode of proof or procedural convenience that relieves the plaintiff of producing specific proof of negligence and places on the defendant the burden of going forward. It applies only when (1) the event does not ordinarily occur without negligence; (2) other responsible causes, including the conduct of the plaintiff and third persons, are sufficiently eliminated by the evidence; and (3) the indicated negligence is within the scope of the defendant's duty to the plaintiff. (b) No. Not being a party to the contract of carriage, the driver cannot be held liable under it; the action against him can only be based on culpa aquiliana, which requires proof of his negligence or fault. Res ipsa loquitur does not help, because although he controlled the vehicle, it was not shown that the accident could have been exclusively due to his negligence; it may have been caused by the other truck.",
+        "legalBasis": "In FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., \"[r]esort to the doctrine, however, may be allowed only when (a) the event is of a kind which does not ordinarily occur in the absence of negligence; (b) other responsible causes, including the conduct of the plaintiff and third persons, are sufficiently eliminated by the evidence; and (c) the indicated negligence is within the scope of the defendant's duty to the plaintiff.\" \"Petitioner's civil action against the driver can only be based on culpa aquiliana.\"",
+        "application": "The collision with another truck was not eliminated as a cause.",
+        "conclusion": "The driver is not liable. **Bar trap:** res ipsa loquitur is a mode of proof, not a basis of liability, and it fails when another cause has not been ruled out."
+      },
+      "keyPoints": [
+        "Res ipsa: thing under defendant's management; accident not usual with proper care",
+        "Mode of proof, not substantive law",
+        "Requisites: ordinarily needs negligence; other causes eliminated; within defendant's duty",
+        "Driver not party to the contract: only culpa aquiliana",
+        "Other truck not eliminated as a cause"
+      ],
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on the driver's liability and res ipsa loquitur",
+        "excerpt": "Petitioner's civil action against the driver can only be based on culpa aquiliana, which, unlike culpa contractual, would require the claimant for damages to prove negligence or fault on the part of the defendant. A word in passing. Res ipsa loquitur, a doctrine being invoked by petitioner, holds a defendant liable where the thing which caused the injury complained of is shown to be under the latter's management and the accident is such that, in the ordinary course of things, cannot be expected to happen if those who have its management or control use proper care. It affords reasonable evidence, in the absence of explanation by the defendant, that the accident arose from want of care. It is not a rule of substantive law and, as such, it does not create an independent ground of liability. Instead, it is regarded as a mode of proof, or a mere procedural convenience since it furnishes a substitute for, and relieves the plaintiff of, the burden of producing specific proof of negligence. The maxim simply places on the defendant the burden of going forward with the proof. Resort to the doctrine, however, may be allowed only when (a) the event is of a kind which does not ordinarily occur in the absence of negligence; (b) other responsible causes, including the conduct of the plaintiff and third persons, are sufficiently eliminated by the evidence; and (c) the indicated negligence is within the scope of the defendant's duty to the plaintiff. … In the case of the truck driver, whose liability in a civil action is predicated on culpa acquiliana, while he admittedly can be said to have been in control and management of the vehicle which figured in the accident, it is not equally shown, however, that the accident could have been exclusively due to his negligence, a matter that can allow, forthwith, res ipsa loquitur to work against him."
+      }
+    },
+    {
+      "id": "q-1359",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Ana's trucking company carries goods for a fee. (a) For years it has hauled only for Ben's factory under an exclusive contract and takes no other customers. (b) Her cousin's trucking company serves four regular clients and also accepts bookings from anyone else who asks when it has a truck free. Is each company a common carrier? What difference does it make if goods are damaged in transit and the owner proves only the contract and the damage? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not a common carrier. Common carriers offer their services to the public, whether in general or to a limited clientele, but never on an exclusive basis; the true test is the carriage of goods, providing space for those who opt to avail themselves of the service for a fee, and an exclusive hauler for one company fails it. Still, if the owner proves the contract and that the goods were damaged in the company's custody, a presumption of lack of care arises against it as contractual obligor, and it must prove due diligence (normally a good father's) or a fortuitous event. (b) A common carrier. Serving a limited clientele does not matter so long as it is not exclusive and the company provides space for those who opt to avail of its service for a fee. It must observe extraordinary diligence and, on proof of damage in its custody, is presumed negligent under Article 1735 unless it proves extraordinary diligence or an exempting cause.",
+        "legalBasis": "In FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., common carriers offer their services \"whether to the public in general or to a limited clientele in particular, but never on an exclusive basis. The true test of a common carrier is the carriage of passengers or goods, providing space for those who opt to avail themselves of its transportation service for a fee.\" The defense available to an ordinary obligor is \"proof of his exercise of due diligence (normally that of the diligence of a good father of a family or, exceptionally by stipulation or by law such as in the case of common carriers, that of extraordinary diligence).\"",
+        "application": "(a) One exclusive client. (b) A few regular clients and open bookings.",
+        "conclusion": "(a) Private carrier, must prove ordinary diligence; (b) common carrier, must prove extraordinary diligence. **Bar trap:** \"limited clientele\" and \"exclusive\" are not the same; only exclusivity makes the carrier private."
+      },
+      "keyPoints": [
+        "Limited clientele: still common carrier",
+        "Exclusive basis: not a common carrier",
+        "Test: space for those who opt to avail, for a fee",
+        "Private: contractual presumption; defense of ordinary diligence",
+        "Common: Art. 1735 presumption; extraordinary diligence"
+      ],
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on the first issue (common carrier)",
+        "excerpt": "Common carriers are persons, corporations, firms or associations engaged in the business of carrying or transporting passengers or goods or both, by land, water, or air, for hire or compensation, offering their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis. The true test of a common carrier is the carriage of passengers or goods, providing space for those who opt to avail themselves of its transportation service for a fee. … The effect of every infraction is to create a new duty, that is, to make recompense to the one who has been injured by the failure of another to observe his contractual obligation unless he can show extenuating circumstances, like proof of his exercise of due diligence (normally that of the diligence of a good father of a family or, exceptionally by stipulation or by law such as in the case of common carriers, that of extraordinary diligence) or of the attendance of fortuitous event, to excuse him from his ensuing liability."
+      }
+    },
+    {
+      "id": "q-1360",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Carla's goods were damaged when the truck of Dan's hauling company, with which she had a contract of carriage, overturned. Carla sued both Dan's company and its driver. (a) Must Carla, to invoke res ipsa loquitur, first eliminate other possible causes of the accident as against Dan's company? As against the driver? (b) Dan's company filed a demurrer to evidence, which the trial court granted, but the appellate court reversed. May Dan's company now present evidence of its diligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not as against Dan's company; yes as against the driver. Res ipsa loquitur may apply whether or not a contract exists, since the inference of negligence arises from the circumstances of the occurrence. But the requirement that other responsible causes first be eliminated is confined to cases of pure, non-contractual tort, because in culpa contractual the presumption of negligence immediately attaches upon the failure of the covenant. Against the driver, who is not a party to the contract and whose liability rests on culpa aquiliana, Carla must show that the accident could be due to his negligence alone. (b) No. If a demurrer to evidence is granted but the order of dismissal is reversed on appeal, the movant is deemed to have waived the right to present evidence; Dan's company may no longer offer proof of due care, and judgment may be rendered against it.",
+        "legalBasis": "In FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., \"the requirement that responsible causes other than those due to defendant's conduct must first be eliminated, for the doctrine to apply, should be understood as being confined only to cases of pure (non-contractual) tort since obviously the presumption of negligence in culpa contractual ... immediately attaches by a failure of the covenant or its tenor.\" \"If a demurrer to evidence is granted but on appeal the order of dismissal is reversed, the movant shall be deemed to have waived the right to present evidence.\"",
+        "application": "(a) Contract with the company; tort only against the driver. (b) The company chose to demur and lost on appeal.",
+        "conclusion": "(a) Elimination of other causes is needed only against the driver; (b) no further evidence. **Bar trap:** a demurrer is a gamble; if the dismissal is reversed, the defendant loses its chance to present evidence."
+      },
+      "keyPoints": [
+        "Res ipsa applies with or without a contract",
+        "Eliminating other causes: only in pure tort",
+        "Contract: presumption attaches on breach",
+        "Driver: culpa aquiliana, negligence must be shown",
+        "Reversed demurrer: right to present evidence waived"
+      ],
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on res ipsa loquitur in contract and in tort, and on the demurrer",
+        "excerpt": "Res ipsa loquitur generally finds relevance whether or not a contractual relationship exists between the plaintiff and the defendant, for the inference of negligence arises from the circumstances and nature of the occurrence and not from the nature of the relation of the parties. Nevertheless, the requirement that responsible causes other than those due to defendant's conduct must first be eliminated, for the doctrine to apply, should be understood as being confined only to cases of pure (non-contractual) tort since obviously the presumption of negligence in culpa contractual, as previously so pointed out, immediately attaches by a failure of the covenant or its tenor. … If a demurrer to evidence is granted but on appeal the order of dismissal is reversed, the movant shall be deemed to have waived the right to present evidence. Thus, respondent corporation may no longer offer proof to establish that it has exercised due care in transporting the cargoes of the assured so as to still warrant a remand of the case to the trial court."
+      }
+    },
+    {
+      "id": "q-1361",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "According to FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., common carriers offer their services to the public",
+      "choices": {
+        "A": "only to the public in general, never to a limited clientele.",
+        "B": "whether to the public in general or to a limited clientele in particular, but never on an exclusive basis.",
+        "C": "only if they hold a franchise.",
+        "D": "only on a regular schedule."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Common carriers offer their services \"to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis.\" **A is wrong:** a limited clientele is enough. **C and D** are not requirements. **Bar trap:** the exclusive hauler of one company is a private carrier.",
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on the first issue (common carrier)",
+        "excerpt": "offering their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis."
+      }
+    },
+    {
+      "id": "q-1362",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "As explained in FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., res ipsa loquitur is",
+      "choices": {
+        "A": "a mode of proof or procedural convenience that relieves the plaintiff of the burden of producing specific proof of negligence, not an independent ground of liability.",
+        "B": "a rule of substantive law creating strict liability.",
+        "C": "applicable even when the accident may be due to causes for which the defendant is not responsible.",
+        "D": "available only in contract cases."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"It is not a rule of substantive law and, as such, it does not create an independent ground of liability. Instead, it is regarded as a mode of proof, or a mere procedural convenience.\" **B is the opposite.** **C is wrong:** \"it is not applicable when an unexplained accident may be attributable to one of several causes, for some of which the defendant could not be responsible.\" **D is wrong:** it applies \"whether or not a contractual relationship exists.\" **Bar trap:** it shifts the burden of going forward, not the burden of proof.",
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on res ipsa loquitur",
+        "excerpt": "It is not a rule of substantive law and, as such, it does not create an independent ground of liability. Instead, it is regarded as a mode of proof, or a mere procedural convenience since it furnishes a substitute for, and relieves the plaintiff of, the burden of producing specific proof of negligence."
+      }
+    },
+    {
+      "id": "q-1363",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "In FGU Insurance Corp. v. G.P. Sarmiento Trucking Corp., the trucking company's demurrer to evidence was granted by the trial court, but the Supreme Court reversed the dismissal. What was the consequence?",
+      "choices": {
+        "A": "The case was remanded so the trucking company could present its evidence.",
+        "B": "The case was dismissed for good.",
+        "C": "A new trial was ordered.",
+        "D": "The trucking company was deemed to have waived the right to present evidence, and judgment was rendered against it."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"If a demurrer to evidence is granted but on appeal the order of dismissal is reversed, the movant shall be deemed to have waived the right to present evidence. Thus, respondent corporation may no longer offer proof.\" The Court ordered it to pay ₱204,450. **A and C are wrong:** no remand. **B is wrong.** **Bar trap:** a defendant who demurs risks losing on the plaintiff's evidence alone.",
+      "caseIds": [
+        "case-0133"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. G.P. Sarmiento Trucking Corporation, et al.",
+        "grNumber": "G.R. No. 141910",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
+        "part": "Decision, on the demurrer to evidence",
+        "excerpt": "If a demurrer to evidence is granted but on appeal the order of dismissal is reversed, the movant shall be deemed to have waived the right to present evidence. Thus, respondent corporation may no longer offer proof to establish that it has exercised due care in transporting the cargoes of the assured so as to still warrant a remand of the case to the trial court."
       }
     }
   ]
