@@ -1096,6 +1096,21 @@
       "ruling": "The decision was affirmed, deleting only the award of 30% of the damages. (1) Maersk was an original defendant to whom the delay was imputed; its liability rested on Article 1170, not on the cross-claim. (2) The clause is a contract of adhesion. Bills of lading are not entirely prohibited, and their terms bind the shipper if not contrary to law, morals, good customs, public order or public policy; but this does not apply where the clause creates an absurd situation, as here, where it leaves the date of arrival to the sole will of the carrier. Absent a special contract a carrier is not an insurer against delay, but it must deliver within a reasonable time. The bill of lading itself showed the estimated arrival date, so Maersk knew when the goods were expected; a delay of two months and seven days, caused by its negligent mishipment, was beyond reasonableness. (3) Actual damages (cost of the credit line) were proved. Maersk never explained the delay, so its breach was through gross negligence amounting to bad faith, warranting moral damages (Art. 2220), exemplary damages for wanton misconduct, and attorney's fees.",
       "keyDoctrine": "A bill of lading clause that leaves the time of arrival to the carrier's sole will and exempts it from all liability for delay creates an absurd situation and will not be enforced, though bills of lading are generally binding. Absent a special contract, a carrier must still deliver within a reasonable time; where the bill of lading shows the estimated arrival date, an unexplained two-month delay from mishipment is unreasonable. Unexplained gross negligence amounting to bad faith supports moral and exemplary damages and attorney's fees.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html"
+    },
+    {
+      "id": "case-0181",
+      "status": "draft",
+      "name": "Provident Insurance Corp. v. Court of Appeals",
+      "grNumber": "G.R. No. 118030",
+      "year": 2004,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "Azucar Shipping's vessel MV Eduardo II carried 32,000 bags of fertilizer for Atlas Fertilizer from Toledo City; at the consignee's instruction, it delivered them in Davao City. During unloading, three bags fell overboard and 281 bags became unrecovered spillages through the carrier's admitted mishandling, causing ₱68,196.16 in damage. The vessel's chief officer, who supervised the unloading, signed a discharging report noting the loss. The consignee made no claim within 24 hours of delivery, as Stipulation No. 7 of the bill of lading required for damage without exterior signs, making the notice a condition precedent to suit. Provident Insurance paid the consignee and sued the carrier as subrogee. The trial court dismissed the complaint, and the Court of Appeals affirmed.",
+      "issue": "Is the consignee's failure to make the 24-hour notice of claim required by the bill of lading fatal to the insurer's claim?",
+      "ruling": "Yes; the petition was denied. The bill of lading defines the parties' rights and liabilities, and its stipulations are valid and binding unless contrary to law, morals, customs, public order or public policy; clear terms control literally. The 24-hour requirement is, by agreement, a sine qua non for the accrual of the right of action; such requirements are not an empty formalism but give the carrier a reasonable opportunity to check claims while the facts are fresh and to foreclose fraud or mistake. The chief officer's signed discharge report is not the required notice and is not substantial compliance; the obligation to claim rests on the consignee, which cannot rely on the carrier's supposed knowledge. A bill of lading is a contract of adhesion but as binding as an ordinary contract, since the adhering party may reject it; a consignee that receives it without objection is presumed to know and assent to its terms, and a regular shipper and big corporation cannot plead small print. The claim of poor communications at the place of delivery was not credible; the time limit was just and reasonable.",
+      "keyDoctrine": "A bill of lading stipulation requiring written claims within 24 hours of delivery (for damage not apparent from the outside) as a condition precedent to suit is valid and binding; it is not an empty formalism. The carrier's own knowledge of the loss, such as its officer's signed discharge report, is not the required notice and is not substantial compliance; the duty to claim rests on the consignee. A bill of lading, though a contract of adhesion, is as binding as an ordinary contract, and a consignee who receives it without objection is presumed to have assented to its terms.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html"
     }
   ],
   "questions": [
@@ -16322,6 +16337,215 @@
         "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
         "part": "Decision, on the duty to deliver absent a special contract",
         "excerpt": "While it is true that common carriers are not obligated by law to carry and to deliver merchandise, and persons are not vested with the right to prompt delivery, unless such common carriers previously assume the obligation to deliver at a given date or time (Mendoza v. Philippine Air Lines, Inc., 90 Phil. 836 [1952]), delivery of shipment or cargo should at least be made within a reasonable time."
+      }
+    },
+    {
+      "id": "q-1693",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A bill of lading requires written claims for damage not apparent from the outside to be made within 24 hours of delivery, as a condition precedent to suit. During unloading, the carrier mishandled the cargo, and its chief officer, who supervised the unloading, signed a discharge report noting the losses. The consignee filed no written claim within 24 hours. Its insurer argues that the carrier's knowledge of the loss was substantial compliance. Is the insurer correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Stipulations in a bill of lading are valid and binding unless contrary to law, morals, customs, public order or public policy, and the 24-hour requirement is, by agreement of the parties, a sine qua non for the accrual of the right of action against the carrier. Such a requirement is not an empty formalism: it gives the carrier a reasonable opportunity to check the validity of claims while the facts are fresh and the documents available, and forecloses fraud or mistake. The discharge report is not the notice the stipulation requires, so signing it is not substantial compliance. The stipulation places on the consignee or its agent the obligation to make the claim within the period; the consignee cannot simply rely on the carrier's supposed knowledge of the damage.",
+        "legalBasis": "In Provident Insurance Corp. v. Court of Appeals, \"[t]he Discharge Report is not the notice referred to in Stipulation No. 7, hence, its accomplishment cannot be considered substantial compliance,\" and \"upon the consignee or its agent rests the obligation to make the necessary claim within the prescribed period and not merely rely on the supposed knowledge of the damages by the carrier.\"",
+        "application": "No written claim; the discharge report is not notice.",
+        "conclusion": "The insurer is wrong; its claim fails. **Bar trap:** the carrier's knowledge of the loss does not replace the consignee's required claim."
+      },
+      "keyPoints": [
+        "Bill of lading stipulations valid unless contrary to law or policy",
+        "24-hour claim: condition precedent",
+        "Not an empty formalism; prevents fraud and mistake",
+        "Discharge report is not the required notice",
+        "Duty to claim rests on the consignee"
+      ],
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on the 24-hour claim stipulation and the carrier's knowledge",
+        "excerpt": "In light of the foregoing, there can be no question about the validity and enforceability of Stipulation No. 7 in the bill of lading. The twenty-four hour requirement under the said stipulation is, by agreement of the contracting parties, a sine qua non for the accrual of the right of action to recover damages against the carrier. … Considering that a prompt demand was necessary to foreclose the possibility of fraud or mistake in ascertaining the validity of claims, there was a need for the consignee or its agent to observe the conditions provided for in Stipulation No. 7. Hence, petitioner's insistence that respondent carrier had knowledge of the damage because one of respondent carrier's officers supervised the unloading operations and signed a discharging report, cannot be construed as sufficient compliance with the aforementioned proviso. The Discharge Report is not the notice referred to in Stipulation No. 7, hence, its accomplishment cannot be considered substantial compliance of the requirement embodied therein. Moreover, a reading of the first paragraph of Stipulation No. 7 will readily show that upon the consignee or its agent rests the obligation to make the necessary claim within the prescribed period and not merely rely on the supposed knowledge of the damages by the carrier."
+      }
+    },
+    {
+      "id": "q-1694",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A large corporation that regularly ships goods received a bill of lading without objection. When its claim was barred under a stipulation in the bill, it argued that the stipulation was printed in letters so small that no one would read it, that it had no part in preparing the bill, and that it did not sign it. Is the corporation bound? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A bill of lading is a contract of adhesion: one party imposes a ready-made form that the other may accept or reject but cannot modify. Such contracts are nonetheless as binding as ordinary contracts, because the party who adheres is free to reject the contract entirely. A shipper or consignee who receives a bill of lading without objection after an opportunity to inspect it, and lets the carrier act on it, is presumed to have accepted it as correctly stating the contract and to have assented to its terms; absent fraud or mistake, it is estopped from denying that assent. A regular shipper and big corporation cannot claim ignorance of the bill's contents because the print is small or it did not sign, especially when it relies on the same document as the basis of its suit.",
+        "legalBasis": "In Provident Insurance Corp. v. Court of Appeals, \"these types of contracts have been declared as binding as ordinary contracts, the reason being that the party who adheres to the contract is free to reject it entirely,\" and \"[a]fter it received the bill of lading without any objection, consignee Atlas Fertilizer Corporation was presumed to have knowledge of its contents and to have assented to the terms and conditions set forth therein.\"",
+        "application": "A regular shipper received the bill without objection and sues on it.",
+        "conclusion": "It is bound. **Bar trap:** contracts of adhesion are not void merely because one side drafted them."
+      },
+      "keyPoints": [
+        "Bill of lading is a contract of adhesion",
+        "As binding as ordinary contracts",
+        "Adherent is free to reject",
+        "Receipt without objection: presumed assent",
+        "Regular shipper cannot plead small print"
+      ],
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on the bill of lading as a contract of adhesion and small print",
+        "excerpt": "We are not persuaded. A bill of lading is in the nature of a contract of adhesion, defined as one where one of the parties imposes a ready-made form of contract which the other party may accept or reject, but which the latter cannot modify. One party prepares the stipulation in the contract, while the other party merely affixes his signature or his \"adhesion\" thereto, giving no room for negotiation and depriving the latter of the opportunity to bargain on equal footing. Nevertheless, these types of contracts have been declared as binding as ordinary contracts, the reason being that the party who adheres to the contract is free to reject it entirely. After it received the bill of lading without any objection, consignee Atlas Fertilizer Corporation was presumed to have knowledge of its contents and to have assented to the terms and conditions set forth therein. … Moreover, Atlas Fertilizer Corporation could not claim ignorance of the contents of the Bill of Lading just because the printed letters are so small that they are hard to read or that the shipper did not sign it for Atlas Fertilizer Corporation being a regular shipper and a big corporation."
+      }
+    },
+    {
+      "id": "q-1695",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana's company, a large and regular shipper, had bags of feed delivered to its warehouse in a provincial port under a bill of lading that required claims for damage to be made \"at the time of delivery ... if the package or containers show exterior sign of damage, otherwise to be made in writing to the carrier within twenty-four hours from the time of delivery.\" (a) Some bags were damaged in a way not visible from the outside; Ana's company filed its claim a week later, arguing that the place was remote and lacked communications facilities. Is the claim barred? (b) If the bags had been visibly torn when unloaded, when should Ana's company have made its claim? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A 24-hour claim stipulation in a bill of lading is valid and binding, a condition precedent to suit, and not an empty formalism. An established corporation and regular shipper is presumed to know the terms of the bill it accepted without objection and to have the means to monitor its large shipments; in an age of advanced telecommunications and modern transportation, such a time limit is just and reasonable, and the claim of poor communications is not credible. (b) At the time of delivery. Under the same stipulation, claims for damage must be made to the carrier at the time of delivery to the consignee or its agent if the packages show exterior signs of damage; the 24-hour period applies only when there is no exterior sign.",
+        "legalBasis": "In Provident Insurance Corp. v. Court of Appeals, \"[i]t is indeed hard to believe that Atlas Fertilizer Corporation, being an established corporation and a regular shipper, would be so inept as not to have the necessary facilities to at least monitor ... the condition of its large shipment,\" and \"the time limitation provided for in Stipulation No. 7 are just and reasonable.\"",
+        "application": "(a) Hidden damage: 24 hours, missed without valid excuse. (b) Visible damage: at delivery.",
+        "conclusion": "(a) Barred; (b) at the time of delivery. **Bar trap:** the period depends on whether the damage is visible from the outside."
+      },
+      "keyPoints": [
+        "24-hour stipulation valid and reasonable",
+        "Regular corporate shipper presumed to know the terms",
+        "Modern communications undercut excuses",
+        "Visible damage: claim at delivery",
+        "Hidden damage: within 24 hours in writing"
+      ],
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on reasonableness of the time limit",
+        "excerpt": "7. All claims for damages to the goods must be made to the carrier at the time of delivery to the consignee or his agent if the package or containers show exterior sign of damage, otherwise to be made in writing to the carrier within twenty-four hours from the time of delivery. … We are likewise not inclined to lend credence to petitioner's allegation that the lack of communications facilities in the place of delivery prevented the consignee from making a prompt claim for recovery of damages as prescribed by Stipulation No. 7. It is indeed hard to believe that Atlas Fertilizer Corporation, being an established corporation and a regular shipper, would be so inept as not to have the necessary facilities to at least monitor, in the form of communications equipment, the condition of its large shipment involving 32,000 bags of fertilizer. As pointed out by the appellate court, at this day and age of advanced telecommunications and modern transportation, even in the year 1989, the time limitation provided for in Stipulation No. 7 are just and reasonable."
+      }
+    },
+    {
+      "id": "q-1696",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ben's trucking company requires, in its waybill, that claims for damage be filed within 24 hours of delivery. Carlo argues that such requirements are mere technicalities that let carriers dodge liability for their own mishandling. Is Carlo correct? Explain the purpose of the requirement and its effect when the carrier admits mishandling the cargo.",
+      "suggestedAnswer": {
+        "answer": "No. Carriers sometimes require claims to be presented within a short time after delivery as a condition precedent to liability; the requirement is not an empty formalism. Its definite purpose is to give the carrier a reasonable opportunity and facilities to check the validity of claims while the facts are still fresh in the minds of those who took part and the documents are still available, foreclosing fraud or mistake. Where the stipulation is clear and valid, it is enforced literally: even if the carrier admits mishandling the cargo, a consignee who fails to make the required claim within the period loses the right of action, since compliance is by agreement a sine qua non for the accrual of the right to recover damages.",
+        "legalBasis": "In Provident Insurance Corp. v. Court of Appeals, quoting Consunji v. Manila Port Service, \"[s]uch requirement is not an empty formalism. It has a definite purpose, i.e., to afford the carrier or depositary a reasonable opportunity and facilities to check the validity of the claims while the facts are still fresh in the minds of the persons who took part in the transaction and the document are still available.\"",
+        "application": "A valid, clear claim period is enforced even where mishandling is admitted.",
+        "conclusion": "Carlo is wrong. **Bar trap:** admitted mishandling does not excuse the consignee's failure to give timely notice."
+      },
+      "keyPoints": [
+        "Prompt claim requirement as condition precedent",
+        "Not an empty formalism",
+        "Purpose: check claims while facts are fresh",
+        "Forecloses fraud or mistake",
+        "Applies even if mishandling is admitted"
+      ],
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on the purpose of prompt claim requirements",
+        "excerpt": "It is a fact admitted by both parties that the losses and damages were caused by the mishandling of the cargo by respondent carrier. There is also no dispute that the consignee failed to strictly comply with Stipulation No. 7 of the Bill of Lading in not making claims for damages to the goods within the twenty-four hour period from the time of delivery, and that there was no exterior sign of damage of the goods. … The bill of lading defines the rights and liabilities of the parties in reference to the contract of carriage. Stipulations therein are valid and binding in the absence of any showing that the same are contrary to law, morals, customs, public order and public policy. Where the terms of the contract are clear and leave no doubt upon the intention of the contracting parties, the literal meaning of the stipulations shall control. … Carriers and depositaries sometimes require presentation of claims within a short time after delivery as a condition precedent to their liability for losses. Such requirement is not an empty formalism. It has a definite purpose, i.e., to afford the carrier or depositary a reasonable opportunity and facilities to check the validity of the claims while the facts are still fresh in the minds of the persons who took part in the transaction and the document are still available."
+      }
+    },
+    {
+      "id": "q-1697",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to Provident Insurance Corp. v. Court of Appeals, quoting Magellan Manufacturing Marketing Corp. v. Court of Appeals, a shipper who receives a bill of lading without objection after an opportunity to inspect it",
+      "choices": {
+        "A": "may later disown any term he did not read.",
+        "B": "is bound only by terms printed on the face.",
+        "C": "is presumed to have accepted it as correctly stating the contract and to have assented to its terms, and absent fraud or mistake is estopped from denying it.",
+        "D": "must sign it for it to be valid."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[A] shipper who receives a bill of lading without objection after an opportunity to inspect it ... is presumed to have accepted it as correctly stating the contract and to have assented to its terms ... in the absence of fraud or mistake, he is estopped from thereafter denying that he assented to such terms.\" **A, B and D are wrong.** **Bar trap:** small print is no excuse for a regular shipper.",
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on the effect of receiving a bill of lading without objection",
+        "excerpt": "The holding in most jurisdictions has been that a shipper who receives a bill of lading without objection after an opportunity to inspect it, and permits the carrier to act on it by proceeding with the shipment is presumed to have accepted it as correctly stating the contract and to have assented to its terms. In other words, the acceptance of the bill without dissent raises the presumption that all the terms therein were brought to the knowledge of the shipper and agreed to by him and, in the absence of fraud or mistake, he is estopped from thereafter denying that he assented to such terms."
+      }
+    },
+    {
+      "id": "q-1698",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Provident Insurance Corp. v. Court of Appeals, the discharge report signed by the carrier's chief officer noting the losses was held to be",
+      "choices": {
+        "A": "the written notice required by the bill of lading.",
+        "B": "not the notice required by the stipulation, and not substantial compliance with it.",
+        "C": "a waiver by the carrier of the notice requirement.",
+        "D": "proof that the goods were not damaged."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"The Discharge Report is not the notice referred to in Stipulation No. 7, hence, its accomplishment cannot be considered substantial compliance.\" **A and C are wrong:** the bill even provided that dealing with claims is not a waiver except an express one. **D is wrong.** **Bar trap:** the consignee must make the claim.",
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on the discharge report",
+        "excerpt": "The Discharge Report is not the notice referred to in Stipulation No. 7, hence, its accomplishment cannot be considered substantial compliance of the requirement embodied therein."
+      }
+    },
+    {
+      "id": "q-1699",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to Provident Insurance Corp. v. Court of Appeals, stipulations in a bill of lading are valid and binding",
+      "choices": {
+        "A": "only if signed by both parties.",
+        "B": "only if approved by a court.",
+        "C": "only for foreign shipments.",
+        "D": "in the absence of any showing that they are contrary to law, morals, customs, public order and public policy."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Stipulations therein are valid and binding in the absence of any showing that the same are contrary to law, morals, customs, public order and public policy. Where the terms of the contract are clear ... the literal meaning of the stipulations shall control.\" **A, B and C are wrong.** **Bar trap:** the 24-hour claim stipulation passed this test.",
+      "caseIds": [
+        "case-0181"
+      ],
+      "source": {
+        "caseTitle": "Provident Insurance Corp. v. Court of Appeals",
+        "grNumber": "G.R. No. 118030",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
+        "part": "Decision, on when bill of lading stipulations are valid",
+        "excerpt": "The bill of lading defines the rights and liabilities of the parties in reference to the contract of carriage. Stipulations therein are valid and binding in the absence of any showing that the same are contrary to law, morals, customs, public order and public policy. Where the terms of the contract are clear and leave no doubt upon the intention of the contracting parties, the literal meaning of the stipulations shall control."
       }
     }
   ]
