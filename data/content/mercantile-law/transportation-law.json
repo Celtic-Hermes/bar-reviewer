@@ -451,6 +451,21 @@
       "ruling": "Yes; the trial court's decision was reinstated with interest. The trial court's credibility findings deserved respect: an unbiased passenger testified the bus was fast, the car's position after impact was incompatible with a stopped bus, and photographs showed the bus in Cacho's lane. Under the Picart v. Smith test, Manahan was negligent in driving fast on a narrow highway toward a narrow bridge, at sunrise, in a large and hard-to-stop bus, and more so as Dagupan Bus is a common carrier. He was also presumed negligent under Article 2185 for violating the speed rule in Section 35 of the Land Transportation and Traffic Code. Under Articles 2176 and 2180, the employee's negligence raises a presumption of the employer's negligence in selection or supervision, rebuttable only by concrete proof, including documents, that it examined applicants' qualifications, experience and records, and formulated, monitored and enforced standard operating procedures. Dagupan Bus failed: it hastily put an inexperienced driver on the road despite the noted deficiencies and let him drive in night-like conditions. The standard of extraordinary diligence benefits not only passengers but also pedestrians and other motorists.",
       "keyDoctrine": "A driver who violates a traffic rule at the time of the mishap is presumed negligent (Art. 2185). An employee's negligence raises a juris tantum presumption that the employer was negligent in selection or supervision (Arts. 2176, 2180), rebuttable only by concrete proof, including documents, that it examined applicants' qualifications, experience and service records, and formulated, monitored and enforced standard operating procedures. Hiring an inexperienced driver in haste despite noted deficiencies is negligence. The extraordinary diligence of common carriers also benefits pedestrians and other motorists. Interest on quasi-delict damages runs from the trial court's decision, when the amount was reasonably ascertained.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2018/jan2018/gr_203081_2018.html"
+    },
+    {
+      "id": "case-0138",
+      "status": "draft",
+      "name": "Tan v. Great Harvest Enterprises, Inc.",
+      "grNumber": "G.R. No. 220400",
+      "year": 2019,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "facts": "Great Harvest hired Annie Tan, a trucker, to haul 430 bags of soya beans worth ₱230,000 from the Manila port to Selecta Feeds in Novaliches. Selecta Feeds rejected the shipment, and Great Harvest told Tan's driver, Cabugatan, to deliver it to its Malabon warehouse instead. The truck and goods never arrived; the truck was later found stripped in Cavite, and Tan charged her driver and another man with stealing the cargo. Sued for the value of the goods, Tan claimed that she merely accommodated Great Harvest, that it changed the destination without her consent, and that the hijacking was a fortuitous event. The trial court and the Court of Appeals held her liable, finding a verbal contract of carriage and a standing practice of delivering rejected cargo to Great Harvest's warehouse.",
+      "issue": "Is the trucker liable for the value of the cargo stolen by her own driver?",
+      "ruling": "Yes; the petition was denied. The extraordinary diligence required of common carriers rests on the nature of their business, with a public policy aimed at allocative efficiency: carriers are made to internalize the costs of their contracts of carriage because passengers and shippers surrender total control over their persons or goods to them, an inherently unequal relationship that the law corrects by imposing sanctions. Tan, a common carrier, was responsible from the time she received the goods until delivery to the consignee or the person entitled to receive them. The lower courts' findings, based on the waybills and a credible witness, established a verbal contract of carriage and her prior agreement to deliver rejected cargo to Great Harvest's warehouse, so she could not blame the change of destination. None of Article 1734's exempting causes was shown: her driver absconded with the goods. Unlike in De Guzman, where armed robbers used grave or irresistible force, the loss here came from her failure to vet her driver, provide security or insure the cargo.",
+      "keyDoctrine": "Common carriers must observe extraordinary diligence because of the nature of their business; the policy aims at allocative efficiency, making carriers internalize the costs of their contracts because passengers and shippers surrender total control over their persons or goods to them. A carrier's responsibility lasts from receipt of the goods until delivery to the consignee or the person entitled to receive them. Theft of the cargo by the carrier's own driver is not a fortuitous event; only robbery with grave or irresistible threat, violence or force excuses the carrier (De Guzman, Art. 1745(6)). A carrier that agreed beforehand to an alternative delivery point cannot blame the shipper for using it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html"
     }
   ],
   "questions": [
@@ -6690,6 +6705,215 @@
         "url": "https://lawphil.net/judjuris/juri2018/jan2018/gr_203081_2018.html",
         "part": "Our Ruling, on interest on the award",
         "excerpt": "Since the damages imposed were the result of a complaint for damages based on a quasi-delict, the interest on these awards must be computed from the date when the RTC rendered its decision in the civil case, or on 26 January 2004, as it was at this time that a quantification of the damages may be deemed to have been reasonably ascertained."
+      }
+    },
+    {
+      "id": "q-1392",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Explain the policy reason, as stated in Tan v. Great Harvest Enterprises, Inc., why the law requires common carriers to observe extraordinary diligence over goods and passengers.",
+      "suggestedAnswer": {
+        "answer": "The extraordinary diligence required of common carriers is primarily due to the nature of their business, with the public policy behind it geared toward achieving allocative efficiency between the parties, an optimal market where customers are willing to pay for the goods produced, so that both consumers and producers benefit. Because of the public nature of their business, common carriers are compelled to exercise extraordinary diligence, since they will be burdened with the externalities, the cost of the consequences of their contracts of carriage, if they fail to take the expected precautions. They are mandated to internalize or shoulder these costs because a contract of carriage is structured so that passengers or shippers surrender total control over their persons or goods to the carrier, fully trusting it to deliver them safely and on time. In light of this inherently inequitable dynamic and the potential harm if carriers exercise less than extraordinary diligence, the law intervenes and imposes sanctions on them.",
+        "legalBasis": "In Tan v. Great Harvest Enterprises, Inc., \"[c]ommon carriers are mandated to internalize or shoulder the costs under the contracts of carriage. This is so because a contract of carriage is structured in such a way that passengers or shippers surrender total control over their persons or goods to common carriers, fully trusting that the latter will safely and timely deliver them to their destination.\"",
+        "application": "The shipper or passenger cannot control the risk; the carrier can, so the law places the cost on it.",
+        "conclusion": "**Bar trap:** this is a law-and-economics justification of the standard; it does not make the carrier an insurer, since the exempting causes of Art. 1734 and robbery with grave force still excuse it."
+      },
+      "keyPoints": [
+        "Nature of the business; public policy",
+        "Allocative efficiency",
+        "Carriers internalize the costs (externalities) of their contracts",
+        "Passengers and shippers surrender total control",
+        "Inherently unequal dynamic justifies sanctions"
+      ],
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the rationale of extraordinary diligence",
+        "excerpt": "Law and economics provide the policy justification of our existing jurisprudence. The extraordinary diligence required by the law of common carriers is primarily due to the nature of their business, with the public policy behind it geared toward achieving allocative efficiency between the parties to the transaction. Allocative efficiency is an economic term that describes an optimal market where customers are willing to pay for the goods produced. Thus, both consumers and producers benefit and stability is achieved. … Due to the public nature of their business, common carriers are compelled to exercise extraordinary diligence since they will be burdened with the externalities or the cost of the consequences of their contract of carriage if they fail to take the precautions expected of them. Common carriers are mandated to internalize or shoulder the costs under the contracts of carriage. This is so because a contract of carriage is structured in such a way that passengers or shippers surrender total control over their persons or goods to common carriers, fully trusting that the latter will safely and timely deliver them to their destination. In light of this inherently inequitable dynamics— and the potential harm that might befall passengers or shippers if common carriers exercise less than extraordinary diligence— the law is constrained to intervene and impose sanctions on common carriers for the parties to achieve allocative efficiency."
+      }
+    },
+    {
+      "id": "q-1393",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "A trucker's own driver absconded with a cargo of grain, and the truck was later found stripped. The trucker, sued by the shipper, invokes a case where a carrier was absolved because its cargo was hijacked, arguing that \"the carrier is not an insurer against all risks of travel.\" The trucker had not checked her driver's background, provided no security for the cargo in transit, and did not insure it. Is the trucker liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Under Article 1734, a common carrier is responsible for the loss of the goods unless it is due to one of the listed causes only, and none applies when the carrier's own driver absconds with the cargo. The case invoked absolved the carrier because the goods were taken by robbers who acted with grave or irresistible threat, violence or force; under Article 1745(6), the carrier is responsible even for acts of thieves or robbers except where they in fact act with such force, which marks the limit of its duty of extraordinary diligence. Here the loss was not attended by grave or irresistible threat, violence or force; it was brought about by the trucker's own failure to exercise extraordinary diligence in neglecting to vet her driver, provide security for the cargo and insure the shipment.",
+        "legalBasis": "In Tan v. Great Harvest Enterprises, Inc., \"[i]n contrast to De Guzman, the loss of the soya beans here was not attended by grave or irresistible threat, violence, or force. Instead, it was brought about by petitioner's failure to exercise extraordinary diligence when she neglected vetting her driver or providing security for the cargo and failing to take out insurance on the shipment's value.\"",
+        "application": "The driver took the goods; no armed force was involved.",
+        "conclusion": "The trucker is liable. **Bar trap:** calling it a \"hijacking\" does not help; only robbery with grave or irresistible force excuses."
+      },
+      "keyPoints": [
+        "Art. 1734: listed causes only",
+        "Driver absconding is not an exempting cause",
+        "Art. 1745(6): robbers with grave or irresistible force mark the limit",
+        "No such force here",
+        "Failure to vet the driver, provide security or insure"
+      ],
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the theft by the driver and De Guzman",
+        "excerpt": "Nothing in the records shows that any of these exceptions caused the loss of the soya beans. Petitioner failed to deliver the soya beans to respondent because her driver absconded with them. … Under Article 1745 (6) above, a common carrier is held responsible — and will not be allowed to divest or to diminish such responsibility — even for acts of strangers like thieves or robbers, except where such thieves or robbers in fact acted \"with grave or irresistible threat, violence or force.\" We believe and so hold that the limits of the duty of extraordinary diligence in the vigilance over the goods carried are reached where the goods are lost as a result of a robbery which is attended by \"grave or irresistible threat, violence[,] or force.\" In contrast to De Guzman, the loss of the soya beans here was not attended by grave or irresistible threat, violence, or force. Instead, it was brought about by petitioner's failure to exercise extraordinary diligence when she neglected vetting her driver or providing security for the cargo and failing to take out insurance on the shipment's value."
+      }
+    },
+    {
+      "id": "q-1394",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Ana's trucking company regularly hauls Ben's cargo. They have a standing arrangement that if a consignee rejects a delivery, the truck brings the cargo to Ben's nearest warehouse. (a) A consignee rejects a load; on Ben's instruction, Ana's driver heads for Ben's warehouse, but the cargo disappears on the way. Ana argues that Ben's change of destination released her. (b) On another trip, Ben's own representative, riding along, orders Ana's driver to hand the cargo over to an unknown buyer at a roadside stop, and the buyer and cargo vanish. Is Ana's company liable in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A common carrier's responsibility lasts from the time it receives the goods until it delivers them to the consignee or any person with the right to receive them. Ana agreed beforehand that rejected cargo would be delivered to Ben's warehouse, so the instruction was no deviation from the contract and she cannot shift the blame to Ben; the goods were still in her custody, and since no exempting cause under Article 1734 applies, she is liable. (b) Not if she proves the facts. Article 1734(3) exempts the carrier when the loss is due to an act or omission of the shipper or owner of the goods; if the loss resulted from the order of Ben's own representative to turn the goods over to a stranger, the cause is the shipper's own act. Ana must prove this exempting cause.",
+        "legalBasis": "In Tan v. Great Harvest Enterprises, Inc., the carrier's \"responsibility began from the time she received the soya beans from respondent's broker and would only cease after she has delivered them to the consignee or any person with the right to receive them,\" and \"[s]he cannot shift the blame for the loss to respondent's supposed diversion ... as the evidence has conclusively shown that she had agreed beforehand to deliver the cargo to respondent's warehouse if the consignee refused to accept it.\" Article 1734(3) lists \"[a]ct or omission of the shipper or owner of the goods.\"",
+        "application": "(a) A pre-agreed alternative destination; loss in the carrier's custody. (b) Loss caused by the shipper's own representative.",
+        "conclusion": "(a) Liable; (b) exempt on proof. **Bar trap:** a destination change the carrier agreed to in advance is part of the contract, not the shipper's fault."
+      },
+      "keyPoints": [
+        "Responsibility lasts until delivery to the one entitled",
+        "Pre-agreed alternative destination is part of the contract",
+        "Carrier cannot shift blame for an agreed diversion",
+        "Art. 1734(3): act or omission of the shipper exempts",
+        "Carrier must prove the exempting cause"
+      ],
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the change of delivery point and Article 1734",
+        "excerpt": "Here, petitioner is a common carrier obligated to exercise extraordinary diligence over the goods entrusted to her. Her responsibility began from the time she received the soya beans from respondent's broker and would only cease after she has delivered them to the consignee or any person with the right to receive them. … (3) Act or omission of the shipper or owner of the goods; … Nothing in the records shows that any of these exceptions caused the loss of the soya beans. Petitioner failed to deliver the soya beans to respondent because her driver absconded with them. She cannot shift the blame for the loss to respondent's supposed diversion of the soya beans from the loading point to respondent's warehouse, as the evidence has conclusively shown that she had agreed beforehand to deliver the cargo to respondent's warehouse if the consignee refused to accept it."
+      }
+    },
+    {
+      "id": "q-1395",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "Carla's goods were lost while carried by Dan's truck. Dan argues that he had no hauling contract with Carla, but merely \"accommodated\" her, so the rules on common carriers do not apply. Carla presents the waybills for the shipment and her account officer's testimony on their long business relationship for hauling and on its terms. The trial court believes her witness. Was there a contract of carriage? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A contract of carriage may be verbal; its perfection and existence may be proved by testimony and documents such as waybills. Testimony on the parties' business relationship for hauling and delivery, together with the waybills, can establish the contract and its terms. The trial court's assessment of a witness's credibility is accorded the highest respect, as it observed the witness's demeanor, and its factual findings, when supported by substantial evidence and affirmed on appeal, will not be disturbed. Dan's claim of mere accommodation, unsupported by evidence, is self-serving.",
+        "legalBasis": "In Tan v. Great Harvest Enterprises, Inc., the Court of Appeals found that the witness's testimony \"and the documentary exhibits, i.e., the Tacoma waybill and the appellee's waybill, prove the perfection and existence of the disputed verbal contract,\" and the Supreme Court \"accords the highest respect to the trial court's assessment of a witness' credibility, as it was in a better position to observe the witness' demeanor while testifying.\"",
+        "application": "Waybills and a credible witness prove the verbal hauling contract.",
+        "conclusion": "A contract of carriage existed; Dan is liable as carrier. **Bar trap:** no written contract is needed; the waybills and testimony can prove a verbal one."
+      },
+      "keyPoints": [
+        "Contract of carriage may be verbal",
+        "Proved by testimony and waybills",
+        "Trial court's credibility findings get the highest respect",
+        "Self-serving denials do not overcome evidence",
+        "Carrier's duties then apply"
+      ],
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the existence of the contract of carriage",
+        "excerpt": "Verily, the testimony alone of appellee's Account Officer, Cynthia Chua, dispels the contrary allegations made by appellant in so far as the nature of their business relationship is concerned. Consistently and without qualms, said witness narrated the details respecting the company's relations with the appellant and the events that transpired before, during and after the perfection of the contract and the subsequent loss of the subject cargo. Said testimony and the documentary exhibits, i.e., the Tacoma waybill and the appellee's waybill, prove the perfection and existence of the disputed verbal contract. … This Court accords the highest respect to the trial court's assessment of a witness' credibility, as it was in a better position to observe the witness' demeanor while testifying."
+      }
+    },
+    {
+      "id": "q-1396",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "In Tan v. Great Harvest Enterprises, Inc., the Court explained that the public policy behind the extraordinary diligence required of common carriers is geared toward",
+      "choices": {
+        "A": "achieving allocative efficiency between the parties, by making carriers internalize the costs of their contracts of carriage.",
+        "B": "raising government revenue from carriers.",
+        "C": "protecting carriers from shippers' claims.",
+        "D": "making carriers insurers of all risks of travel."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The standard is \"geared toward achieving allocative efficiency between the parties,\" and \"[c]ommon carriers are mandated to internalize or shoulder the costs under the contracts of carriage.\" **B and C are wrong.** **D is wrong:** exempting causes still apply. **Bar trap:** the reason given is that shippers and passengers surrender total control to the carrier.",
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the rationale of extraordinary diligence",
+        "excerpt": "The extraordinary diligence required by the law of common carriers is primarily due to the nature of their business, with the public policy behind it geared toward achieving allocative efficiency between the parties to the transaction."
+      }
+    },
+    {
+      "id": "q-1397",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "In Tan v. Great Harvest Enterprises, Inc., the trucker's responsibility over the soya beans",
+      "choices": {
+        "A": "ended when the first consignee rejected the delivery.",
+        "B": "ended when the shipper changed the delivery point.",
+        "C": "began when she received the goods from the shipper's broker and would cease only after delivery to the consignee or any person with the right to receive them.",
+        "D": "began only when the truck left the port."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"Her responsibility began from the time she received the soya beans from respondent's broker and would only cease after she has delivered them to the consignee or any person with the right to receive them.\" **A and B are wrong:** the rejected cargo was still to be delivered to the warehouse under the parties' prior arrangement. **D is wrong.** **Bar trap:** a rejected delivery is not a delivery.",
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the duration of the carrier's responsibility",
+        "excerpt": "Her responsibility began from the time she received the soya beans from respondent's broker and would only cease after she has delivered them to the consignee or any person with the right to receive them."
+      }
+    },
+    {
+      "id": "q-1398",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Diligence Required",
+      "prompt": "According to Tan v. Great Harvest Enterprises, Inc., what brought about the loss of the cargo stolen by the trucker's driver?",
+      "choices": {
+        "A": "A robbery attended by grave or irresistible force.",
+        "B": "The trucker's failure to exercise extraordinary diligence in neglecting to vet her driver, provide security for the cargo and insure the shipment's value.",
+        "C": "The shipper's change of destination.",
+        "D": "The character of the goods."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The loss \"was brought about by petitioner's failure to exercise extraordinary diligence when she neglected vetting her driver or providing security for the cargo and failing to take out insurance on the shipment's value.\" **A is wrong:** \"the loss ... was not attended by grave or irresistible threat, violence, or force.\" **C is wrong:** she had agreed to that destination. **D is wrong.** **Bar trap:** compare De Guzman, where armed robbers took the goods.",
+      "caseIds": [
+        "case-0138"
+      ],
+      "source": {
+        "caseTitle": "Tan v. Great Harvest Enterprises, Inc.",
+        "grNumber": "G.R. No. 220400",
+        "url": "https://lawphil.net/judjuris/juri2019/mar2019/gr_220400_2019.html",
+        "part": "Decision, on the trucker's lack of diligence",
+        "excerpt": "Instead, it was brought about by petitioner's failure to exercise extraordinary diligence when she neglected vetting her driver or providing security for the cargo and failing to take out insurance on the shipment's value."
       }
     }
   ]
