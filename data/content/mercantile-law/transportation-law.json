@@ -976,6 +976,21 @@
       "ruling": "No; the petition was denied. Since the trial court and the Court of Appeals differed on the facts, the Court reviewed them. Moral damages for breach of contract of carriage are recoverable only where a passenger dies or the carrier is guilty of fraud or bad faith; bad faith is not simple negligence or bad judgment but a conscious design to do wrong for a dishonest purpose. The primary cause of the delay was the unusually strong typhoon; pushing through would have endangered lives, so the real and proximate cause of the breach was a fortuitous event, and the second flight's failure was caused by the airport curfew. NWA showed good faith in trying to accommodate the passengers. Bernales's account of the agent's abuse was contrary to ordinary experience, and the agent's commendations were admissible to show habit and tendencies. The airline is not responsible for a fellow passenger's remark, and a simple mistake with the dummy boarding pass is not bad faith. Failing to find hotels when all were booked, while giving all 1,500 stranded passengers basic comforts, was not bad faith. A carrier is not liable for a breach resulting from a fortuitous event.",
       "keyDoctrine": "A carrier is not liable for a breach of the contract of carriage caused by a fortuitous event, such as an extraordinary and unavoidable typhoon that forces flight cancellations. Moral damages for breach of contract of carriage require the passenger's death or the carrier's fraud or bad faith; bad faith means a conscious design to do wrong, not simple negligence or a mistake. A carrier that exerts its best efforts to accommodate and comfort stranded passengers acts in good faith.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html"
+    },
+    {
+      "id": "case-0173",
+      "status": "draft",
+      "name": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+      "grNumber": "G.R. No. 136888",
+      "year": 2005,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "facts": "Dioctyl phthalate (DOP), a liquid chemical shipped from South Korea for Plastic Group Phils. (PGP), was unloaded from the ocean tanker into Chemoil Lighterage's tanker barge, carried to the Pasig River, and hauled by Chemoil's tanker trucks to PGP's tanks in Calamba, Laguna. Samples showed discoloration from colorless to amber; a survey found loosely secured manhole covers on the barge's ballast tanks, whose gaskets had shrunk from the chemical, letting cargo into rusty ballast tanks. PGP paid Chemoil's charges in full. Philippine Charter Insurance paid PGP ₱5 million and sued Chemoil as subrogee. PGP's employee said he telephoned Chemoil's vice president about the contamination at the time of delivery. The trial court held Chemoil liable; the Court of Appeals reversed for lack of timely notice of claim under Article 366 of the Code of Commerce.",
+      "issue": "Was a notice of claim filed within the period required by Article 366 of the Code of Commerce?",
+      "ruling": "No; the dismissal was affirmed. Even assuming that a telephone call to a responsible official could substantially comply with the notice requirement, compliance with the period is essential: immediately if the damage is apparent, or within 24 hours from receipt if not. There was no proof that the call was made within that period, and the employee had no personal knowledge that the drivers were told. The requirement is not an empty formality: it lets the carrier verify claims while the matter is fresh and guards it against false and fraudulent claims. Filing the claim within the time limit is a condition precedent to the accrual of a right of action against the carrier, which the shipper or consignee must allege and prove; it is not a limitation of action. Under Article 366's second paragraph, no claim may be admitted after the transportation charges have been paid either, and the charges were paid. The Court found it unnecessary to rule on the carrier's negligence.",
+      "keyDoctrine": "Under Article 366 of the Code of Commerce, a claim for damage must be made immediately if apparent, or within 24 hours from receipt if not apparent from the outside; compliance with the period is essential, and no claim is admitted after the period lapses or after transportation charges are paid. Timely notice is a condition precedent to the accrual of a right of action against the carrier, which the claimant must allege and prove; its purpose is to let the carrier investigate while the matter is fresh and protect it from false claims.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html"
     }
   ],
   "questions": [
@@ -14530,6 +14545,215 @@
         "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_182395_2015.html",
         "part": "Our Ruling, on the failure to provide hotel rooms",
         "excerpt": "Finally, we also cannot impute bad faith on NWA's failure to house the passengers in any nearby hotels. Flight No. 22 was cancelled at around 1 a.m. Considering the number of flights cancelled earlier that evening, it is understandable that hotel rooms had already been booked by the other airlines also billeting their passengers."
+      }
+    },
+    {
+      "id": "q-1637",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "A consignee found a liquid chemical discolored after it was delivered by a lighterage carrier's barge and trucks. Its employee testified that he telephoned the carrier's vice president about the contamination, but there was no evidence of when the call was made, and he had no personal knowledge that anyone told the truck drivers. The consignee later paid the carrier's charges in full, and its insurer sued as subrogee. Can the insurer recover? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Article 366 of the Code of Commerce, a claim for damage must be made within 24 hours following receipt of the goods if the damage cannot be ascertained from the outside of the packages, or at the time of receipt if it can; after these periods elapse, or after the transportation charges have been paid, no claim is admitted. Even if a telephone call to a responsible official could substantially comply with the requirement of notice, compliance with the period is an essential part of it. There is no proof that the call was made within the period, and the employee's claim about the drivers lacked personal knowledge. Filing the claim within the time limit is a condition precedent to the accrual of a right of action against the carrier, which the claimant must allege and prove; failing that, no right of action accrues. The charges were also paid, which independently bars the claim.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., \"compliance with the period for filing notice is an essential part of the requirement,\" and \"[t]he filing of a claim with the carrier within the time limitation therefore actually constitutes a condition precedent to the accrual of a right of action against a carrier for loss of, or damage to, the goods. The shipper or consignee must allege and prove the fulfillment of the condition.\"",
+        "application": "No proof the notice was timely; charges paid.",
+        "conclusion": "The insurer cannot recover. **Bar trap:** a telephone notice may be enough in form, but it must be shown to have been timely."
+      },
+      "keyPoints": [
+        "Art. 366: 24 hours if damage not apparent; at receipt if apparent",
+        "Compliance with the period is essential",
+        "Condition precedent to the right of action",
+        "Claimant must allege and prove it",
+        "No claim after charges are paid"
+      ],
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on timely notice under Article 366 of the Code of Commerce",
+        "excerpt": "However, it must be pointed out that compliance with the period for filing notice is an essential part of the requirement, i.e.. immediately if the damage is apparent, or otherwise within twenty-four hours from receipt of the goods, the clear import being that prompt examination of the goods must be made to ascertain damage if this is not immediately apparent. We have examined the evidence, and We are unable to find any proof of compliance with the required period, which is fatal to the accrual of the right of action against the carrier. … The filing of a claim with the carrier within the time limitation therefore actually constitutes a condition precedent to the accrual of a right of action against a carrier for loss of, or damage to, the goods. The shipper or consignee must allege and prove the fulfillment of the condition. If it fails to do so, no right of action against the carrier can accrue in favor of the former. The aforementioned requirement is a reasonable condition precedent; it does not constitute a limitation of action. The second paragraph of Article 366 of the Code of Commerce is also edifying. It is not only when the period to make a claim has elapsed that no claim whatsoever shall be admitted, as no claim may similarly be admitted after the transportation charges have been paid."
+      }
+    },
+    {
+      "id": "q-1638",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "\"The 24-hour notice requirement for claims against carriers is a mere technicality designed to let carriers escape liability.\" Do you agree? Explain the purpose of the requirement and its nature.",
+      "suggestedAnswer": {
+        "answer": "No. The requirement is not an empty or worthless proviso. Its object is to compel the consignee to make prompt demand for settlement of damage suffered in transit, so that the carrier may verify the claim at the time of delivery or within 24 hours, and if necessary fix responsibility and secure evidence of the nature and extent of the damage while the matter is still fresh in the parties' minds. Its fundamental purpose is not to relieve the carrier from just liability but to inform it that the shipment was damaged and that it is charged with liability, giving it an opportunity to examine the injury and protecting it from false and fraudulent claims. It is a reasonable condition precedent to the accrual of a right of action, not a limitation of action.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., \"[t]he fundamental reason or purpose of such a stipulation is not to relieve the carrier from just liability, but reasonably to inform it that the shipment has been damaged and that it is charged with liability therefore, and to give it an opportunity to examine the nature and extent of the injury.\"",
+        "application": "The requirement serves prompt verification and guards against fraud.",
+        "conclusion": "The statement is wrong. **Bar trap:** notice is a condition precedent, not a prescriptive period (limitation of action)."
+      },
+      "keyPoints": [
+        "Not an empty formalism",
+        "Compel prompt demand by the consignee",
+        "Let the carrier verify while the matter is fresh",
+        "Protect against false and fraudulent claims",
+        "Condition precedent, not a limitation of action"
+      ],
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on the purpose of the notice requirement",
+        "excerpt": "The requirement that a notice of claim should be filed within the period stated by Article 366 of the Code of Commerce is not an empty or worthless proviso. In a case, we held: The object sought to be attained by the requirement of the submission of claims in pursuance of this article is to compel the consignee of goods entrusted to a carrier to make prompt demand for settlement of alleged damages suffered by the goods while in transport, so that the carrier will be enabled to verify all such claims at the time of delivery or within twenty-four hours thereafter, and if necessary fix responsibility and secure evidence as to the nature and extent of the alleged damages to the goods while the matter is still fresh in the minds of the parties. In another case, we ruled, thus: More particularly, where the contract of shipment contains a reasonable requirement of giving notice of loss of or injury to the goods, the giving of such notice is a condition precedent to the action for loss or injury or the right to enforce the carrier's liability. Such requirement is not an empty formalism. The fundamental reason or purpose of such a stipulation is not to relieve the carrier from just liability, but reasonably to inform it that the shipment has been damaged and that it is charged with liability therefore, and to give it an opportunity to examine the nature and extent of the injury. This protects the carrier by affording it an opportunity to make an investigation of a claim while the matter is fresh and easily investigated so as to safeguard itself from false and fraudulent claims."
+      }
+    },
+    {
+      "id": "q-1639",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Ana's company received a shipment of resin from a local carrier at 9 a.m. The damage was not visible from the outside. (a) Ana's plant manager phoned the carrier's operations vice president at 3 p.m. the same day, who said she would look into it; Ana's company kept a written log of the call, and the vice president admitted receiving it. (b) In another delivery, Ana's staff noticed the damage a week later and only then called the carrier. In which case has Ana's company complied with Article 366 of the Code of Commerce? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). A telephone call to a responsible official of the carrier, who promptly replies that she will look into the matter, could constitute substantial compliance with the requirement of notice. What is essential is compliance with the period: within 24 hours from receipt if the damage is not apparent. In (a), the call was made within hours of receipt, to a responsible officer, and was proved by the log and her admission. In (b), the claim came a week after receipt, beyond the 24-hour period; filing within the period is a condition precedent to the accrual of a right of action, so no right of action accrues (and none may be admitted either once the transportation charges are paid).",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., the Court quoted the view that \"a telephone call made to defendant-company could constitute substantial compliance with the requirement of notice considering that the notice was given to a responsible official,\" but \"compliance with the period for filing notice is an essential part of the requirement.\"",
+        "application": "(a) Timely, to a responsible official, and proved. (b) Late.",
+        "conclusion": "(a) complies; (b) does not. **Bar trap:** proof of the timing of the notice is the claimant's burden."
+      },
+      "keyPoints": [
+        "Telephone notice to a responsible official may suffice",
+        "Period is an essential part of the requirement",
+        "24 hours when damage not apparent",
+        "Claimant must prove timely notice",
+        "Late notice: no right of action accrues"
+      ],
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on proving timely notice",
+        "excerpt": ". . . We are inclined to sustain the view that a telephone call made to defendant-company could constitute substantial compliance with the requirement of notice considering that the notice was given to a responsible official, the Vice-President, who promptly replied that she will look into the matter. However, it must be pointed out that compliance with the period for filing notice is an essential part of the requirement, i.e.. immediately if the damage is apparent, or otherwise within twenty-four hours from receipt of the goods, the clear import being that prompt examination of the goods must be made to ascertain damage if this is not immediately apparent."
+      }
+    },
+    {
+      "id": "q-1640",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Ben's company paid a carrier's full transportation charges after receiving a shipment, and later claimed damage, arguing that it had notified the carrier's drivers at the time of delivery. Its only witness admitted he did not personally see or hear anyone notify the drivers, and no driver testified. (a) What is the effect of the payment of the charges? (b) Has Ben's company proved notice to the drivers? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Under the second paragraph of Article 366 of the Code of Commerce, no claim whatsoever shall be admitted against the carrier not only after the period to make a claim has elapsed, but also after the transportation charges have been paid. Payment may be preceded by a timely notice or protest, but the claimant must show that such notice was in fact made within the period; without that, the claim is barred. (b) No. A witness who has no personal knowledge that the drivers were informed cannot prove the notice, and no driver was presented to testify; such testimony cannot be given great weight.",
+        "legalBasis": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., \"no claim may similarly be admitted after the transportation charges have been paid,\" and \"it is quite palpable that the witness Alfredo Chan had no personal knowledge that the drivers of the respondent were informed of the contamination.\"",
+        "application": "(a) Charges paid, no proof of earlier timely notice. (b) No personal knowledge, no driver testified.",
+        "conclusion": "(a) The claim is barred; (b) not proved. **Bar trap:** the claimant's contention that notice preceded payment fails if the timely notice itself is unproved."
+      },
+      "keyPoints": [
+        "Art. 366, second paragraph: no claim after charges paid",
+        "Also none after the period elapses",
+        "Timely notice must be proved",
+        "Witness lacked personal knowledge",
+        "No driver testified"
+      ],
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on payment of transportation charges and personal knowledge",
+        "excerpt": "The allegation of the petitioner that not only the Vice President of the respondent was informed, but also its drivers, as testified by Alfredo Chan, during the time that the delivery was actually being made, cannot be given great weight as no driver was presented to the witness stand to prove this. … From the preceding testimony, it is quite palpable that the witness Alfredo Chan had no personal knowledge that the drivers of the respondent were informed of the contamination. … The second paragraph of Article 366 of the Code of Commerce is also edifying. It is not only when the period to make a claim has elapsed that no claim whatsoever shall be admitted, as no claim may similarly be admitted after the transportation charges have been paid. In this case, there is no question that the transportation charges have been paid, as admitted by the petitioner, and the corresponding official receipt duly issued. But the petitioner is of the view that the payment for services does not invalidate its claim. It contends that under the second paragraph of Article 366 of the Code of Commerce, it is clear that if notice or protest has been made prior to payment of services, claim against the bad order condition of the cargo is allowed. We do not believe so. As discussed at length above, there is no evidence to confirm that the notice of claim was filed within the period provided for under Article 366 of the Code of Commerce."
+      }
+    },
+    {
+      "id": "q-1641",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., the Court characterized the filing of a claim with the carrier within the time limit under Article 366 as",
+      "choices": {
+        "A": "a prescriptive period for filing suit.",
+        "B": "an optional formality.",
+        "C": "a condition precedent to the accrual of a right of action against the carrier, not a limitation of action.",
+        "D": "a defense available only to the shipper."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It \"constitutes a condition precedent to the accrual of a right of action against a carrier ... The aforementioned requirement is a reasonable condition precedent; it does not constitute a limitation of action.\" **A, B and D are wrong.** **Bar trap:** the claimant must allege and prove compliance.",
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on the nature of the notice requirement",
+        "excerpt": "The filing of a claim with the carrier within the time limitation therefore actually constitutes a condition precedent to the accrual of a right of action against a carrier for loss of, or damage to, the goods. The shipper or consignee must allege and prove the fulfillment of the condition. If it fails to do so, no right of action against the carrier can accrue in favor of the former. The aforementioned requirement is a reasonable condition precedent; it does not constitute a limitation of action."
+      }
+    },
+    {
+      "id": "q-1642",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Under Article 366 of the Code of Commerce, as explained in Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., when must notice be given if the damage is apparent?",
+      "choices": {
+        "A": "Immediately, that is, at the time of receipt.",
+        "B": "Within 24 hours.",
+        "C": "Within 30 days.",
+        "D": "Within one year."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Notice must be given \"immediately if the damage is apparent, or otherwise within twenty-four hours from receipt of the goods.\" **B** applies when the damage is not apparent. **C and D** are not Article 366's periods. **Bar trap:** payment of the charges also bars later claims.",
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on the periods in Article 366",
+        "excerpt": "However, it must be pointed out that compliance with the period for filing notice is an essential part of the requirement, i.e.. immediately if the damage is apparent, or otherwise within twenty-four hours from receipt of the goods, the clear import being that prompt examination of the goods must be made to ascertain damage if this is not immediately apparent."
+      }
+    },
+    {
+      "id": "q-1643",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "In Philippine Charter Insurance Corp. v. Chemoil Lighterage Corp., why did the Court not decide whether the damage was due to the carrier's negligence?",
+      "choices": {
+        "A": "Because the carrier admitted negligence.",
+        "B": "Because the insurer withdrew the claim.",
+        "C": "Because negligence is never an issue in cargo claims.",
+        "D": "Because, having found that no timely notice of claim was filed, it was unnecessary to resolve the second issue."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Considering that we have resolved the first issue in the negative, it is therefore unnecessary to make a resolution on the second issue.\" **A, B and C are wrong.** **Bar trap:** without timely notice, no right of action accrues, so the carrier's fault is never reached.",
+      "caseIds": [
+        "case-0173"
+      ],
+      "source": {
+        "caseTitle": "Philippine Charter Insurance Corporation v. Chemoil Lighterage Corporation",
+        "grNumber": "G.R. No. 136888",
+        "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
+        "part": "Decision, on the second issue",
+        "excerpt": "Considering that we have resolved the first issue in the negative, it is therefore unnecessary to make a resolution on the second issue."
       }
     }
   ]
