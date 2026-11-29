@@ -41,3 +41,26 @@ The builder decided these are covered by **essays and multiple choice only**, 3 
 - short essays the way the Bar asks them: "What is the doctrine of …? Explain.", "Discuss the principle of …", "What are the requisites of …?", "Distinguish … from …";
 - identification multiple choice: a definition, then "This is known as the doctrine of", with four doctrine names as the options;
 - the rest are fact-pattern essays ("Is X liable? Explain.") and fact-pattern multiple choice.
+
+## Mercantile Law: Transportation Law
+
+Read on 2026-11-29: the transportation items in the Mercantile Law questionnaires 2013 to 2018 (`https://lawphil.net/courts/bm/barQ/<year>/mercanQ.html`) and the 2022 Commercial Law questionnaire (`…/barQ/2022/comlawQ.html`), from LawPhil's archive index.
+
+### Delivery
+- **Fact patterns about a carrier and a loss** (2014, 2016, 2017, 2018): a shipment lost or damaged at sea or on a truck, a vessel sunk in a storm, a bus passenger killed. The facts name the shipper, carrier, arrastre or broker, and insurer, then ask who is liable or whether a stated defense holds.
+- **Split calls worth 2.5% each** (2018 IV): (a) a rule ("Is a common carrier presumed at fault …?"), (b) the diligence required, (c) the same facts changed by one detail (the assailant is another passenger), asking whether the answer changes.
+- **Short direct items** (2015): "Discuss the three-fold character of a bill of lading."; "Are common carriers liable … even if they have observed ordinary diligence? Explain."
+- **Case-conference style** (2013 IX): "In your case conference, the following questions came up", then causes of action, whom to implead, and the odd victims (a passenger hit by the rescue ambulance; an employee riding free and not in the manifest).
+- **Classification items** (2022): whether an app-based transport provider (TNC/TNVS) or its drivers are common carriers. "Explain briefly."
+- **Multiple choice** (2013): a stem with facts and four options, testing a condition (a claim filed with the carrier) and its consequence.
+
+### Angles seen
+- **Who is a common carrier** (2017, 2022): a carrier that offers services to the general public; a vessel chartered to another who operates it with its own crew (bareboat vs. voyage charter); online transport platforms and their drivers.
+- **Presumption of fault and extraordinary diligence** (2015, 2016, 2018): liability despite ordinary diligence; acts of a stranger or a co-passenger; seaworthiness and reconfiguration of a vessel.
+- **Fortuitous event as a defense** (2016 typhoon/monsoon, 2017 storm): whether human negligence (overloading, unseaworthiness, improper loading) took part.
+- **Cargo claims** (2013, 2014): notice of claim, the COGSA, who among shipper, carrier, arrastre and broker answers for the loss.
+
+### Traps seen
+- **A defense that sounds complete:** "not an absolute insurer", "fortuitous event", "act of a stranger" (2018 IV); the answer must test it against the carrier's duty and the facts.
+- **One fact that changes the result:** the assailant is a fellow passenger instead of a stranger (2018 IV(c)); a passenger who had already left the plane (2013 IX).
+- **Who operates the vessel decides the carrier's status** (2017): ownership alone is not the test.
