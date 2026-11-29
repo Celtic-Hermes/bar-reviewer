@@ -391,6 +391,21 @@
       "ruling": "GPS was held liable; the driver was absolved. (1) GPS is not a common carrier: common carriers offer their services to the public, whether to the public in general or to a limited clientele in particular, but never on an exclusive basis; GPS served only Concepcion. (2) Still, GPS cannot escape liability. In culpa contractual, proof of the contract and of its non-performance justifies relief prima facie; a failure to deliver the goods in one's custody gives rise to a presumption of lack of care on the part of the contractual obligor, who must prove due diligence or a fortuitous event, which GPS did not do. Having lost its demurrer on appeal, GPS was deemed to have waived its right to present evidence. (3) The driver, not a party to the contract of carriage, could be liable only for quasi-delict, which requires proof of his negligence. Res ipsa loquitur is a mode of proof, not a ground of liability, and requires that the event be one that does not ordinarily occur without negligence, that other responsible causes be sufficiently eliminated, and that the negligence be within the defendant's duty; since the collision could have been caused by the other truck, it did not apply to the driver. In culpa contractual, by contrast, the presumption of negligence attaches immediately upon the breach.",
       "keyDoctrine": "Common carriers offer their services to the public, whether in general or to a limited clientele, but never on an exclusive basis; an exclusive hauler for one company is a private carrier. Even so, in culpa contractual, proof of the contract and its breach justifies relief prima facie, and the obligor's failure to deliver goods in its custody raises a presumption of lack of care that it must rebut. A driver who is not a party to the contract can be liable only for quasi-delict, on proof of negligence. Res ipsa loquitur is a mode of proof requiring that the event ordinarily does not occur without negligence, that other causes be eliminated, and that the negligence be within the defendant's duty. A party whose granted demurrer is reversed on appeal waives the right to present evidence.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html"
+    },
+    {
+      "id": "case-0134",
+      "status": "draft",
+      "name": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+      "grNumber": "G.R. No. 131166",
+      "year": 1999,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "facts": "Caltex chartered the tanker MT Vector, owned and operated by Vector Shipping, under a voyage charter to carry its petroleum products from Bataan to Masbate. The MT Vector collided with Sulpicio Lines' passenger ship MV Doña Paz, and almost everyone on both ships died. The board of marine inquiry found the MT Vector and its operators at fault. The heirs of two passengers sued Sulpicio for breach of contract of carriage; Sulpicio filed a third-party complaint against Vector and Caltex, claiming that Caltex chartered the tanker knowing it was improperly manned, ill-equipped and unseaworthy. The trial court dismissed the third-party complaint; the Court of Appeals held Vector and Caltex equally liable to reimburse Sulpicio.",
+      "issue": "Is the voyage charterer of a vessel liable for damages resulting from a collision between the chartered vessel and a passenger ship?",
+      "ruling": "No; the petition was granted as to Caltex. The rights and duties of shipper and carrier depend on whether the contract is a bill of lading or a charter party. A contract of affreightment may be a time charter or a voyage charter; in both, only the vessel is hired, and the shipowner supplies the ship's stores, pays the master and crew and maintains the ship. In a demise or bareboat charter, the charterer mans the vessel and becomes, in effect, owner for the voyage. Under a contract of affreightment, the owner remains in possession and bears the responsibilities of ownership; the charterer is free from liability to third persons in respect of the ship. The voyage charter left the MT Vector a common carrier, which impliedly warrants seaworthiness under COGSA; a seaworthy vessel must be adequately equipped and manned with sufficient competent officers and crew. Because of that warranty, shippers are not expected to inquire into a vessel's seaworthiness, licenses or compliance with maritime laws; a charterer has no obligation to ensure that the chartered vessel complies with legal requirements, and owes only ordinary diligence. Caltex, a long-time customer assured that the vessel's certificate was being renewed and whose vessel the Coast Guard had cleared, could presume the ship seaworthy.",
+      "keyDoctrine": "The rights and duties of shipper and carrier depend on whether the contract is a bill of lading or a charter party. Charter parties are (1) demise or bareboat, (2) time charter and (3) voyage charter; in a time or voyage charter (contracts of affreightment) only the vessel is hired, the owner keeps possession and bears the responsibilities of ownership, and the charterer is free from liability to third persons in respect of the ship. A voyage charter does not make a common carrier private. A common carrier impliedly warrants seaworthiness; a shipper or voyage charterer owes only ordinary diligence and need not inquire into the vessel's seaworthiness or licenses.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html"
     }
   ],
   "questions": [
@@ -5794,6 +5809,215 @@
         "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_141910_2002.html",
         "part": "Decision, on the demurrer to evidence",
         "excerpt": "If a demurrer to evidence is granted but on appeal the order of dismissal is reversed, the movant shall be deemed to have waived the right to present evidence. Thus, respondent corporation may no longer offer proof to establish that it has exercised due care in transporting the cargoes of the assured so as to still warrant a remand of the case to the trial court."
+      }
+    },
+    {
+      "id": "q-1364",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "An oil company chartered a tanker for a single voyage to carry its fuel; the tanker's owner supplied and paid the master and crew and maintained the ship. Through the tanker's fault, it collided with a passenger ship, and many passengers died. The passenger ship's owner seeks reimbursement from the oil company, arguing that as charterer it shares responsibility for the tanker. Is the oil company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The rights and duties of a shipper and the carrier depend on whether the contract is a bill of lading or a charter party. A contract of affreightment may be a time charter or a voyage charter; in both, the charter party provides for the hire of the vessel only, the shipowner supplying the ship's stores, paying the wages of the master and crew, and defraying the maintenance of the ship. If the charter is a contract of affreightment, which leaves the general owner in possession of the ship as owner for the voyage, the rights and responsibilities of ownership rest on the owner, and the charterer is free from liability to third persons in respect of the ship. The oil company's voyage charter is such a contract.",
+        "legalBasis": "In Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., \"[i]f the charter is a contract of affreightment, which leaves the general owner in possession of the ship as owner for the voyage, the rights and the responsibilities of ownership rest on the owner. the charterer is free from liability to third persons in respect of the ship.\"",
+        "application": "A voyage charter of the ship only; the owner's crew ran the ship.",
+        "conclusion": "The oil company is not liable. **Bar trap:** a demise charterer, who mans the vessel and becomes owner for the voyage, is in a different position."
+      },
+      "keyPoints": [
+        "Bill of lading vs charter party determines rights and duties",
+        "Time or voyage charter: hire of the vessel only",
+        "Owner supplies stores, pays crew, maintains the ship",
+        "Owner keeps possession and responsibilities of ownership",
+        "Charterer free from liability to third persons"
+      ],
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, First: the charterer has no liability for damages under Philippine maritime laws",
+        "excerpt": "The respective rights and duties of a shipper and the carrier depends not on whether the carrier is public or private, but on whether the contract of carriage is a bill of lading or equivalent shipping documents on the one hand, or a charter party or similar contract on the other. … A contract of affreightment may be either time charter, wherein the leased vessel is leased to the charterer for a fixed period of time, or voyage charter, wherein the ship is leased for a single voyage. in both cases, the charter-party provides for the hire of the vessel only, either for a determinate period of time or for a single or consecutive voyage, the ship owner to supply the ship's store, pay for the wages of the master of the crew, and defray the expenses for the maintenance of the ship. Under a demise or bareboat charter on the other hand, the charterer mans the vessel with his own people and becomes, in effect, the owner for the voyage or service stipulated, subject to liability for damages caused by negligence. If the charter is a contract of affreightment, which leaves the general owner in possession of the ship as owner for the voyage, the rights and the responsibilities of ownership rest on the owner. the charterer is free from liability to third persons in respect of the ship."
+      }
+    },
+    {
+      "id": "q-1365",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "A voyage charterer shipped fuel on a tanker whose certificate of inspection expired days before the voyage. The tanker's operations manager, a business partner of two years, assured the charterer that the certificate was being renewed, and the Coast Guard cleared the tanker to sail. It later turned out that the tanker was undermanned and its officers unlicensed. Was the charterer negligent in shipping its cargo on the tanker? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A charterer has no obligation, before transporting its cargo, to ensure that the chartered vessel complied with all legal requirements; that duty rests on the common carrier because it is engaged in public service. Because of the carrier's implied warranty of seaworthiness, shippers dealing with common carriers are not expected to inquire into the vessel's seaworthiness, the genuineness of its licenses or its compliance with maritime laws; passengers and shippers customarily presume that common carriers possess all the legal requisites. The charterer's obligation demands only ordinary diligence like any other shipper. Given the long business relationship, the assurance of renewal and the Coast Guard's clearance, the charterer had reason to believe the vessel could legally carry the cargo, and as a mere voyage charterer it had the right to presume the ship seaworthy.",
+        "legalBasis": "In Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., \"[t]he charterer of a vessel has no obligation before transporting its cargo to ensure that the vessel it chartered complied with all legal requirements. the duty rests upon the common carrier simply for being engaged in 'public service.'\" \"[T]he nature of the obligation of Caltex demands ordinary diligence like any other shipper in shipping his cargoes.\"",
+        "application": "Ordinary diligence was met given the assurances, the past dealings and the Coast Guard clearance.",
+        "conclusion": "The charterer was not negligent. **Bar trap:** the duty to keep the vessel legal and seaworthy belongs to the carrier, not to the shipper or voyage charterer."
+      },
+      "keyPoints": [
+        "Charterer need not ensure the vessel's legal compliance",
+        "Duty rests on the common carrier (public service)",
+        "Implied warranty of seaworthiness",
+        "Shippers and passengers presume legal requisites",
+        "Shipper owes ordinary diligence; may presume seaworthiness"
+      ],
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, Third: whether the charterer is liable under the Civil Code",
+        "excerpt": "The charterer of a vessel has no obligation before transporting its cargo to ensure that the vessel it chartered complied with all legal requirements. the duty rests upon the common carrier simply for being engaged in \"public service.\" … The relationship between the parties in this case is governed by special laws. Because of the implied warranty of seaworthiness, shippers of goods, when transacting with common carriers, are not expected to inquire into the vessel's seaworthiness, genuineness of its licenses and compliance with all maritime laws. … Considering the nature of transportation business, passengers and shippers alike customarily presume that common carriers possess all the legal requisites in its operation. Thus, the nature of the obligation of Caltex demands ordinary diligence like any other shipper in shipping his cargoes. … Caltex and Vector Shipping Corporation had been doing business since 1985, or for about two years before the tragic incident occurred in 1987. Past services rendered showed no reason for Caltex to observe a higher degree of diligence. Clearly, as a mere voyage charterer, Caltex had the right to presume that the ship was seaworthy as even the Philippine Coast Guard itself was convinced of its seaworthiness."
+      }
+    },
+    {
+      "id": "q-1366",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "Ana's company needs to move its cargo by sea using Ben's vessel. (a) Ana's company hires the vessel for one voyage; Ben's master and crew sail it, and Ben pays their wages and maintains the ship. (b) Ana's company instead takes the vessel under a bareboat charter and puts its own master and crew aboard. In each case, the vessel's negligent navigation causes a collision that injures third persons. Who bears the responsibilities of ownership toward the third persons? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Ben. This is a voyage charter, a contract of affreightment, which provides for the hire of the vessel only and leaves the general owner in possession of the ship as owner for the voyage; the rights and responsibilities of ownership rest on the owner, and the charterer is free from liability to third persons in respect of the ship. Ben also remains a common carrier, since a voyage charter does not convert a common carrier into a private one. (b) Ana's company. Under a demise or bareboat charter, the charterer mans the vessel with its own people and becomes, in effect, the owner for the voyage or service stipulated, subject to liability for damages caused by negligence.",
+        "legalBasis": "In Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., \"[u]nder a demise or bareboat charter on the other hand, the charterer mans the vessel with his own people and becomes, in effect, the owner for the voyage or service stipulated, subject to liability for damages caused by negligence. If the charter is a contract of affreightment ... the charterer is free from liability to third persons in respect of the ship.\"",
+        "application": "(a) Ben keeps possession and his crew sails. (b) Ana's company mans and controls the vessel.",
+        "conclusion": "(a) The shipowner; (b) the bareboat charterer. **Bar trap:** whether the charterer answers to third persons turns on who mans and possesses the vessel."
+      },
+      "keyPoints": [
+        "Voyage charter: contract of affreightment",
+        "Owner keeps possession; bears ownership responsibilities",
+        "Charterer free from liability to third persons",
+        "Bareboat: charterer mans the vessel, owner for the voyage",
+        "Bareboat charterer liable for damages caused by negligence"
+      ],
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, First and Second: kinds of charter and their effects",
+        "excerpt": "Under a demise or bareboat charter on the other hand, the charterer mans the vessel with his own people and becomes, in effect, the owner for the voyage or service stipulated, subject to liability for damages caused by negligence. If the charter is a contract of affreightment, which leaves the general owner in possession of the ship as owner for the voyage, the rights and the responsibilities of ownership rest on the owner. the charterer is free from liability to third persons in respect of the ship. … In this case, the charter party agreement did not convert the common carrier into a private carrier. the parties entered into a voyage charter, which retains the character of the vessel as a common carrier."
+      }
+    },
+    {
+      "id": "q-1367",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "Carla, a passenger, and Dan, who shipped goods, boarded and loaded on a common carrier's vessel without checking its papers or its crew's licenses. The vessel turned out to be undermanned and its engineer unlicensed, and it sank. The carrier argues that Carla and Dan were careless in not inspecting the ship and its crew before the voyage. (a) What does the carrier impliedly warrant, and when is a vessel seaworthy? (b) Is the carrier's argument valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Under the Carriage of Goods by Sea Act, the carrier is bound, before and at the beginning of the voyage, to exercise due diligence to make the ship seaworthy and to properly man, equip and supply it; carriers are thus deemed to warrant impliedly the seaworthiness of the ship. A vessel is seaworthy when it is adequately equipped for the voyage and manned with a sufficient number of competent officers and crew; failure to keep it seaworthy breaches the duty under Article 1755. (b) No. The business of common carriers is impressed with a special public duty; the public must rely on their care and skill, so a passenger or shipper is under no obligation to inspect the ship and its crew, the carrier being obliged by law to warrant seaworthiness impliedly. Requiring passengers to check papers and qualifications every time they board would be an absurdity in a business where time is of the essence.",
+        "legalBasis": "In Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., \"the carriers are deemed to warrant impliedly the seaworthiness of the ship. For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew.\" \"[A] passenger or a shipper of goods is under no obligation to conduct an inspection of the ship and its crew.\"",
+        "application": "An undermanned ship with an unlicensed engineer breached the warranty; the passenger and shipper had no duty to inspect.",
+        "conclusion": "The carrier's argument fails. **Bar trap:** the duty to verify seaworthiness is the carrier's; it cannot shift it to those who rely on it."
+      },
+      "keyPoints": [
+        "COGSA: due diligence to make the ship seaworthy and properly manned",
+        "Implied warranty of seaworthiness",
+        "Seaworthy: adequately equipped and sufficiently, competently manned",
+        "Business impressed with a special public duty",
+        "Passengers and shippers need not inspect"
+      ],
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, Second: the implied warranty of seaworthiness",
+        "excerpt": "Under the Carriage of Goods by Sea Act : Sec. 3. (1) the carrier shall be bound before and at the beginning of the voyage to exercise due diligence to — (a) Make the ship seaworthy; (b) Properly man, equip, and supply the ship; x x x x x x x x x Thus, the carriers are deemed to warrant impliedly the seaworthiness of the ship. For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew. the failure of a common carrier to maintain in seaworthy condition the vessel involved in its contract of carriage is a clear breach of its duty prescribed in Article 1755 of the Civil Code. The provisions owed their conception to the nature of the business of common carriers. This business is impressed with a special public duty. the public must of necessity rely on the care and skill of common carriers in the vigilance over the goods and safety of the passengers, especially because with the modern development of science and invention, transportation has become more rapid, more complicated and somehow more hazardous. for these reasons, a passenger or a shipper of goods is under no obligation to conduct an inspection of the ship and its crew, the carrier being obliged by law to impliedly warrant its seaworthiness. … By the same token, we cannot expect passengers to inquire every time they board a common carrier, whether the carrier possesses the necessary papers or that all the carrier's employees are qualified. Such a practice would be an absurdity in a business where time is always of the essence."
+      }
+    },
+    {
+      "id": "q-1368",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "According to Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., the respective rights and duties of a shipper and the carrier depend on",
+      "choices": {
+        "A": "whether the carrier is public or private.",
+        "B": "the value of the cargo.",
+        "C": "whether the contract of carriage is a bill of lading or equivalent shipping documents, or a charter party or similar contract.",
+        "D": "the nationality of the vessel."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"The respective rights and duties of a shipper and the carrier depends not on whether the carrier is public or private, but on whether the contract of carriage is a bill of lading or equivalent shipping documents on the one hand, or a charter party or similar contract on the other.\" **A is what the Court rejected as the test.** **B and D** are not mentioned. **Bar trap:** read this with the cases holding that only a bareboat charter makes a common carrier private.",
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, First: the charterer has no liability",
+        "excerpt": "The respective rights and duties of a shipper and the carrier depends not on whether the carrier is public or private, but on whether the contract of carriage is a bill of lading or equivalent shipping documents on the one hand, or a charter party or similar contract on the other."
+      }
+    },
+    {
+      "id": "q-1369",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc. lists the three main categories of charter parties as",
+      "choices": {
+        "A": "demise or bareboat, time charter, and voyage charter.",
+        "B": "private, public, and mixed charter.",
+        "C": "gross, net, and bareboat charter.",
+        "D": "coastwise, overseas, and inland charter."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"Charter parties fall into three main categories: (1) Demise or bareboat, (2) time charter, (3) voyage charter.\" Time and voyage charters are contracts of affreightment, which hire the vessel only. **B, C and D** are not the categories given. **Bar trap:** only the demise or bareboat charter includes the crew.",
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, Second: kinds of charter parties",
+        "excerpt": "Charter parties fall into three main categories: (1) Demise or bareboat, (2) time charter, (3) voyage charter."
+      }
+    },
+    {
+      "id": "q-1370",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Charter Party",
+      "prompt": "Under Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., what diligence does a voyage charterer owe in shipping its cargo on a common carrier?",
+      "choices": {
+        "A": "Extraordinary diligence, including inspecting the vessel's licenses.",
+        "B": "Ordinary diligence like any other shipper; it may presume the ship seaworthy.",
+        "C": "The same diligence as the carrier.",
+        "D": "No diligence at all."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[T]he nature of the obligation of Caltex demands ordinary diligence like any other shipper,\" and \"as a mere voyage charterer, Caltex had the right to presume that the ship was seaworthy.\" **A and C are wrong:** \"shippers of goods ... are not expected to inquire into the vessel's seaworthiness, genuineness of its licenses.\" **D is wrong:** ordinary diligence is still owed. **Bar trap:** the carrier, not the shipper, warrants seaworthiness.",
+      "caseIds": [
+        "case-0134"
+      ],
+      "source": {
+        "caseTitle": "Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., et al.",
+        "grNumber": "G.R. No. 131166",
+        "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131166_1999.html",
+        "part": "Decision, Third: the shipper's diligence",
+        "excerpt": "Thus, the nature of the obligation of Caltex demands ordinary diligence like any other shipper in shipping his cargoes. … Clearly, as a mere voyage charterer, Caltex had the right to presume that the ship was seaworthy as even the Philippine Coast Guard itself was convinced of its seaworthiness."
       }
     }
   ]
