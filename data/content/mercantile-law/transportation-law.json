@@ -91,6 +91,21 @@
       "ruling": "The petition was denied. (1) Loadstar is a common carrier. A certificate of public convenience is not necessary, and the carriage's public character is not altered because it was periodic, occasional, episodic or unscheduled. Home Insurance and the cases following it did not apply: there was no charter party, the bills of lading described the vessel as a general cargo carrier, and carrying one shipper's cargo was coincidental, especially as the vessel also carried passengers. (2) The vessel was unseaworthy, being undermanned; a seaworthy vessel must be adequately equipped and manned with enough competent officers and crew. The limited liability doctrine does not apply where the owner was negligent, as Loadstar was in sailing an unseaworthy vessel despite knowing of an approaching typhoon. The \"owner's risk\" stipulation reduced the carrier's liability below extraordinary diligence and was void, so MIC as subrogee acquired all the shipper's rights. The claim had not prescribed: the Carriage of Goods by Sea Act's one-year period applies suppletorily, also to the insurer, and a stipulation shortening it is void.",
       "keyDoctrine": "A certificate of public convenience is not needed to be a common carrier, and occasional or unscheduled carriage keeps its public character. Carrying one shipper's cargo by coincidence, with no charter party, does not make a general cargo carrier private. A vessel is seaworthy only if adequately equipped and manned with a sufficient number of competent officers and crew. The limited liability doctrine does not apply where the shipowner was negligent. Of three kinds of bill of lading stipulations, those exempting the carrier from liability for its own negligence or limiting it unqualifiedly to an agreed valuation are void; one limiting liability to an agreed valuation unless the shipper declares a higher value and pays a higher freight is valid. An \"owner's risk\" clause is void. COGSA's one-year period applies suppletorily, also to the insurer, and a stipulation shortening it is void.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131621_1999.html"
+    },
+    {
+      "id": "case-0114",
+      "status": "draft",
+      "name": "Calvo v. UCPB General Insurance Co., Inc.",
+      "grNumber": "G.R. No. 148496",
+      "year": 2002,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Virgines Calvo, owner of Transorient Container Terminal Services, a customs broker, contracted with San Miguel Corporation to move reels of paper and liner board from the Manila port to SMC's warehouse in Ermita. The cargo, in 30 metal vans, was unloaded to the arrastre operator, and Calvo withdrew it without exception or protest and delivered it to SMC. Surveyors found 18 reels wet, stained or torn, with damage of ₱93,112. The insurer, UCPB, paid SMC and sued Calvo as subrogee. Calvo argued that she was a private carrier, offering her services only to select parties, and that the damage happened while the goods were with the vessel or the arrastre operator, which kept some damaged containers in the open air.",
+      "issue": "(1) Is a customs broker that transports goods for clients a common carrier? (2) Is she liable for the damage?",
+      "ruling": "The decision holding Calvo liable was affirmed. (1) She is a common carrier. Following De Guzman, Article 1732 does not distinguish a carrier serving a narrow segment of the public, and there is greater reason to so hold because transporting goods is an integral part of her business; otherwise those who deal with her would lose the law's protection. (2) Extraordinary diligence over goods requires the carrier to know and follow the precautions needed to avoid damage, to use all reasonable means to ascertain the nature of the goods, and to exercise due care in handling and stowing them. The cargo was received from the arrastre in good order, without exception, and delivered damaged, so the damage is presumed to have occurred in her custody. To prove extraordinary diligence she must do more than show that someone else might be responsible. Nor does Article 1734(4) exempt her: a carrier that accepts goods without protest despite known or apparent defects in the packing or containers is not relieved of liability. The presumption of negligence under Article 1735 stands.",
+      "keyDoctrine": "A customs broker whose business includes transporting goods for clients is a common carrier, though it serves only select parties. Extraordinary diligence over goods requires knowing and following the precautions to avoid damage, using all reasonable means to ascertain the goods' nature, and exercising due care in handling and stowage. To overcome the presumption of negligence the carrier must do more than show the possibility that another party caused the damage. Under Article 1734(4), a carrier that accepts goods without protest or exception despite defects in the packing or containers known to it or apparent upon ordinary observation is not relieved of liability.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html"
     }
   ],
   "questions": [
@@ -1335,6 +1350,213 @@
         "url": "https://lawphil.net/judjuris/juri1999/sep1999/gr_131621_1999.html",
         "part": "Decision, on the second assigned error (limited liability)",
         "excerpt": "the doctrine of limited liability does not apply where there was negligence on the part of the vessel owner or agent. LOADSTAR was at fault or negligent in not maintaining a seaworthy vessel and in having allowed its vessel to sail despite knowledge of an approaching typhoon."
+      }
+    },
+    {
+      "id": "q-1224",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A customs broker and warehouseman, sued for damage to cargo it hauled from the pier to a client's warehouse, argues that it is a private carrier because it does not indiscriminately hold out its services to the public but offers them only to select parties with whom it contracts. Is the argument correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Article 1732 makes no distinction between one whose principal business is carrying and one who does so only as an ancillary activity, nor between a carrier offering its services to the general public and one who offers services or solicits business only from a narrow segment of the general population. There is greater reason to hold the broker a common carrier because the transportation of goods is an integral part of its business; to uphold its contention would deprive those with whom it contracts of the protection the law affords them.",
+        "legalBasis": "In Calvo v. UCPB General Insurance Co., the Court applied De Guzman v. Court of Appeals and held: \"There is greater reason for holding petitioner to be a common carrier because the transportation of goods is an integral part of her business. To uphold petitioner's contention would be to deprive those with whom she contracts the protection which the law affords them.\"",
+        "application": "Hauling clients' cargo from the pier is part and parcel of the broker's business.",
+        "conclusion": "The broker is a common carrier bound to extraordinary diligence. **Bar trap:** serving only select clients does not make a private carrier; the law does not distinguish a narrow segment of the public."
+      },
+      "keyPoints": [
+        "Art. 1732: no distinction for ancillary carriage",
+        "No distinction for a narrow segment of the public",
+        "Transportation is an integral part of the broker's business",
+        "Otherwise customers would lose the law's protection"
+      ],
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "Neither does Article 1732 distinguish between a carrier offering its services to the \"general public,\" i.e., the general community or population, and one who offers services or solicits business only from a narrow segment of the general population. … There is greater reason for holding petitioner to be a common carrier because the transportation of goods is an integral part of her business. To uphold petitioner's contention would be to deprive those with whom she contracts the protection which the law affords them notwithstanding the fact that the obligation to carry goods for her customers, as already noted, is part and parcel of petitioner's business."
+      }
+    },
+    {
+      "id": "q-1225",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "(a) What does extraordinary diligence in the vigilance over goods require of a common carrier? (b) A carrier accepted containers from a port operator without protest or exception, although some of the containers were visibly cracked and dented. The goods inside were found wet. May the carrier escape liability under Article 1734(4) of the Civil Code (the character of the goods or defects in the packing or in the containers)? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) It requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of, the goods entrusted to it; to render service with the greatest skill and foresight; to use all reasonable means to ascertain the nature and characteristic of goods tendered for shipment; and to exercise due care in their handling and stowage, including such methods as their nature requires. (b) No. If the defects in the containers are known to the carrier or its employees or apparent upon ordinary observation, but it nevertheless accepts them without protest or exception, it is not relieved of liability for the resulting damage.",
+        "legalBasis": "In Calvo v. UCPB General Insurance Co., quoting Compania Maritima: extraordinary diligence \"requires common carriers to render service with the greatest skill and foresight and 'to use all reasonable means to ascertain the nature and characteristic of goods tendered for shipment, and to exercise due care in the handling and stowage.'\" On Article 1734(4): \"if the improper packing or ... the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception ... he is not relieved of liability.\"",
+        "application": "The cracks and dents were apparent, and the carrier accepted the containers without exception.",
+        "conclusion": "(b) The carrier is liable. **Bar trap:** defective containers are an exempting cause only if the carrier did not accept them knowing of, or able to see, the defect."
+      },
+      "keyPoints": [
+        "Know and follow the precautions to avoid damage",
+        "Greatest skill and foresight",
+        "Ascertain the nature of the goods; due care in handling and stowage",
+        "Apparent defects accepted without protest: no exemption",
+        "Presumption of negligence (Art. 1735) stands"
+      ],
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on extraordinary diligence and Art. 1734(4)",
+        "excerpt": "The extraordinary diligence in the vigilance over the goods tendered for shipment requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of the goods entrusted to it for sale, carriage and delivery. It requires common carriers to render service with the greatest skill and foresight and \"to use all reasonable means to ascertain the nature and characteristic of goods tendered for shipment, and to exercise due care in the handling and stowage, including such methods as their nature requires.\" … For this provision to apply, the rule is that if the improper packing or, in this case, the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for damage resulting therefrom. In this case, petitioner accepted the cargo without exception despite the apparent defects in some of the container vans."
+      }
+    },
+    {
+      "id": "q-1226",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana runs a trucking service that hauls shipping containers from the pier for anyone who books her. She withdrew a client's containers from the port operator without noting any damage and delivered them, thirty minutes later, to the client's warehouse, where the goods inside were found torn and wet. Sued, Ana argues only that the damage could have happened earlier, while the goods were on the ship or with the port operator. Will her defense prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Having received the goods without exception, that is, in good order, and delivered them damaged, she is presumed to have been at fault, since the damage is presumed to have occurred while the goods were in her possession, and a common carrier is presumed negligent when goods are lost, destroyed or deteriorated (Article 1735). To prove the exercise of extraordinary diligence, she must do more than merely show the possibility that some other party could be responsible for the damage; she must prove that she used all reasonable means to ascertain the nature and characteristic of the goods and exercised due care in handling them.",
+        "legalBasis": "In Calvo v. UCPB General Insurance Co., \"to prove the exercise of extraordinary diligence, petitioner must do more than merely show the possibility that some other party could be responsible for the damage. It must prove that it used 'all reasonable means to ascertain the nature and characteristic of goods tendered for [transport] and that [it] exercise[d] due care in the handling [thereof].'\"",
+        "application": "Ana took the containers without exception and offers only a possibility that someone else caused the damage.",
+        "conclusion": "Ana is liable. **Bar trap:** a short trip or a plausible earlier culprit does not rebut the presumption; the carrier must prove its own extraordinary diligence."
+      },
+      "keyPoints": [
+        "Received in good order (without exception), delivered damaged",
+        "Damage presumed to have occurred in her custody",
+        "Presumption of negligence (Art. 1735)",
+        "Showing another party might be responsible is not enough",
+        "Must prove her own extraordinary diligence"
+      ],
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on petitioner's liability for the damage",
+        "excerpt": "To put it simply, the defendant-appellant received the shipment in good order and condition and delivered the same to the consignee damaged. We can only conclude that the damages to the cargo occurred while it was in the possession of the defendant-appellant. … Anent petitioner's insistence that the cargo could not have been damaged while in her custody as she immediately delivered the containers to SMC's compound, suffice it to say that to prove the exercise of extraordinary diligence, petitioner must do more than merely show the possibility that some other party could be responsible for the damage. It must prove that it used \"all reasonable means to ascertain the nature and characteristic of goods tendered for [transport] and that [it] exercise[d] due care in the handling [thereof].\" Petitioner failed to do this."
+      }
+    },
+    {
+      "id": "q-1227",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben's company carries cargo for the public. (a) It accepted a crate whose broken slats anyone could see, without making any note or protest, and the goods inside were damaged because of the broken crate. (b) In another shipment, it accepted a crate that looked sound, but whose inside lining was defective in a way neither Ben's staff knew of nor could see on ordinary observation, and the goods were damaged because of that hidden defect. In which case may Ben's company invoke the exempting cause of defects in the packing or containers? Explain.",
+      "suggestedAnswer": {
+        "answer": "Only in (b), if it proves that the damage was due to the defect. Article 1734(4) exempts a common carrier from liability when the loss or deterioration is due to the character of the goods or defects in the packing or in the containers. But if the improper packing or defect is known to the carrier or its employees or apparent upon ordinary observation, and it nevertheless accepts the goods without protest or exception, it is not relieved of liability. In (a) the defect was apparent and accepted without protest; in (b) it was neither known nor apparent upon ordinary observation.",
+        "legalBasis": "Article 1734(4), quoted in Calvo v. UCPB General Insurance Co.: common carriers are responsible \"unless the same is due to any of the following causes only: ... (4) The character of the goods or defects in the packing or in the containers.\" \"[I]f the improper packing or ... the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability.\"",
+        "application": "(a) Visible defect accepted without protest. (b) A hidden defect neither known nor apparent.",
+        "conclusion": "(a) Liable; (b) may invoke Art. 1734(4) on proof that the defect caused the damage. **Bar trap:** the exemption is lost by accepting a known or visible defect without protest, not by the defect itself."
+      },
+      "keyPoints": [
+        "Art. 1734(4): defects in packing or containers can exempt",
+        "Not if known or apparent upon ordinary observation",
+        "And accepted without protest or exception",
+        "Hidden defect: exemption available on proof of causation"
+      ],
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on Art. 1734(4)",
+        "excerpt": "Common carriers are responsible for the loss, destruction, or deterioration of the goods, unless the same is due to any of the following causes only: … (4) The character of the goods or defects in the packing or in the containers. … For this provision to apply, the rule is that if the improper packing or, in this case, the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for damage resulting therefrom."
+      }
+    },
+    {
+      "id": "q-1228",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "As explained in Calvo v. UCPB General Insurance Co., extraordinary diligence in the vigilance over goods requires the common carrier to",
+      "choices": {
+        "A": "insure the goods for their full value.",
+        "B": "inspect the contents of every container personally.",
+        "C": "use all reasonable means to ascertain the nature and characteristic of the goods tendered for shipment, and exercise due care in their handling and stowage.",
+        "D": "exercise only the diligence of a good father of a family."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It requires common carriers \"to render service with the greatest skill and foresight and 'to use all reasonable means to ascertain the nature and characteristic of goods tendered for shipment, and to exercise due care in the handling and stowage.'\" **A and B** are not what the decision requires. **D is wrong:** that is ordinary diligence. **Bar trap:** extraordinary diligence is about the carrier's own precautions, skill and care, not insurance.",
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on extraordinary diligence",
+        "excerpt": "It requires common carriers to render service with the greatest skill and foresight and \"to use all reasonable means to ascertain the nature and characteristic of goods tendered for shipment, and to exercise due care in the handling and stowage, including such methods as their nature requires.\""
+      }
+    },
+    {
+      "id": "q-1229",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A carrier received goods in good order and delivered them damaged. Under Calvo v. UCPB General Insurance Co., which is enough to overcome the presumption of its negligence?",
+      "choices": {
+        "A": "Proof that the trip was short.",
+        "B": "Proof that it used all reasonable means to ascertain the nature of the goods and exercised due care in handling them.",
+        "C": "Proof that another party could possibly have caused the damage.",
+        "D": "Proof that it holds a license as a customs broker."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The carrier \"must prove that it used 'all reasonable means to ascertain the nature and characteristic of goods tendered for [transport] and that [it] exercise[d] due care in the handling [thereof].'\" **C is wrong:** it \"must do more than merely show the possibility that some other party could be responsible.\" **A and D** do not prove diligence. **Bar trap:** pointing to a possible culprit is not proof of one's own diligence.",
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on petitioner's liability for the damage",
+        "excerpt": "to prove the exercise of extraordinary diligence, petitioner must do more than merely show the possibility that some other party could be responsible for the damage. It must prove that it used \"all reasonable means to ascertain the nature and characteristic of goods tendered for [transport] and that [it] exercise[d] due care in the handling [thereof].\""
+      }
+    },
+    {
+      "id": "q-1230",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Calvo v. UCPB General Insurance Co., a common carrier that accepts goods without protest or exception, despite a defect in the container known to its employees or apparent upon ordinary observation,",
+      "choices": {
+        "A": "is fully exempt under Article 1734(4).",
+        "B": "is liable only for half of the damage.",
+        "C": "is liable only if the shipper proves the carrier's negligence.",
+        "D": "is not relieved of liability for damage resulting from the defect."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** If the defect \"is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for damage resulting therefrom.\" **A is the opposite.** **B is wrong:** the decision applies no such sharing. **C is wrong:** the carrier is presumed negligent (Art. 1735). **Bar trap:** note the defect on acceptance, or lose the exemption.",
+      "caseIds": [
+        "case-0114"
+      ],
+      "source": {
+        "caseTitle": "Calvo v. UCPB General Insurance Co., Inc.",
+        "grNumber": "G.R. No. 148496",
+        "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
+        "part": "Decision, on Art. 1734(4)",
+        "excerpt": "For this provision to apply, the rule is that if the improper packing or, in this case, the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for damage resulting therefrom."
       }
     }
   ]
