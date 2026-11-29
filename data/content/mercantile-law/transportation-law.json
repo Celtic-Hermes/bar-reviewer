@@ -361,6 +361,21 @@
       "ruling": "The Court of Appeals was affirmed, except that the demurrage was deleted. (1) The true test of a common carrier is carriage, if it has space, for all who opt to avail of its service for a fee; one that does not qualify is a private carrier, the charter party being the most typical form of private carriage. The parties' rights were governed primarily by their charter party, and in private carriage the parties may stipulate terms that lessen or remove the protection the Civil Code gives in common carriage. Under the contract and Articles 361 and 362 of the Code of Commerce, NSC had to prove VSI's willful negligence or lack of due diligence to make the vessel seaworthy; a private carrier is not presumed negligent, and loss in its custody does not shift the burden of proof. NSC failed: the vessel was drydocked, inspected and cleared, and the damage was caused by NSC's own stevedores, who covered the open hatches with mere tents during rains. (2) NSC's obligation to insure was separate from VSI's liability and did not affect NSC's right to sue. (3) Demurrage is compensation for the vessel's detention beyond the laytime; since laytime was on a weather working days basis, bad weather tolled it, so NSC owed no demurrage. Attorney's fees are not awarded merely because a party was compelled to litigate.",
       "keyDoctrine": "The true test of a common carrier is carriage, if it has space, for all who opt to avail of its service for a fee; a charter party is the most typical form of private carriage. In private carriage, the parties' stipulations govern, and they may lessen or remove the protection that the Civil Code gives in common carriage. Against a private carrier, the plaintiff must prove negligence or unseaworthiness; loss in the carrier's custody does not shift the burden (Code of Commerce Arts. 361-362). A vessel is not liable for damage caused by stevedores for whom its crew had no responsibility. Demurrage compensates the shipowner for the vessel's detention beyond the laytime; laytime on a weather working days basis is tolled by bad weather, while running days are not.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/dec1997/gr_112287_1997.html"
+    },
+    {
+      "id": "case-0132",
+      "status": "draft",
+      "name": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 102316",
+      "year": 1997,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "facts": "Valenzuela Hardwood agreed with Seven Brothers Shipping, under a charter party, to carry 940 lauan logs from Isabela to Manila on the M/V Seven Ambassador. The charter party stated that the \"owners shall not be responsible for loss, split, short-landing, breakages and any kind of damages to the cargo.\" The vessel sank, and the logs were lost; it was undisputed that the cause was the captain's negligence in stowing and securing the logs, and that Seven Brothers acted as a private carrier. Valenzuela sued its insurer and Seven Brothers. The trial court voided the stipulation under Article 1745 and held Seven Brothers alternatively liable; the Court of Appeals upheld the stipulation and absolved Seven Brothers.",
+      "issue": "Is a charter party stipulation exempting a private carrier from liability for loss of the cargo, even when caused by its captain's negligence, valid?",
+      "ruling": "Yes; the petition was denied. Since Seven Brothers was a private carrier, Article 1745 and the Civil Code's other provisions on common carriers do not apply unless the parties expressly stipulate them. In private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, even for loss caused by the captain's negligence; such a stipulation is valid under Article 1306, being freely entered into and not contrary to law, morals, good customs, public order or public policy, and it is not a contract of adhesion. Following Home Insurance, the public policy on common carriers has no force where the general public is not involved: the riding public merely adheres to a carrier's terms, but a charterer can freely negotiate, and the stipulated liabilities determine the charter price. The charterer's rights under Articles 586 and 587 of the Code of Commerce are patrimonial and were waived under Article 6. Articles 1170 and 1173 apply only to an obligor, and the obligation to bear the loss had been validly shifted to the charterer; the ordinary diligence of Article 362 of the Code of Commerce may be modified in private carriage. An insurer's payment does not by itself bar the insured from recovering any deficiency from the wrongdoer (Art. 2207).",
+      "keyDoctrine": "In a contract of private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, exempting the shipowner from liability even for loss caused by the captain's negligence; Article 1745 and the Civil Code's provisions on common carriers do not apply unless expressly stipulated. The reason for the strict rules (protecting the public that merely adheres to a carrier's terms) is absent in private carriage. The charterer's rights under Articles 586 and 587 of the Code of Commerce are patrimonial and may be waived. If the insurer's payment does not fully cover the loss, the insured may recover the deficiency from the wrongdoer (Art. 2207).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html"
     }
   ],
   "questions": [
@@ -5347,6 +5362,214 @@
         "url": "https://lawphil.net/judjuris/juri1997/dec1997/gr_112287_1997.html",
         "part": "The Court's Ruling, on the burden of proof against a private carrier",
         "excerpt": "In an action against a private carrier for loss of, or injury to, cargo, the burden is on the plaintiff to prove that the carrier was negligent or unseaworthy, and the fact that the goods were lost or damaged while in the carrier's custody does not put the burden of proof on the carrier."
+      }
+    },
+    {
+      "id": "q-1350",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "A shipowner carried a company's logs as a private carrier under a charter party stating that the owners \"shall not be responsible for loss, split, short-landing, breakages and any kind of damages to the cargo.\" The vessel sank because the captain negligently stowed and secured the logs. The company argues that the stipulation is void under Article 1745 of the Civil Code as contrary to public policy. Is the stipulation valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Since the shipowner acted as a private carrier, Article 1745 and the other Civil Code provisions on common carriers may not be applied unless expressly stipulated by the parties. In a contract of private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, exempting the shipowner from liability for loss or damage caused even by the negligence of the ship captain. Under Article 1306, such a stipulation is valid because it is freely entered into and is not contrary to law, morals, good customs, public order or public policy; it is not even a contract of adhesion. Private carriage does not involve the general public, so the stringent provisions protecting the public cannot justifiably be applied, and the public policy in them is not contravened by stipulations that lessen or remove that protection.",
+        "legalBasis": "In Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, \"[i]n a contract of private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, exempting the shipowner from liability for loss of or damage to the cargo caused even by the negligence of the ship captain.\"",
+        "application": "The carriage was private, and the clause was freely agreed in the charter party.",
+        "conclusion": "The stipulation is valid; the shipowner is not liable. **Bar trap:** Article 1745 lists clauses void for common carriers; it does not reach private carriage unless the parties adopt it."
+      },
+      "keyPoints": [
+        "Private carrier: Civil Code common carrier rules not applied unless stipulated",
+        "Responsibility may rest solely on the charterer",
+        "Even for the captain's negligence",
+        "Valid under Art. 1306; not a contract of adhesion",
+        "No general public involved, so no public policy violated"
+      ],
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on the validity of the stipulation",
+        "excerpt": "As adverted to earlier, it is undisputed that private respondent had acted as a private carrier in transporting petitioner's lauan logs. Thus, Article 1745 and other Civil Code provisions on common carriers which were cited by petitioner may not be applied unless expressly stipulated by the parties in their charter party. In a contract of private carriage, the parties may validly stipulate that responsibility for the cargo rests solely on the charterer, exempting the shipowner from liability for loss of or damage to the cargo caused even by the negligence of the ship captain. Pursuant to Article 1306 of the Civil Code, such stipulation is valid because it is freely entered into by the parties and the same is not contrary to law, morals, good customs, public order, or public policy. Indeed, their contract of private carriage is not even a contract of adhesion. We stress that in a contract of private carriage, the parties may freely stipulate their duties and obligations which perforce would be binding on them. Unlike in a contract involving a common carrier, private carriage does not involve the general public. Hence, the stringent provisions of the Civil Code on common carriers protecting the general public cannot justifiably be applied to a ship transporting commercial goods as a private carrier. Consequently, the public policy embodied therein is not contravened by stipulations in a charter party that lessen or remove the protection given by law in contracts involving common carriers."
+      }
+    },
+    {
+      "id": "q-1351",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "A charterer whose cargo was lost through the captain's negligence argues that a charter party clause exempting the private-carrier shipowner from all liability is void because (1) Articles 586 and 587 of the Code of Commerce give it the right to recover from the shipowner and ship agent for the captain's acts, and (2) Articles 1170 and 1173 of the Civil Code make an obligor liable for negligence and require at least a good father's diligence. Are these arguments correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. (1) Whatever rights the charterer had under Articles 586 and 587 of the Code of Commerce were waived when it entered into the charter party. Under Article 6 of the Civil Code, rights may be waived unless the waiver is contrary to law, public order, public policy, morals or good customs, or prejudicial to a person with a right recognized by law; patrimonial rights, unlike rights to personality and family rights, may generally be waived, and these rights are patently patrimonial. The contract of private carriage binds only the parties and does not affect the general public or third persons. (2) Articles 1170 and 1173 apply only to the obligor; the shipowner is not an obligor in respect of the cargo, because the obligation to bear the loss was validly shifted to the charterer. Moreover, Article 362 of the Code of Commerce provides the standard of ordinary diligence for carriage of goods, and that standard may be modified in a contract of private carriage.",
+        "legalBasis": "In Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, \"[b]eing patently and undoubtedly patrimonial, petitioner's right conferred under said articles may be waived.\" \"Private Respondent Seven Brothers is not an obligor in respect of the cargo, for this obligation to bear the loss was shifted to petitioner by virtue of the charter party.\"",
+        "application": "The charterer agreed to bear the loss itself.",
+        "conclusion": "Both arguments fail. **Bar trap:** the right to sue under the Code of Commerce is a waivable patrimonial right, not a matter of public policy, in private carriage."
+      },
+      "keyPoints": [
+        "Code of Commerce rights waived by the charter party",
+        "Art. 6: patrimonial rights may be waived",
+        "Arts. 1170 and 1173 apply only to the obligor",
+        "Obligation to bear the loss shifted to the charterer",
+        "Art. 362 ordinary diligence may be modified in private carriage"
+      ],
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, other arguments: Code of Commerce and Articles 1170 and 1173",
+        "excerpt": "We are not persuaded. Whatever rights petitioner may have under the aforementioned statutory provisions were waived when it entered into the charter party. Article 6 of the Civil Code provides that \"(r)ights may be waived, unless the waiver is contrary to law, public order, public policy, morals, or good customs, or prejudicial to a person with a right recognized by law.\" As a general rule, patrimonial rights may be waived as opposed to rights to personality and family rights which may not be made the subject of waiver. Being patently and undoubtedly patrimonial, petitioner's right conferred under said articles may be waived. … The Court notes that the foregoing articles are applicable only to the obligor or the one with an obligation to perform. In the instant case, Private Respondent Seven Brothers is not an obligor in respect of the cargo, for this obligation to bear the loss was shifted to petitioner by virtue of the charter party. This shifting of responsibility, as earlier observed, is not void. … In the instant case, Article 362 of the Code of Commerce provides the standard of ordinary diligence for the carriage of goods by a carrier. The standard of diligence under this statutory provision may, however, be modified in a contract of private carriage as the petitioner and private respondent had done in their charter party."
+      }
+    },
+    {
+      "id": "q-1352",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Ben's shipping company carries cargo. (a) Under a charter party negotiated with Ana's trading company for one shipment, which was private carriage, the parties agreed that Ben's company would not be responsible for any damage to the cargo, even from the crew's negligence, in exchange for a lower freight rate. (b) Separately, Ben's company, acting as a common carrier, prints the same clause in small type on the standard bill of lading it issues to every member of the public who ships with it. In both cases, the crew's negligence damages the cargo. Is the clause valid in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Valid. In a contract of private carriage, the parties may freely stipulate their duties and obligations, including placing responsibility for the cargo solely on the charterer even for the crew's negligence. A charterer is not like the general public: it can, and usually does, enter into a free and voluntary agreement, and the stipulated obligations and liabilities determine the price of the charter; in exchange for convenience and economy it may set aside the protection of the law on common carriers, taking a normal business risk. (b) Void. The general public enters into contracts with common carriers without a hand or a voice in their preparation and merely adheres to them, so the law on common carriers extends its protective mantle against one-sided stipulations in tickets and other documents. Under Article 1745, a stipulation that the common carrier will not be liable for any loss, destruction or deterioration of the goods, or will not be responsible for the acts or omissions of its employees, is unreasonable, unjust and contrary to public policy.",
+        "legalBasis": "In Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, \"where the reason for the rule ceases, the rule itself does not apply. The general public enters into a contract of transportation with common carriers without a hand or a voice in the preparation thereof ... Compared to the general public, a charterer in a contract of private carriage is not similarly situated.\" Article 1745(2) and (5) list as void stipulations that the common carrier \"will not be liable for any loss, destruction, or deterioration of the goods\" and \"shall not be responsible for the acts or omissions of his or its employees.\"",
+        "application": "(a) A negotiated private charter with a lower price. (b) A standard form imposed on the public by a common carrier.",
+        "conclusion": "(a) Valid; (b) void. **Bar trap:** the same words are valid or void depending on whether the carriage is private or common."
+      },
+      "keyPoints": [
+        "Private carriage: parties may freely stipulate",
+        "Charterer can negotiate; liabilities affect the price",
+        "Charterer takes a normal business risk",
+        "Public merely adheres to a common carrier's terms",
+        "Art. 1745: such clauses void for common carriers"
+      ],
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on why the strict rules do not apply to private carriage",
+        "excerpt": "Art. 1745. Any of the following or similar stipulations shall be considered unreasonable, unjust and contrary to public policy: … (2) That the common carrier will not be liable for any loss, destruction, or deterioration of the goods; … (5) That the common carrier shall not be responsible for the acts or omissions of his or its employees; … Indeed, where the reason for the rule ceases, the rule itself does not apply. The general public enters into a contract of transportation with common carriers without a hand or a voice in the preparation thereof. The riding public merely adheres to the contract; even if the public wants to, it cannot submit its own stipulations for the approval of the common carrier. Thus, the law on common carriers extends its protective mantle against one-sided stipulations inserted in tickets, invoices or other documents over which the riding public has no understanding or, worse, no choice. Compared to the general public, a charterer in a contract of private carriage is not similarly situated. It can — and in fact it usually does — enter into a free and voluntary agreement. In practice, the parties in a contract of private carriage can stipulate the carrier's obligations and liabilities over the shipment which, in turn, determine the price or consideration of the charter. Thus, a charterer, in exchange for convenience and economy, may opt to set aside the protection of the law on common carriers. When the charterer decides to exercise this option, he takes a normal business risk."
+      }
+    },
+    {
+      "id": "q-1353",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Carla's cargo, worth ₱3,000,000, was insured for ₱2,000,000. It was lost through the fault of a carrier liable to her. Her insurer paid her ₱2,000,000. (a) May Carla still sue the carrier, and for how much? (b) What right does the insurer acquire? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes, for the ₱1,000,000 deficiency. The insurer's payment does not, by itself, necessarily preclude the insured from proceeding against the person who caused the loss. Under Article 2207, if the amount paid by the insurance company does not fully cover the injury or loss, the aggrieved party is entitled to recover the deficiency from the person causing the loss or injury. (b) The insurer, having indemnified Carla for the loss arising from the wrong or breach of contract, is subrogated to her rights against the wrongdoer or the person who violated the contract, to the extent of its payment.",
+        "legalBasis": "Article 2207 of the Civil Code, quoted in Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals: the insurance company \"shall be subrogated to the rights of the insured against the wrongdoer ... If the amount paid by the insurance company does not fully cover the injury or loss, the aggrieved party shall be entitled to recover the deficiency from the person causing the loss or injury.\"",
+        "application": "The insurance covered only two-thirds of the loss.",
+        "conclusion": "(a) Carla recovers ₱1,000,000 from the carrier; (b) the insurer is subrogated for ₱2,000,000. **Bar trap:** this assumes the carrier is liable; in the decided case, a valid exemption clause in private carriage meant the shipowner was not liable at all."
+      },
+      "keyPoints": [
+        "Insurer's payment does not by itself bar a suit against the wrongdoer",
+        "Insured recovers the deficiency (Art. 2207)",
+        "Insurer subrogated to the insured's rights",
+        "Only if the carrier is liable"
+      ],
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on the effect of the insurer's payment (Art. 2207)",
+        "excerpt": "It suffices to state that the Resolution of this Court dated June 2, 1995 affirming the liability of South Sea does not, by itself, necessarily preclude the petitioner from proceeding against private respondent. An aggrieved party may still recover the deficiency for the person causing the loss in the event the amount paid by the insurance company does not fully cover the loss. Article 2207 of the Civil Code provides: Art. 2207. If the plaintiff's property has been insured, and he has received indemnity for the insurance company for the injury or loss arising out of the wrong or breach of contract complained of, the insurance company shall be subrogated to the rights of the insured against the wrongdoer or the person who has violated the contract. If the amount paid by the insurance company does not fully cover the injury or loss, the aggrieved party shall be entitled to recover the deficiency form the person causing the loss or injury."
+      }
+    },
+    {
+      "id": "q-1354",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "According to Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, why do the stringent Civil Code rules on common carriers not apply to a charterer in private carriage?",
+      "choices": {
+        "A": "Because a charterer, unlike the general public that merely adheres to a carrier's terms, can freely negotiate the agreement, and the stipulated liabilities determine the charter price.",
+        "B": "Because private carriers are always more careful than common carriers.",
+        "C": "Because charter parties are not contracts.",
+        "D": "Because the Code of Commerce has repealed the Civil Code."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"Compared to the general public, a charterer in a contract of private carriage is not similarly situated. It can — and in fact it usually does — enter into a free and voluntary agreement ... the parties ... can stipulate the carrier's obligations and liabilities over the shipment which, in turn, determine the price.\" **B, C and D** are not the reasons. **Bar trap:** \"where the reason for the rule ceases, the rule itself does not apply.\"",
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on why the strict rules do not apply to private carriage",
+        "excerpt": "Compared to the general public, a charterer in a contract of private carriage is not similarly situated. It can — and in fact it usually does — enter into a free and voluntary agreement. In practice, the parties in a contract of private carriage can stipulate the carrier's obligations and liabilities over the shipment which, in turn, determine the price or consideration of the charter."
+      }
+    },
+    {
+      "id": "q-1355",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "In Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, the Court said that the standard of diligence for the carriage of goods by a private carrier under Article 362 of the Code of Commerce",
+      "choices": {
+        "A": "is extraordinary diligence and cannot be changed.",
+        "B": "is the utmost diligence of very cautious persons.",
+        "C": "is ordinary diligence, which may be modified in a contract of private carriage.",
+        "D": "does not exist."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"Article 362 of the Code of Commerce provides the standard of ordinary diligence for the carriage of goods by a carrier. The standard of diligence under this statutory provision may, however, be modified in a contract of private carriage.\" **A and B** describe common carriers. **D is wrong.** **Bar trap:** a private carrier's diligence can be reduced by contract; a common carrier's cannot be reduced below what Article 1744 and 1745 allow.",
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on Article 362 of the Code of Commerce",
+        "excerpt": "In the instant case, Article 362 of the Code of Commerce provides the standard of ordinary diligence for the carriage of goods by a carrier. The standard of diligence under this statutory provision may, however, be modified in a contract of private carriage as the petitioner and private respondent had done in their charter party."
+      }
+    },
+    {
+      "id": "q-1356",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Which of the following is NOT among the stipulations that Article 1745 of the Civil Code, quoted in Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, declares unreasonable, unjust and contrary to public policy for a common carrier?",
+      "choices": {
+        "A": "That the goods are transported at the risk of the owner or shipper.",
+        "B": "That the common carrier shall not be responsible for the acts or omissions of its employees.",
+        "C": "That the common carrier need not observe any diligence in the custody of the goods.",
+        "D": "That the common carrier's liability is limited to a value agreed upon, if the shipper may declare a higher value."
+      },
+      "correct": "D",
+      "explanation": "**D is correct** (it is not in Article 1745). **A, B and C** are Article 1745(1), (5) and (3). **Bar trap:** a fair agreed-valuation limit is a separate matter (Arts. 1749-1750); the exemption clauses of Article 1745 bind only common carriers, not private carriers like the shipowner in this case.",
+      "caseIds": [
+        "case-0132"
+      ],
+      "source": {
+        "caseTitle": "Valenzuela Hardwood and Industrial Supply, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 102316",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_102316_1997.html",
+        "part": "The Court's Ruling, on Article 1745",
+        "excerpt": "Art. 1745. Any of the following or similar stipulations shall be considered unreasonable, unjust and contrary to public policy: (1) That the goods are transported at the risk of the owner or shipper; (2) That the common carrier will not be liable for any loss, destruction, or deterioration of the goods; (3) That the common carrier need not observe any diligence in the custody of the goods;"
       }
     }
   ]
