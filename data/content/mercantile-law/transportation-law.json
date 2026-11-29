@@ -211,6 +211,21 @@
       "ruling": "Yes; the petition was denied. A voyage charter is a contract of affreightment: the ship is leased for a single voyage for the carriage of goods, the shipowner retaining possession, command and navigation, and the charterer merely using the space. Cebu Salvage contracted with MCCII, solicited the account, chose the vessel and represented itself as a common carrier; not owning the vessel did not negate its character and duties as such. A shipper cannot be expected to inquire who owns the vessel, and allowing non-ownership as a defense would undermine the duty of extraordinary diligence and invite collusion and the shifting of liability to someone unable to pay. The bill of lading ALS issued was only a receipt; in a charter of the entire vessel, the contract is the charter party. The clause putting cargo insurance on the charterer's account only meant that the charterer would insure the goods; it could not exempt the carrier from liability for breach of the contract of carriage. Since the cargo was loaded and lost and the carrier did not prove extraordinary diligence or force majeure, it was liable.",
       "keyDoctrine": "A voyage charter is a contract of affreightment: the shipowner (or carrier) retains possession, command and navigation, and the charterer merely uses the space. A carrier that contracts to transport goods is liable for their loss even if it does not own the vessel it chose to use; non-ownership is no defense. In a charter of the entire vessel, the bill of lading is only a receipt and document of title; the charter party is the contract. A stipulation that cargo insurance is for the charterer's account does not exculpate the carrier.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html"
+    },
+    {
+      "id": "case-0122",
+      "status": "draft",
+      "name": "Spouses Cruz v. Sun Holidays, Inc.",
+      "grNumber": "G.R. No. 186312",
+      "year": 2010,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Ruelito Cruz and his wife stayed at Sun Holidays' Coco Beach Island Resort in Puerto Galera under a tour package that included transportation to and from Batangas. On their way back, in windy weather after PAGASA had issued forecasts and tropical cyclone warnings for shipping that would affect Mindoro, the resort's boat M/B Coco Beach III sailed. It met strong rain and waves, had engine trouble, and capsized; eight passengers, including the couple, died. Ruelito's parents sued for damages. Sun Holidays argued that it was a private carrier because its boats ferried only resort guests and crew and it charged no separate fare, that it met its own four conditions for sailing (calm sea and clearance from the Coast Guard, the captain and the assistant manager), and that a sudden squall was a fortuitous event. The trial court and the Court of Appeals ruled for the resort.",
+      "issue": "(1) Is a resort that ferries its guests under a tour package a common carrier? (2) Was the capsizing due to a fortuitous event? (3) What damages may the parents recover?",
+      "ruling": "The Court reversed and held the resort liable. (1) It is a common carrier: its ferry services are so intertwined with its main business as to be ancillary to it, it keeps its own boats, and its packages, which include the ferry, are open to anyone who can pay. That no separate fare is charged does not matter, since the transport fee is factored into the package price; guests who do not use the ferry merely overpay. (2) Common carriers must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons; on a passenger's death they are presumed negligent. A very cautious person would not have braved the weather given PAGASA's warnings, under which squalls were to be expected. The squall was not a fortuitous event: it was foreseeable, the boat had engine trouble, and the incident was not free from human intervention. (3) Under Articles 1764 and 2206 the carrier owes indemnity for death (₱50,000), loss of earning capacity (computed as life expectancy of 2/3 x (80 minus age at death) times gross annual income less living expenses, fixed at half of gross income absent proof that they were smaller: ₱8,316,000), and moral damages (₱100,000). Having failed to prove extraordinary diligence, it is presumed reckless, so exemplary damages (₱100,000) and 10% attorney's fees were also awarded.",
+      "keyDoctrine": "A resort whose ferry services are ancillary to its business and included in packages open to anyone who can pay is a common carrier, even if it charges no separate fare. Common carriers must carry passengers safely as far as human care and foresight can provide, with the utmost diligence of very cautious persons, and are presumed negligent when a passenger dies. A squall that was expected under the weather forecasts, with engine trouble contributing, is not a fortuitous event. For a passenger's death, Articles 1764 and 2206 allow indemnity for death, loss of earning capacity and moral damages; net earning capacity = 2/3 x (80 - age at death) x (gross annual income - living expenses, at half of gross income absent proof of less).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html"
     }
   ],
   "questions": [
@@ -3109,6 +3124,215 @@
         "url": "https://lawphil.net/judjuris/juri2007/jan2007/gr_150403_2007.html",
         "part": "Decision, on the cargo insurance stipulation",
         "excerpt": "This simply meant that the charterer would take care of having the goods insured. It could not exculpate the carrier from liability for the breach of its contract of carriage. The law, in fact, prohibits it and condemns it as unjust and contrary to public policy."
+      }
+    },
+    {
+      "id": "q-1280",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A beach resort sells tour packages, open to anyone who can pay, that include boat transfers between the mainland port and the island; it uses its own boats. Sued for the death of a guest when one of its boats capsized, the resort argues that it is a private carrier because its boats ferry only resort guests and crew, it charges no separate fare, and guests who choose not to ride its boats pay the same package price. Is the resort a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Article 1732 makes no distinction between one whose principal business is carrying persons or goods and one who does so only as an ancillary activity, nor between serving the general public and only a narrow segment of it. The resort's ferry services are so intertwined with its main business as to be ancillary to it, as shown by its having its own boats, and the packages that include them may be availed of by anyone who can afford them, so the services are available to the public. That no separate fare is charged is of no moment: it would be imprudent to suppose that the resort provides the services at a loss, since resort operators factor the transportation fee into the package price; guests who opt not to ride merely overpay.",
+        "legalBasis": "In Spouses Cruz v. Sun Holidays, Inc., \"[i]ts ferry services are so intertwined with its main business as to be properly considered ancillary thereto ... That respondent does not charge a separate fee or fare for its ferry services is of no moment. It would be imprudent to suppose that it provides said services at a loss.\" Otherwise, \"there is no telling how many other distinctions may be concocted by unscrupulous businessmen ... to avoid the legal obligations and liabilities of common carriers.\"",
+        "application": "Transfers are built into packages sold to the public, on the resort's own boats.",
+        "conclusion": "The resort is a common carrier. **Bar trap:** \"free\" transport bundled into a paid package is still carriage for compensation."
+      },
+      "keyPoints": [
+        "Ancillary carriage counts (Art. 1732)",
+        "Ferry intertwined with the resort business; its own boats",
+        "Packages open to anyone who can pay",
+        "No separate fare: fee factored into the package price",
+        "Guests who skip the ferry merely overpay"
+      ],
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on whether respondent is a common carrier",
+        "excerpt": "Indeed, respondent is a common carrier. Its ferry services are so intertwined with its main business as to be properly considered ancillary thereto. The constancy of respondent's ferry services in its resort operations is underscored by its having its own Coco Beach boats. And the tour packages it offers, which include the ferry services, may be availed of by anyone who can afford to pay the same. These services are thus available to the public. That respondent does not charge a separate fee or fare for its ferry services is of no moment. It would be imprudent to suppose that it provides said services at a loss. The Court is aware of the practice of beach resort operators offering tour packages to factor the transportation fee in arriving at the tour package price. That guests who opt not to avail of respondent's ferry services pay the same amount is likewise inconsequential. These guests may only be deemed to have overpaid. As De Guzman instructs, Article 1732 of the Civil Code defining \"common carriers\" has deliberately refrained from making distinctions on whether the carrying of persons or goods is the carrier's principal business, whether it is offered on a regular basis, or whether it is offered to the general public. The intent of the law is thus to not consider such distinctions. Otherwise, there is no telling how many other distinctions may be concocted by unscrupulous businessmen engaged in the carrying of persons or goods in order to avoid the legal obligations and liabilities of common carriers."
+      }
+    },
+    {
+      "id": "q-1281",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A common carrier's passenger boat sailed after the weather bureau had issued forecasts and cyclone warnings for shipping that covered the area; under such conditions, squalls are to be expected. The carrier had its own rules (a calm sea at departure and clearances from the Coast Guard, the captain and its manager), and all were met. Mid-voyage, a squall struck, the boat had engine trouble, and it capsized, killing passengers. Is the carrier excused by a fortuitous event? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Common carriers must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, and when a passenger dies, the carrier is presumed negligent, without need of an express finding. A very cautious person would not brave such weather and put other people's lives at risk; extraordinary diligence demands that the carrier take care of the lives entrusted to it as if they were its own. To free the carrier fully, the fortuitous event must be the proximate and only cause of the loss, and the carrier must have exercised due diligence before, during and after. The squall was expected under the forecasts, so it was foreseeable, and the engine trouble shows the incident was not completely free from human intervention.",
+        "legalBasis": "In Spouses Cruz v. Sun Holidays, Inc., \"[a] very cautious person exercising the utmost diligence would thus not brave such stormy weather and put other people's lives at risk. The extraordinary diligence required of common carriers demands that they take care of the goods or lives entrusted to their hands as if they were their own.\" \"[T]he occurrence of squalls was expected under the weather condition ... Moreover, evidence shows that M/B Coco Beach III suffered engine trouble before it capsized and sank. The incident was, therefore, not completely free from human intervention.\"",
+        "application": "Warnings were out, squalls were expected, and the engine failed.",
+        "conclusion": "No fortuitous event; the carrier is liable. **Bar trap:** meeting the carrier's own sailing rules and getting clearance does not prove the utmost diligence of very cautious persons."
+      },
+      "keyPoints": [
+        "As far as human care and foresight can provide",
+        "Utmost diligence of very cautious persons",
+        "Presumption of negligence on a passenger's death",
+        "Expected squall is foreseeable",
+        "Engine trouble: human intervention, so no fortuitous event"
+      ],
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on extraordinary diligence and the claim of fortuitous event",
+        "excerpt": "Under the Civil Code, common carriers, from the nature of their business and for reasons of public policy, are bound to observe extraordinary diligence for the safety of the passengers transported by them, according to all the circumstances of each case. They are bound to carry the passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, with due regard for all the circumstances. When a passenger dies or is injured in the discharge of a contract of carriage, it is presumed that the common carrier is at fault or negligent. In fact, there is even no need for the court to make an express finding of fault or negligence on the part of the common carrier. … A very cautious person exercising the utmost diligence would thus not brave such stormy weather and put other people's lives at risk. The extraordinary diligence required of common carriers demands that they take care of the goods or lives entrusted to their hands as if they were their own. This respondent failed to do. … To fully free a common carrier from any liability, the fortuitous event must have been the proximate and only cause of the loss. And it should have exercised due diligence to prevent or minimize the loss before, during and after the occurrence of the fortuitous event. Respondent cites the squall that occurred during the voyage as the fortuitous event that overturned M/B Coco Beach III. As reflected above, however, the occurrence of squalls was expected under the weather condition of September 11, 2000. Moreover, evidence shows that M/B Coco Beach III suffered engine trouble before it capsized and sank. The incident was, therefore, not completely free from human intervention."
+      }
+    },
+    {
+      "id": "q-1282",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana, 35 years old, died when the ferry of a common carrier sank through the carrier's fault. She earned a gross annual income of ₱600,000; there is no evidence of how much she spent on her own living expenses. (a) What damages may her heirs recover from the carrier for her death under Articles 1764 and 2206 of the Civil Code? (b) Compute her net earning capacity. (c) May exemplary damages be awarded if the carrier failed to prove extraordinary diligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Indemnity for death, indemnity for loss of earning capacity, and moral damages. (b) Net earning capacity = life expectancy x (gross annual income - reasonable and necessary living expenses). Life expectancy = 2/3 x (80 - age at death) = 2/3 x (80 - 35) = 2/3 x 45 = 30 years. With no showing that her living expenses were the smaller part of her income, they are fixed at half of gross income, ₱300,000. Net earning capacity = 30 x (₱600,000 - ₱300,000) = ₱9,000,000. (c) Yes. A carrier that fails to prove the extraordinary diligence required of it is presumed to have acted recklessly, which warrants exemplary damages, granted in contractual obligations when the defendant acted in a wanton, fraudulent, reckless, oppressive or malevolent manner; attorney's fees may then also be awarded under Article 2208.",
+        "legalBasis": "In Spouses Cruz v. Sun Holidays, Inc., Article 1764 in relation to Article 2206 makes the carrier liable for \"(1) indemnity for death, (2) indemnity for loss of earning capacity and (3) moral damages.\" \"[W]hen ... there is no showing that the living expenses constituted the smaller percentage of the gross income, the living expenses are fixed at half of the gross income.\" \"Since respondent failed to prove that it exercised the extraordinary diligence required of common carriers, it is presumed to have acted recklessly, thus warranting the award too of exemplary damages.\"",
+        "application": "Age 35, ₱600,000 a year, no proof of her own expenses.",
+        "conclusion": "(b) ₱9,000,000. **Bar trap:** the loss is not her whole income, only what she would have left after her own needs; absent proof, half."
+      },
+      "keyPoints": [
+        "Indemnity for death, loss of earning capacity, moral damages",
+        "Life expectancy = 2/3 x (80 - age at death)",
+        "Living expenses at half of gross income absent proof",
+        "30 x ₱300,000 = ₱9,000,000",
+        "Presumed reckless: exemplary damages and attorney's fees"
+      ],
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on the damages for the passenger's death",
+        "excerpt": "Article 1764 vis-à-vis Article 2206 of the Civil Code holds the common carrier in breach of its contract of carriage that results in the death of a passenger liable to pay the following: (1) indemnity for death, (2) indemnity for loss of earning capacity and (3) moral damages. … Net Earning Capacity = life expectancy x (gross annual income - reasonable and necessary living expenses). Life expectancy is determined in accordance with the formula: 2 / 3 x [80 — age of deceased at the time of death] … The loss is not equivalent to the entire earnings of the deceased, but only such portion as he would have used to support his dependents or heirs. Hence, to be deducted from his gross earnings are the necessary expenses supposed to be used by the deceased for his own needs. In computing the third factor – necessary living expense, Smith Bell Dodwell Shipping Agency Corp. v. Borja teaches that when, as in this case, there is no showing that the living expenses constituted the smaller percentage of the gross income, the living expenses are fixed at half of the gross income. … Since respondent failed to prove that it exercised the extraordinary diligence required of common carriers, it is presumed to have acted recklessly, thus warranting the award too of exemplary damages, which are granted in contractual obligations if the defendant acted in a wanton, fraudulent, reckless, oppressive or malevolent manner."
+      }
+    },
+    {
+      "id": "q-1283",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben's ferry line, a common carrier, runs boats to an island. (a) Despite weather warnings for shipping that covered the route, under which squalls were to be expected, a boat sailed and was capsized by a squall. (b) On another day, with no warnings or forecast of bad weather, a well-maintained boat with a working engine was struck by a sudden, violent squall that no one could have foreseen; the crew did everything possible to keep it afloat and to save the passengers, but it capsized. May Ben's line invoke a fortuitous event in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. A fortuitous event must be impossible to foresee or, if foreseeable, impossible to avoid; the squall was expected under the warnings, and a very cautious person would not brave such weather and put other people's lives at risk. (b) It may, if it proves the facts. The elements of a fortuitous event are: the cause was independent of human will; the event was impossible to foresee or, if foreseeable, impossible to avoid; it made it impossible to perform the obligation in a normal manner; and the obligor was free from any participation in the aggravation of the injury. To free the carrier fully, the event must also have been the proximate and only cause of the loss, and the carrier must have exercised due diligence before, during and after it, as Ben's crew did.",
+        "legalBasis": "In Spouses Cruz v. Sun Holidays, Inc., \"the event that constituted the caso fortuito must have been impossible to foresee or, if foreseeable, impossible to avoid,\" and \"[t]o fully free a common carrier from any liability, the fortuitous event must have been the proximate and only cause of the loss. And it should have exercised due diligence to prevent or minimize the loss before, during and after the occurrence of the fortuitous event.\"",
+        "application": "(a) Foreseeable squall, sailing anyway. (b) Unforeseeable squall, seaworthy boat, diligent crew.",
+        "conclusion": "(a) No; (b) yes, on proof. **Bar trap:** the same squall is or is not a fortuitous event depending on whether it could be foreseen and whether the carrier did its part."
+      },
+      "keyPoints": [
+        "Independent of human will",
+        "Unforeseeable, or foreseeable but unavoidable",
+        "Performance impossible in a normal manner",
+        "No participation in aggravating the injury",
+        "Proximate and only cause; diligence before, during and after"
+      ],
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on the claim of fortuitous event",
+        "excerpt": "The elements of a \"fortuitous event\" are: (a) the cause of the unforeseen and unexpected occurrence, or the failure of the debtors to comply with their obligations, must have been independent of human will; (b) the event that constituted the caso fortuito must have been impossible to foresee or, if foreseeable, impossible to avoid; (c) the occurrence must have been such as to render it impossible for the debtors to fulfill their obligation in a normal manner; and (d) the obligor must have been free from any participation in the aggravation of the resulting injury to the creditor. To fully free a common carrier from any liability, the fortuitous event must have been the proximate and only cause of the loss. And it should have exercised due diligence to prevent or minimize the loss before, during and after the occurrence of the fortuitous event."
+      }
+    },
+    {
+      "id": "q-1284",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Spouses Cruz v. Sun Holidays, Inc., the resort argued that it charged no separate fare for its ferry service. The Court held that this",
+      "choices": {
+        "A": "made the resort a private carrier.",
+        "B": "was of no moment, since the transportation fee is factored into the tour package price.",
+        "C": "reduced the resort's duty to ordinary diligence.",
+        "D": "required the passengers to prove the resort's negligence."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"That respondent does not charge a separate fee or fare for its ferry services is of no moment ... The Court is aware of the practice of beach resort operators offering tour packages to factor the transportation fee in arriving at the tour package price.\" **A and C are wrong:** the resort was a common carrier bound to extraordinary diligence. **D is wrong:** on a passenger's death the carrier is presumed negligent. **Bar trap:** compensation may be hidden in a package price.",
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on whether respondent is a common carrier",
+        "excerpt": "That respondent does not charge a separate fee or fare for its ferry services is of no moment. It would be imprudent to suppose that it provides said services at a loss. The Court is aware of the practice of beach resort operators offering tour packages to factor the transportation fee in arriving at the tour package price."
+      }
+    },
+    {
+      "id": "q-1285",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under the formula applied in Spouses Cruz v. Sun Holidays, Inc., the life expectancy of a deceased passenger is computed as",
+      "choices": {
+        "A": "80 minus the age at death.",
+        "B": "1/2 x (80 - age at death).",
+        "C": "the number of years until the retirement age of 65.",
+        "D": "2/3 x (80 - age at death)."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Life expectancy is determined in accordance with the formula: 2 / 3 x [80 — age of deceased at the time of death].\" For a 28-year-old, 2/3 x 52, or 35 years. **A, B and C** are not the formula. **Bar trap:** the 1/2 belongs to living expenses (half of gross income absent proof), not to life expectancy.",
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on the damages for the passenger's death",
+        "excerpt": "Life expectancy is determined in accordance with the formula: 2 / 3 x [80 — age of deceased at the time of death]"
+      }
+    },
+    {
+      "id": "q-1286",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In computing a deceased passenger's net earning capacity in Spouses Cruz v. Sun Holidays, Inc., where there was no showing that his living expenses were the smaller part of his gross income, the living expenses were",
+      "choices": {
+        "A": "disregarded entirely.",
+        "B": "fixed at one-fourth of the gross income.",
+        "C": "fixed at half of the gross income.",
+        "D": "fixed at the minimum wage."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[W]hen, as in this case, there is no showing that the living expenses constituted the smaller percentage of the gross income, the living expenses are fixed at half of the gross income.\" **A is wrong:** \"[t]he loss is not equivalent to the entire earnings of the deceased.\" **B and D** are not the rule. **Bar trap:** the heirs recover only what the deceased would have had left after his own needs.",
+      "caseIds": [
+        "case-0122"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cruz v. Sun Holidays, Inc.",
+        "grNumber": "G.R. No. 186312",
+        "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
+        "part": "Decision, on the damages for the passenger's death",
+        "excerpt": "The loss is not equivalent to the entire earnings of the deceased, but only such portion as he would have used to support his dependents or heirs. … there is no showing that the living expenses constituted the smaller percentage of the gross income, the living expenses are fixed at half of the gross income."
       }
     }
   ]
