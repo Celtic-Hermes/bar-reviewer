@@ -61,6 +61,21 @@
       "ruling": "The decision was affirmed with modification of the damages. The relation of passenger and carrier is contractual, but the act that breaks the contract may also be a tort; either way the question is negligence. Cabil was grossly negligent given the rain, darkness, unfamiliar road and excessive speed. Under Articles 2176 and 2180, this raised a presumption that the Fabres were negligent in selecting and supervising him, which they did not overcome: due diligence in selection requires examining qualifications, experience and record, not just a license, and in supervision, rules and their actual enforcement. The Fabres were also common carriers: under Article 1732, one need not be in the business of public transportation, as carriage done as a sideline or occasionally suffices. As common carriers they owed extraordinary diligence, and under Article 1759 their liability for employees' negligence does not cease on proof of a good father's diligence in selection and supervision. The church group's role in the trip did not excuse them. Moral damages were proper under Article 2219(2) (quasi-delict) or Articles 1764 and 2220 (gross negligence amounting to bad faith). The carrier and driver were solidarily liable since the claim was pleaded on both theories.",
       "keyDoctrine": "One who carries passengers for compensation, even as a sideline or occasionally, is a common carrier under Article 1732. The contract of carriage may be breached by an act that is also a tort. A common carrier's liability for its employees' negligence toward passengers does not cease upon proof of a good father's diligence in their selection and supervision (Art. 1759). Due diligence in selection requires examining qualifications, experience and record, not merely a license; in supervision, rules and their actual enforcement. Moral damages in carriage may rest on gross negligence amounting to bad faith (Arts. 1764, 2220). Carrier and driver may be solidarily liable where the claim is pleaded both in contract and in quasi-delict.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html"
+    },
+    {
+      "id": "case-0112",
+      "status": "draft",
+      "name": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 125948",
+      "year": 1998,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "First Philippine Industrial Corporation (FPIC) holds a pipeline concession under the Petroleum Act (R.A. 387) and transports petroleum products by pipeline from the Batangas refineries to terminals in Sucat and Pandacan. Before issuing a mayor's permit, the Batangas City Treasurer required it to pay a local business tax on its gross receipts. FPIC paid under protest and sued for a refund, claiming exemption under Section 133(j) of the Local Government Code, which bars local taxes on the gross receipts of common carriers. The city argued that \"common carrier\" covers only ordinary carriers such as trucks, trains and ships, not pipelines. The trial court and the Court of Appeals held that FPIC was a special carrier serving a few customers under special contracts, not a common carrier.",
+      "issue": "Is a pipeline operator a common carrier, exempt from the local business tax on gross receipts under Section 133(j) of the Local Government Code?",
+      "ruling": "Yes; the petition was granted. Under the test for a common carrier of goods, a carrier must (1) be engaged in carrying goods for others as a public employment, holding itself out as ready to transport for persons generally as a business, not a casual occupation; (2) undertake to carry goods of the kind its business is confined to; (3) carry by its business's method and over its established roads; and (4) carry for hire. FPIC carries petroleum for hire for all who choose to employ it, by land. Its limited clientele does not matter, since, as De Guzman held, Article 1732 does not distinguish a carrier serving only a narrow segment of the public. Nor does the Civil Code limit the means of transport to motor vehicles or vessels; it covers carriage by land, water or air. The Petroleum Act itself calls a pipeline concessionaire a common carrier, and the BIR treated FPIC as one. Section 133(j) was meant to prevent duplicating the national common carrier's tax that FPIC already pays.",
+      "keyDoctrine": "The test for a common carrier of goods: (1) engaged in carrying goods for others as a public employment, holding itself out to transport for persons generally as a business and not a casual occupation; (2) carrying goods of the kind its business is confined to; (3) by its method and over its established roads; (4) for hire. A limited clientele does not exclude a carrier from Article 1732. The Civil Code makes no distinction as to the means of transport, so long as it is by land, water or air; a pipeline operator is a common carrier. Section 133(j) of the Local Government Code bars local taxes on common carriers' gross receipts, to prevent duplicating the common carrier's tax.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html"
     }
   ],
   "questions": [
@@ -890,6 +905,214 @@
         "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
         "part": "Decision, on the award of moral damages",
         "excerpt": "Viewed as an action for quasi delict, this case falls squarely within the purview of Art. 2219(2) providing for the payment of moral damages in cases of quasi delict. On the theory that petitioners are liable for breach of contract of carriage, the award of moral damages is authorized by Art. 1764, in relation to Art. 2220, since Cabil's gross negligence amounted to bad faith."
+      }
+    },
+    {
+      "id": "q-1210",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "What is the test for determining whether a party is a common carrier of goods? Apply it to a pipeline concessionaire that transports petroleum products for a fee, by land, for whoever chooses to employ its services, although its customers are few.",
+      "suggestedAnswer": {
+        "answer": "The party (1) must be engaged in the business of carrying goods for others as a public employment, and must hold itself out as ready to engage in the transportation of goods for persons generally as a business and not as a casual occupation; (2) must undertake to carry goods of the kind to which its business is confined; (3) must undertake to carry by the method by which its business is conducted and over its established roads; and (4) the transportation must be for hire. The pipeline concessionaire meets the test: it carries petroleum products for hire as a public employment, for all persons indifferently, by land and for compensation. Its limited clientele does not exclude it from the definition of a common carrier.",
+        "legalBasis": "In First Philippine Industrial Corp. v. Court of Appeals, the Court laid down the four-part test and held that the pipeline operator \"is engaged in the business of transporting or carrying goods, i.e. petroleum products, for hire as a public employment. It undertakes to carry for all persons indifferently ... The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier.\"",
+        "application": "The concessionaire carries others' petroleum for a fee, open to whoever chooses to use it.",
+        "conclusion": "It is a common carrier. **Bar trap:** a few customers do not make a \"special\" or private carrier; what matters is that it holds itself out to carry for all who choose to employ it."
+      },
+      "keyPoints": [
+        "Carrying goods for others as a public employment, not a casual occupation",
+        "Goods of the kind its business is confined to",
+        "By its method and over its established roads",
+        "For hire",
+        "Limited clientele does not matter"
+      ],
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "The test for determining whether a party is a common carrier of goods is: 1. He must be engaged in the business of carrying goods for others as a public employment, and must hold himself out as ready to engage in the transportation of goods for person generally as a business and not as a casual occupation; 2. He must undertake to carry goods of the kind to which his business is confined; 3. He must undertake to carry by the method by which his business is conducted and over his established roads; and 4. The transportation must be for hire. Based on the above definitions and requirements, there is no doubt that petitioner is a common carrier. It is engaged in the business of transporting or carrying goods, i.e. petroleum products, for hire as a public employment. It undertakes to carry for all persons indifferently, that is, to all persons who choose to employ its services, and transports the goods by land and for compensation. The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier."
+      }
+    },
+    {
+      "id": "q-1211",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A city treasurer assessed a local business tax on the gross receipts of an oil pipeline operator. He argued that the exemption of common carriers in the Local Government Code covers only carriers that transport goods and passengers through moving vehicles or vessels, such as trucks, trains and ships. Is the treasurer correct? Explain, including the purpose of the exemption.",
+      "suggestedAnswer": {
+        "answer": "No. The Civil Code's definition of common carriers makes no distinction as to the means of transporting, as long as it is by land, water or air; it does not require that the transportation be by motor vehicle. A pipeline operator carrying goods for hire for the public is therefore a common carrier exempt under Section 133(j) of the Local Government Code. The exemption was meant to prevent a duplication of the so-called common carrier's tax already imposed under the National Internal Revenue Code.",
+        "legalBasis": "In First Philippine Industrial Corp. v. Court of Appeals, \"the definition of 'common carriers' in the Civil Code makes no distinction as to the means of transporting, as long as it is by land, water or air. It does not provide that the transportation of the passengers or goods should be by motor vehicle.\" \"[T]he legislative intent in excluding from the taxing power of the local government unit the imposition of business tax against common carriers is to prevent a duplication of the so-called 'common carrier's tax.'\"",
+        "application": "The operator carries goods by land through a pipeline and already pays the national common carrier's tax.",
+        "conclusion": "The treasurer is wrong; the tax is barred. **Bar trap:** a common carrier is defined by what it does (carrying for hire for the public by land, water or air), not by whether it uses a moving vehicle."
+      },
+      "keyPoints": [
+        "No distinction as to the means of transport (land, water or air)",
+        "Motor vehicle not required",
+        "Pipeline operator is a common carrier",
+        "Sec. 133(j) LGC: no local tax on common carriers' gross receipts",
+        "Purpose: avoid duplicating the common carrier's tax"
+      ],
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on the means of transport and on Section 133(j) of the Local Government Code",
+        "excerpt": "As correctly pointed out by petitioner, the definition of \"common carriers\" in the Civil Code makes no distinction as to the means of transporting, as long as it is by land, water or air. It does not provide that the transportation of the passengers or goods should be by motor vehicle. … It is clear that the legislative intent in excluding from the taxing power of the local government unit the imposition of business tax against common carriers is to prevent a duplication of the so-called \"common carrier's tax.\""
+      }
+    },
+    {
+      "id": "q-1212",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "(a) Ana's company owns a water pipeline and, for a fee, carries water from a spring to the tanks of anyone in the town who chooses to use the service; only five resorts use it now. (b) Ben's factory built a pipeline that carries only its own raw materials from its own warehouse to its own plant, and carries nothing for anyone else. Is each a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Ana's company carries goods for others for hire as a public employment, undertaking to carry for all persons who choose to employ its services, by land. That only a few customers use it now does not exclude it, since a limited clientele does not take a carrier out of the definition, and the means of transport need not be a vehicle. (b) No. Ben's factory carries only its own goods; it is not engaged in the business of carrying goods for others, it does not hold itself out to carry for persons generally, and the transportation is not for hire.",
+        "legalBasis": "In First Philippine Industrial Corp. v. Court of Appeals, the test requires that one \"be engaged in the business of carrying goods for others as a public employment,\" holding \"himself out as ready to engage in the transportation of goods for person generally as a business,\" and that \"[t]he transportation must be for hire.\" \"The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier.\"",
+        "application": "(a) Others' goods, for a fee, open to all who choose. (b) Its own goods only, no fee.",
+        "conclusion": "(a) Common carrier; (b) not a common carrier. **Bar trap:** the same pipe can be a common carrier or not; what decides it is carrying for others, for hire, for whoever chooses to employ it."
+      },
+      "keyPoints": [
+        "Carrying goods for others as a public employment",
+        "For hire",
+        "Open to all who choose to employ it",
+        "Few customers or a pipeline does not matter",
+        "Carrying only one's own goods is not common carriage"
+      ],
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "1. He must be engaged in the business of carrying goods for others as a public employment, and must hold himself out as ready to engage in the transportation of goods for person generally as a business and not as a casual occupation; … 4. The transportation must be for hire. Based on the above definitions and requirements, there is no doubt that petitioner is a common carrier. It is engaged in the business of transporting or carrying goods, i.e. petroleum products, for hire as a public employment. It undertakes to carry for all persons indifferently, that is, to all persons who choose to employ its services, and transports the goods by land and for compensation. The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier."
+      }
+    },
+    {
+      "id": "q-1213",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Carla operates a trucking business carrying cargo for hire for anyone who books it, and pays the common carrier's tax under the National Internal Revenue Code. Her city now imposes on her a business tax on her gross receipts. She asks you whether the city may do so. What would you advise? Explain.",
+      "suggestedAnswer": {
+        "answer": "The city may not. Under Section 133(j) of the Local Government Code, unless otherwise provided in the Code, the taxing powers of local government units do not extend to taxes on the gross receipts of transportation contractors and persons engaged in the transportation of passengers or freight by hire and common carriers by air, land or water. Carla is a common carrier, and the legislative intent of the exclusion is to prevent a duplication of the common carrier's tax she already pays; to tax her gross receipts again would defeat the purpose of the Code.",
+        "legalBasis": "Section 133(j) of the Local Government Code, quoted in First Philippine Industrial Corp. v. Court of Appeals, bars \"[t]axes on the gross receipts of transportation contractors and persons engaged in the transportation of passengers or freight by hire and common carriers by air, land or water, except as provided in this Code.\" \"To tax petitioner again on its gross receipts in its transportation of petroleum business would defeat the purpose of the Local Government Code.\"",
+        "application": "Carla carries cargo for hire for the public and already pays the national common carrier's tax.",
+        "conclusion": "The city's gross receipts tax is not allowed. **Bar trap:** the bar is on taxes on the gross receipts of common carriers \"except as provided in this Code\"; do not read it as barring every local imposition on a carrier."
+      },
+      "keyPoints": [
+        "Sec. 133(j): no local tax on gross receipts of common carriers",
+        "Except as provided in the Code",
+        "Carla is a common carrier",
+        "Purpose: avoid duplicating the common carrier's tax"
+      ],
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on Section 133(j) of the Local Government Code",
+        "excerpt": "(j) Taxes on the gross receipts of transportation contractors and persons engaged in the transportation of passengers or freight by hire and common carriers by air, land or water, except as provided in this Code. … It is clear that the legislative intent in excluding from the taxing power of the local government unit the imposition of business tax against common carriers is to prevent a duplication of the so-called \"common carrier's tax.\" Petitioner is already paying three (3%) percent common carrier's tax on its gross sales/earnings under the National Internal Revenue Code. To tax petitioner again on its gross receipts in its transportation of petroleum business would defeat the purpose of the Local Government Code."
+      }
+    },
+    {
+      "id": "q-1214",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Which of the following is NOT one of the requirements in the test for determining whether a party is a common carrier of goods, as stated in First Philippine Industrial Corp. v. Court of Appeals?",
+      "choices": {
+        "A": "He must be engaged in the business of carrying goods for others as a public employment.",
+        "B": "He must undertake to carry goods of the kind to which his business is confined.",
+        "C": "He must serve the general public at large, not a limited clientele.",
+        "D": "The transportation must be for hire."
+      },
+      "correct": "C",
+      "explanation": "**C is correct** (it is not a requirement). \"The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier.\" **A, B and D** are all part of the test, together with carrying \"by the method by which his business is conducted and over his established roads.\" **Bar trap:** a carrier for a narrow segment of the public is still a common carrier.",
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "1. He must be engaged in the business of carrying goods for others as a public employment, and must hold himself out as ready to engage in the transportation of goods for person generally as a business and not as a casual occupation; 2. He must undertake to carry goods of the kind to which his business is confined; 3. He must undertake to carry by the method by which his business is conducted and over his established roads; and 4. The transportation must be for hire. … The fact that petitioner has a limited clientele does not exclude it from the definition of a common carrier."
+      }
+    },
+    {
+      "id": "q-1215",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A pipeline operator claims to be a common carrier. Under First Philippine Industrial Corp. v. Court of Appeals, the Civil Code definition of common carriers",
+      "choices": {
+        "A": "makes no distinction as to the means of transporting, as long as it is by land, water or air.",
+        "B": "covers only carriage by motor vehicle, vessel or aircraft.",
+        "C": "excludes pipelines because they do not move.",
+        "D": "applies only if the carrier holds a certificate of public convenience."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he definition of 'common carriers' in the Civil Code makes no distinction as to the means of transporting, as long as it is by land, water or air. It does not provide that the transportation of the passengers or goods should be by motor vehicle.\" **B and C** are the city's rejected argument. **D is wrong:** nothing in the decision makes a certificate a condition. **Bar trap:** focus on the activity, not the equipment.",
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on the means of transport",
+        "excerpt": "As correctly pointed out by petitioner, the definition of \"common carriers\" in the Civil Code makes no distinction as to the means of transporting, as long as it is by land, water or air. It does not provide that the transportation of the passengers or goods should be by motor vehicle."
+      }
+    },
+    {
+      "id": "q-1216",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to First Philippine Industrial Corp. v. Court of Appeals, why does the Local Government Code exclude from local taxing power the business tax on the gross receipts of common carriers?",
+      "choices": {
+        "A": "Because common carriers are public utilities that may not be taxed at all.",
+        "B": "Because local governments lack power to tax any franchise holder.",
+        "C": "Because tax exemptions are construed liberally in favor of carriers.",
+        "D": "To prevent a duplication of the so-called common carrier's tax."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[T]he legislative intent in excluding from the taxing power of the local government unit the imposition of business tax against common carriers is to prevent a duplication of the so-called 'common carrier's tax.'\" **A is wrong:** they pay the national common carrier's tax. **B is wrong:** the deliberations note provinces may tax businesses enjoying a franchise. **C is wrong:** the Court relied on the law's terms and intent. **Bar trap:** the reason is double taxation, not a general immunity.",
+      "caseIds": [
+        "case-0112"
+      ],
+      "source": {
+        "caseTitle": "First Philippine Industrial Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 125948",
+        "url": "https://lawphil.net/judjuris/juri1998/dec1998/gr_125948_1998.html",
+        "part": "Decision, on Section 133(j) of the Local Government Code",
+        "excerpt": "It is clear that the legislative intent in excluding from the taxing power of the local government unit the imposition of business tax against common carriers is to prevent a duplication of the so-called \"common carrier's tax.\""
       }
     }
   ]
