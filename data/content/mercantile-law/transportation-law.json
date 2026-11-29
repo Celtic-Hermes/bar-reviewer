@@ -106,6 +106,21 @@
       "ruling": "The decision holding Calvo liable was affirmed. (1) She is a common carrier. Following De Guzman, Article 1732 does not distinguish a carrier serving a narrow segment of the public, and there is greater reason to so hold because transporting goods is an integral part of her business; otherwise those who deal with her would lose the law's protection. (2) Extraordinary diligence over goods requires the carrier to know and follow the precautions needed to avoid damage, to use all reasonable means to ascertain the nature of the goods, and to exercise due care in handling and stowing them. The cargo was received from the arrastre in good order, without exception, and delivered damaged, so the damage is presumed to have occurred in her custody. To prove extraordinary diligence she must do more than show that someone else might be responsible. Nor does Article 1734(4) exempt her: a carrier that accepts goods without protest despite known or apparent defects in the packing or containers is not relieved of liability. The presumption of negligence under Article 1735 stands.",
       "keyDoctrine": "A customs broker whose business includes transporting goods for clients is a common carrier, though it serves only select parties. Extraordinary diligence over goods requires knowing and following the precautions to avoid damage, using all reasonable means to ascertain the goods' nature, and exercising due care in handling and stowage. To overcome the presumption of negligence the carrier must do more than show the possibility that another party caused the damage. Under Article 1734(4), a carrier that accepts goods without protest or exception despite defects in the packing or containers known to it or apparent upon ordinary observation is not relieved of liability.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html"
+    },
+    {
+      "id": "case-0115",
+      "status": "draft",
+      "name": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 147246",
+      "year": 2003,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Asia Lighterage was hired by General Milling Corporation to carry imported wheat from the ship in Manila to the consignee's warehouse in Pasig. 900 metric tons were loaded on its barge. While sheltering from a typhoon, the barge hit an unseen object and sustained a hole, which was patched with only clay and cement. The barge then headed to the consignee's wharf while another typhoon had entered the Philippine area; it ran aground at the Sta. Mesa spillways, and the next day its towing bits broke and it sank, losing the remaining cargo. The insurer, Prudential, paid the consignee and sued as subrogee. Asia Lighterage argued that it was a private carrier (no fixed and publicly known route, no terminals, no tickets, not bound to carry for anyone) and that the typhoon was force majeure.",
+      "issue": "(1) Is Asia Lighterage a common carrier? (2) Did it exercise extraordinary diligence over the cargo?",
+      "ruling": "The petition was denied. (1) It is a common carrier: its principal business is lighterage and drayage, and it offers its barges to the public for carrying goods by water for compensation. Following De Guzman, it does not matter that its carriage is irregular or its clientele limited; a common carrier need not have fixed and publicly known routes, maintain terminals or issue tickets. It meets the Bascos test: whether the undertaking is part of the business held out to the public as its occupation, not the quantity or extent of the business. (2) It failed to exercise extraordinary diligence. To be excused by a typhoon, the carrier must prove that the typhoon was the proximate and only cause of the loss and that it exercised due diligence before, during and after the typhoon to prevent or minimize the loss. Here the barge had already been holed and only provisionally patched, the carrier sailed despite knowing of an incoming typhoon, and its own employees admitted that when the towing bits broke the barge was no longer affected by the typhoon. Negligence, a human factor, had intervened.",
+      "keyDoctrine": "A common carrier need not have fixed and publicly known routes, maintain terminals or issue tickets; irregular carriage and a limited clientele do not matter. The test is whether the undertaking is part of the business held out to the public as its occupation, not the quantity or extent of the business. To be exempt for a natural disaster (Art. 1734(1)), the carrier must prove that it was the proximate and only cause of the loss and that it exercised due diligence before, during and after the occurrence to prevent or minimize the loss. Meeting a typhoon head-on falls short of the required diligence, and where negligence intervenes the typhoon is not the proximate cause.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html"
     }
   ],
   "questions": [
@@ -1557,6 +1572,212 @@
         "url": "https://lawphil.net/judjuris/juri2002/mar2002/gr_148496_2002.html",
         "part": "Decision, on Art. 1734(4)",
         "excerpt": "For this provision to apply, the rule is that if the improper packing or, in this case, the defect/s in the container, is/are known to the carrier or his employees or apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for damage resulting therefrom."
+      }
+    },
+    {
+      "id": "q-1231",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A lighterage company, whose principal business is carrying goods by barge for compensation, is sued for cargo lost when one of its barges sank. It argues that it is a private carrier because it has no fixed and publicly known route, maintains no terminals, issues no tickets, is not bound to carry goods unless it consents, and has only a limited clientele. Is it a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Its principal business is lighterage and drayage, and it offers its barges to the public for carrying or transporting goods by water for compensation. A common carrier remains one even if its carrying of goods is done on an irregular rather than scheduled manner and with only a limited clientele; it need not have fixed and publicly known routes, maintain terminals or issue tickets. The test is whether the given undertaking is a part of the business engaged in by the carrier which it has held out to the general public as its occupation, rather than the quantity or extent of the business transacted.",
+        "legalBasis": "In Asia Lighterage and Shipping, Inc. v. Court of Appeals, \"petitioner is a common carrier whether its carrying of goods is done on an irregular rather than scheduled manner, and with an only limited clientele. A common carrier need not have fixed and publicly known routes. Neither does it have to maintain terminals or issue tickets.\" The Court applied the Bascos test.",
+        "application": "The company's business is carrying goods by barge for the public, for compensation.",
+        "conclusion": "It is a common carrier. **Bar trap:** routes, terminals and tickets are features of many carriers, not requirements of the definition."
+      },
+      "keyPoints": [
+        "Principal business: lighterage, offered to the public for compensation",
+        "Irregular carriage and limited clientele do not matter",
+        "No fixed route, terminals or tickets needed",
+        "Bascos test: business held out to the public, not its extent"
+      ],
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the first issue (whether petitioner is a common carrier)",
+        "excerpt": "In the case at bar, the principal business of the petitioner is that of lighterage and drayage and it offers its barges to the public for carrying or transporting goods by water for compensation. Petitioner is clearly a common carrier. … We therefore hold that petitioner is a common carrier whether its carrying of goods is done on an irregular rather than scheduled manner, and with an only limited clientele. A common carrier need not have fixed and publicly known routes. Neither does it have to maintain terminals or issue tickets. To be sure, petitioner fits the test of a common carrier as laid down in Bascos vs. Court of Appeals. The test to determine a common carrier is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\""
+      }
+    },
+    {
+      "id": "q-1232",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A common carrier invokes a typhoon under Article 1734(1) of the Civil Code to escape liability for cargo lost when its barge sank. What must it prove for the exemption to apply? Was the exemption available where the barge had earlier been holed and patched only with clay and cement, the carrier sailed knowing a typhoon was coming, and the barge sank when its towing bits broke at a point where it was no longer affected by the typhoon? Explain.",
+      "suggestedAnswer": {
+        "answer": "The carrier must prove that the typhoon was the proximate and only cause of the loss of the goods, and that it exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss. The exemption was not available. The earlier hole could not be attributed solely to the typhoon; the clay-and-cement patch was merely a provisional remedy, not enough for the barge to sail safely, so persisting with the voyage recklessly exposed the cargo; meeting a typhoon head-on falls short of the diligence required; and since the barge was no longer affected by the typhoon when its towing bits broke, the typhoon was not the proximate cause. A human factor, negligence, had intervened.",
+        "legalBasis": "In Asia Lighterage and Shipping, Inc. v. Court of Appeals, the carrier \"failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss.\" \"Surely, meeting a typhoon head-on falls short of due diligence required from a common carrier ... The typhoon then is not the proximate cause of the loss of the cargo; a human factor, i.e., negligence had intervened.\"",
+        "application": "A provisional patch, a voyage into a known typhoon, and a sinking after the typhoon no longer affected the barge.",
+        "conclusion": "The carrier is liable. **Bar trap:** a typhoon on the record is not enough; the carrier must show it was the only cause and that it was diligent throughout."
+      },
+      "keyPoints": [
+        "Typhoon must be the proximate and only cause",
+        "Due diligence before, during and after the typhoon",
+        "Provisional patch: not enough to sail safely",
+        "Meeting a typhoon head-on falls short of due diligence",
+        "Negligence intervened, so no exemption"
+      ],
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the second issue (extraordinary diligence and the typhoon)",
+        "excerpt": "However, petitioner failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss. The evidence show that, even before the towing bits of the barge broke, it had already previously sustained damage when it hit a sunken object while docked at the Engineering Island. It even suffered a hole. Clearly, this could not be solely attributed to the typhoon. The partly-submerged vessel was refloated but its hole was patched with only clay and cement. The patch work was merely a provisional remedy, not enough for the barge to sail safely. Thus, when petitioner persisted to proceed with the voyage, it recklessly exposed the cargo to further damage. … Accordingly, the petitioner cannot invoke the occurrence of the typhoon as force majeure to escape liability for the loss sustained by the private respondent. Surely, meeting a typhoon head-on falls short of due diligence required from a common carrier. More importantly, the officers/employees themselves of petitioner admitted that when the towing bits of the vessel broke that caused its sinking and the total loss of the cargo upon reaching the Pasig River, it was no longer affected by the typhoon. The typhoon then is not the proximate cause of the loss of the cargo; a human factor, i.e., negligence had intervened."
+      }
+    },
+    {
+      "id": "q-1233",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's barge company carries cargo for the public. (a) Ana knew a typhoon was coming, yet she sent a loaded barge out into its path to make a delivery on time; the barge sank in the storm. (b) On another occasion, a well-kept barge was sheltered in a safe anchorage as soon as a storm warning was given, secured with extra lines, and watched by its crew throughout; a sudden, violent typhoon still sank it at anchor, and nothing else contributed to the loss. May Ana invoke the typhoon as an exempting cause in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Meeting a typhoon head-on falls short of the due diligence required from a common carrier; her decision to sail into the storm is negligence, a human factor, so the typhoon is not the only cause of the loss. (b) She may, if she proves the facts given. Article 1734(1) exempts a common carrier from responsibility for loss due to a storm or other natural disaster; to rely on it, the carrier must prove that the typhoon was the proximate and only cause of the loss and that it exercised due diligence before, during and after the typhoon to prevent or minimize the loss.",
+        "legalBasis": "Article 1734(1) of the Civil Code (\"Flood, storm, earthquake, lightning, or other natural disaster or calamity\"), as applied in Asia Lighterage and Shipping, Inc. v. Court of Appeals: the carrier must prove \"that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss.\" \"[M]eeting a typhoon head-on falls short of due diligence required from a common carrier.\"",
+        "application": "(a) She sailed into a known typhoon. (b) She sheltered, secured and watched the barge, and the typhoon alone caused the loss.",
+        "conclusion": "(a) No exemption; (b) exemption available on proof. **Bar trap:** the same typhoon excuses one carrier and not another; what decides it is the carrier's diligence before, during and after."
+      },
+      "keyPoints": [
+        "Art. 1734(1): storm or natural disaster may exempt",
+        "Must be the proximate and only cause",
+        "Due diligence before, during and after",
+        "Meeting a typhoon head-on is not due diligence"
+      ],
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the second issue (extraordinary diligence and the typhoon)",
+        "excerpt": "(1) Flood, storm, earthquake, lightning, or other natural disaster or calamity; … However, petitioner failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss. … Surely, meeting a typhoon head-on falls short of due diligence required from a common carrier."
+      }
+    },
+    {
+      "id": "q-1234",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben's cargo barge struck a submerged object during a storm and was holed. His crew refloated it and sealed the hole with a temporary patch of clay and cement, then towed it on to the consignee's wharf. Days later, in calm weather after the storm had passed, the barge's towing bits broke and it sank with the cargo. Ben argues that the storm caused the original damage, so he is exempt. Is he correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A patch of clay and cement is merely a provisional remedy, not enough for the barge to sail safely; by persisting with the voyage, Ben recklessly exposed the cargo to further damage. And since the barge was no longer affected by the storm when its towing bits broke, the storm is not the proximate cause of the loss; a human factor, negligence, intervened. Ben therefore cannot show that the storm was the proximate and only cause of the loss, and the presumption of negligence stands.",
+        "legalBasis": "In Asia Lighterage and Shipping, Inc. v. Court of Appeals, \"[t]he patch work was merely a provisional remedy, not enough for the barge to sail safely. Thus, when petitioner persisted to proceed with the voyage, it recklessly exposed the cargo to further damage.\" When the barge sank \"it was no longer affected by the typhoon. The typhoon then is not the proximate cause of the loss of the cargo; a human factor, i.e., negligence had intervened.\"",
+        "application": "Ben sailed on with a temporary patch, and the barge sank after the storm had passed.",
+        "conclusion": "Ben is liable. **Bar trap:** a natural disaster at the start of the story does not excuse a loss that the carrier's own later negligence caused."
+      },
+      "keyPoints": [
+        "Temporary patch: a provisional remedy, not safe to sail",
+        "Persisting with the voyage recklessly exposed the cargo",
+        "Storm no longer affecting the barge when it sank",
+        "Negligence intervened; storm not the proximate cause"
+      ],
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the second issue (extraordinary diligence and the typhoon)",
+        "excerpt": "The partly-submerged vessel was refloated but its hole was patched with only clay and cement. The patch work was merely a provisional remedy, not enough for the barge to sail safely. Thus, when petitioner persisted to proceed with the voyage, it recklessly exposed the cargo to further damage. … More importantly, the officers/employees themselves of petitioner admitted that when the towing bits of the vessel broke that caused its sinking and the total loss of the cargo upon reaching the Pasig River, it was no longer affected by the typhoon. The typhoon then is not the proximate cause of the loss of the cargo; a human factor, i.e., negligence had intervened."
+      }
+    },
+    {
+      "id": "q-1235",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Asia Lighterage and Shipping, Inc. v. Court of Appeals, a common carrier",
+      "choices": {
+        "A": "need not have fixed and publicly known routes, maintain terminals or issue tickets.",
+        "B": "must issue tickets or bills of lading to all customers.",
+        "C": "must carry on a regular schedule.",
+        "D": "must serve the general public, not a limited clientele."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"A common carrier need not have fixed and publicly known routes. Neither does it have to maintain terminals or issue tickets.\" **B and C are wrong:** it is a common carrier \"whether its carrying of goods is done on an irregular rather than scheduled manner.\" **D is wrong:** \"and with an only limited clientele.\" **Bar trap:** the absence of the usual trappings of a public carrier is not a defense.",
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the first issue (whether petitioner is a common carrier)",
+        "excerpt": "We therefore hold that petitioner is a common carrier whether its carrying of goods is done on an irregular rather than scheduled manner, and with an only limited clientele. A common carrier need not have fixed and publicly known routes. Neither does it have to maintain terminals or issue tickets."
+      }
+    },
+    {
+      "id": "q-1236",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under the test applied in Asia Lighterage and Shipping, Inc. v. Court of Appeals (from Bascos v. Court of Appeals), what determines whether one is a common carrier?",
+      "choices": {
+        "A": "The number of customers it serves.",
+        "B": "Whether it holds a certificate of public convenience.",
+        "C": "The quantity or extent of the business transacted.",
+        "D": "Whether the given undertaking is a part of the business engaged in by the carrier which it has held out to the general public as its occupation."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The test is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\" **C is what the test excludes.** **A is wrong:** a \"limited clientele\" did not matter. **B** is not the test. **Bar trap:** what counts is the kind of business held out, not its size.",
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the first issue (the Bascos test)",
+        "excerpt": "The test to determine a common carrier is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\""
+      }
+    },
+    {
+      "id": "q-1237",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A common carrier claims that a typhoon caused the loss of the goods. Under Asia Lighterage and Shipping, Inc. v. Court of Appeals, it must prove that",
+      "choices": {
+        "A": "a typhoon signal was raised anywhere in the country.",
+        "B": "it filed a marine protest.",
+        "C": "the typhoon was the proximate and only cause of the loss, and it exercised due diligence before, during and after the typhoon to prevent or minimize the loss.",
+        "D": "the consignee asked it to proceed with the delivery."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The carrier \"failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss.\" **A and B are not enough:** the carrier filed marine protests and a typhoon had entered the Philippine area, yet it was not excused. **D** is not a ground the Court recognized. **Bar trap:** both elements must be proved: sole cause and diligence throughout.",
+      "caseIds": [
+        "case-0115"
+      ],
+      "source": {
+        "caseTitle": "Asia Lighterage and Shipping, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147246",
+        "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
+        "part": "Decision, on the second issue (extraordinary diligence and the typhoon)",
+        "excerpt": "However, petitioner failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss."
       }
     }
   ]
