@@ -946,6 +946,21 @@
       "ruling": "The petition was denied. (1) The carrier itself admitted that the cause was the southwest monsoon and could not retreat from that. Monsoons, with strong winds, are normally expected on sea voyages; a storm under PAGASA's standard has winds of 48 to 55 knots (Beaufort 10 to 11), while the vessel met force 7 to 8; no typhoon was observed. Such winds are ordinary vicissitudes of a sea voyage. Even if it were a natural disaster under Article 1739, the carrier failed to show that it was the proximate and only cause: human agency must be entirely excluded, and the defense fails when the loss could have been avoided by human precaution. The loss was also caused by the shifting of the logs, which could be due only to improper stowage: round logs of different lengths were left unlashed in the hold. Since monsoons were common in July, the crew should have taken extra precautions in stowing; the carrier took a calculated risk and lost. (2) Limited liability under Article 587 of the Code of Commerce does not apply where the loss is due to the concurrent negligence of the shipowner and the captain; closer supervision by the shipowner could have prevented the improper stowage.",
       "keyDoctrine": "Winds below storm strength (48 to 55 knots) accompanying a monsoon are ordinary vicissitudes of a sea voyage, not a storm under Article 1734(1). For a natural disaster to exempt the carrier, it must be the proximate and only cause, with human agency entirely excluded; the defense fails when the loss could have been avoided by human precaution, such as proper stowage. Knowing that monsoons are common, the crew must take extra precautions in stowing the cargo. Limited liability under Article 587 does not apply where the shipowner and captain were concurrently negligent.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html"
+    },
+    {
+      "id": "case-0171",
+      "status": "draft",
+      "name": "FGU Insurance Corporation v. Court of Appeals",
+      "grNumber": "G.R. No. 137775",
+      "year": 2005,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "facts": "ANCO, a partnership operating as common carriers the tugboat M/T ANCO and the engineless barge D/B Lucio, carried San Miguel Corporation's beer from Mandaue to Iloilo and Antique. On arrival at San Jose, Antique, the sky was dark and the waves big; the tugboat left the barge immediately. SMC's supervisor asked ANCO's representative to move the barge to a safer place, as all other vessels had done, moving to Malandong 5 km away, but he refused, confident the barge could withstand the waves. That night, typhoon Sisang's waves cut the barge's mooring rope; the crew abandoned it, it ran aground and broke, and 29,760 cases of beer were lost. SMC sued ANCO's estate and surviving partner for breach of contract of carriage; they impleaded the cargo insurer, FGU, and invoked an earlier case on the vessel's hull insurance as res judicata. The trial court and the Court of Appeals held ANCO liable and FGU liable for part of the loss. (Consolidated with G.R. No. 140704.)",
+      "issue": "(1) Does the earlier hull insurance case bar this case by res judicata? (2) Is ANCO exempt because the loss was caused by a typhoon? (3) Is FGU liable under the cargo insurance policy?",
+      "ruling": "(1) No: there was no identity of parties, subject matter (hull insurance on the vessel vs. loss of the cargo) or cause of action; only matters actually adjudicated there (seaworthiness, notice of loss, constructive total loss) are conclusive. (2) No. Caso fortuito must be an event impossible to foresee or to avoid; this typhoon was neither, as the other vessels moved to safety. To be exempt under Article 1739, the natural disaster must be the proximate and only cause, with no contributory negligence of the carrier; a tug unnecessarily exposing its tow to the peril is not excused. The tugboat left the engineless barge at the mercy of the storm and the representative ignored the request to transfer it; this blatant negligence was the proximate cause. (3) No. Ordinarily the insured's negligence is no defense to the insurer, since insurance protects against one's own negligence; but negligence so gross as to amount to a willful act or misconduct releases the insurer. ANCO's employees' blatant negligence was of that character, so the third-party complaint against FGU was dismissed.",
+      "keyDoctrine": "A fortuitous event must be impossible to foresee or to avoid; a typhoon whose signs were manifest and from which other vessels sheltered is neither. Under Article 1739, the carrier is exempt only if the natural disaster was the proximate and only cause, with no contributory negligence; a tugboat that leaves an engineless barge to the storm is not excused. Res judicata requires identity of parties, subject matter and cause of action. An insurer is not freed by the insured's ordinary negligence, but gross negligence amounting to a willful act releases it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html"
     }
   ],
   "questions": [
@@ -14082,6 +14097,215 @@
         "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_150751_2004.html",
         "part": "The Court's Ruling, Second Issue, on limited liability",
         "excerpt": "This rule does not apply to situations in which the loss or the injury is due to the concurrent negligence of the shipowner and the captain."
+      }
+    },
+    {
+      "id": "q-1623",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "A tugboat towed an engineless barge carrying cases of beer to a provincial port. On arrival, the sky was dark and the waves were already big. The tugboat left immediately. The shipper's supervisor asked the carrier's representative to move the barge to a safer place, as every other vessel in the port had done, but he refused. That night a typhoon's waves broke the barge's moorings, and it ran aground and broke apart, losing the cargo. The carrier argues that the typhoon was a fortuitous event and an act of God. Is the carrier exempt? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Caso fortuito or force majeure is an extraordinary event that could not be foreseen, or which, though foreseen, was inevitable; it is not enough that the event was not foreseen, it must be impossible to foresee or to avoid. This typhoon was neither unforeseen nor unavoidable: the signs of the coming storm were manifest, and the other vessels moved to a safer place. Under Article 1739, a natural disaster exempts the carrier only if it was the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize the loss; there must be no contributory negligence on the carrier's part, and a tug that unnecessarily exposes its tow to the peril by its own culpable act or omission is not excused. Leaving the engineless barge to the storm without the tugboat, and refusing the request to transfer it, was blatant negligence and the proximate cause of the loss.",
+        "legalBasis": "In FGU Insurance Corp. v. Court of Appeals, \"[i]t is therefore not enough that the event should not have been foreseen or anticipated, as is commonly believed but it must be one impossible to foresee or to avoid,\" and \"[t]o be exempted from responsibility, the natural disaster should have been the proximate and only cause of the loss. There must have been no contributory negligence on the part of the common carrier.\"",
+        "application": "The storm was foreseeable and avoidable; the carrier's negligence exposed the barge.",
+        "conclusion": "The carrier is not exempt. **Bar trap:** a real typhoon does not excuse a carrier whose negligence exposed the cargo to it."
+      },
+      "keyPoints": [
+        "Caso fortuito: impossible to foresee or to avoid",
+        "Other vessels sought shelter: avoidable",
+        "Art. 1739: proximate and only cause",
+        "No contributory negligence of the carrier",
+        "Tug exposing its tow to peril is not excused"
+      ],
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on caso fortuito and the carrier's contributory negligence",
+        "excerpt": "Caso fortuito or force majeure (which in law are identical insofar as they exempt an obligor from liability) by definition, are extraordinary events not foreseeable or avoidable, events that could not be foreseen, or which though foreseen, were inevitable. It is therefore not enough that the event should not have been foreseen or anticipated, as is commonly believed but it must be one impossible to foresee or to avoid. In this case, the calamity which caused the loss of the cargoes was not unforeseen nor was it unavoidable. In fact, the other vessels in the port of San Jose, Antique, managed to transfer to another place, a circumstance which prompted SMC's District Sales Supervisor to request that the D/B Lucio be likewise transferred, but to no avail. … To be exempted from responsibility, the natural disaster should have been the proximate and only cause of the loss. There must have been no contributory negligence on the part of the common carrier. As held in the case of Limpangco Sons v. Yangco Steamship Co.: . . . To be exempt from liability because of an act of God, the tug must be free from any previous negligence or misconduct by which that loss or damage may have been occasioned. For, although the immediate or proximate cause of the loss in any given instance may have been what is termed an act of God, yet, if the tug unnecessarily exposed the two to such accident by any culpable act or omission of its own, it is not excused."
+      }
+    },
+    {
+      "id": "q-1624",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "A carrier insured the cargo it was carrying. The cargo was lost because the carrier's crew left an engineless barge alone in a port despite clear signs of a coming typhoon and refused a request to move it to safety. Sued by the shipper, the carrier asked its cargo insurer to reimburse it. The insurer argues that the loss was due to the carrier's own negligence. (a) As a rule, does the insured's negligence release the insurer? (b) Is the insurer liable here? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. One purpose of insurance is to protect the insured against the consequences of his own negligence and that of his agents; the carelessness and negligence of the insured or his agents is, as a rule, no defense for the insurer. The ordinary negligence of the insured and his agents is part of the risk the insurer takes on, and where it is the proximate cause of the loss it does not absolve the insurer. (b) No. There is a degree of negligence that deprives the insured of the right to recover: when the insured's negligence or recklessness is so gross as to amount to a willful act or misconduct, the insurer is exonerated, for an insured cannot recover for a loss caused by his own wrongful act or that of an agent for whose conduct he is responsible. Leaving the engineless barge to the storm and ignoring the request to move it was blatant negligence of such gross character as to amount to a wrongful act.",
+        "legalBasis": "In FGU Insurance Corp. v. Court of Appeals, \"it is a basic rule in insurance that the carelessness and negligence of the insured or his agents constitute no defense on the part of the insurer,\" but \"[w]hen evidence show that the insured's negligence or recklessness is so gross as to be sufficient to constitute a willful act, the insurer must be exonerated.\"",
+        "application": "Blatant negligence amounting to a wrongful act.",
+        "conclusion": "(a) No; (b) the insurer is released. **Bar trap:** ordinary negligence is an insured risk; gross negligence amounting to misconduct is not."
+      },
+      "keyPoints": [
+        "Insurance protects against one's own negligence",
+        "Ordinary negligence: no defense for the insurer",
+        "Gross negligence amounting to a willful act: insurer released",
+        "No recovery for one's own wrongful act",
+        "Blatant negligence here released the insurer"
+      ],
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on the insurer's liability for the insured's negligence",
+        "excerpt": "One of the purposes for taking out insurance is to protect the insured against the consequences of his own negligence and that of his agents. Thus, it is a basic rule in insurance that the carelessness and negligence of the insured or his agents constitute no defense on the part of the insurer. This rule however presupposes that the loss has occurred due to causes which could not have been prevented by the insured, despite the exercise of due diligence. The question now is whether there is a certain degree of negligence on the part of the insured or his agents that will deprive him the right to recover under the insurance contract. We say there is. However, to what extent such negligence must go in order to exonerate the insurer from liability must be evaluated in light of the circumstances surrounding each case. When evidence show that the insured's negligence or recklessness is so gross as to be sufficient to constitute a willful act, the insurer must be exonerated. … This Court, taking into account the circumstances present in the instant case, concludes that the blatant negligence of ANCO's employees is of such gross character that it amounts to a wrongful act which must exonerate FGU from liability under the insurance contract."
+      }
+    },
+    {
+      "id": "q-1625",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "Ana's tugboat towed an engineless barge loaded with rice into a small port. (a) Seeing dark clouds and growing waves, the tugboat captain left the barge at the open wharf and sailed away; that night a typhoon wrecked the barge. (b) On another trip, the captain, seeing the same signs, towed the barge to a sheltered cove where other vessels were taking refuge and stayed with it; despite this, the typhoon, unusually violent, tore the barge loose and wrecked it. Is Ana's company liable for the lost rice in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A common carrier must exercise extraordinary diligence in the vigilance over the goods. An engineless barge cannot maneuver by itself; with signs of an impending storm manifest, the captain should have placed it in a safe location before leaving, or not left it alone. Leaving it at the mercy of the storm unnecessarily exposed it to the peril, so even if the typhoon was the immediate cause, the carrier is not excused; the storm, being foreseeable and avoidable, was not a fortuitous event, and the carrier's negligence contributed to the loss. (b) Ana's company may be exempt. Under Article 1739, a natural disaster exempts the carrier when it is the proximate and only cause of the loss and the carrier exercised due diligence to prevent or minimize the loss before, during and after it; here the captain took the barge to shelter and stayed with it, so the typhoon may be shown to be the only cause, which the carrier must prove.",
+        "legalBasis": "In FGU Insurance Corp. v. Court of Appeals, \"the patron or captain of M/T ANCO, representing the defendant could have placed D/B Lucio in a very safe location before they left knowing or sensing at that time the coming of a typhoon,\" and \"[t]he captain of the tugboat should have had the foresight not to leave the barge alone considering the pending storm.\"",
+        "application": "(a) The barge was abandoned to a foreseeable storm. (b) Precautions were taken.",
+        "conclusion": "(a) Liable; (b) may be exempt, if proved. **Bar trap:** a carrier must act on visible warning signs, especially for a vessel that cannot move on its own."
+      },
+      "keyPoints": [
+        "Extraordinary diligence over the goods",
+        "Engineless barge cannot maneuver alone",
+        "Signs of storm call for moving to safety",
+        "Exposing the tow to peril: not excused",
+        "Sole cause plus diligence: exemption under Art. 1739"
+      ],
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on what the tugboat should have done",
+        "excerpt": "At that precise moment, since it is the duty of the defendant to exercise and observe extraordinary diligence in the vigilance over the cargo of the plaintiff, the patron or captain of M/T ANCO, representing the defendant could have placed D/B Lucio in a very safe location before they left knowing or sensing at that time the coming of a typhoon. The presence of big waves and dark clouds could have warned the patron or captain of M/T ANCO to insure the safety of D/B Lucio including its cargo. D/B Lucio being a barge, without its engine, as the patron or captain of M/T ANCO knew, could not possibly maneuver by itself. Had the patron or captain of M/T ANCO, the representative of the defendants observed extraordinary diligence in placing the D/B Lucio in a safe place, the loss to the cargo of the plaintiff could not have occurred. … The D/B Lucio had no engine and could not maneuver by itself. Even if ANCO's representatives wanted to transfer it, they no longer had any means to do so as the tugboat M/T ANCO had already departed, leaving the barge to its own devices. The captain of the tugboat should have had the foresight not to leave the barge alone considering the pending storm."
+      }
+    },
+    {
+      "id": "q-1626",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "After a barge sank with its cargo, the shipowner won a suit against its insurer on the hull insurance covering the barge, where the court found the barge seaworthy, notice of loss timely and the barge a constructive total loss. The cargo owner later sued the shipowner for breach of contract of carriage, and the shipowner impleaded its cargo insurer. The shipowner argues that the earlier judgment is res judicata. Is it? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Res judicata requires that (1) the former judgment be final; (2) it was rendered by a court with jurisdiction over the subject matter and the parties; (3) it be on the merits; and (4) there be identity of parties, subject matter and causes of action. The fourth is absent: the first case was between the shipowner and the hull insurer, over the insurance on the vessel, for specific performance; the second is between the cargo owner and the shipowner, over the loss of the cargo, for breach of contract of carriage, with a third-party claim on a different policy covering the cargo. Only matters actually in issue and adjudicated in the first case (the barge's seaworthiness, notice of loss and constructive total loss) are conclusive; it did not decide the carrier's liability for the cargo or its crew's negligence.",
+        "legalBasis": "In FGU Insurance Corp. v. Court of Appeals, \"[i]n order for res judicata to be made applicable in a case, the following essential requisites must be present: 1) the former judgment must be final; 2) the former judgment must have been rendered by a court having jurisdiction over the subject matter and the parties; 3) the former judgment must be a judgment or order on the merits; and 4) there must be between the first and second action identity of parties, identity of subject matter, and identity of causes of action.\"",
+        "application": "Different parties, subject matter and causes of action.",
+        "conclusion": "Not res judicata. **Bar trap:** the same incident does not mean the same cause of action; only issues actually decided bind."
+      },
+      "keyPoints": [
+        "Four requisites of res judicata",
+        "No identity of parties",
+        "Hull insurance vs. loss of cargo",
+        "Different causes of action",
+        "Only matters actually adjudicated are conclusive"
+      ],
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on res judicata",
+        "excerpt": "In order for res judicata to be made applicable in a case, the following essential requisites must be present: 1) the former judgment must be final; 2) the former judgment must have been rendered by a court having jurisdiction over the subject matter and the parties; 3) the former judgment must be a judgment or order on the merits; and 4) there must be between the first and second action identity of parties, identity of subject matter, and identity of causes of action. There is no question that the first three elements of res judicata as enumerated above are indeed satisfied by the decision in Civil Case No. R-19341. However, the doctrine is still inapplicable due to the absence of the last essential requisite of identity of parties, subject matter and causes of action. … Since the case at bar arose from the same incident as that involved in Civil Case No. R-19341, only findings with respect to matters passed upon by the court in the former judgment are conclusive in the disposition of the instant case."
+      }
+    },
+    {
+      "id": "q-1627",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "According to FGU Insurance Corp. v. Court of Appeals, caso fortuito or force majeure requires that the event",
+      "choices": {
+        "A": "merely was not anticipated by the carrier.",
+        "B": "was impossible to foresee or to avoid.",
+        "C": "caused damage above a fixed amount.",
+        "D": "was declared by the government."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"It is therefore not enough that the event should not have been foreseen or anticipated, as is commonly believed but it must be one impossible to foresee or to avoid.\" **A is wrong** for that reason. **C and D** are not requirements. **Bar trap:** other vessels taking shelter showed the typhoon was avoidable.",
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on the definition of caso fortuito",
+        "excerpt": "It is therefore not enough that the event should not have been foreseen or anticipated, as is commonly believed but it must be one impossible to foresee or to avoid."
+      }
+    },
+    {
+      "id": "q-1628",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "In FGU Insurance Corp. v. Court of Appeals, the cargo insurer was released from liability because",
+      "choices": {
+        "A": "the policy had expired.",
+        "B": "the cargo was beer.",
+        "C": "the insured carrier's employees' blatant negligence was of such gross character that it amounted to a wrongful act.",
+        "D": "the shipper did not give notice of loss."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[T]he blatant negligence of ANCO's employees is of such gross character that it amounts to a wrongful act which must exonerate FGU from liability under the insurance contract.\" **A, B and D are wrong.** **Bar trap:** ordinary negligence of the insured would not have released the insurer.",
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on the effect of gross negligence on insurance",
+        "excerpt": "This Court, taking into account the circumstances present in the instant case, concludes that the blatant negligence of ANCO's employees is of such gross character that it amounts to a wrongful act which must exonerate FGU from liability under the insurance contract."
+      }
+    },
+    {
+      "id": "q-1629",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Fortuitous Event",
+      "prompt": "Under Article 1739 of the Civil Code, as quoted in FGU Insurance Corp. v. Court of Appeals, in order that a common carrier may be exempted from responsibility for a natural disaster,",
+      "choices": {
+        "A": "the natural disaster must have been the proximate and only cause of the loss, and the carrier must exercise due diligence to prevent or minimize the loss before, during and after it.",
+        "B": "the cargo must have been insured.",
+        "C": "the shipper must prove the carrier's negligence.",
+        "D": "the disaster must have been reported to the Coast Guard."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** That is the content of Article 1739 as quoted. **B, C and D** are not requirements. **Bar trap:** any contributory negligence of the carrier defeats the exemption.",
+      "caseIds": [
+        "case-0171"
+      ],
+      "source": {
+        "caseTitle": "FGU Insurance Corporation v. Court of Appeals",
+        "grNumber": "G.R. No. 137775",
+        "url": "https://lawphil.net/judjuris/juri2005/mar2005/gr_137775_2005.html",
+        "part": "Decision, on Article 1739",
+        "excerpt": "Art. 1739. In order that the common carrier may be exempted from responsibility, the natural disaster must have been the proximate and only cause of the loss. However, the common carrier must exercise due diligence to prevent or minimize loss before, during and after the occurrence of flood, storm, or other natural disaster in order that the common carrier may be exempted from liability for the loss, destruction, or deterioration of the goods . . ."
       }
     }
   ]
