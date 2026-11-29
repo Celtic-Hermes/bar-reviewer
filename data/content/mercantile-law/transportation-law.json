@@ -1081,6 +1081,21 @@
       "ruling": "No; the judgment was set aside. The stipulation in Clause 14 is valid; nothing in it is contrary to law, morals or public policy. That it was printed in fine letters on the back of the bills of lading and not signed does not matter: following Ong Yiu v. Court of Appeals, such provisions are part of the contract of carriage, binding even without the shipper's signature, and contracts of adhesion are not entirely prohibited, since the one who adheres is free to reject them. Besides, the clause merely reiterates Article 1174: no one is responsible for events that could not be foreseen or, though foreseen, were inevitable. The fire was an extraordinary event independent of the carrier's will, which it could not foresee. The carrier was not in delay (it had notified the consignees and demanded withdrawal) nor negligent: storage in the government-owned customs warehouse was with the shippers' knowledge and consent, and the carrier had no control over it; there was no proof that the fire was due to its negligence.",
       "keyDoctrine": "A bill of lading stipulation relieving the carrier from liability for loss due to force majeure, including fire not due to its negligence, is valid and not contrary to law, morals or public policy; a contract of adhesion binds even without the shipper's signature, since one who adheres is free to reject it. Caso fortuito requires (1) a cause independent of the human will, (2) an event impossible to foresee or, if foreseen, to avoid, (3) that it make normal performance impossible, and (4) that the obligor be free from participation in the injury. A carrier not in delay or negligent is not liable for goods destroyed by a fire of unknown origin in a government customs warehouse.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html"
+    },
+    {
+      "id": "case-0180",
+      "status": "draft",
+      "name": "Maersk Line v. Court of Appeals",
+      "grNumber": "G.R. No. 94761",
+      "year": 1993,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "Efren Castillo, owner of Ethegal Laboratories, ordered 600,000 empty gelatin capsules from Eli Lilly of Puerto Rico. Eli Lilly shipped them on Maersk Line's vessel via Oakland, and the bill of lading estimated arrival in Manila on April 3, 1977. For reasons never explained, the capsules were mishipped to Richmond, Virginia, sent back to Oakland, and arrived only on June 10, 1977, over two months late; Castillo refused delivery and sued Maersk and Eli Lilly for rescission and damages. The complaint against Eli Lilly was dismissed and its cross-claim against Maersk withdrawn. Maersk relied on a fine-print clause on the back of the bill of lading: the carrier does not undertake that goods will arrive at any particular time and shall not be liable for loss caused by delay, or at most for the freight paid. The trial court and the Court of Appeals held Maersk liable.",
+      "issue": "(1) Did the dismissal of the cross-claim free Maersk? (2) Is Maersk liable for the delay despite the bill of lading clause? (3) Were the damages proper?",
+      "ruling": "The decision was affirmed, deleting only the award of 30% of the damages. (1) Maersk was an original defendant to whom the delay was imputed; its liability rested on Article 1170, not on the cross-claim. (2) The clause is a contract of adhesion. Bills of lading are not entirely prohibited, and their terms bind the shipper if not contrary to law, morals, good customs, public order or public policy; but this does not apply where the clause creates an absurd situation, as here, where it leaves the date of arrival to the sole will of the carrier. Absent a special contract a carrier is not an insurer against delay, but it must deliver within a reasonable time. The bill of lading itself showed the estimated arrival date, so Maersk knew when the goods were expected; a delay of two months and seven days, caused by its negligent mishipment, was beyond reasonableness. (3) Actual damages (cost of the credit line) were proved. Maersk never explained the delay, so its breach was through gross negligence amounting to bad faith, warranting moral damages (Art. 2220), exemplary damages for wanton misconduct, and attorney's fees.",
+      "keyDoctrine": "A bill of lading clause that leaves the time of arrival to the carrier's sole will and exempts it from all liability for delay creates an absurd situation and will not be enforced, though bills of lading are generally binding. Absent a special contract, a carrier must still deliver within a reasonable time; where the bill of lading shows the estimated arrival date, an unexplained two-month delay from mishipment is unreasonable. Unexplained gross negligence amounting to bad faith supports moral and exemplary damages and attorney's fees.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html"
     }
   ],
   "questions": [
@@ -16098,6 +16113,215 @@
         "url": "https://lawphil.net/judjuris/juri1982/oct1982/gr_l-36481_1982.html",
         "part": "Decision, on why the carrier was not negligent",
         "excerpt": "Nor can the appellant or its employees be charged with negligence. The storage of the goods in the Customs warehouse pending withdrawal thereof by the appellees was undoubtedly made with their knowledge and consent. Since the warehouse belonged to and was maintained by the government, it would be unfair to impute negligence to the appellant, the latter having no control whatsoever over the same."
+      }
+    },
+    {
+      "id": "q-1686",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A bill of lading, in fine print on its back, states that the carrier does not undertake that the goods will arrive at any particular time, that it shall in no circumstances be liable for loss caused by delay, and that any liability for delay shall not exceed the freight paid. The bill of lading showed an estimated arrival date of April 3. Through the carrier's unexplained mishipment, the goods arrived on June 10. Is the carrier exempt from liability for the delay? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The clause is a contract of adhesion. Bills of lading are not entirely prohibited: one who adheres is free to reject the contract, and its terms bind the shipper if not contrary to law, morals, good customs, public order or public policy. But this applies only if the stipulation does not create an absurd situation, and this clause does: it practically leaves the date of arrival to the sole determination and will of the carrier. While a carrier is not an insurer against delay absent a special contract, the law implies that it will deliver within a reasonable time. Although there was no special contract fixing the arrival date, the carrier knew the expected arrival date shown in the bill of lading itself, and a delay of over two months caused by its negligent mishipment was beyond the realm of reasonableness.",
+        "legalBasis": "In Maersk Line v. Court of Appeals, \"the aforequoted ruling applies only if such contracts will not create an absurd situation as in the case at bar. The questioned provision in the subject bill of lading has the effect of practically leaving the date of arrival of the subject shipment on the sole determination and will of the carrier,\" and \"delivery of shipment or cargo should at least be made within a reasonable time.\"",
+        "application": "The clause leaves arrival to the carrier's will; the delay was unreasonable.",
+        "conclusion": "Not exempt; liable for damages. **Bar trap:** absence of a special contract on time does not excuse unreasonable delay."
+      },
+      "keyPoints": [
+        "Bill of lading clause is a contract of adhesion",
+        "Generally binding unless against law or public policy",
+        "Not where it creates an absurd situation",
+        "Delivery must be within a reasonable time",
+        "Estimated arrival date known from the bill of lading"
+      ],
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on the clause exempting the carrier from liability for delay",
+        "excerpt": "Nonetheless, settled is the rule that bills of lading are contracts not entirely prohibited (Ong Yiu v. Court of Appeals, et al., 91 SCRA 223 [1979]; Servando, et al. v. Philippine Steam Navigation Co., 117 SCRA 832 [1982]). One who adheres to the contract is in reality free to reject it in its entirety; if he adheres, he gives his consent … However, the aforequoted ruling applies only if such contracts will not create an absurd situation as in the case at bar. The questioned provision in the subject bill of lading has the effect of practically leaving the date of arrival of the subject shipment on the sole determination and will of the carrier. While it is true that common carriers are not obligated by law to carry and to deliver merchandise, and persons are not vested with the right to prompt delivery, unless such common carriers previously assume the obligation to deliver at a given date or time (Mendoza v. Philippine Air Lines, Inc., 90 Phil. 836 [1952]), delivery of shipment or cargo should at least be made within a reasonable time. … An examination of the subject bill of lading (Exh. \"1\"; AC GR CV No. 10340, Folder of Exhibits, p. 41) shows that the subject shipment was estimated to arrive in Manila on April 3, 1977. While there was no special contract entered into by the parties indicating the date of arrival of the subject shipment, petitioner nevertheless, was very well aware of the specific date when the goods were expected to arrive as indicated in the bill of lading itself."
+      }
+    },
+    {
+      "id": "q-1687",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A carrier mishipped a consignee's goods to the wrong country, delivering them over two months late. At trial, its only witness identified the bill of lading and related documents, and it never explained the cause of the delay. Is the consignee entitled to (a) moral damages, (b) exemplary damages, and (c) attorney's fees? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Under Article 2220 of the Civil Code, moral damages may be awarded in breaches of contract where the defendant acted fraudulently or in bad faith. A carrier that never even bothers to explain a delay of over two months is liable for breach of the contract of carriage through gross negligence amounting to bad faith. (b) Yes. In contracts, exemplary damages may be awarded if the defendant acted in a wanton, fraudulent, reckless, oppressive or malevolent manner; gross carelessness or negligence constitutes wanton misconduct, as in mishipping goods to the wrong destination. (c) Yes. Attorney's fees are generally not recoverable, but a party may be held liable for them when exemplary damages are awarded (Art. 2208).",
+        "legalBasis": "In Maersk Line v. Court of Appeals, \"[p]etitioner never even bothered to explain the course for the delay ... we hold that petitioner is liable for breach of contract of carriage through gross negligence amounting to bad faith,\" and \"[g]ross carelessness or negligence contitutes wanton misconduct, hence, exemplary damages may be awarded.\"",
+        "application": "Unexplained mishipment and long delay.",
+        "conclusion": "Entitled to all three. **Bar trap:** gross negligence can amount to bad faith for moral damages in breach of contract."
+      },
+      "keyPoints": [
+        "Art. 2220: moral damages for bad faith in breach of contract",
+        "Unexplained delay: gross negligence amounting to bad faith",
+        "Exemplary damages for wanton misconduct",
+        "Gross negligence is wanton misconduct",
+        "Attorney's fees when exemplary damages are awarded"
+      ],
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on moral and exemplary damages and attorney's fees",
+        "excerpt": "As to the propriety of the award of moral damages, Article 2220 of the Civil Code provides that moral damages may be awarded in \"breaches of contract where the defendant acted fraudulently or in bad faith\" (Pan American World Airways v. Intermediate Appellate Court, 186 SCRA 687 [1990]). … Petitioner never even bothered to explain the course for the delay, i.e. more than two (2) months, in the delivery of subject shipment. Under the circumstances of the case, we hold that petitioner is liable for breach of contract of carriage through gross negligence amounting to bad faith. Thus, the award of moral damages if therefore proper in this case. In line with this pronouncement, we hold that exemplary damages may be awarded to the private respondent. In contracts, exemplary damages may be awarded if the defendant acted in a wanton, fraudulent, reckless, oppresive or malevolent manner. There was gross negligence on the part of the petitioner in mishiping the subject goods destined for Manila but was inexplicably shipped to Richmond, Virginia, U.S.A. Gross carelessness or negligence contitutes wanton misconduct, hence, exemplary damages may be awarded to the aggrieved party (Radio Communication of the Phils., Inc. v. Court of Appeals, 195 SCRA 147 [1991]). Although attorney's fees are generally not recoverable, a party can be held lible for such if exemplary damages are awarded (Artice 2208, New Civil Code)."
+      }
+    },
+    {
+      "id": "q-1688",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana shipped goods with Ben's shipping line. (a) The bill of lading stated an estimated arrival date of May 1; with no explanation, the goods arrived on July 10 after being sent to the wrong port. (b) On another shipment, Ben's line expressly agreed in writing to deliver by May 1 to meet a trade fair; a sudden, unforeseeable strike at the port held the goods until May 5. Is Ben's line liable for the delay in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Absent a special contract, a carrier is not an insurer against delay, but the law implies that it will deliver within a reasonable time. Where the bill of lading shows the expected arrival date, the carrier knows when the goods are expected, and an unexplained delay of more than two months caused by mishipment is beyond the realm of reasonableness. A clause leaving the arrival to the carrier's sole will would not save it. (b) Yes. Where a carrier has made an express contract to transport and deliver within a specified time, it is bound to fulfill it and is liable for any delay, no matter from what cause it arose; having created the duty by its own contract, it must make it good notwithstanding accident or inevitable delay, since it could have provided against it by contract.",
+        "legalBasis": "In Maersk Line v. Court of Appeals, quoting Saludo, Jr. v. Court of Appeals, \"[w]hen a common carrier undertakes to convey goods, the law implies a contract that they shall be delivered at destination within a reasonable time, in the absence, of any agreement as to the time of delivery. But where a carrier has made an express contract to transport and deliver properly within a specified time, it is bound to fulfill its contract and is liable for any delay, no matter from what cause it may have arisen.\"",
+        "application": "(a) Unreasonable, unexplained delay. (b) An express time contract.",
+        "conclusion": "(a) Liable; (b) liable. **Bar trap:** under an express time contract, even an inevitable cause of delay does not excuse the carrier."
+      },
+      "keyPoints": [
+        "No special contract: delivery within a reasonable time",
+        "Estimated date in the bill of lading",
+        "Unexplained two-month delay is unreasonable",
+        "Express time contract: liable for any delay",
+        "Could have provided against it by contract"
+      ],
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on delay with and without a fixed date",
+        "excerpt": "The oft-repeated rule regarding a carrier's liability for delay is that in the absence of a special contract, a carrier is not an insurer against delay in transportation of goods. When a common carrier undertakes to convey goods, the law implies a contract that they shall be delivered at destination within a reasonable time, in the absence, of any agreement as to the time of delivery. But where a carrier has made an express contract to transport and deliver properly within a specified time, it is bound to fulfill its contract and is liable for any delay, no matter from what cause it may have arisen. … In the case before us, we find that a delay in the delivery of the goods spanning a period of two (2) months and seven (7) days falls was beyond the realm of reasonableness."
+      }
+    },
+    {
+      "id": "q-1689",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Carlo, a consignee, sued both the seller-shipper and the carrier for damages from a late delivery. The complaint against the seller was later dismissed, and the seller withdrew its cross-claim against the carrier. (a) Does the carrier's liability fall with the dismissal of the cross-claim? (b) Is Carlo bound by the bill of lading's terms even if he never read them? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The carrier was an original defendant to whom the delay was imputed; it cannot claim that the dismissal of the complaint against its co-defendant inured to its benefit. Its liability rests on its own delay or negligence under Article 1170 of the Civil Code (those guilty of fraud, negligence or delay in performing their obligations are liable for damages), not on the co-defendant's cross-claim. (b) Generally yes. A bill of lading is both a receipt and a contract to transport and deliver the goods; as a contract, it is the law between the parties, binding if its terms are not contrary to law, morals, good customs, public order and public policy. In the absence of fraud, concealment or improper conduct, its stipulations are presumed known to the shipper, who is bound by his acceptance whether he reads it or not. But this does not apply to a stipulation that creates an absurd situation, such as one leaving the time of arrival to the carrier's sole will.",
+        "legalBasis": "In Maersk Line v. Court of Appeals, \"[p]etitioner being an original party defendant upon whom the delayed shipment is imputed cannot claim that the dismissal of the complaint against Eli Lilly, Inc. inured to its benefit,\" and, quoting Magellan, the shipper \"is generally bound by his acceptance whether he reads the bill or not,\" but this \"applies only if such contracts will not create an absurd situation.\"",
+        "application": "(a) The carrier is an original defendant. (b) General rule with an exception.",
+        "conclusion": "(a) No; (b) generally yes, except for absurd stipulations. **Bar trap:** the carrier's own breach under Art. 1170, not the cross-claim, grounds its liability."
+      },
+      "keyPoints": [
+        "Original defendant to whom delay is imputed",
+        "Liability under Art. 1170",
+        "Bill of lading: receipt and contract",
+        "Shipper bound whether he reads it or not",
+        "Except stipulations creating an absurd situation"
+      ],
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on the bill of lading as receipt and contract, and the cross-claim",
+        "excerpt": "It should be recalled that the complaint was filed originally against Eli Lilly, Inc. as shipper-supplier and petitioner as carrier. Petitioner being an original party defendant upon whom the delayed shipment is imputed cannot claim that the dismissal of the complaint against Eli Lilly, Inc. inured to its benefit. … It is a long standing jurisprudential rule that a bill of lading operates both as a receipt and as contract to transport and deliver the same a therein stipulated. As a contract, it names the parties, which includes the consignee, fixes the route, destination, and freight rates or charges, and stipulates the rights and obligations assumed by the parties. Being a contract, it is the law between the parties who are bound by its terms and conditions provided that these are not contrary to law, morals, good customs, public order and public policy. A bill of lading usually becomes effective upon its delivery to and acceptance by the shipper. It is presumed that the stipulations of the bill were, in the absence of fraud, concealment or improper conduct, known to the shipper, and he is generally bound by his acceptance whether he reads the bill or not. (Emphasis supplied) However, the aforequoted ruling applies only if such contracts will not create an absurd situation as in the case at bar."
+      }
+    },
+    {
+      "id": "q-1690",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Maersk Line v. Court of Appeals, why did the Court refuse to apply the bill of lading clause exempting the carrier from liability for delay?",
+      "choices": {
+        "A": "Because the shipper had not signed the bill of lading.",
+        "B": "Because all contracts of adhesion are void.",
+        "C": "Because the clause created an absurd situation, practically leaving the date of arrival to the sole will of the carrier.",
+        "D": "Because COGSA prohibits such clauses."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The ruling that bills of lading bind the shipper \"applies only if such contracts will not create an absurd situation ... The questioned provision ... has the effect of practically leaving the date of arrival of the subject shipment on the sole determination and will of the carrier.\" **B is wrong:** bills of lading are not entirely prohibited. **A and D** were not the reasons. **Bar trap:** fine print alone does not void a clause.",
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on why the delay clause was not enforced",
+        "excerpt": "However, the aforequoted ruling applies only if such contracts will not create an absurd situation as in the case at bar. The questioned provision in the subject bill of lading has the effect of practically leaving the date of arrival of the subject shipment on the sole determination and will of the carrier."
+      }
+    },
+    {
+      "id": "q-1691",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Maersk Line v. Court of Appeals, which award of the Court of Appeals did the Supreme Court delete as unconscionable?",
+      "choices": {
+        "A": "The cost of the credit line.",
+        "B": "Thirty percent of the total damages awarded (except attorney's fees and litigation expenses).",
+        "C": "Moral damages.",
+        "D": "Exemplary damages."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court found \"item 4 in the dispositive portion of respondent court's decision which awarded thirty (30) percent of the total damages awarded except item 3 ... to be unconsionable,\" and deleted it. **A, C and D** were affirmed. **Bar trap:** actual damages require substantial proof, which the credit line documents supplied.",
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on the award deleted",
+        "excerpt": "However, we find item 4 in the dispositive portion of respondent court`s decision which awarded thirty (30) percent of the total damages awarded except item 3 regarding attorney`s fees and litigation expenses in favor of private respondent, to be unconsionable, the same should be deleted."
+      }
+    },
+    {
+      "id": "q-1692",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to Maersk Line v. Court of Appeals, while common carriers are not obligated by law to deliver at a given date unless they previously assume that obligation,",
+      "choices": {
+        "A": "delivery of shipment or cargo should at least be made within a reasonable time.",
+        "B": "they may deliver whenever convenient.",
+        "C": "they are liable only for loss, not for delay.",
+        "D": "they must always deliver within 30 days."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[D]elivery of shipment or cargo should at least be made within a reasonable time.\" **B and C are wrong:** the carrier was held liable for unreasonable delay. **D** has no basis. **Bar trap:** a delay of two months and seven days was beyond reasonableness.",
+      "caseIds": [
+        "case-0180"
+      ],
+      "source": {
+        "caseTitle": "Maersk Line v. Court of Appeals",
+        "grNumber": "G.R. No. 94761",
+        "url": "https://lawphil.net/judjuris/juri1993/may1993/gr_94761_1993.html",
+        "part": "Decision, on the duty to deliver absent a special contract",
+        "excerpt": "While it is true that common carriers are not obligated by law to carry and to deliver merchandise, and persons are not vested with the right to prompt delivery, unless such common carriers previously assume the obligation to deliver at a given date or time (Mendoza v. Philippine Air Lines, Inc., 90 Phil. 836 [1952]), delivery of shipment or cargo should at least be made within a reasonable time."
       }
     }
   ]
