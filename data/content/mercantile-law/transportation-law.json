@@ -316,6 +316,21 @@
       "ruling": "No; the petition was denied. A contract of carriage is one where a person obligates himself to transport persons, things or news from one place to another for a fixed price. The agency is not engaged in transporting passengers or goods and did not undertake to transport Crisostomo; its covenant was to make travel arrangements for her, such as procuring tickets, facilitating permits and booking tours. That she bought her ticket through it does not make it a common carrier; at most it acted as the airline's agent, and her transport pertained to the airline. Its contract was an ordinary one for services, requiring the diligence of a good father of a family under Article 1173. The agency's employee's negligence was not proved: her uncorroborated testimony was not enough, and no adverse presumption arose from the agency's not presenting the employee, who was working abroad and was also Crisostomo's niece, so equally available to both. The ticket clearly showed the departure date, and the documents were delivered two days ahead. Once they were delivered, it was up to her to take ordinary care of her own concerns. The agency committed no breach, and she had to bear her own loss.",
       "keyDoctrine": "A travel agency that only arranges travel (booking, ticketing, permits, tours) is not a common carrier; it does not undertake to transport passengers, and at most it acts as the airline's agent. Its contract is an ordinary contract for services, requiring the diligence of a good father of a family (Art. 1173), not extraordinary diligence. The object of a contract of carriage is the transportation of passengers or goods. The presumption that suppressed evidence is adverse does not apply where the evidence is unavailable or equally obtainable by both parties. Once travel documents are delivered, the client must take ordinary care of her own concerns.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2003/aug2003/gr_138334_2003.html"
+    },
+    {
+      "id": "case-0129",
+      "status": "draft",
+      "name": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+      "grNumber": "G.R. No. 184513",
+      "year": 2016,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "facts": "Designer Baskets (DBI) sold 223 cartons of wooden items worth US$12,590.87 to Ambiente, a foreign buyer, which designated Asia Cargo Container Lines (ACCLI), agent of the US carrier Air Sea Transport (ASTI), to ship them. ACCLI issued ASTI's bill of lading to DBI, which kept the originals until Ambiente paid. Ambiente and ASTI then signed an Indemnity Agreement under which ASTI would deliver the goods without surrender of the bill of lading and Ambiente would hold ASTI and its agent harmless. ASTI released the goods to Ambiente, which never paid. DBI sued Ambiente, ASTI and ACCLI for the value of the goods, claiming that the carriers could release the goods only upon surrender of the original bill of lading and so failed to observe extraordinary diligence. The trial court held all solidarily liable; the Court of Appeals absolved ASTI and ACCLI.",
+      "issue": "Are the carrier and its agent liable to the unpaid seller for releasing the goods to the buyer without the surrender of the bill of lading?",
+      "ruling": "No; the petition was denied. A bill of lading is the legal evidence of the contract of carriage and defines the parties' rights; its stipulations bind unless contrary to law. This one contained no requirement that the goods be released only upon surrender of the original. Under Article 353 of the Code of Commerce, the consignee ordinarily surrenders the bill of lading on receiving the goods, but if it cannot, because of loss or any other cause, it must give the carrier a receipt, which has the same effect. Surrender of the original is not a condition precedent to the carrier's discharge, and non-surrender does not violate its extraordinary diligence. The Indemnity Agreement, under which the goods were released, operated as a receipt in substantial compliance with Article 353. Articles 1733 to 1735 did not apply, as the goods were timely delivered to the proper consignee. Articles 1503 and 1523, on the seller's reservation of possession or ownership, govern the contract of sale between seller and buyer, not the contract of carriage, and do not oblige the carrier to withhold delivery. The contracts of sale and of carriage are separate; once the carrier delivers, any question of payment is not its concern. Only the buyer was liable for the price.",
+      "keyDoctrine": "A bill of lading is the legal evidence of the contract of carriage. Under Article 353 of the Code of Commerce, surrender of the original bill of lading is not an absolute requirement: if the consignee cannot return it because of loss or any other cause, it must give the carrier a receipt with the same effect; non-surrender does not breach the carrier's extraordinary diligence. An indemnity agreement under which the goods are released may operate as such a receipt. Articles 1503 and 1523 govern the contract of sale, not the contract of carriage. A contract of sale is separate and distinct from a contract of carriage; once the carrier delivers, the buyer's payment is not its concern.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html"
     }
   ],
   "questions": [
@@ -4675,6 +4690,215 @@
         "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_138334_2003.html",
         "part": "Decision, on the presumption of suppressed evidence",
         "excerpt": "Said presumption would logically be inoperative if the evidence is not intentionally omitted but is simply unavailable, or when the same could have been obtained by both parties."
+      }
+    },
+    {
+      "id": "q-1329",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "An exporter shipped goods to a foreign buyer and kept the original bill of lading until the buyer paid. The bill of lading did not require the carrier to release the goods only upon surrender of the original. At the buyer's request, the carrier released the goods to the buyer under an indemnity agreement in which the buyer held the carrier harmless. The buyer never paid. The exporter sues the carrier, arguing that releasing the goods without the original bill of lading violated its duty of extraordinary diligence. Is the carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Article 353 of the Code of Commerce, the general rule is that upon receipt of the goods the consignee surrenders the bill of lading to the carrier and their obligations are cancelled; but if the consignee cannot return it because of its loss or any other cause, it must give the carrier a receipt for the goods, which produces the same effect as the return of the bill of lading. The surrender of the original bill of lading is not a condition precedent for the carrier to be discharged, and non-surrender does not violate the carrier's duty of extraordinary diligence. Here the buyer could not produce the bill because the seller retained it, which is \"another cause,\" and the indemnity agreement, under which the goods were released, operated as a receipt in substantial compliance with Article 353. The bill of lading contained no prohibition, so the carrier had no obligation to withhold release.",
+        "legalBasis": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., \"law and jurisprudence is settled that the surrender of the original bill of lading is not absolute; that in case of loss or any other cause, a common carrier may release the goods to the consignee even without it.\" \"The execution of this Agreement, and the undisputed fact that the shipment was released to Ambiente pursuant to it, to our mind, operates as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce.\"",
+        "application": "No prohibition in the bill; the buyer could not surrender it because the seller kept it; an indemnity agreement served as the receipt.",
+        "conclusion": "The carrier is not liable. **Bar trap:** keeping the bill of lading protects the seller against the buyer, not against a carrier that lawfully delivers on a receipt."
+      },
+      "keyPoints": [
+        "Art. 353 Code of Commerce: surrender is the general rule",
+        "Loss or other cause: a receipt has the same effect",
+        "Surrender is not a condition precedent to discharge",
+        "Non-surrender does not violate extraordinary diligence",
+        "Indemnity agreement as a receipt in substantial compliance"
+      ],
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on releasing the goods without surrender of the bill of lading",
+        "excerpt": "The general rule is that upon receipt of the goods, the consignee surrenders the bill of lading to the carrier and their respective obligations are considered canceled. The law, however, provides two exceptions where the goods may be released without the surrender of the bill of lading because the consignee can no longer return it. These exceptions are when the bill of lading gets lost or for other cause. In either case, the consignee must issue a receipt to the carrier upon the release of the goods. Such receipt shall produce the same effect as the surrender of the bill of lading. We have already ruled that the non-surrender of the original bill of lading does not violate the carrier's duty of extraordinary diligence over the goods. … Clearly, law and jurisprudence is settled that the surrender of the original bill of lading is not absolute; that in case of loss or any other cause, a common carrier may release the goods to the consignee even without it. Here, Ambiente could not produce the bill of lading covering the shipment not because it was lost, but for another cause: the bill of lading was retained by DBI pending Ambiente's full payment of the shipment. Ambiente and ASTI then entered into an Indemnity Agreement, wherein the former asked the latter to release the shipment even without the surrender of the bill of lading. The execution of this Agreement, and the undisputed fact that the shipment was released to Ambiente pursuant to it, to our mind, operates as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce."
+      }
+    },
+    {
+      "id": "q-1330",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "An unpaid seller who kept the bill of lading argues that (1) under Articles 1733 to 1735 of the Civil Code the carrier failed to observe extraordinary diligence when it released the goods to the buyer, and (2) under the third paragraph of Article 1503, which says that the seller who retains the bill of lading reserves a right to possession of the goods as against the buyer, the carrier was obliged to withhold delivery. Are the arguments correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. (1) Articles 1733, 1734 and 1735 speak of the common carrier's responsibility for the loss, destruction or deterioration of goods and the presumption of negligence; that duty lasts until actual or constructive delivery to the consignee or the person entitled to receive the goods. Where the goods were timely delivered to the proper consignee, the articles do not apply, and they impose no obligation to withhold release. (2) Articles 1523 and 1503 refer to a contract of sale between a seller and a buyer, specifically to who between them has the right of possession or ownership over the goods; they do not apply to a contract of carriage between the shipper and the common carrier. The third paragraph of Article 1503 does not oblige the carrier to withhold delivery when the seller retains the bill of lading; it only gives the seller a better right to possession as against the buyer's inchoate right. A contract of sale is separate and distinct from a contract of carriage.",
+        "legalBasis": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., \"Articles 1523 and 1503 do not apply to a contract of carriage between the shipper and the common carrier. The third paragraph of Article 1503, upon which DBI relies, does not oblige the common carrier to withhold delivery of the goods in the event that the bill of lading is retained by the seller.\" \"A contract of sale is separate and distinct from a contract of carriage. They involve different parties, different rights, different obligations and liabilities.\"",
+        "application": "The goods were delivered to the right consignee; the seller's reserved right runs against the buyer.",
+        "conclusion": "Both arguments fail. **Bar trap:** Art. 1503 is a rule of the law on sales; do not use it to impose a duty on the carrier."
+      },
+      "keyPoints": [
+        "Arts. 1733-1735: loss, destruction or deterioration of goods",
+        "Duty ends on delivery to the proper consignee",
+        "Arts. 1503 and 1523 govern the contract of sale",
+        "Art. 1503(3) gives the seller a better right against the buyer only",
+        "Sale and carriage are separate contracts"
+      ],
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on Articles 1733 to 1735 and on Articles 1503 and 1523",
+        "excerpt": "Articles 1733, 1734, and 1735 speak of the common carrier's responsibility over the goods. They refer to the general liability of common carriers in case of loss, destruction or deterioration of goods and the presumption of negligence against them. This responsibility or duty of the common carrier lasts from the time the goods are unconditionally placed in the possession of, and received by the carrier for transportation, until the same are delivered, actually or constructively, by the carrier to the consignee, or to the person who has a right to receive them. It is, in fact, undisputed that the goods were timely delivered to the proper consignee or to the one who was authorized to receive them. … Articles 1523 and 1503, therefore, refer to a contract of sale between a seller and a buyer. In particular, they refer to who between the seller and the buyer has the right of possession or ownership over the goods subject of the sale. Articles 1523 and 1503 do not apply to a contract of carriage between the shipper and the common carrier. The third paragraph of Article 1503, upon which DBI relies, does not oblige the common carrier to withhold delivery of the goods in the event that the bill of lading is retained by the seller. Rather, it only gives the seller a better right to the possession of the goods as against the mere inchoate right of the buyer. … A contract of sale is separate and distinct from a contract of carriage. They involve different parties, different rights, different obligations and liabilities."
+      }
+    },
+    {
+      "id": "q-1331",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "Ana shipped coffee to Ben by sea. (a) Ben lost his copy of the bill of lading; when the coffee arrived, he signed a receipt for it, and the carrier released it to him. (b) In another shipment, Ana's bill of lading said nothing about surrender of the original; Ana kept the original until Ben paid, and the carrier released the goods to Ben, without any receipt, merely because Ben said he would bring the bill later. Was the carrier justified in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Under Article 353 of the Code of Commerce, if the consignee cannot return the bill of lading on receiving the goods because of its loss, he must give the carrier a receipt for the goods, and the receipt produces the same effect as the return of the bill of lading. (b) Not under the rule as stated. The exceptions to surrender (loss or any other cause, such as the seller's retention of the bill) still require that the consignee issue a receipt to the carrier upon the release; in the decided case, an indemnity agreement under which the goods were released served as that receipt in substantial compliance. A release with neither the bill nor any receipt or equivalent writing does not fit Article 353, though the Court has, under special circumstances, absolved a carrier that released goods without any receipt, such as on the shipper's own instruction.",
+        "legalBasis": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., \"[t]hese exceptions are when the bill of lading gets lost or for other cause. In either case, the consignee must issue a receipt to the carrier upon the release of the goods. Such receipt shall produce the same effect as the surrender of the bill of lading.\" \"Under special circumstances, we did not even require presentation of any form of receipt by the consignee, in lieu of the original bill of lading, for the release of the goods.\"",
+        "application": "(a) A lost bill and a signed receipt. (b) No bill and no receipt or equivalent writing.",
+        "conclusion": "(a) Justified; (b) not within Art. 353 unless special circumstances exist. **Bar trap:** the exception dispenses with the bill, not with the receipt."
+      },
+      "keyPoints": [
+        "Surrender of the bill is the general rule",
+        "Loss or other cause: consignee issues a receipt",
+        "Receipt has the same effect as surrender",
+        "Indemnity agreement may serve as the receipt",
+        "No receipt: only under special circumstances"
+      ],
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on releasing the goods without surrender of the bill of lading",
+        "excerpt": "The law, however, provides two exceptions where the goods may be released without the surrender of the bill of lading because the consignee can no longer return it. These exceptions are when the bill of lading gets lost or for other cause. In either case, the consignee must issue a receipt to the carrier upon the release of the goods. Such receipt shall produce the same effect as the surrender of the bill of lading. … Under special circumstances, we did not even require presentation of any form of receipt by the consignee, in lieu of the original bill of lading, for the release of the goods. … In clearing the carrier from liability, we took into consideration that the shipper sent a telex to the carrier after the goods were shipped. The telex instructed the carrier to deliver the goods without need of presenting the bill of lading and bank guarantee per the shipper's request"
+      }
+    },
+    {
+      "id": "q-1332",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "Carla sold furniture to Dan, a foreign buyer, and shipped it through Eva's shipping line, which delivered it on time and in good condition to Dan, the consignee. Dan never paid Carla. Carla sues both Dan and Eva's line for the price, arguing that Eva's line, by delivering the goods, helped Dan avoid payment and should be solidarily liable with him. Is Eva's line liable for the price? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A contract of sale is separate and distinct from a contract of carriage; they involve different parties, different rights, different obligations and liabilities. The carrier's obligation under the contract of carriage is simply to ensure that the goods are delivered on time and in good condition. Once the carrier has delivered the goods, its responsibility ceases and it is freed from all liabilities arising from the transaction; any question regarding the buyer's payment to the seller is no longer the carrier's concern. Not being a party to the contract of sale, the carrier cannot be held liable for the payment of the value of the goods sold. Only Dan, as buyer, must pay the price.",
+        "legalBasis": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., \"the moment the carrier has delivered the subject goods, its responsibility ceases to exist and it is thereby freed from all the liabilities arising from the transaction. Any question regarding the payment of the buyer to the seller is no longer the concern of the carrier.\" \"Not being a party to the contract of sale between DBI and Ambiente, ASTI cannot be held liable for the payment of the value of the goods sold.\"",
+        "application": "Eva's line delivered properly; the unpaid price arises from the sale.",
+        "conclusion": "Only the buyer is liable for the price. **Bar trap:** an unpaid seller cannot turn the carrier into a guarantor of the buyer's payment."
+      },
+      "keyPoints": [
+        "Sale and carriage are separate contracts",
+        "Carrier's obligation: timely delivery in good condition",
+        "Responsibility ceases on delivery",
+        "Buyer's payment is not the carrier's concern",
+        "Carrier not a party to the sale: not liable for the price"
+      ],
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on the separate contracts of sale and of carriage",
+        "excerpt": "A contract of sale is separate and distinct from a contract of carriage. They involve different parties, different rights, different obligations and liabilities. … As carrier of the goods transported by plaintiff, its obligation is simply to ensure that such goods are delivered on time and in good condition. … It is therefore clear that the moment the carrier has delivered the subject goods, its responsibility ceases to exist and it is thereby freed from all the liabilities arising from the transaction. Any question regarding the payment of the buyer to the seller is no longer the concern of the carrier. This easily debunks plaintiffs theory of joint liability. x x x (Emphasis supplied; citations omitted.) The contract between DBI and ASTI is a contract of carriage of goods; hence, ASTI's liability should be pursuant to that contract and the law on transportation of goods. Not being a party to the contract of sale between DBI and Ambiente, ASTI cannot be held liable for the payment of the value of the goods sold."
+      }
+    },
+    {
+      "id": "q-1333",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "Under Article 353 of the Code of Commerce, as applied in Designer Baskets, Inc. v. Air Sea Transport, Inc., if the consignee cannot return the bill of lading upon receiving the goods because of its loss or any other cause,",
+      "choices": {
+        "A": "the carrier must refuse delivery.",
+        "B": "he must give the carrier a receipt for the goods delivered, which produces the same effect as the return of the bill of lading.",
+        "C": "the carrier must sell the goods at public auction.",
+        "D": "the seller automatically becomes the consignee."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"In case the consignee, upon receiving the goods, cannot return the bill of lading subscribed by the carrier, because of its loss or any other cause, he must give the latter a receipt for the goods delivered, this receipt producing the same effects as the return of the bill of lading.\" **A is wrong:** surrender \"is not absolute.\" **C and D** are not in the article. **Bar trap:** \"any other cause\" covered the seller's retention of the bill.",
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on Article 353 of the Code of Commerce",
+        "excerpt": "In case the consignee, upon receiving the goods, cannot return the bill of lading subscribed by the carrier, because of its loss or any other cause, he must give the latter a receipt for the goods delivered, this receipt producing the same effects as the return of the bill of lading."
+      }
+    },
+    {
+      "id": "q-1334",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., the Court held that Articles 1503 and 1523 of the Civil Code",
+      "choices": {
+        "A": "oblige the carrier to withhold delivery whenever the seller keeps the bill of lading.",
+        "B": "make the carrier solidarily liable with the buyer for the price.",
+        "C": "refer to the contract of sale between seller and buyer and do not apply to the contract of carriage between shipper and carrier.",
+        "D": "were repealed by the Code of Commerce."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"Articles 1523 and 1503, therefore, refer to a contract of sale between a seller and a buyer ... Articles 1523 and 1503 do not apply to a contract of carriage between the shipper and the common carrier.\" **A is wrong:** Article 1503(3) \"does not oblige the common carrier to withhold delivery.\" **B is wrong.** **D is wrong:** the Court applied them to sales, just not to carriage. **Bar trap:** the seller's reserved right runs against the buyer.",
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on Articles 1503 and 1523",
+        "excerpt": "Articles 1523 and 1503, therefore, refer to a contract of sale between a seller and a buyer. In particular, they refer to who between the seller and the buyer has the right of possession or ownership over the goods subject of the sale. Articles 1523 and 1503 do not apply to a contract of carriage between the shipper and the common carrier."
+      }
+    },
+    {
+      "id": "q-1335",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Travel Agency and Contract of Sale",
+      "prompt": "In Designer Baskets, Inc. v. Air Sea Transport, Inc., the buyer and the carrier signed an indemnity agreement under which the goods were released without the bill of lading. The Court held that this agreement",
+      "choices": {
+        "A": "was void as contrary to public policy.",
+        "B": "made the carrier liable for the price.",
+        "C": "bound the seller, who was not a party to it.",
+        "D": "operated as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"The execution of this Agreement, and the undisputed fact that the shipment was released to Ambiente pursuant to it, to our mind, operates as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce.\" **A is wrong:** \"No law or public policy is contravened upon its execution.\" **B is wrong.** **C** was not the basis. **Bar trap:** the carrier's discharge came from Art. 353, not from binding the seller to the agreement.",
+      "caseIds": [
+        "case-0129"
+      ],
+      "source": {
+        "caseTitle": "Designer Baskets, Inc. v. Air Sea Transport, Inc., et al.",
+        "grNumber": "G.R. No. 184513",
+        "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
+        "part": "Our Ruling, on the indemnity agreement",
+        "excerpt": "The execution of this Agreement, and the undisputed fact that the shipment was released to Ambiente pursuant to it, to our mind, operates as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce."
       }
     }
   ]
