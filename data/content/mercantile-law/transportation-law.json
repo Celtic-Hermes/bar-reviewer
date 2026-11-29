@@ -736,6 +736,21 @@
       "ruling": "Yes; the petition was denied. A passenger's death in the course of carriage gives rise to the presumption of the carrier's negligence, which is overcome by showing extraordinary diligence or a fortuitous event. As held in Pilapil v. Court of Appeals, the law requires the highest degree of diligence but does not make the carrier an insurer of the absolute safety of its passengers; Article 1755 limits the duty to what human care and foresight can provide, judged with due regard to all the circumstances; the presumption under Article 1756 merely stands in place of evidence for the time being and is rebuttable. The totality of the evidence showed that the death was caused by the reckless negligence of the truck driver: the bus was on its rightful lane when the truck, without brakes and at full speed, suddenly swerved into it. The bus driver had every right to expect the oncoming truck to stay in its lane and was not expected to know it had lost its brakes. The truck driver's conviction for the same incident removed any doubt.",
       "keyDoctrine": "The presumption of negligence against a common carrier under Article 1756 is rebuttable; the law does not make the carrier an insurer of the absolute safety of its passengers, and its duty is limited to what human care and foresight can provide, judged by all the circumstances. A carrier overcomes the presumption when the evidence shows that the passenger's death was caused solely by the reckless negligence of another vehicle's driver whose sudden encroachment the carrier's driver could not be expected to anticipate.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html"
+    },
+    {
+      "id": "case-0157",
+      "status": "draft",
+      "name": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+      "grNumber": "G.R. No. 119197",
+      "year": 1997,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "facts": "North Front Shipping, a corporation transporting cargo for the public, carried 20,234 sacks of corn grains from Cagayan de Oro to Republic Flour Mills in Manila under a charter-party, on a clean bill of lading. The barge was inspected before loading and had a Coast Guard permit to sail. The consignee was notified of the arrival but delayed unloading, which took 20 days. The corn was short by 26.333 metric tons and the rest was moldy; a laboratory found it wet from contact with salt water, though the mold was only incipient and could still be arrested by drying. A survey found cracks in the barge's bodega, rusty bulkheads, patched tarpaulins and molds on the boards. The insurers paid the consignee and sued the carrier as subrogees. The master testified that the corn was farm wet when loaded. The trial court held that the charter-party made the carrier a private carrier owing ordinary diligence; the Court of Appeals held that it had complied with the required diligence.",
+      "issue": "(1) Did the charter-party make the carrier a private carrier? (2) Did the carrier overcome the presumption of negligence? (3) Was the consignee contributorily negligent?",
+      "ruling": "The decisions were reversed. (1) A charter limited to the ship only, as in a time or voyage charter, does not convert a common carrier into a private carrier (Planters Products). North Front offers its services indiscriminately to the public and is a common carrier bound to extraordinary diligence; when goods are lost or damaged, it is presumed at fault. (2) The pre-loading inspection and the permit to sail did not rebut the presumption. The master's claim that the corn was farm wet was disproved by the clean bill of lading; besides, a master in service since 1968 would have known that farm-wet corn would deteriorate in sealed, hot hatches, and he and the crew should have taken precautionary measures, being presumed knowledgeable about the nature of the cargo, but took none. Extraordinary diligence requires the carrier to know and follow the required precaution for avoiding damage, and to use all reasonable means to ascertain the nature of the goods and exercise due care in handling and stowage. The carrier gave no explanation for the spoilage and did not try to prove any cause in the closed list of Article 1734. (3) The consignee, notified of the arrival, delayed unloading for six days without explanation; prompt unloading would have avoided or minimized the loss, so it must bear 40% of the loss.",
+      "keyDoctrine": "A charter limited to the ship only does not make a common carrier a private carrier. The master and crew are presumed knowledgeable about the nature of the cargo and must take precautionary measures to avoid or lessen its deterioration; extraordinary diligence requires the carrier to know and follow the required precaution and to use all reasonable means to ascertain the nature of the goods. A clean bill of lading disproves a later claim that the goods were defective when loaded. The causes in Article 1734 are a closed list. The consignee's unexplained delay in unloading is contributory negligence that reduces the carrier's liability.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html"
     }
   ],
   "questions": [
@@ -10946,6 +10961,215 @@
         "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
         "part": "Decision, on Article 1755",
         "excerpt": "Article 1755 of the Civil Code qualifies the duty of extraordinary care, vigilance and precaution in the carriage of passengers by common carriers to only such as human care and foresight can provide. What constitutes compliance with said duty is adjudged with due regard to all the circumstances."
+      }
+    },
+    {
+      "id": "q-1525",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "A barge carrying sacks of corn grains, inspected before loading and holding a Coast Guard permit to sail, arrived with the corn wet from salt water and moldy. The carrier issued a clean bill of lading. Sued by the cargo insurers, its master testified that the corn was already \"farm wet\" and not properly dried when loaded, and pointed to the inspection and the permit. Has the carrier overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. When goods placed in its care are lost or damaged, a common carrier is presumed at fault and must prove extraordinary diligence. The inspection and the permit to sail are not enough. The master's claim that the corn was farm wet is disproved by the clean bill of lading, which bore no notation that the grains were wet or improperly dried. Moreover, a master long in the service would have known that farm-wet corn would deteriorate when stored in sealed, hot hatches; equipped with that knowledge, he and his crew should have undertaken precautionary measures to avoid or lessen its deterioration, as they are presumed knowledgeable about the nature of the cargo. None was taken. Extraordinary diligence requires the carrier to know and to follow the required precaution for avoiding damage to the goods, and to use all reasonable means to ascertain their nature and exercise due care in handling and stowage.",
+        "legalBasis": "In Tabacalera Insurance Co. v. North Front Shipping Services, Inc., \"the master of the vessel and his crew should have undertaken precautionary measures to avoid or lessen the cargo's possible deterioration as they were presumed knowledgeable about the nature of such cargo. But none of such measures was taken.\"",
+        "application": "Clean bill of lading; no precautions; no explanation of the spoilage.",
+        "conclusion": "The presumption is not overcome. **Bar trap:** a permit to sail and a pre-loading inspection do not prove extraordinary diligence over the cargo during the voyage."
+      },
+      "keyPoints": [
+        "Presumption of fault for damaged goods",
+        "Inspection and permit to sail not enough",
+        "Clean bill of lading disproves the farm-wet claim",
+        "Master presumed knowledgeable about the cargo",
+        "Know and follow the required precaution"
+      ],
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on precautionary measures and the clean bill of lading",
+        "excerpt": "North Front Shipping Services, Inc., proved that the vessel was inspected prior to actual loading by representatives of the shipper and was found fit to take a load of corn grains. They were also issued Permit to Sail by the Coast Guard. The master of the vessel testified that the corn grains were farm wet when loaded. However, this testimony was disproved by the clean bill of lading issued by North Front Shipping Services, Inc., which did not contain a notation that the corn grains were wet and improperly dried. Having been in the service since 1968, the master of the vessel would have known at the outset that corn grains that were farm wet and not properly dried would eventually deteriorate when stored in sealed and hot compartments as in hatches of a ship. Equipped with this knowledge, the master of the vessel and his crew should have undertaken precautionary measures to avoid or lessen the cargo's possible deterioration as they were presumed knowledgeable about the nature of such cargo. But none of such measures was taken. … The extraordinary diligence in the vigilance over the goods tendered for shipment requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of the goods entrusted to it for safe carriage and delivery."
+      }
+    },
+    {
+      "id": "q-1526",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "A shipping company that offers its barges to the public chartered one barge to a flour mill for a single voyage to carry corn grains, supplying the master and crew. The corn arrived damaged by salt water, and the carrier gave no explanation of how it happened. (a) Is the carrier a private carrier that owes only ordinary diligence because of the charter? (b) May it escape liability by showing a cause other than those listed in Article 1734 of the Civil Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. A charter-party provides for the hire of the vessel only, either for a determinate time (time charter) or a single or consecutive voyage (voyage charter), with the shipowner supplying the ship's stores, paying the master and crew, and maintaining the ship. A public carrier remains as such notwithstanding the charter of the whole or a portion of a vessel, provided the charter is limited to the ship only. A company that transports cargo and offers its services indiscriminately to the public is a common carrier bound to extraordinary diligence. (b) No. When the carrier does not establish that the loss was due to natural disaster, act of the public enemy, act or omission of the shipper, character of the goods or defects in packing, or order of competent public authority, it is liable: this is a closed list, and if the cause is other than those enumerated, the carrier is rightly liable. Mere proof of delivery in good order and arrival in bad order makes a prima facie case, and with no explanation given, the carrier must be held responsible.",
+        "legalBasis": "In Tabacalera Insurance Co. v. North Front Shipping Services, Inc., \"a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the shin only, as in the case of a time-charter or voyage-charter,\" and the Article 1734 causes are \"a closed list. If the cause of destruction, loss or deterioration is other than the enumerated circumstances, then the carrier is rightly liable therefor.\"",
+        "application": "(a) Voyage charter of the ship only, crew supplied. (b) No listed cause proved; no explanation.",
+        "conclusion": "(a) Still a common carrier; (b) no. **Bar trap:** a time or voyage charter of the ship only does not lower the standard to ordinary diligence, as the trial court wrongly held."
+      },
+      "keyPoints": [
+        "Charter-party: hire of the vessel only",
+        "Time charter and voyage charter",
+        "Remains a common carrier if the charter is of the ship only",
+        "Art. 1734 causes are a closed list",
+        "No explanation: prima facie case stands"
+      ],
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on the charter-party and the closed list of Article 1734",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the shin only, as in the case of a time-charter or voyage-charter (emphasis supplied). North Front Shipping Services, Inc., is a corporation engaged in the business of transporting cargo and offers its services indiscriminately to the public. It is without doubt a common carrier. … It did not even endeavor to establish that the loss, destruction or deterioration of the goods was due to the following: (a) flood, storm, earthquake, lightning, or other natural disaster or calamity; (b) act of the public enemy in war, whether international or civil; (c) act or omission of the shipper or owner of the goods; (d) the character of the goods or defects in the packing or in the containers; (e) order or act of competent public authority. This is a closed list. If the cause of destruction, loss or deterioration is other than the enumerated circumstances, then the carrier is rightly liable therefor."
+      }
+    },
+    {
+      "id": "q-1527",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "Ana's flour mill received word that a barge carrying its rice bran had arrived, but it waited six days, without any reason, before starting to unload. Meanwhile, the bran, wet from seawater that entered the barge's cracked hold, began to grow mold. An expert testified that the mold was only incipient when the barge arrived and could still have been stopped by drying. The carrier failed to rebut the presumption of negligence. (a) Is the carrier liable for the entire loss? (b) Would the answer change if Ana's mill had begun unloading the day the barge arrived? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The loss cannot be attributed solely to the carrier. A consignee that is seasonably notified of the arrival but does not immediately start unloading, without any explanation for the delay, is guilty of contributory negligence where prompt unloading could have completely avoided or at least minimized the loss, as when mold growth was only incipient and could still be arrested by drying. The consignee must then share in the loss (40% in a similar case), and the carrier pays the rest. (b) Yes. Without the consignee's unexplained delay, there would be no contributory negligence on its part to reduce the carrier's liability; the carrier, having failed to rebut the presumption of negligence, would bear the loss.",
+        "legalBasis": "In Tabacalera Insurance Co. v. North Front Shipping Services, Inc., the consignee \"was seasonably notified of the arrival of the barge but did not immediately start the unloading operations. No explanation was proffered by the consignee as to why there was a delay of six (6) days. Had the unloading been commenced immediately the loss could have been completely avoided or at least minimized.\"",
+        "application": "(a) Unexplained delay while mold was still arrestable. (b) No delay, no contributory negligence.",
+        "conclusion": "(a) Liability shared; (b) the carrier bears the loss. **Bar trap:** the consignee's contributory negligence reduces, but does not erase, the carrier's liability."
+      },
+      "keyPoints": [
+        "Consignee notified of arrival",
+        "Unexplained delay in unloading",
+        "Prompt unloading would have avoided or minimized the loss",
+        "Mold incipient and arrestable by drying",
+        "Consignee shares the loss (40%)"
+      ],
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on the consignee's contributory negligence",
+        "excerpt": "However, we cannot attribute the destruction, loss or deterioration of the cargo solely to the carrier. We find the consignee Republic Flour Mills Corporation guilty of contributory negligence. It was seasonably notified of the arrival of the barge but did not immediately start the unloading operations. No explanation was proffered by the consignee as to why there was a delay of six (6) days. Had the unloading been commenced immediately the loss could have been completely avoided or at least minimized. As testified to by the chemist who analyzed the corn samples, the mold growth was only at its incipient stage and could still be arrested by drying. The corn grains were not yet toxic or unfit for consumption. For its contributory negligence, Republic Flour Mills Corporation should share at least 40% of the loss."
+      }
+    },
+    {
+      "id": "q-1528",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "Ben's shipping line carried sacks of dried copra that arrived soaked with salt water. The insurer's surveyors found cracks in the barge's hold, rusty bulkheads, and tarpaulins with several patches and heavy mold. Ben's line answered only that the barge had passed inspection before loading and had a permit to sail, and gave no account of how the copra got wet. Is Ben's line liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Mere proof of delivery of the goods in good order to the carrier and their arrival in bad order makes out a prima facie case against the common carrier; if no explanation is given as to how the loss or deterioration occurred, the carrier must be held responsible, for it is incumbent upon it to prove that the loss was due to accident or other circumstances inconsistent with its liability. The inspection and permit to sail, not denied by the shipper's side, do not explain the damage. Here the carrier volunteered no explanation, while the evidence showed rusty bulkheads, molds on the covers, and patched tarpaulins that made it highly probable for water to enter. These proofs are insufficient to rebut the presumption of negligence.",
+        "legalBasis": "In Tabacalera Insurance Co. v. North Front Shipping Services, Inc., quoting Compania Maritima v. Court of Appeals, \"[m]ere proof of delivery of the goods in good order to a common carrier, and of their arrival at the place of destination in bad order, makes out prima facie case against the common carrier, so that if no explanation is given as to how the loss, deterioration or destruction of the goods occurred, the common carrier must be held responsible.\"",
+        "application": "No explanation; physical evidence of water entry.",
+        "conclusion": "Ben's line is liable. **Bar trap:** a pre-voyage inspection does not explain damage that occurred while the goods were in the carrier's possession."
+      },
+      "keyPoints": [
+        "Good order in, bad order out: prima facie case",
+        "Carrier must explain how the loss occurred",
+        "No explanation: carrier responsible",
+        "Inspection and permit not enough",
+        "Rusty bulkheads, patched tarpaulins: water could enter"
+      ],
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on the evidence against the carrier",
+        "excerpt": ". . . Mere proof of delivery of the goods in good order to a common carrier, and of their arrival at the place of destination in bad order, makes out prima facie case against the common carrier, so that if no explanation is given as to how the loss, deterioration or destruction of the goods occurred, the common carrier must be held responsible. … It is not denied by the insurance companies that the vessel was indeed inspected before actual loading and that North Front 777 was issued a Permit to Sail. They proved the fact of shipment and its consequent loss or damage while in the actual possession of the carrier. Notably, the carrier failed to volunteer any explanation why there was spoilage and how it occurred. On the other hand, it was shown during the trial that the vessel had rusty bulkheads and the wooden boards and tarpaulins bore heavy concentration of molds. The tarpaulins used were not new, contrary to the claim of North Front Shipping Services, Inc., as there were already several patches on them, hence, making it highly probable for water to enter."
+      }
+    },
+    {
+      "id": "q-1529",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "According to Tabacalera Insurance Co. v. North Front Shipping Services, Inc., the extraordinary diligence in the vigilance over the goods requires the common carrier",
+      "choices": {
+        "A": "to insure all the goods it carries.",
+        "B": "to know and to follow the required precaution for avoiding damage to, or destruction of, the goods entrusted to it.",
+        "C": "to inspect the vessel only before loading.",
+        "D": "to unload the goods itself in every case."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It \"requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of the goods entrusted to it for safe carriage and delivery.\" It also requires using all reasonable means to ascertain the nature of the goods. **A and D** have no basis. **C is wrong:** a pre-loading inspection is not enough. **Bar trap:** the master and crew are presumed knowledgeable about the cargo.",
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on what extraordinary diligence requires",
+        "excerpt": "The extraordinary diligence in the vigilance over the goods tendered for shipment requires the common carrier to know and to follow the required precaution for avoiding damage to, or destruction of the goods entrusted to it for safe carriage and delivery."
+      }
+    },
+    {
+      "id": "q-1530",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "In Tabacalera Insurance Co. v. North Front Shipping Services, Inc., what share of the loss did the Court require the consignee to bear because of its contributory negligence?",
+      "choices": {
+        "A": "None.",
+        "B": "10%.",
+        "C": "All of it.",
+        "D": "At least 40%."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"For its contributory negligence, Republic Flour Mills Corporation should share at least 40% of the loss.\" The carrier was ordered to pay 60% of what the insurers paid. **A and C are wrong:** the loss was shared. **B is wrong.** **Bar trap:** contributory negligence reduces, not erases, liability.",
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on the consignee's share of the loss",
+        "excerpt": "For its contributory negligence, Republic Flour Mills Corporation should share at least 40% of the loss."
+      }
+    },
+    {
+      "id": "q-1531",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Precautionary Measures",
+      "prompt": "Under Planters Products, Inc. v. Court of Appeals, as applied in Tabacalera Insurance Co. v. North Front Shipping Services, Inc., a public carrier remains a common carrier notwithstanding a charter of the whole or a portion of a vessel, provided that",
+      "choices": {
+        "A": "the charter is limited to the ship only, as in a time charter or voyage charter.",
+        "B": "the charterer supplies its own crew.",
+        "C": "the charter is for more than one year.",
+        "D": "the bill of lading is unclean."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[A] public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel ... provided the charter is limited to the shin only, as in the case of a time-charter or voyage-charter.\" **B is wrong:** in a time or voyage charter the shipowner pays the master and crew. **C and D** have no basis. **Bar trap:** a charter-party alone does not lower the standard to ordinary diligence.",
+      "caseIds": [
+        "case-0157"
+      ],
+      "source": {
+        "caseTitle": "Tabacalera Insurance Co. v. North Front Shipping Services, Inc.",
+        "grNumber": "G.R. No. 119197",
+        "url": "https://lawphil.net/judjuris/juri1997/may1997/gr_119197_1997.html",
+        "part": "Decision, on the charter-party",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the shin only, as in the case of a time-charter or voyage-charter (emphasis supplied)."
       }
     }
   ]
