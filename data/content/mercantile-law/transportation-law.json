@@ -1141,6 +1141,21 @@
       "ruling": "The petition was dismissed. (1) Under Rule 18, notice of pre-trial is served on counsel, who must notify the client; counsel's failure to do so is negligence that binds the client. Parties and counsel must appear at pre-trial, and a defendant's failure to appear allows the plaintiff to present evidence ex parte and the court to render judgment on it. (2) A common carrier must carry passengers safely as far as human care and foresight can provide, with the utmost diligence of very cautious persons. When a passenger dies or is injured, the carrier is presumed at fault, with no need for an express finding of negligence; the presumption is overcome only by proof of extraordinary diligence. Diaz offered no such proof, and the death was caused by her driver's reckless speed and gross negligence.",
       "keyDoctrine": "In a contract of carriage, the common carrier is presumed at fault when a passenger dies or is injured; no express finding of negligence is needed, and the presumption is overcome only by proof of extraordinary diligence. A defendant who fails to appear at pre-trial may be declared to have lost the chance to present evidence, as the plaintiff may then present evidence ex parte; counsel's negligence in not notifying the client binds the client.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html"
+    },
+    {
+      "id": "case-0184",
+      "status": "draft",
+      "name": "Manila Railroad Company v. Ballesteros",
+      "grNumber": "G.R. No. L-19161",
+      "year": 1966,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "facts": "Passengers rode a Manila Railroad Company bus. When the driver, Jose Anastacio, stopped in Bayombong to replace a spark plug, Dionisio Abello, a government auditor assigned to the company, took the wheel and told the driver to sit elsewhere; the driver twice tried to take the wheel back, but Abello refused. Abello drove at 40 to 50 kph on a bumpy road; at a bend, a freight truck swerved to the middle of the road to avoid holes and smashed the bus's left side, injuring seventeen passengers. The trial court held the company liable to four passengers; the Government Corporate Counsel had himself advised that the bus personnel's conduct was reckless imprudence and that the claims should be settled. The trial court dismissed the company's appeal as frivolous and for delay, and the company sought mandamus.",
+      "issue": "Should the Court compel the trial court to give due course to the company's appeal, which would raise Abello's negligence and the company's liability for a non-employee's acts?",
+      "ruling": "The writ was denied. A frivolous appeal, presenting no justiciable question or so plainly devoid of merit that it has little prospect of success, may be dismissed, and mandamus will not issue to revive it. Whether Abello was negligent is a question of fact, not reviewable. And there can be no doubt of the company's liability even though Abello was not its employee: under Article 1763, a common carrier is responsible for injuries to a passenger caused by the willful acts or negligence of other passengers or strangers if its employees, through the diligence of a good father of a family, could have prevented or stopped the act; and the Motor Vehicle Law forbids a professional chauffeur from allowing an unlicensed person to drive or anyone to interfere with his control of the vehicle. The driver let Abello drive though he could have taken over on two occasions.",
+      "keyDoctrine": "Under Article 1763, a common carrier is liable for injuries to passengers caused by the willful acts or negligence of other passengers or strangers if its employees, by the diligence of a good father of a family, could have prevented or stopped the act. A carrier whose driver let a non-employee take the wheel and did not retake it when he could have is liable for the resulting accident. A frivolous appeal, interposed for delay, may be dismissed, and mandamus will not issue to compel its approval.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html"
     }
   ],
   "questions": [
@@ -16994,6 +17009,215 @@
         "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
         "part": "Decision, on the effect of the defendant's failure to appear",
         "excerpt": "A similar failure on the defendant shall be cause to allow the plaintiff to present his evidence ex parte and the court to render judgment on the basis thereof."
+      }
+    },
+    {
+      "id": "q-1714",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "During a bus trip, the regular driver stopped to fix the engine. A government auditor assigned to the bus company, not its employee, took the wheel and told the driver to sit elsewhere. The driver twice tried to take the wheel back at later stops but let the auditor keep driving. Driving fast on a bumpy road, the auditor was hit at a bend by a truck that swerved to avoid potholes, and passengers were injured. The bus company argues it is not liable for the acts of a person who is not its employee. Is the company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Under Article 1763 of the Civil Code, a common carrier is responsible for injuries suffered by a passenger on account of the willful acts or negligence of other passengers or of strangers, if the carrier's employees, through the diligence of a good father of a family, could have prevented or stopped the act or omission. The Motor Vehicle Law also forbids a professional chauffeur from permitting an unlicensed person to drive or anyone to interfere with his operation of the vehicle by taking hold of the steering wheel. The regular driver allowed the auditor to drive and did not take over though he had two occasions to do so; the company's employees could have prevented the act, so the company is liable even though the auditor was not its employee.",
+        "legalBasis": "In Manila Railroad Co. v. Ballesteros, the defense that the auditor \"was not its employee\" was \"correctly overruled by the trial court, considering the provisions of Article 1763 of the Civil Code and section 48 (b) of the Motor Vehicle Law,\" and as to the company's liability, \"there can be no possible doubt in view of the provisions of the Civil Code and of the Motor Vehicle Law.\"",
+        "application": "The driver could have prevented the stranger from driving.",
+        "conclusion": "The company is liable. **Bar trap:** Article 1763 requires only that the employees could have prevented the act with the diligence of a good father of a family."
+      },
+      "keyPoints": [
+        "Art. 1763: acts of other passengers or strangers",
+        "Liable if employees could have prevented or stopped the act",
+        "Diligence of a good father of a family",
+        "Motor Vehicle Law: no interference with the driver",
+        "Driver had two chances to retake the wheel"
+      ],
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on liability for the acts of a stranger under Article 1763",
+        "excerpt": "Another defense put up by petitioner is that since Abello was not its employee it should not be held responsible for his acts. This defense was correctly overruled by the trial court, considering the provisions of Article 1763 of the Civil Code and section 48 (b) of the Motor Vehicle Law, which respectively provide as follows: Art. 1763. A common carrier is responsible for injuries suffered by a passenger on account of the wilfull acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission. Sec. 48(b). No professional chauffeur shall permit any unlicensed person to drive the motor vehicle under his control, or permit a person, sitting beside him or in any other part of the car, to interfere with him in the operation of the motor vehicle, by allowing said person to take hold of the steering wheel, or in any other manner take part in the manipulation or control of the car."
+      }
+    },
+    {
+      "id": "q-1715",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "After losing a damages suit, a carrier appealed. The trial court dismissed the appeal as manifestly frivolous and interposed only for delay. The carrier asked the Supreme Court for mandamus to compel the trial court to give due course to its appeal, which would raise only (1) whether the person driving was negligent, already found by the trial court, and (2) whether the carrier is liable for the acts of a non-employee, a point the law clearly settles. Should the writ issue? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A frivolous appeal is one presenting no justiciable question or one so readily cognizable as devoid of merit on the face of the record that there is little, if any, prospect that it can succeed; that an appeal is frivolous and interposed only for delay is a valid ground to deny mandamus to compel the trial court to approve it. The Court may inquire whether the appellant has any chance of having the decision set aside, for if not, granting the writ would waste the time of the parties and the Court. The first issue is a question of fact not reviewable by the Supreme Court, and the second leaves no possible doubt under the Civil Code and the Motor Vehicle Law, so there would be no point in giving the appeal due course.",
+        "legalBasis": "In Manila Railroad Co. v. Ballesteros, \"[t]he fact that an appeal is frivolous and interposed only for purposes of delay has been recognized as a valid ground to deny issuance of the writ of mandamus,\" and \"a frivolous appeal is one presenting no justiciable question or one so readily cognizable as devoid of merit on the face of the record that there is little, if any, prospect that it can over succeed.\"",
+        "application": "A factual issue and a legally settled one.",
+        "conclusion": "The writ should be denied. **Bar trap:** mandamus to revive a dismissed appeal is refused where the appeal would be futile."
+      },
+      "keyPoints": [
+        "Frivolous appeal: no justiciable question",
+        "Interposed for delay",
+        "Valid ground to deny mandamus",
+        "Court may inquire into the appeal's prospects",
+        "Factual issue unreviewable; legal issue settled"
+      ],
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on frivolous appeals and mandamus",
+        "excerpt": "The fact that an appeal is frivolous and interposed only for purposes of delay has been recognized as a valid ground to deny issuance of the writ of mandamus to compel the trial court to approve and certify the appeal. … It has been held that a frivolous appeal is one presenting no justiciable question or one so readily cognizable as devoid of merit on the face of the record that there is little, if any, prospect that it can over succeed. … These are no longer justiciable questions which would justify our issuing the peremptory writ prayed for. The first is a question of fact on which the affirmative finding of respondent court is not reviewable by Us; and the second is one as to which there can be no possible doubt in view of the provisions of the Civil Code and of the Motor Vehicle Law hereinbefore cited. There would be no point in giving the appeal due course."
+      }
+    },
+    {
+      "id": "q-1716",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "On Ana's bus line: (a) A passenger asked the driver to let him drive for a while; the driver agreed and sat beside him, and the passenger crashed the bus, injuring others. (b) Without warning, a passenger suddenly pulled a knife and stabbed another passenger; nothing in his behavior before the attack gave the conductor or driver any reason to suspect him, and they called the police at once. Is Ana's line liable to the injured passengers in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Under Article 1763, the carrier is responsible for injuries caused by the willful acts or negligence of other passengers or strangers if its employees, through the diligence of a good father of a family, could have prevented or stopped the act. The driver not only could have prevented the passenger from driving; he allowed it, in violation of the Motor Vehicle Law's prohibition against letting another person take the wheel or interfere with the operation of the vehicle. (b) Not under Article 1763, on these facts. The carrier is liable for a co-passenger's act only if its employees, exercising the diligence of a good father of a family, could have prevented or stopped it; where the attack was sudden, with no prior sign, and the crew acted at once, that condition is not shown.",
+        "legalBasis": "Article 1763, as quoted in Manila Railroad Co. v. Ballesteros: \"A common carrier is responsible for injuries suffered by a passenger on account of the wilfull acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission.\"",
+        "application": "(a) The driver allowed the act. (b) Nothing the crew could have done to prevent it.",
+        "conclusion": "(a) Liable; (b) not liable under Article 1763 on these facts. **Bar trap:** the standard for acts of strangers is the diligence of a good father of a family, not extraordinary diligence."
+      },
+      "keyPoints": [
+        "Art. 1763 applies to other passengers and strangers",
+        "Test: could employees have prevented or stopped it",
+        "Standard: diligence of a good father of a family",
+        "Letting another drive violates the Motor Vehicle Law",
+        "Sudden, unforeseeable act: condition not met"
+      ],
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on when employees could have prevented the stranger's act",
+        "excerpt": "Art. 1763. A common carrier is responsible for injuries suffered by a passenger on account of the wilfull acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission. Sec. 48(b). No professional chauffeur shall permit any unlicensed person to drive the motor vehicle under his control, or permit a person, sitting beside him or in any other part of the car, to interfere with him in the operation of the motor vehicle, by allowing said person to take hold of the steering wheel, or in any other manner take part in the manipulation or control of the car."
+      }
+    },
+    {
+      "id": "q-1717",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Ben's bus, being driven by a non-employee who had taken the wheel, was hit at a bend by a freight truck that swerved toward the middle of the road to avoid potholes. The bus was going 40 to 50 kph on a bumpy road. Ben's company argues that the truck driver's negligence, not anything on its side, caused the collision. May the company escape liability by pointing to the truck driver? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The truck driver's negligence did not relieve the company, because the person driving its bus was likewise reckless in driving at 40 to 50 kph on a bumpy road at the moment of the collision. The company is answerable for that driving under Article 1763, since its own driver, who could have retaken the wheel on two occasions, allowed the non-employee to drive, contrary to the Motor Vehicle Law; its personnel's conduct was even characterized by the government's own counsel as reckless imprudence. Whether the substitute driver was negligent is a question of fact, and the finding against the company stood.",
+        "legalBasis": "In Manila Railroad Co. v. Ballesteros, \"[i]n rejecting petitioner's contention that the negligence of Marcial Nocum could not be imputed to it and relieved it from liability, the trial court found that Dionisio Abello 'was likewise reckless when he was driving the bus at the rate of from 40 to 50 kilometers per hour on a bumpy road at the moment of the collision.'\"",
+        "application": "The substitute driver was also reckless; the company's driver let him drive.",
+        "conclusion": "It may not. **Bar trap:** another driver's negligence does not excuse a carrier whose own side was also negligent."
+      },
+      "keyPoints": [
+        "Truck driver's negligence not the sole cause",
+        "Substitute driver reckless at 40 to 50 kph on a bumpy road",
+        "Company answerable under Art. 1763",
+        "Driver could have retaken the wheel",
+        "Negligence is a question of fact"
+      ],
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on the negligence of the substitute driver and the truck",
+        "excerpt": "In rejecting petitioner's contention that the negligence of Marcial Nocum could not be imputed to it and relieved it from liability, the trial court found that Dionisio Abello \"was likewise reckless when he was driving the bus at the rate of from 40 to 50 kilometers per hour on a bumpy road at the moment of the collision.\""
+      }
+    },
+    {
+      "id": "q-1718",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Under Article 1763 of the Civil Code, as applied in Manila Railroad Co. v. Ballesteros, a common carrier is responsible for injuries to a passenger caused by the willful acts or negligence of other passengers or strangers",
+      "choices": {
+        "A": "in all cases.",
+        "B": "never.",
+        "C": "if the carrier's employees, through the diligence of a good father of a family, could have prevented or stopped the act or omission.",
+        "D": "only if the stranger is insured."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** That is the condition in Article 1763. **A and B are wrong:** liability depends on whether employees could have prevented the act. **D** has no basis. **Bar trap:** the standard is the diligence of a good father of a family.",
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on Article 1763",
+        "excerpt": "Art. 1763. A common carrier is responsible for injuries suffered by a passenger on account of the wilfull acts or negligence of other passengers or of strangers, if the common carrier's employees through the exercise of the diligence of a good father of a family could have prevented or stopped the act or omission."
+      }
+    },
+    {
+      "id": "q-1719",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Section 48(b) of the Motor Vehicle Law, quoted in Manila Railroad Co. v. Ballesteros, provides that a professional chauffeur",
+      "choices": {
+        "A": "shall not permit any unlicensed person to drive the vehicle under his control, or any person to interfere with his operation of it.",
+        "B": "may let any passenger drive in an emergency.",
+        "C": "must drive at least 50 kph on highways.",
+        "D": "is not liable for passengers' acts."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"No professional chauffeur shall permit any unlicensed person to drive the motor vehicle under his control, or permit a person ... to interfere with him in the operation of the motor vehicle.\" **B, C and D are wrong.** **Bar trap:** the driver's violation supported the carrier's liability under Article 1763.",
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on the Motor Vehicle Law",
+        "excerpt": "Sec. 48(b). No professional chauffeur shall permit any unlicensed person to drive the motor vehicle under his control, or permit a person, sitting beside him or in any other part of the car, to interfere with him in the operation of the motor vehicle, by allowing said person to take hold of the steering wheel, or in any other manner take part in the manipulation or control of the car."
+      }
+    },
+    {
+      "id": "q-1720",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "In Manila Railroad Co. v. Ballesteros, what did the Supreme Court do with the carrier's petition for mandamus to compel the trial court to give due course to its appeal?",
+      "choices": {
+        "A": "It granted the writ and ordered a new trial.",
+        "B": "It granted the writ and reversed the judgment.",
+        "C": "It remanded the case for further evidence.",
+        "D": "It denied the writ, the appeal raising no justiciable question."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"These are no longer justiciable questions which would justify our issuing the peremptory writ prayed for ... There would be no point in giving the appeal due course. The writ prayed for is denied.\" **A, B and C are wrong.** **Bar trap:** a frivolous appeal for delay may be dismissed.",
+      "caseIds": [
+        "case-0184"
+      ],
+      "source": {
+        "caseTitle": "Manila Railroad Company v. Ballesteros",
+        "grNumber": "G.R. No. L-19161",
+        "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
+        "part": "Decision, on the outcome",
+        "excerpt": "These are no longer justiciable questions which would justify our issuing the peremptory writ prayed for."
       }
     }
   ]
