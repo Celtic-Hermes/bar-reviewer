@@ -1186,6 +1186,21 @@
       "ruling": "No; the complaint was dismissed. A common carrier must observe extraordinary diligence, and Article 1756 presumes it at fault when a passenger dies, but the law does not make it an insurer of its passengers' absolute safety (Mariano v. Callejas). Where the injury is in no way due to a defect in the means or method of transport, or to the negligent or willful acts of the carrier's employees, but arises wholly from causes created by strangers that the carrier could not control or prevent, the presumption does not apply (Pilapil). The death was wholly caused by a co-passenger, so Article 1763 governs, which requires only the diligence of a good father of a family: the carrier is liable if its employees could have prevented or stopped the act. Unlike in Fortune Express, where the carrier ignored intelligence reports of a planned hijacking, no danger was shown here, and the killers did nothing suspicious; carriers may presume passengers will not bring anything dangerous unless something indicates a more stringent inspection is needed (Nocum). The driver and conductor saw the men and noticed nothing, so there was no need for a bodily search.",
       "keyDoctrine": "Where a passenger's death is caused wholly by a co-passenger's act, not by any defect in the means or method of transport or by the carrier's employees, the Article 1756 presumption does not apply; Article 1763 governs, and the carrier is liable only if its employees, by the diligence of a good father of a family, could have prevented or stopped the act. A carrier with no warning of danger and no suspicious behavior to act on need not conduct bodily searches (contrast Fortune Express, where the carrier ignored hijacking intelligence).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html"
+    },
+    {
+      "id": "case-0187",
+      "status": "draft",
+      "name": "Light Rail Transit Authority v. Navidad",
+      "grNumber": "G.R. No. 145804",
+      "year": 2003,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "facts": "Nicanor Navidad, drunk, bought a token and entered the EDSA LRT station. On the platform, he and the security guard, Junelito Escartin of Prudent Security Agency, got into a fist fight; no evidence showed how it started or how Navidad fell onto the tracks, where he was struck and killed by an arriving train driven by Rodolfo Roman. His widow and children sued the LRTA, Roman, Metro Transit, Prudent and Escartin. The trial court held Prudent and Escartin liable; the Court of Appeals instead held the LRTA and Roman liable, reasoning that a contract of carriage existed once Navidad paid the fare and entered the area for passengers, and exonerated Prudent because Escartin's negligence was not proved.",
+      "issue": "(1) Is the LRTA liable for Navidad's death? (2) Are Prudent and Roman liable? (3) Was the award of nominal damages proper?",
+      "ruling": "The decision was affirmed with modification. (1) A carrier's duty to provide safety to passengers obligates it not only during the trip but for so long as passengers are within its premises where they ought to be under the contract of carriage. The carrier is liable for death of or injury to passengers through the negligence or willful acts of its employees, or of other passengers or strangers if its employees could have prevented it; in case of death or injury it is presumed at fault, and the burden shifts to it to prove an unforeseen event or force majeure. The LRTA's liability rests on the contract of carriage; it may hire its own employees or an independent firm for security, but is not relieved of its responsibilities either way. (2) An independent contractor like Prudent could be liable only for tort (Arts. 2176, 2180), solidarily with the carrier where the same act breaches the contract by tort, but Escartin's negligence was not proved, so Prudent was not liable. Roman, not shown to be at fault, was absolved; the contract between the LRTA and Navidad created no juridical tie with Roman. (3) Nominal damages, which vindicate a right rather than indemnify a loss, cannot co-exist with compensatory damages and were deleted.",
+      "keyDoctrine": "A common carrier's duty of extraordinary diligence extends not only to the trip but for as long as passengers are within its premises where they ought to be under the contract of carriage (a passenger who has paid the fare and entered the station platform). The carrier remains liable on the contract even if it hires an independent security agency; the agency may be liable only in tort, solidarily with the carrier if its employee's negligence is proved. The driver is liable only for his own fault. Nominal damages cannot co-exist with compensatory damages.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html"
     }
   ],
   "questions": [
@@ -17666,6 +17681,215 @@
         "url": "https://lawphil.net/judjuris/juri2015/oct2015/gr_208802_2015.html",
         "part": "Decision, on the outcome",
         "excerpt": "WHEREFORE, the petition is GRANTED. Accordingly, the Decision dated May 31, 2013 and the Resolution dated August 23, 2013 of the Court of Appeals in CA-G.R. CV No. 97757 are hereby REVERSED and SET ASIDE. Accordingly, the complaint for damages filed by respondents heirs of Romeo L. Battung, Jr. is DISMISSED for lack of merit."
+      }
+    },
+    {
+      "id": "q-1735",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "A man bought a token and entered a light rail station. While he was on the platform waiting for a train, he fought with a security guard and fell onto the tracks, where an arriving train killed him; no evidence showed how the fight started or how he fell. The rail operator argues that no contract of carriage yet existed because he had not boarded the train, and that, in any case, the guard's assault was an act of a stranger. Is the operator liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A common carrier's duty to provide safety to its passengers obligates it not only during the course of the trip but for so long as the passengers are within its premises and where they ought to be in pursuance of the contract of carriage; a passenger who has paid the fare and is on the platform is within that duty. The carrier is liable for death of or injury to passengers through the negligence or willful acts of its employees, or of other passengers or strangers if its employees could have prevented or stopped the act. In case of death or injury, the carrier is presumed at fault; by simple proof of injury the passenger is relieved of proving fault, and the burden shifts to the carrier to prove an unforeseen event or force majeure. Absent a satisfactory explanation of how the accident occurred, the presumption stands, and the operator is liable on the contract of carriage.",
+        "legalBasis": "In Light Rail Transit Authority v. Navidad, \"[s]uch duty of a common carrier to provide safety to its passengers so obligates it not only during the course of the trip but for so long as the passengers are within its premises and where they ought to be in pursuance to the contract of carriage,\" and \"by simple proof of injury, the passenger is relieved of the duty to still establish the fault or negligence of the carrier or of its employees and the burden shifts upon the carrier to prove that the injury is due to an unforeseen event or to force majeure.\"",
+        "application": "He had paid and was on the platform; the operator gave no satisfactory explanation.",
+        "conclusion": "The operator is liable. **Bar trap:** the carrier's duty begins before boarding, once the passenger is within its premises under the contract."
+      },
+      "keyPoints": [
+        "Duty extends to the premises, not just the trip",
+        "Passenger who paid and is on the platform",
+        "Liable for employees' acts and preventable acts of strangers",
+        "Presumption of fault; burden shifts to the carrier",
+        "No satisfactory explanation: liable"
+      ],
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the duration of the carrier's duty to passengers",
+        "excerpt": "The law requires common carriers to carry passengers safely using the utmost diligence of very cautious persons with due regard for all circumstances. Such duty of a common carrier to provide safety to its passengers so obligates it not only during the course of the trip but for so long as the passengers are within its premises and where they ought to be in pursuance to the contract of carriage. The statutory provisions render a common carrier liable for death of or injury to passengers (a) through the negligence or wilful acts of its employees or b) on account of wilful acts or negligence of other passengers or of strangers if the common carrier's employees through the exercise of due diligence could have prevented or stopped the act or omission. In case of such death or injury, a carrier is presumed to have been at fault or been negligent, and by simple proof of injury, the passenger is relieved of the duty to still establish the fault or negligence of the carrier or of its employees and the burden shifts upon the carrier to prove that the injury is due to an unforeseen event or to force majeure. In the absence of satisfactory explanation by the carrier on how the accident occurred, which petitioners, according to the appellate court, have failed to show, the presumption would be that it has been at fault, an exception from the general rule that negligence must be proved."
+      }
+    },
+    {
+      "id": "q-1736",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "A rail operator hired an independent security agency to guard its stations. A passenger died after a fight with one of the agency's guards on the platform, but there was no proof that the guard was negligent. (a) Is the operator relieved because security was entrusted to an independent firm? (b) Is the agency liable? (c) Had the guard's negligence been proved, how would the operator's and the agency's liabilities be described? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The foundation of the carrier's liability is the contract of carriage; its obligation to indemnify arises from breach of that contract through failure to exercise the high diligence required. In ensuring passengers' safety, a carrier may hire its own employees or use an independent firm, but either way it is not relieved of its responsibilities under the contract. (b) No. An independent contractor could be liable only in tort (Arts. 2176 and 2180), and the premise of the employer's liability is the employee's negligence; since the guard's negligence was not proved, nothing links the agency to the death. (c) Solidary. Once the employee's fault is established, the employer is presumed to have failed in the selection and supervision of employees unless it proves due diligence; a contractual obligation can be breached by tort, and when the same act causes the injury, one resulting in culpa contractual and the other in culpa aquiliana, Article 2194 on solidary liability may apply.",
+        "legalBasis": "In Light Rail Transit Authority v. Navidad, \"a carrier may choose to hire its own employees or avail itself of the services of an outsider or an independent firm to undertake the task. In either case, the common carrier is not relieved of its responsibilities under the contract of carriage,\" and the liability of the carrier and the independent contractor \"would be solidary.\"",
+        "application": "(a) The contract binds the carrier. (b) No proof of the guard's negligence. (c) Same act, contract and tort.",
+        "conclusion": "(a) No; (b) no; (c) solidary. **Bar trap:** outsourcing security does not outsource the carrier's contractual liability."
+      },
+      "keyPoints": [
+        "Carrier's liability rests on the contract",
+        "Hiring an independent firm does not relieve it",
+        "Agency liable only in tort, if employee's negligence proved",
+        "Employer presumed negligent in selection and supervision",
+        "Contract breached by tort: solidary (Art. 2194)"
+      ],
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the liability of the security agency and the carrier's non-delegable duty",
+        "excerpt": "The foundation of LRTA's liability is the contract of carriage and its obligation to indemnify the victim arises from the breach of that contract by reason of its failure to exercise the high diligence required of the common carrier. In the discharge of its commitment to ensure the safety of passengers, a carrier may choose to hire its own employees or avail itself of the services of an outsider or an independent firm to undertake the task. In either case, the common carrier is not relieved of its responsibilities under the contract of carriage. Should Prudent be made likewise liable? If at all, that liability could only be for tort under the provisions of Article 2176 and related provisions, in conjunction with Article 2180, of the Civil Code. The premise, however, for the employer's liability is negligence or fault on the part of the employee. Once such fault is established, the employer can then be made liable on the basis of the presumption juris tantum that the employer failed to exercise diligentissimi patris families in the selection and supervision of its employees. The liability is primary and can only be negated by showing due diligence in the selection and supervision of the employee, a factual matter that has not been shown. Absent such a showing, one might ask further, how then must the liability of the common carrier, on the one hand, and an independent contractor, on the other hand, be described? It would be solidary. A contractual obligation can be breached by tort and when the same act or omission causes the injury, one resulting in culpa contractual and the other in culpa aquiliana, Article 2194 of the Civil Code can well apply."
+      }
+    },
+    {
+      "id": "q-1737",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "Ana runs a ferry terminal and ferry service. (a) Ben bought a ticket, passed the turnstile, and was waiting in the passenger waiting area when a loose ceiling panel fell on him. (b) Carlo, who had no ticket and had not entered the terminal, was hit by a falling sign on the public sidewalk outside. Under the rules on common carriers, in which case does Ana's company owe the extraordinary diligence of a carrier, with the presumption of fault? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). A common carrier's duty to provide safety to its passengers obligates it not only during the course of the trip but for so long as the passengers are within its premises and where they ought to be in pursuance of the contract of carriage. Ben had paid and was in the area where passengers are supposed to be, so the carrier owed him extraordinary diligence; in case of injury, it is presumed at fault and must prove an unforeseen event or force majeure. In (b), Carlo had no contract of carriage and was not within the carrier's premises as a passenger, so the carrier's contractual duty to passengers does not apply; any claim would have to rest on other grounds.",
+        "legalBasis": "In Light Rail Transit Authority v. Navidad, the carrier's duty extends \"for so long as the passengers are within its premises and where they ought to be in pursuance to the contract of carriage,\" and the Court of Appeals had reasoned that \"a contract of carriage theretofore had already existed when the victim entered the place where passengers were supposed to be after paying the fare.\"",
+        "application": "(a) Paid and in the passenger area. (b) No contract; outside the premises.",
+        "conclusion": "Only in (a). **Bar trap:** paying the fare and entering the passenger area brings a person under the carrier's duty before boarding."
+      },
+      "keyPoints": [
+        "Duty covers passengers within the premises",
+        "Where they ought to be under the contract",
+        "Paying the fare and entering the passenger area",
+        "Presumption of fault applies",
+        "No contract, outside premises: no carrier duty"
+      ],
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on when a person is under the carrier's protection",
+        "excerpt": "The appellate court ratiocinated that while the deceased might not have then as yet boarded the train, a contract of carriage theretofore had already existed when the victim entered the place where passengers were supposed to be after paying the fare and getting the corresponding token therefor. … Such duty of a common carrier to provide safety to its passengers so obligates it not only during the course of the trip but for so long as the passengers are within its premises and where they ought to be in pursuance to the contract of carriage."
+      }
+    },
+    {
+      "id": "q-1738",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "The heirs of a passenger killed at a rail station sued the rail operator and the train's driver, and the appellate court awarded both actual damages and nominal damages. (a) Is the driver liable merely because the operator is? (b) Was the award of nominal damages on top of actual damages proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. The contractual tie between the rail operator and the passenger is not itself a juridical relation between the passenger and the driver; the driver can be liable only for his own fault or negligence. Where there is no showing that he is guilty of any culpable act or omission, he must be absolved. (b) No. Nominal damages are adjudicated so that a right of the plaintiff that has been violated may be vindicated or recognized, not to indemnify the plaintiff for any loss; it is an established rule that nominal damages cannot co-exist with compensatory damages. The award of nominal damages should be deleted.",
+        "legalBasis": "In Light Rail Transit Authority v. Navidad, \"the contractual tie between the LRT and Navidad is not itself a juridical relation between the latter and Roman; thus, Roman can be made liable only for his own fault or negligence,\" and \"nominal damages cannot co-exist with compensatory damages.\"",
+        "application": "(a) No fault of the driver shown. (b) Actual damages were awarded.",
+        "conclusion": "(a) No; (b) no. **Bar trap:** the carrier's contractual liability does not automatically extend to its employee."
+      },
+      "keyPoints": [
+        "Contract is between carrier and passenger",
+        "Driver liable only for his own fault",
+        "No culpable act shown: absolved",
+        "Nominal damages vindicate a right",
+        "Cannot co-exist with compensatory damages"
+      ],
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the train driver's liability and nominal damages",
+        "excerpt": "There being, similarly, no showing that petitioner Rodolfo Roman himself is guilty of any culpable act or omission, he must also be absolved from liability. Needless to say, the contractual tie between the LRT and Navidad is not itself a juridical relation between the latter and Roman; thus, Roman can be made liable only for his own fault or negligence. The award of nominal damages in addition to actual damages is untenable. Nominal damages are adjudicated in order that a right of the plaintiff, which has been violated or invaded by the defendant, may be vindicated or recognized, and not for the purpose of indemnifying the plaintiff for any loss suffered by him. It is an established rule that nominal damages cannot co-exist with compensatory damages."
+      }
+    },
+    {
+      "id": "q-1739",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "In Light Rail Transit Authority v. Navidad, the Court explained that when an act which breaches a contract would itself have been the source of quasi-delictual liability had no contract existed,",
+      "choices": {
+        "A": "only the contract rules apply.",
+        "B": "the contract can be said to have been breached by tort, allowing the rules on tort to apply.",
+        "C": "neither party is liable.",
+        "D": "the case must be dismissed."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[W]hen an act which constitutes a breach of contract would have itself constituted the source of a quasi-delictual liability had no contract existed between the parties, the contract can be said to have been breached by tort, thereby allowing the rules on tort to apply.\" **A, C and D are wrong.** **Bar trap:** the carrier and an independent contractor may then be solidarily liable.",
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the contract breached by tort",
+        "excerpt": "Stated differently, when an act which constitutes a breach of contract would have itself constituted the source of a quasi-delictual liability had no contract existed between the parties, the contract can be said to have been breached by tort, thereby allowing the rules on tort to apply."
+      }
+    },
+    {
+      "id": "q-1740",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "According to Light Rail Transit Authority v. Navidad, in case of death or injury of a passenger, by simple proof of injury",
+      "choices": {
+        "A": "the passenger must still prove the carrier's negligence in detail.",
+        "B": "the carrier is automatically exempt.",
+        "C": "the passenger is relieved of the duty to establish the carrier's fault, and the burden shifts to the carrier to prove an unforeseen event or force majeure.",
+        "D": "the case is referred to the LTFRB."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[B]y simple proof of injury, the passenger is relieved of the duty to still establish the fault or negligence of the carrier or of its employees and the burden shifts upon the carrier to prove that the injury is due to an unforeseen event or to force majeure.\" **A, B and D are wrong.** **Bar trap:** this is an exception to the general rule that negligence must be proved.",
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the effect of the presumption",
+        "excerpt": "In case of such death or injury, a carrier is presumed to have been at fault or been negligent, and by simple proof of injury, the passenger is relieved of the duty to still establish the fault or negligence of the carrier or of its employees and the burden shifts upon the carrier to prove that the injury is due to an unforeseen event or to force majeure."
+      }
+    },
+    {
+      "id": "q-1741",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "In Light Rail Transit Authority v. Navidad, the Supreme Court affirmed the Court of Appeals' decision with which modifications?",
+      "choices": {
+        "A": "The LRTA was absolved and the security agency held liable.",
+        "B": "All damages were deleted.",
+        "C": "The case was remanded for new evidence.",
+        "D": "The award of nominal damages was deleted, and the train driver was absolved."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The decision was \"AFFIRMED with MODIFICATION but only in that (a) the award of nominal damages is DELETED and (b) petitioner Rodolfo Roman is absolved from liability.\" **A, B and C are wrong:** the LRTA remained liable on the contract of carriage. **Bar trap:** the security agency was not liable for lack of proof of its guard's negligence.",
+      "caseIds": [
+        "case-0187"
+      ],
+      "source": {
+        "caseTitle": "Light Rail Transit Authority v. Navidad",
+        "grNumber": "G.R. No. 145804",
+        "url": "https://lawphil.net/judjuris/juri2003/feb2003/gr_145804_2003.html",
+        "part": "Decision, on the modifications made",
+        "excerpt": "WHEREFORE, the assailed decision of the appellate court is AFFIRMED with MODIFICATION but only in that (a) the award of nominal damages is DELETED and (b) petitioner Rodolfo Roman is absolved from liability."
       }
     }
   ]
