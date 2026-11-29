@@ -1111,6 +1111,21 @@
       "ruling": "Yes; the petition was denied. The bill of lading defines the parties' rights and liabilities, and its stipulations are valid and binding unless contrary to law, morals, customs, public order or public policy; clear terms control literally. The 24-hour requirement is, by agreement, a sine qua non for the accrual of the right of action; such requirements are not an empty formalism but give the carrier a reasonable opportunity to check claims while the facts are fresh and to foreclose fraud or mistake. The chief officer's signed discharge report is not the required notice and is not substantial compliance; the obligation to claim rests on the consignee, which cannot rely on the carrier's supposed knowledge. A bill of lading is a contract of adhesion but as binding as an ordinary contract, since the adhering party may reject it; a consignee that receives it without objection is presumed to know and assent to its terms, and a regular shipper and big corporation cannot plead small print. The claim of poor communications at the place of delivery was not credible; the time limit was just and reasonable.",
       "keyDoctrine": "A bill of lading stipulation requiring written claims within 24 hours of delivery (for damage not apparent from the outside) as a condition precedent to suit is valid and binding; it is not an empty formalism. The carrier's own knowledge of the loss, such as its officer's signed discharge report, is not the required notice and is not substantial compliance; the duty to claim rests on the consignee. A bill of lading, though a contract of adhesion, is as binding as an ordinary contract, and a consignee who receives it without objection is presumed to have assented to its terms.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html"
+    },
+    {
+      "id": "case-0182",
+      "status": "draft",
+      "name": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+      "grNumber": "G.R. No. 182864",
+      "year": 2015,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "In 2004, Sumitomo Corporation shipped two lots of steel sheet coils (22 and 50 coils) from Japan to Manila on Eastern Shipping Lines (ESLI) vessels for Calamba Steel Center, under clean bills of lading referring to invoices that stated the goods' weight, description and value, with the notation \"Freight Prepaid\" and \"As Arranged.\" On arrival, several coils were dented and crumpled; turnover surveys signed by ESLI's own representatives and the arrastre operator's showed they were damaged before turnover to the arrastre operator, ATI. The insurers BPI/MS and Mitsui paid and sued ESLI and ATI. The trial court held both liable; the Court of Appeals absolved ATI and held ESLI liable, refusing to apply COGSA's US$500 per package limit. ESLI did not implead ATI before the Supreme Court and argued that ATI's stevedores caused the damage and that the values were not inserted in the bills of lading.",
+      "issue": "(1) Is ESLI liable for the damage? (2) Is its liability limited to US$500 per package under COGSA and the bill of lading?",
+      "ruling": "The petition was denied. (1) By not impleading ATI, the parties impliedly accepted ATI's absolution as final; ESLI alone bears the proven loss. Its own evidence did not show that the cargo was in good order on arrival before discharge, and the turnover surveys its representatives signed showed damage before turnover. A clean bill of lading is prima facie evidence of receipt in good order; good order in, bad order out makes a prima facie case, and ESLI gave no adequate explanation. (2) The Civil Code, as the law of the destination, is primary and COGSA suppletory; a limitation to the value in the bill of lading binds unless a greater value is declared (Art. 1749), and an agreed limit is valid if reasonable, just and freely agreed (Art. 1750); COGSA limits liability to US$500 per package unless the nature and value are declared and inserted in the bill of lading. But the declaration need not be written on the bill of lading itself: it may be incorporated by reference to the invoice, duly admitted in evidence. The carrier, informed of the value and paid freight on it, cannot invoke the limit; ESLI was bound by its pre-trial admission of the invoices, a judicial admission requiring no proof.",
+      "keyDoctrine": "Under the Civil Code (primary) and COGSA (suppletory), a carrier's liability is limited (US$500 per package under COGSA) unless the shipper declares the nature and value of the goods and they are inserted in the bill of lading; but the declaration may be made by incorporating, by reference, an invoice stating the value, and a carrier informed of the value and paid freight on it cannot invoke the limit. A clean bill of lading is prima facie evidence of receipt in good order, and good order in, bad order out makes a prima facie case against the carrier. Pre-trial admissions are binding judicial admissions.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html"
     }
   ],
   "questions": [
@@ -16546,6 +16561,215 @@
         "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_118030_2004.html",
         "part": "Decision, on when bill of lading stipulations are valid",
         "excerpt": "The bill of lading defines the rights and liabilities of the parties in reference to the contract of carriage. Stipulations therein are valid and binding in the absence of any showing that the same are contrary to law, morals, customs, public order and public policy. Where the terms of the contract are clear and leave no doubt upon the intention of the contracting parties, the literal meaning of the stipulations shall control."
+      }
+    },
+    {
+      "id": "q-1700",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Steel coils were shipped from Japan to Manila under bills of lading that described the goods and their weight and referred to the shipper's invoices, which stated the goods' value and the freight and insurance paid; the bills bore the notations \"Freight Prepaid\" and \"As Arranged.\" The values were not written on the bills of lading themselves. Some coils arrived damaged through the carrier's fault. The carrier invokes the US$500 per package limit of COGSA and its bill of lading. Does the limit apply? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under the Civil Code, which governs as the law of the destination with COGSA applying suppletorily, a stipulation limiting liability to the value in the bill of lading binds unless the shipper declares a greater value, and an agreed limit is valid if reasonable, just and freely agreed; COGSA limits recovery to US$500 per package unless the nature and value of the goods were declared before shipment and inserted in the bill of lading. The declaration requirement does not demand that every detail be written on the bill of lading itself: it is complied with by incorporating, by reference, the invoice containing the nature, value and freight, provided the invoice is duly admitted in evidence. A carrier advised of the goods' value and paid freight corresponding to it cannot fairly invoke the limitation, just as a shipper may not understate the value to reduce the rate and then recover more.",
+        "legalBasis": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., \"[t]he declaration requirement does not require that all the details must be written down on the very bill of lading itself ... Compliance can be attained by incorporating the invoice, by way of reference, to the bill of lading provided that the former containing the description of the nature, value and/or payment of freight charges isas in this case duly admitted as evidence.\"",
+        "application": "The invoices, referred to in the bills and admitted, stated the value and freight paid.",
+        "conclusion": "The limit does not apply. **Bar trap:** an invoice number alone may not show the carrier's knowledge of value (Unsworth), but an admitted invoice showing value and freight paid does."
+      },
+      "keyPoints": [
+        "Civil Code primary; COGSA suppletory",
+        "Art. 1749: limit unless greater value declared",
+        "COGSA: US$500 per package unless value declared and inserted",
+        "Declaration may be by reference to the invoice",
+        "Carrier paid freight on the value cannot invoke the limit"
+      ],
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on the declaration of value by reference to the invoice",
+        "excerpt": "The New Civil Code provides that a stipulation limiting a common carrier's liability to the value of the goods appearing in the bill of lading is binding, unless the shipper or owner declares a greater value. In addition, a contract fixing the sum that may be recovered by the owner or shipper for the loss, destruction, or deterioration of the goods is valid, if it is reasonable and just under the circumstances, and has been fairly and freely agreed upon. COGSA, on the other hand, provides under Section 4, Subsection 5 that an amount recoverable in case ofloss or damage shall not exceed US$500.00 per package or per customary freight unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading. … As to the non-declaration of the value of the goods on the second bill of lading, we see no error on the part of the appellate court when it ruled that there was a compliance of the requirement provided by COGSA. The declaration requirement does not require that all the details must be written down on the very bill of lading itself. … Compliance can be attained by incorporating the invoice, by way of reference, to the bill of lading provided that the former containing the description of the nature, value and/or payment of freight charges isas in this case duly admitted as evidence. In Unsworth Transport International(Phils.), Inc. v. Court of Appeals, the Court held that the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo. However, the same interpretation does not squarely apply if the carrier had been advised of the value of the goods as evidenced by the invoice and payment of corresponding freight charges. It would be unfair for ESLI to invoke the limitation under COGSA when the shipper in fact paid the freight charges based on the value of the goods."
+      }
+    },
+    {
+      "id": "q-1701",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A carrier, sued with the arrastre operator for damaged steel coils, argues that the arrastre operator's stevedores caused the damage during discharge. The Court of Appeals absolved the arrastre operator, and neither the carrier nor the insurers impleaded it before the Supreme Court. Turnover surveys signed by the carrier's own representatives showed that coils were dented before turnover to the arrastre operator, and the carrier's surveyor never checked the cargo's condition on arrival before discharge. Is the carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. By not impleading the arrastre operator and blaming each other for its exclusion, the parties impliedly agreed that its absolution was final; the carrier alone must bear the proven loss and cannot shift the blame. Common carriers must observe extraordinary diligence over the goods, and their responsibility lasts until delivery to the consignee. A clean bill of lading is prima facie evidence that the carrier received the goods as described; good order in, bad order out makes a prima facie case of fault, and without an adequate explanation the carrier is liable. The carrier cannot rely only on the manner of discharge: proof was needed that the cargo arrived in good order and remained so until handled by the arrastre operator, but its own surveyor did not establish this, and the turnover surveys its representatives signed showed damage before turnover.",
+        "legalBasis": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., \"ESLI cannot invoke its non-liability solely on the manner the cargo was discharged and unloaded. The actual condition of the cargoes upon arrival prior to discharge is equally important and cannot be disregarded,\" and \"[m]ere proof of delivery of the goods in good order to a common carrier and of their arrival in bad order at their destination constitutes a prima faciecase of fault or negligence against the carrier.\"",
+        "application": "Damage before turnover shown by the carrier's own signed surveys.",
+        "conclusion": "The carrier is liable. **Bar trap:** a carrier must prove the cargo was in good order on arrival before blaming the arrastre operator."
+      },
+      "keyPoints": [
+        "Absolution of the arrastre operator became final",
+        "Clean bill of lading: prima facie receipt in good order",
+        "Good order in, bad order out: prima facie fault",
+        "Must show good order on arrival before discharge",
+        "Signed turnover surveys showed prior damage"
+      ],
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on the carrier's liability and the arrastre operator",
+        "excerpt": "Clearly, [ESLI] is the consequential loser. It alone must bear the proven liability for the loss of the shipment. It cannot shift the blame to ATI, the arrastreoperator, which has been cleared by the Court of Appeals. … ESLI cannot invoke its non-liability solely on the manner the cargo was discharged and unloaded. The actual condition of the cargoes upon arrival prior to discharge is equally important and cannot be disregarded. Proof is needed that the cargo arrived at the port of Manila in good order condition and remained as such prior to its handling by ATI. … In maritime transportation, a bill of lading is issued by a common carrier as a contract, receipt and symbol of the goods covered by it. If it has no notation of any defect ordamage in the goods, it is considered as a \"clean bill of lading.\" A clean bill of lading constitutes prima facie evidence of the receipt by the carrier of the goods as therein described. … Mere proof of delivery of the goods in good order to a common carrier and of their arrival in bad order at their destination constitutes a prima faciecase of fault or negligence against the carrier. If no adequate explanation is given as to how the deterioration, loss, or destruction of the goods happened, the transporter shall be held responsible."
+      }
+    },
+    {
+      "id": "q-1702",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana shipped machines from abroad to Manila on Ben's vessel. (a) The bill of lading merely bore the invoice number; the invoice was not shown to Ben's carrier, and the freight was charged by weight, not value. (b) In a second shipment, the bill of lading referred to the invoice, which stated the machines' value, and Ana paid freight computed on that value; Ben's carrier admitted the invoice's existence and due execution at pre-trial. Machines were lost in both. May Ben's carrier invoke the US$500 per package limitation in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) It may. Under COGSA, liability is limited to US$500 per package unless the nature and value of the goods were declared by the shipper and inserted in the bill of lading; the insertion of an invoice number does not in itself sufficiently and convincingly show that the carrier knew the value of the cargo (as held in Unsworth). (b) It may not. The declaration may be made by incorporating, by reference, the invoice stating the value, if duly admitted in evidence; where the carrier was advised of the value by the invoice and paid freight corresponding to it, it would be unfair and unjust for it to invoke the limitation. Its pre-trial admission of the invoice's existence and due execution is a judicial admission that needs no proof and cannot later be disowned.",
+        "legalBasis": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., \"the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo. However, the same interpretation does not squarely apply if the carrier had been advised of the value of the goods as evidenced by the invoice and payment of corresponding freight charges.\"",
+        "application": "(a) Only an invoice number. (b) Invoice with value incorporated, freight paid on value, admitted.",
+        "conclusion": "(a) Yes; (b) no. **Bar trap:** what matters is whether the carrier was actually informed of, and paid freight on, the declared value."
+      },
+      "keyPoints": [
+        "COGSA US$500 per package limit",
+        "Invoice number alone: no showing of knowledge of value",
+        "Invoice incorporated by reference may be a declaration",
+        "Freight paid on value: limit unfair",
+        "Pre-trial admission is binding"
+      ],
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, distinguishing an invoice number from a declared value",
+        "excerpt": "In Unsworth Transport International(Phils.), Inc. v. Court of Appeals, the Court held that the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo. However, the same interpretation does not squarely apply if the carrier had been advised of the value of the goods as evidenced by the invoice and payment of corresponding freight charges. It would be unfair for ESLI to invoke the limitation under COGSA when the shipper in fact paid the freight charges based on the value of the goods. In Adams Express Company v. Croninger, it was said: \"Neither is it conformable to plain principles of justice that a shipper may understate the value of his property for the purpose of reducing the rate, and then recover a larger value in case of loss. Nor does a limitation based upon an agreed value for the purpose of adjusting the rate conflict with any sound principle of public policy.\" Conversely, but for the same reason, it is unjust for ESLI to invoke the limitation when it is informed that the shipper paid the freight charges corresponding to the value of the goods."
+      }
+    },
+    {
+      "id": "q-1703",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In a cargo damage suit, a carrier admitted at pre-trial the existence of the shipper's invoice, which stated the value of the goods. Later, to avoid liability beyond a per-package limit, it argued that it admitted only that the invoice existed, not its contents, and that it never knew the value. May the carrier take this position? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Judicial admissions are legally binding on the party making them. Pre-trial admissions are judicial admissions under the Rules of Court; the pre-trial order controls the subsequent course of the action, and once stipulations are reduced to writing and signed by the parties and counsel, they bind them even if disadvantageous. A judicial admission requires no proof, removes the fact from controversy, and cannot be contradicted by the party who made it; a party cannot later take an inconsistent position. It is also inconceivable that an experienced shipping company would admit the existence of a maritime document like an invoice without knowing its contents or having a copy.",
+        "legalBasis": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., \"[j]udicial admissions are legally binding on the party making the admissions. Pre-trial admission in civil cases is one of the instances of judicial admissions explicitly provided for under Section 7,Rule 18 of the Rules of Court,\" and \"[i]t is inconceivable that a shipping company with maritime experience and resource like the ESLI will admit the existence of a maritime document like an invoice even if it has no knowledge of its contents.\"",
+        "application": "The carrier is bound by its pre-trial admission of the invoice.",
+        "conclusion": "It may not. **Bar trap:** a pre-trial stipulation cannot be unilaterally withdrawn because it turns out to be disadvantageous."
+      },
+      "keyPoints": [
+        "Judicial admissions bind the party",
+        "Pre-trial admissions are judicial admissions",
+        "Pre-trial order controls the action",
+        "No proof needed; fact removed from controversy",
+        "Cannot take an inconsistent position"
+      ],
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on judicial admissions at pre-trial",
+        "excerpt": "Judicial admissions are legally binding on the party making the admissions. Pre-trial admission in civil cases is one of the instances of judicial admissions explicitly provided for under Section 7,Rule 18 of the Rules of Court, which mandates that the contents of the pre-trial order shall control the subsequent course of the action, thereby, defining and limiting the issues to be tried. … Once the stipulations are reduced into writing and signed by the parties and their counsels, they become binding on the parties who made them. They become judicial admissions of the fact or facts stipulated. Even if placed at a disadvantageous position, a party may not be allowed to rescind them unilaterally, it must assume the consequences of the disadvantage. … The admission having been made in a stipulation of facts at pre-trial by the parties, it must be treated as a judicial admission. Under Section 4, of Rule 129 of the Rules of Court, a judicial admission requires no proof. It is inconceivable that a shipping company with maritime experience and resource like the ESLI will admit the existence of a maritime document like an invoice even if it has no knowledge of its contents or without having any copy thereof."
+      }
+    },
+    {
+      "id": "q-1704",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., a \"clean bill of lading\" is one",
+      "choices": {
+        "A": "signed by the consignee.",
+        "B": "with no notation of any defect or damage in the goods, and it constitutes prima facie evidence of the carrier's receipt of the goods as described.",
+        "C": "that has been paid in full.",
+        "D": "issued without any stipulations."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"If it has no notation of any defect ordamage in the goods, it is considered as a 'clean bill of lading.' A clean bill of lading constitutes prima facie evidence of the receipt by the carrier of the goods as therein described.\" **A, C and D are wrong.** **Bar trap:** a bill of lading is a contract, receipt and symbol of the goods.",
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on the clean bill of lading",
+        "excerpt": "In maritime transportation, a bill of lading is issued by a common carrier as a contract, receipt and symbol of the goods covered by it. If it has no notation of any defect ordamage in the goods, it is considered as a \"clean bill of lading.\" A clean bill of lading constitutes prima facie evidence of the receipt by the carrier of the goods as therein described."
+      }
+    },
+    {
+      "id": "q-1705",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., which law was held primarily to govern the carrier's liability for damage to goods shipped from Japan to Manila?",
+      "choices": {
+        "A": "Japanese law, as the law of the place of shipment.",
+        "B": "COGSA only.",
+        "C": "The Code of Commerce only.",
+        "D": "The New Civil Code, as the law of the country of destination, with the Code of Commerce and COGSA applying suppletorily."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[T]he law of the country to which the goods are to be transported shall govern the liability of the common carrier ... The Code takes precedence as the primary law ... with the Code of Commerce and COGSA applying suppletorily.\" **A, B and C are wrong.** **Bar trap:** COGSA still supplies the US$500 per package limit.",
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on the governing law",
+        "excerpt": "According to the New Civil Code, the law of the country to which the goods are to be transported shall govern the liability of the common carrier for their loss, destruction or deterioration. The Code takes precedence as the primary law over the rights and obligations of common carriers with the Code of Commerce and COGSA applying suppletorily."
+      }
+    },
+    {
+      "id": "q-1706",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp., what was the effect of neither the carrier nor the insurers impleading the arrastre operator before the Supreme Court?",
+      "choices": {
+        "A": "The parties impliedly agreed that the arrastre operator's absolution was final, and the carrier alone had to bear the proven liability.",
+        "B": "The case was dismissed for lack of an indispensable party.",
+        "C": "The arrastre operator was held solidarily liable anyway.",
+        "D": "The consignee had to bear the loss."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"By blaming each other for the exclusion of ATI, [ESLI] and [BPI/MS and Mitsui] impliedly agree that the absolution of ATI from liability isfinal and beyond review. Clearly, [ESLI] is the consequential loser.\" **B, C and D are wrong.** **Bar trap:** the carrier could not shift the blame to the consignee either.",
+      "caseIds": [
+        "case-0182"
+      ],
+      "source": {
+        "caseTitle": "Eastern Shipping Lines, Inc. v. BPI/MS Insurance Corp.",
+        "grNumber": "G.R. No. 182864",
+        "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
+        "part": "Decision, on the effect of not impleading the arrastre operator",
+        "excerpt": "By blaming each other for the exclusion of ATI, [ESLI] and [BPI/MS and Mitsui] impliedly agree that the absolution of ATI from liability isfinal and beyond review. Clearly, [ESLI] is the consequential loser. It alone must bear the proven liability for the loss of the shipment."
       }
     }
   ]
