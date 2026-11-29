@@ -721,6 +721,21 @@
       "ruling": "The petition was partly granted. (1) Only Sanico, the owner and operator, was a party to the contract of carriage; the driver Castro, a mere employee, was not, and the complaint against him was dismissed. Sanico failed to rebut the presumption of negligence under Article 1756; more than this, the evidence showed actual negligence: seating a passenger with a child on a beer case at the rear exit put her in greater peril than the others (Calalas), and the engine failure hinted at a lack of regular check and maintenance for a route through mountains. Making her sit there also contravened the tenor of his obligation (Art. 1170). Proof that he chose an experienced driver does not help, for under Article 1759 the liability of common carriers does not cease upon proof of diligence in the selection and supervision of employees; their only defenses are extraordinary diligence and fortuitous event. (2) The waiver was void: it was not clear and unequivocal, since she did not understand English and the document was not explained to her, and it was contrary to public policy, since waivers by injured passengers are construed strictly against the carrier so as not to dilute the standard of extraordinary diligence (Gatchalian v. Delim). (3) A party's sworn testimony in court is not self-serving, and her testimony on earnings fell within an exception to documentary proof; but loss of earning capacity must be computed from her age when injured (27), not when she testified, so it was ₱212,000, with 6% interest from the trial court's decision.",
       "keyDoctrine": "In a breach of contract of carriage, only the owner and operator, not the driver, is the party liable. A carrier that seats a passenger on an improvised seat at the rear exit, or whose vehicle fails for lack of maintenance on its route, is not only presumed but actually negligent. Diligence in selecting and supervising employees is no defense for a common carrier (Art. 1759); its only defenses are extraordinary diligence and fortuitous event. A waiver of damages by an injured passenger is strictly construed against the carrier and is void when not clear and unequivocal or contrary to public policy.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html"
+    },
+    {
+      "id": "case-0156",
+      "status": "draft",
+      "name": "Mariano, Jr. v. Callejas",
+      "grNumber": "G.R. No. 166640",
+      "year": 2009,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "facts": "Dr. Frelinda Mariano, 36, was a passenger of a Celyrosa Express bus owned by Ildefonso Callejas and driven by Edgar de Borja, bound for Tagaytay. On Aguinaldo Highway in Dasmariñas, Cavite, an oncoming trailer truck that had lost its brakes swerved into the bus's lane at full speed and hit the bus on its left middle portion; the bus fell on its right side on the road shoulder, and Dr. Mariano died. The investigating officer tested the truck and found it had no brakes; the truck stopped about 500 meters past the point of impact, while the bus lay about 5 meters from it. The truck driver was convicted of reckless imprudence for the same incident. Her husband sued the bus owner and driver for breach of contract of carriage. The trial court held them liable; the Court of Appeals reversed.",
+      "issue": "Did the bus owner and driver overcome the presumption of negligence arising from the death of their passenger?",
+      "ruling": "Yes; the petition was denied. A passenger's death in the course of carriage gives rise to the presumption of the carrier's negligence, which is overcome by showing extraordinary diligence or a fortuitous event. As held in Pilapil v. Court of Appeals, the law requires the highest degree of diligence but does not make the carrier an insurer of the absolute safety of its passengers; Article 1755 limits the duty to what human care and foresight can provide, judged with due regard to all the circumstances; the presumption under Article 1756 merely stands in place of evidence for the time being and is rebuttable. The totality of the evidence showed that the death was caused by the reckless negligence of the truck driver: the bus was on its rightful lane when the truck, without brakes and at full speed, suddenly swerved into it. The bus driver had every right to expect the oncoming truck to stay in its lane and was not expected to know it had lost its brakes. The truck driver's conviction for the same incident removed any doubt.",
+      "keyDoctrine": "The presumption of negligence against a common carrier under Article 1756 is rebuttable; the law does not make the carrier an insurer of the absolute safety of its passengers, and its duty is limited to what human care and foresight can provide, judged by all the circumstances. A carrier overcomes the presumption when the evidence shows that the passenger's death was caused solely by the reckless negligence of another vehicle's driver whose sudden encroachment the carrier's driver could not be expected to anticipate.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html"
     }
   ],
   "questions": [
@@ -10722,6 +10737,215 @@
         "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
         "part": "The Court's Ruling, on interest",
         "excerpt": "Under Article 2210 of the Civil Code, \"[i]nterest may, in the discretion of the court, be allowed upon damages awarded for breach of contract.\" Here, given the gravity of the breach of the contract of carriage causing the serious injury to the leg of Colipano that resulted in its amputation, the Court deems it just and equitable to award interest from the date of the RTC decision."
+      }
+    },
+    {
+      "id": "q-1518",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "\"Under the Civil Code, a common carrier is the insurer of the safety of its passengers: once a passenger dies in transit, the carrier is liable.\" Is this statement correct? Explain the nature of the presumption under Article 1756 and how it may be overcome.",
+      "suggestedAnswer": {
+        "answer": "No. While the law requires the highest degree of diligence from common carriers in the safe transport of passengers and creates a presumption of negligence against them, it does not make the carrier an insurer of the absolute safety of its passengers. Article 1755 qualifies the duty of extraordinary care to only such as human care and foresight can provide, and compliance is judged with due regard to all the circumstances. The presumption of fault under Article 1756 merely relieves the passenger, for the time being, from introducing evidence of negligence, because the presumption stands in the place of evidence. Being a mere presumption, it is rebuttable by proof that the carrier exercised extraordinary diligence, or that the injury was solely due to a fortuitous event. The carrier's liability rests upon its negligence, its failure to exercise the diligence the law requires.",
+        "legalBasis": "In Mariano, Jr. v. Callejas, quoting Pilapil v. Court of Appeals, \"it is clear that neither the law nor the nature of the business of a transportation company makes it an insurer of the passenger's safety, but that its liability for personal injuries sustained by its passenger rests upon its negligence, its failure to exercise the degree of diligence that the law requires.\"",
+        "application": "A death in transit raises only a rebuttable presumption.",
+        "conclusion": "The statement is wrong. **Bar trap:** extraordinary diligence is not strict liability; the presumption can be rebutted."
+      },
+      "keyPoints": [
+        "Highest degree of diligence, but not an insurer",
+        "Art. 1755: as far as human care and foresight can provide",
+        "Judged with due regard to all the circumstances",
+        "Presumption stands in place of evidence for the time being",
+        "Rebuttable by extraordinary diligence or fortuitous event"
+      ],
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on Pilapil v. Court of Appeals and the nature of the presumption",
+        "excerpt": "While the law requires the highest degree of diligence from common carriers in the safe transport of their passengers and creates a presumption of negligence against them, it does not, however, make the carrier an insurer of the absolute safety of its passengers. Article 1755 of the Civil Code qualifies the duty of extraordinary care, vigilance and precaution in the carriage of passengers by common carriers to only such as human care and foresight can provide. What constitutes compliance with said duty is adjudged with due regard to all the circumstances. Article 1756 of the Civil Code, in creating a presumption of fault or negligence on the part of the common carrier when its passenger is injured, merely relieves the latter, for the time being, from introducing evidence to fasten the negligence on the former, because the presumption stands in the place of evidence. Being a mere presumption, however, the same is rebuttable by proof that the common carrier had exercised extraordinary diligence as required by law in the performance of its contractual obligation, or that the injury suffered by the passenger was solely due to a fortuitous event. … Thus, it is clear that neither the law nor the nature of the business of a transportation company makes it an insurer of the passenger's safety, but that its liability for personal injuries sustained by its passenger rests upon its negligence, its failure to exercise the degree of diligence that the law requires."
+      }
+    },
+    {
+      "id": "q-1519",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "A passenger bus traveling in its proper lane was struck on its left side by an oncoming trailer truck that suddenly swerved into its lane at full speed; the bus overturned, and a passenger died. The police officer who tested the truck found it had no brakes; it stopped 500 meters past the point of impact. The truck driver was convicted of reckless imprudence for the same incident. In the heirs' suit for breach of contract of carriage, may the bus owner and driver be held liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The passenger's death raised the presumption of the carrier's negligence, but the presumption was overcome. The totality of the evidence showed that the death was caused by the reckless negligence of the truck driver, whose truck had lost its brakes: the bus was cruising in its rightful lane when the truck, at full speed, suddenly swerved and encroached on it. The bus driver had every right to expect that the oncoming truck would stay in its proper lane and was not expected to know that it had lost its brakes; the swerve was abrupt, and the truck's speed was shown by its stopping 500 meters away. Any doubt as to the truck driver's culpability vanished with his conviction for the same incident.",
+        "legalBasis": "In Mariano, Jr. v. Callejas, \"Respondent driver De Borja had every right to expect that the trailer truck coming from the opposite direction would stay on its proper lane. He was not expected to know that the trailer truck had lost its brakes.\"",
+        "application": "The bus was in its lane; the sudden encroachment of a brakeless truck caused the death.",
+        "conclusion": "They are not liable. **Bar trap:** the presumption is overcome by evidence that another driver's sudden negligence, which the carrier's driver could not anticipate, caused the accident."
+      },
+      "keyPoints": [
+        "Death raises the presumption of negligence",
+        "Totality of the evidence",
+        "Bus in its rightful lane",
+        "Driver may expect oncoming vehicles to stay in their lane",
+        "Truck driver's conviction removes doubt"
+      ],
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on the evidence that the truck driver caused the accident",
+        "excerpt": "In fine, the evidence shows that before the collision, the passenger bus was cruising on its rightful lane along the Aguinaldo Highway when the trailer truck coming from the opposite direction, on full speed, suddenly swerved and encroached on its lane, and bumped the passenger bus on its left middle portion. Respondent driver De Borja had every right to expect that the trailer truck coming from the opposite direction would stay on its proper lane. He was not expected to know that the trailer truck had lost its brakes. The swerving of the trailer truck was abrupt and it was running on a fast speed as it was found 500 meters away from the point of collision. Secondly, any doubt as to the culpability of the driver of the trailer truck ought to vanish when he pleaded guilty to the charge of reckless imprudence resulting to multiple slight physical injuries and damage to property in Criminal Case No. 2223-92, involving the same incident."
+      }
+    },
+    {
+      "id": "q-1520",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "Two bus crashes injured passengers of Ana's bus line. (a) Ana's bus was in its own lane at normal speed when an oncoming van, whose brakes had failed, suddenly crossed into its lane and rammed it; the van's driver was later convicted for the crash. (b) Ana's bus was overtaking a line of trucks on a curve, in the opposite lane, when it collided with an oncoming van that was speeding within its own lane. In which case may Ana's line overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). A passenger's injury raises the presumption of the carrier's negligence, but the presumption is rebuttable, since the carrier is not an insurer of its passengers' absolute safety and its duty extends only as far as human care and foresight can provide, judged by all the circumstances. In (a), as where a brakeless truck suddenly swerved into a bus cruising in its rightful lane, the carrier's driver had every right to expect the oncoming vehicle to stay in its lane and could not be expected to know its brakes had failed; the other driver's negligence caused the crash. In (b), Ana's driver was himself in the opposite lane, overtaking on a curve, when the crash occurred; there is no showing of extraordinary diligence on his part, so the presumption stands, even if the van was speeding.",
+        "legalBasis": "In Mariano, Jr. v. Callejas, the carrier overcame the presumption because \"the passenger bus was cruising on its rightful lane\" when the truck \"suddenly swerved and encroached on its lane,\" and its driver \"had every right to expect that the trailer truck coming from the opposite direction would stay on its proper lane.\"",
+        "application": "(a) The bus was in its lane; the van suddenly encroached. (b) The bus was in the wrong lane.",
+        "conclusion": "(a) May overcome it; (b) may not. **Bar trap:** the other driver's fault rebuts the presumption only when the carrier's own driver was not at fault."
+      },
+      "keyPoints": [
+        "Presumption is rebuttable",
+        "Not an insurer of absolute safety",
+        "Driver may expect oncoming vehicles to stay in their lane",
+        "Sudden encroachment by another vehicle",
+        "Carrier's own driver must not be at fault"
+      ],
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on overcoming the presumption of negligence",
+        "excerpt": "While the law requires the highest degree of diligence from common carriers in the safe transport of their passengers and creates a presumption of negligence against them, it does not, however, make the carrier an insurer of the absolute safety of its passengers. … In fine, the evidence shows that before the collision, the passenger bus was cruising on its rightful lane along the Aguinaldo Highway when the trailer truck coming from the opposite direction, on full speed, suddenly swerved and encroached on its lane, and bumped the passenger bus on its left middle portion. Respondent driver De Borja had every right to expect that the trailer truck coming from the opposite direction would stay on its proper lane. He was not expected to know that the trailer truck had lost its brakes."
+      }
+    },
+    {
+      "id": "q-1521",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "Ben's bus was hit by a car that ran a red light; a passenger was hurt. Ben's lawyer argues that since the Civil Code wants to curb reckless drivers, Ben should be held liable only if his own driver was reckless. The passenger argues that Article 1756 presumes Ben negligent and that it is up to Ben to prove otherwise. Who is correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "Both, in part, but the burden is on Ben. The law requires the highest degree of diligence from common carriers and, when a passenger is injured, creates a presumption of fault or negligence against the carrier, which relieves the passenger, for the time being, from introducing evidence of negligence, because the presumption stands in the place of evidence. The provisions reflect the intention of the Code Commission and Congress to curb the recklessness of drivers and operators of common carriers. But the presumption is rebuttable: the carrier's liability rests on its negligence, not on its being an insurer, so Ben escapes liability if he proves that he exercised extraordinary diligence or that the injury was solely due to a fortuitous event. Ben cannot simply wait for the passenger to prove his driver's recklessness.",
+        "legalBasis": "In Mariano, Jr. v. Callejas, quoting Pilapil v. Court of Appeals, the presumption \"merely relieves the latter, for the time being, from introducing evidence to fasten the negligence on the former, because the presumption stands in the place of evidence,\" and \"we can only infer from the law the intention of the Code Commission and Congress to curb the recklessness of drivers and operators of common carriers in the conduct of their business.\"",
+        "application": "The passenger need not prove negligence first; Ben must rebut the presumption.",
+        "conclusion": "The passenger is correct on the burden; Ben may still win by proving extraordinary diligence. **Bar trap:** the presumption shifts the burden to the carrier; it does not make the carrier automatically liable."
+      },
+      "keyPoints": [
+        "Presumption of fault when a passenger is injured",
+        "Stands in the place of evidence",
+        "Purpose: curb recklessness of drivers and operators",
+        "Rebuttable by extraordinary diligence or fortuitous event",
+        "Burden on the carrier"
+      ],
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on the purpose of the provisions on common carriers",
+        "excerpt": "Article 1756 of the Civil Code, in creating a presumption of fault or negligence on the part of the common carrier when its passenger is injured, merely relieves the latter, for the time being, from introducing evidence to fasten the negligence on the former, because the presumption stands in the place of evidence. Being a mere presumption, however, the same is rebuttable by proof that the common carrier had exercised extraordinary diligence as required by law in the performance of its contractual obligation, or that the injury suffered by the passenger was solely due to a fortuitous event. In fine, we can only infer from the law the intention of the Code Commission and Congress to curb the recklessness of drivers and operators of common carriers in the conduct of their business."
+      }
+    },
+    {
+      "id": "q-1522",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "In Mariano, Jr. v. Callejas, the Court said that the death of a passenger in the course of carriage gives rise to the presumption of the carrier's negligence. To overcome it, the carrier must show",
+      "choices": {
+        "A": "that the passenger was not insured.",
+        "B": "that it observed extraordinary diligence in the discharge of its duty, or that the accident was caused by a fortuitous event.",
+        "C": "that it exercised the diligence of a good father of a family in selecting its driver.",
+        "D": "that the passenger paid a reduced fare."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"To overcome the presumption, respondents have to show that they observed extraordinary diligence in the discharge of their duty, or that the accident was caused by a fortuitous event.\" **A and D are irrelevant.** **C is wrong:** diligence in selecting the driver is not the standard for a common carrier. **Bar trap:** ordinary diligence does not rebut the presumption.",
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on the presumption of negligence",
+        "excerpt": "The death of the wife of the petitioner in the course of transporting her to her destination gave rise to the presumption of negligence of the carrier. To overcome the presumption, respondents have to show that they observed extraordinary diligence in the discharge of their duty, or that the accident was caused by a fortuitous event."
+      }
+    },
+    {
+      "id": "q-1523",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "In Mariano, Jr. v. Callejas, which piece of evidence did the Court say made \"any doubt as to the culpability of the driver of the trailer truck\" vanish?",
+      "choices": {
+        "A": "The bus driver's own testimony alone.",
+        "B": "The bus owner's franchise.",
+        "C": "The passenger's age.",
+        "D": "The truck driver's plea of guilty to reckless imprudence in the criminal case for the same incident."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[A]ny doubt as to the culpability of the driver of the trailer truck ought to vanish when he pleaded guilty to the charge of reckless imprudence ... involving the same incident.\" The police sketch, the officer's test of the brakes and his report also supported the finding. **A, B and C are wrong.** **Bar trap:** the totality of evidence must show the cause; the carrier must prove it.",
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on the evidence",
+        "excerpt": "Secondly, any doubt as to the culpability of the driver of the trailer truck ought to vanish when he pleaded guilty to the charge of reckless imprudence resulting to multiple slight physical injuries and damage to property in Criminal Case No. 2223-92, involving the same incident."
+      }
+    },
+    {
+      "id": "q-1524",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proof of Extraordinary Diligence",
+      "prompt": "According to Pilapil v. Court of Appeals, as quoted in Mariano, Jr. v. Callejas, Article 1755 of the Civil Code qualifies the duty of extraordinary care of common carriers to",
+      "choices": {
+        "A": "only such as human care and foresight can provide.",
+        "B": "only accidents during daytime.",
+        "C": "only passengers with tickets.",
+        "D": "only the diligence of a good father of a family."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"Article 1755 of the Civil Code qualifies the duty of extraordinary care, vigilance and precaution in the carriage of passengers by common carriers to only such as human care and foresight can provide.\" **B and C** have no basis. **D is wrong:** the standard remains extraordinary diligence. **Bar trap:** compliance is judged with due regard to all the circumstances.",
+      "caseIds": [
+        "case-0156"
+      ],
+      "source": {
+        "caseTitle": "Mariano, Jr. v. Callejas",
+        "grNumber": "G.R. No. 166640",
+        "url": "https://lawphil.net/judjuris/juri2009/jul2009/gr_166640_2009.html",
+        "part": "Decision, on Article 1755",
+        "excerpt": "Article 1755 of the Civil Code qualifies the duty of extraordinary care, vigilance and precaution in the carriage of passengers by common carriers to only such as human care and foresight can provide. What constitutes compliance with said duty is adjudged with due regard to all the circumstances."
       }
     }
   ]
