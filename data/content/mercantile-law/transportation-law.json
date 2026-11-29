@@ -676,6 +676,21 @@
       "ruling": "The petition was partly granted, and liability was reduced to US$2,000. (1) Common carriers must render service with the greatest skill and foresight, using all reasonable means to ascertain the nature of the goods and exercising due care in their handling and stowage; the strict rule is justified because the public merely adheres to contracts prepared by carriers. Delivery in good order and arrival in bad order make a prima facie case of negligence, and the carriers gave no adequate explanation. Even with the bill of lading's notation, they showed no diligence to forestall or lessen the loss; the experienced master should have known that rust-stained metal envelopes would deteriorate if not properly stored in transit and should have taken precautionary measures. Article 1734(4) covers natural decay of perishables, fermentation or evaporation, natural wear, defects in packages and the propensities of animals, none of which was shown, and a carrier that accepts goods knowing of improper packing is not relieved of liability. (2) Under COGSA, no notice of claim is needed when the goods were jointly inspected on receipt, and failure to give notice within three days does not bar a suit filed within one year, which also applies to the insurer; the suit was timely. (3) A bill of lading is both a receipt and a contract. A letter of credit number is not a declaration of value, as the contract of carriage is independent of the letter of credit; absent a declared value, COGSA's US$500 per package applies, and each disclosed coil is a package.",
       "keyDoctrine": "Common carriers must use all reasonable means to ascertain the nature of the goods and exercise due care in their handling and stowage; knowing the cargo's condition (rust-stained, dented envelopes), the master must take precautionary measures so it does not deteriorate from improper storage. Delivery in good order and arrival in bad order make a prima facie case of negligence. Article 1734(4) covers natural decay, fermentation, evaporation, natural wear, defects in packages and animals' propensities; a carrier that accepts goods despite known improper packing is not relieved. Under COGSA, no notice of loss is needed after a joint inspection, and failure to give notice does not bar a suit within one year. A letter of credit number is not a declaration of value; absent one, liability is US$500 per disclosed package.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html"
+    },
+    {
+      "id": "case-0153",
+      "status": "draft",
+      "name": "Nocum v. Laguna Tayabas Bus Company",
+      "grNumber": "G.R. No. L-23733",
+      "year": 1969,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "facts": "Herminio Nocum, a passenger on a Laguna Tayabas bus, was injured when firecrackers inside a box loaded by a co-passenger exploded; 37 passengers were hurt. The box's opening was folded and tied with abaca. The conductor asked what was inside, and the owner said clothes and miscellaneous items; nothing in its appearance suggested explosives, so the conductor did not open it and charged a baggage fee. The company's service manual prohibited explosives on its buses and told employees to call the police about packages with articles against regulations. The bus itself was roadworthy. The trial court held the company liable for not making a proper and rigid inspection of the baggage.",
+      "issue": "Did the bus company fail to observe the extraordinary diligence required of common carriers when it did not open and inspect the box that a passenger declared to contain clothes?",
+      "ruling": "No. The judgment was reversed and the complaint dismissed. Articles 1733 and 1755 qualify the extraordinary diligence required for the safety of passengers by \"all the circumstances of each case.\" In measuring the carrier's duty, allowance must be given to the reliance reposed on the sense of responsibility of all passengers for their common safety: a passenger is presumed not to carry anything dangerous. Each passenger also has a right to privacy and cannot be subjected to an unusual search when he protests the innocuousness of his baggage and nothing indicates the contrary. Inquiry may be made verbally about baggage whose nature is not outwardly perceptible, but beyond that constitutional boundaries are in danger of being transgressed; when there are sufficient indications that the passenger's representations may be untrue, police help may be sought to investigate consistent with the passenger's rights. Liability in such cases rests on the employee's failure to act in the face of circumstances giving cause for apprehension. The company rebutted the presumption of negligence, so the Court found it unnecessary to rule on fortuitous event.",
+      "keyDoctrine": "The extraordinary diligence of common carriers is measured \"according to all the circumstances of each case.\" A carrier may rely on passengers' sense of responsibility and presume they carry nothing dangerous; it may verbally ask about baggage whose nature is not outwardly perceptible, but need not open it when the passenger declares it harmless and nothing indicates otherwise, given the passenger's right to privacy. A carrier is liable for injuries caused by dangerous articles brought by other passengers only if its employees failed to act on circumstances indicating cause for apprehension.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html"
     }
   ],
   "questions": [
@@ -10050,6 +10065,215 @@
         "url": "https://lawphil.net/judjuris/juri2002/jun2002/gr_143133_2002.html",
         "part": "Decision, Second Issue, on notice of loss",
         "excerpt": "First, the above-cited provision of COGSA provides that the notice of claim need not be given if the state of the goods, at the time of their receipt, has been the subject of a joint inspection or survey."
+      }
+    },
+    {
+      "id": "q-1497",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "A passenger boarded a provincial bus with a box tied with abaca. The conductor asked what was inside; the passenger said clothes, and nothing about the box suggested otherwise. Mid-trip, firecrackers in the box exploded, injuring other passengers. The bus company's manual prohibited explosives on its buses. The injured passengers argue that extraordinary diligence required the conductor to open the box, or to call the police when the passenger did not open it. Is the bus company liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The extraordinary diligence required of common carriers for the safety of passengers is qualified by the law itself: it is \"according to all the circumstances of each case\" (Art. 1733), with \"due regard for all the circumstances\" (Art. 1755). In measuring the carrier's duty, allowance must be given to the reliance reposed on the sense of responsibility of all passengers; a passenger is presumed not to carry anything dangerous to his co-passengers or himself. Each passenger also has a right to privacy and cannot be subjected to an unusual search when he protests the innocuousness of his baggage and nothing indicates the contrary. The conductor made the verbal inquiry the law allows for baggage whose contents are not outwardly perceptible; going beyond this would endanger constitutional boundaries. The carrier rebutted the presumption of negligence.",
+        "legalBasis": "In Nocum v. Laguna Tayabas Bus Co., \"fairness demands that in measuring a common carrier's duty towards its passengers, allowance must be given to the reliance that should be reposed on the sense of responsibility of all the passengers in regard to their common safety,\" and \"inquiry may be verbally made as to the nature of a passenger's baggage when such is not outwardly perceptible, but beyond this, constitutional boundaries are already in danger of being transgressed.\"",
+        "application": "The conductor asked, the passenger declared clothes, and nothing indicated danger.",
+        "conclusion": "The bus company is not liable. **Bar trap:** extraordinary diligence does not mean opening every bag; it is measured by the circumstances of each case."
+      },
+      "keyPoints": [
+        "Arts. 1733 and 1755: according to all the circumstances",
+        "Reliance on passengers' sense of responsibility",
+        "Presumption that a passenger carries nothing dangerous",
+        "Right to privacy; no unusual search",
+        "Verbal inquiry when contents not outwardly perceptible"
+      ],
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on whether the carrier had to inspect the box",
+        "excerpt": "That may be true, but it is Our considered opinion that the law does not require as much. Article 1733 is not as unbending as His Honor has held, for it reasonably qualifies the extraordinary diligence required of common carriers for the safety of the passengers transported by them to be \"according to all the circumstances of each case.\" … fairness demands that in measuring a common carrier's duty towards its passengers, allowance must be given to the reliance that should be reposed on the sense of responsibility of all the passengers in regard to their common safety. It is to be presumed that a passenger will not take with him anything dangerous to the lives and limbs of his co-passengers, not to speak of his own. Not to be lightly considered must be the right to privacy to which each passenger is entitled. He cannot be subjected to any unusual search, when he protests the innocuousness of his baggage and nothing appears to indicate the contrary, as in the case at bar. In other words, inquiry may be verbally made as to the nature of a passenger's baggage when such is not outwardly perceptible, but beyond this, constitutional boundaries are already in danger of being transgressed."
+      }
+    },
+    {
+      "id": "q-1498",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "When is a common carrier liable to its passengers for injuries caused by a dangerous article that another passenger brought aboard? Explain, and state what the carrier may do when there are signs that a passenger's account of his baggage is untrue.",
+      "suggestedAnswer": {
+        "answer": "A carrier is ordinarily not liable for injuries from fires or explosions caused by articles other passengers bring aboard, absent evidence that its employees knew the nature of the article or had reason to anticipate danger from it. What is needed is evidence of circumstances indicating cause for apprehension that the passenger's baggage is dangerous; the carrier's employee's failure to act in the face of such evidence is the cornerstone of its liability. When there are sufficient indications that the passenger's representations about his baggage may not be true, the assistance of the police may be solicited, in the interest of common safety, not necessarily to force the passenger to open his baggage, but to conduct the needed investigation consistent with the rules of propriety and the passenger's constitutional rights.",
+        "legalBasis": "In Nocum v. Laguna Tayabas Bus Co., there is need \"for evidence of circumstances indicating cause or causes for apprehension that the passenger's baggage is dangerous and that it is failure of the common carrier's employee to act in the face of such evidence that constitutes the cornerstone of the common carrier's liability in cases similar to the present one.\"",
+        "application": "Liability turns on warning signs and the employee's failure to act on them.",
+        "conclusion": "Liable only for failing to act on circumstances giving cause for apprehension. **Bar trap:** the police are called to investigate consistent with the passenger's rights, not to force the bag open."
+      },
+      "keyPoints": [
+        "Ordinarily not liable for other passengers' dangerous articles",
+        "Liable if employees knew or had reason to anticipate danger",
+        "Cornerstone: failure to act on signs of danger",
+        "Police may be asked to investigate when there are signs",
+        "Investigation consistent with constitutional rights"
+      ],
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on when the carrier becomes liable for a passenger's dangerous baggage",
+        "excerpt": "Of course, when there are sufficient indications that the representations of the passenger regarding the nature of his baggage may not be true, in the interest of the common safety of all, the assistance of the police authorities may be solicited, not necessarily to force the passenger to open his baggage, but to conduct the needed investigation consistent with the rules of propriety and, above all, the constitutional rights of the passenger. … emphasize that there is need, as We hold here, for evidence of circumstances indicating cause or causes for apprehension that the passenger's baggage is dangerous and that it is failure of the common carrier's employee to act in the face of such evidence that constitutes the cornerstone of the common carrier's liability in cases similar to the present one."
+      }
+    },
+    {
+      "id": "q-1499",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "Two passengers boarded Ana's bus line. (a) Carlo carried a sealed carton and, when the conductor asked, said it held books; nothing about it looked or smelled unusual. The carton later caught fire from chemicals inside, injuring Dina. (b) Ben carried a leaking container that gave off a strong smell of gasoline; when the conductor asked, Ben said it was water, and the conductor let it on without doing anything more. It later ignited, injuring Elsa. Is Ana's bus line liable to Dina? To Elsa? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not liable to Dina. The extraordinary diligence required is measured according to all the circumstances of each case. The conductor made the verbal inquiry allowed for baggage whose contents are not outwardly perceptible; the passenger declared it harmless and nothing indicated otherwise, so the carrier could rely on passengers' sense of responsibility and could not subject him to an unusual search. (b) Likely liable to Elsa. Here there were circumstances indicating cause for apprehension that the baggage was dangerous, and the representation was contradicted by what could be perceived. It is the employee's failure to act in the face of such circumstances that grounds the carrier's liability; when there are sufficient indications that the passenger's representations may be untrue, the carrier's employees should act, for instance by seeking police help to investigate consistent with the passenger's rights. Doing nothing, the line cannot overcome the presumption of negligence.",
+        "legalBasis": "In Nocum v. Laguna Tayabas Bus Co., a passenger \"cannot be subjected to any unusual search, when he protests the innocuousness of his baggage and nothing appears to indicate the contrary,\" but \"it is failure of the common carrier's employee to act in the face of such evidence that constitutes the cornerstone of the common carrier's liability.\"",
+        "application": "(a) No warning signs. (b) Visible signs of danger ignored.",
+        "conclusion": "(a) Not liable; (b) liable. **Bar trap:** the passenger's declaration protects the carrier only when nothing appears to indicate the contrary."
+      },
+      "keyPoints": [
+        "Diligence measured by the circumstances",
+        "Verbal inquiry suffices when nothing indicates danger",
+        "No unusual search of declared-harmless baggage",
+        "Signs of danger call for action",
+        "Failure to act on signs grounds liability"
+      ],
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on the duty to inspect and circumstances indicating danger",
+        "excerpt": "He cannot be subjected to any unusual search, when he protests the innocuousness of his baggage and nothing appears to indicate the contrary, as in the case at bar. In other words, inquiry may be verbally made as to the nature of a passenger's baggage when such is not outwardly perceptible, but beyond this, constitutional boundaries are already in danger of being transgressed. … Of course, when there are sufficient indications that the representations of the passenger regarding the nature of his baggage may not be true, in the interest of the common safety of all, the assistance of the police authorities may be solicited, not necessarily to force the passenger to open his baggage, but to conduct the needed investigation consistent with the rules of propriety and, above all, the constitutional rights of the passenger. … for evidence of circumstances indicating cause or causes for apprehension that the passenger's baggage is dangerous and that it is failure of the common carrier's employee to act in the face of such evidence that constitutes the cornerstone of the common carrier's liability in cases similar to the present one."
+      }
+    },
+    {
+      "id": "q-1500",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "Fely's bus company has a rule telling conductors to call the police whenever a passenger refuses to open a package. A passenger told a conductor his bag held clothes, refused to open it, and nothing about the bag looked suspicious. The conductor did not call the police, and the bag later turned out to hold firecrackers that exploded. An injured passenger argues that the conductor's breach of the company rule alone proves the company's negligence. Is the argument correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The carrier's duty is measured according to all the circumstances of the case, and each passenger has a right to privacy: he cannot be subjected to an unusual search when he protests the innocuousness of his baggage and nothing indicates the contrary. Calling a policeman to compel a more rigid inspection after the passenger has declared the contents harmless could not justify invading a constitutionally protected domain, and any contrary ruling would threaten the privacy of all passengers, since the duty to inspect can easily be made an excuse for mischief and abuse. A company rule on calling the police must be understood in this sense: it applies when there are sufficient indications that the passenger's representations may be untrue. With no such signs, failing to call the police does not show a lack of the required diligence.",
+        "legalBasis": "In Nocum v. Laguna Tayabas Bus Co., \"Calling a policeman to his aid, as suggested by the service manual invoked by the trial judge, in compelling the passenger to submit to more rigid inspection, after the passenger had already declared that the box contained mere clothes and other miscellaneous, could not have justified invasion of a constitutionally protected domain,\" and \"[i]t is in this sense that the mentioned service manual issued by appellant to its conductors must be understood.\"",
+        "application": "No suspicious signs; the passenger declared the contents.",
+        "conclusion": "The argument is wrong. **Bar trap:** a company rule does not enlarge the carrier's legal duty beyond what the circumstances and passengers' rights allow."
+      },
+      "keyPoints": [
+        "Duty measured by all the circumstances",
+        "Right to privacy of each passenger",
+        "Police cannot be used to force a search without signs",
+        "Threat to the privacy of all passengers",
+        "Company rule read as applying when there are signs of danger"
+      ],
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on the service manual and the right to privacy",
+        "excerpt": "Calling a policeman to his aid, as suggested by the service manual invoked by the trial judge, in compelling the passenger to submit to more rigid inspection, after the passenger had already declared that the box contained mere clothes and other miscellaneous, could not have justified invasion of a constitutionally protected domain. Police officers acting without judicial authority secured in the manner provided by law are not beyond the pale of constitutional inhibitions designed to protect individual human rights and liberties. Withal, what must be importantly considered here is not so much the infringement of the fundamental sacred rights of the particular passenger herein involved, but the constant threat any contrary ruling would pose on the right of privacy of all passengers of all common carriers, considering how easily the duty to inspect can be made an excuse for mischief and abuse. Of course, when there are sufficient indications that the representations of the passenger regarding the nature of his baggage may not be true, in the interest of the common safety of all, the assistance of the police authorities may be solicited, not necessarily to force the passenger to open his baggage, but to conduct the needed investigation consistent with the rules of propriety and, above all, the constitutional rights of the passenger. It is in this sense that the mentioned service manual issued by appellant to its conductors must be understood."
+      }
+    },
+    {
+      "id": "q-1501",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "In Nocum v. Laguna Tayabas Bus Co., the Court held that Article 1733 is \"not as unbending\" as the trial court held because it qualifies the extraordinary diligence required of common carriers by",
+      "choices": {
+        "A": "the fare paid by the passenger.",
+        "B": "the weight of the baggage.",
+        "C": "\"all the circumstances of each case.\"",
+        "D": "the carrier's own service manual."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Article 1733 \"reasonably qualifies the extraordinary diligence required of common carriers for the safety of the passengers transported by them to be 'according to all the circumstances of each case.'\" Article 1755 repeats it. **A and B** are not the qualification. **D is wrong:** the manual was read in light of passengers' rights. **Bar trap:** extraordinary diligence is not absolute.",
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on the qualification in Article 1733",
+        "excerpt": "Article 1733 is not as unbending as His Honor has held, for it reasonably qualifies the extraordinary diligence required of common carriers for the safety of the passengers transported by them to be \"according to all the circumstances of each case.\""
+      }
+    },
+    {
+      "id": "q-1502",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "According to Nocum v. Laguna Tayabas Bus Co., in measuring a common carrier's duty toward its passengers, it is to be presumed that",
+      "choices": {
+        "A": "a passenger will not take with him anything dangerous to the lives and limbs of his co-passengers, not to speak of his own.",
+        "B": "every package may contain explosives.",
+        "C": "the carrier insured all baggage.",
+        "D": "passengers consent to any search."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"It is to be presumed that a passenger will not take with him anything dangerous to the lives and limbs of his co-passengers, not to speak of his own.\" **B and D are wrong:** passengers have a right to privacy and cannot be subjected to an unusual search. **C** has no basis. **Bar trap:** this reliance gives way when there are signs of danger.",
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on the presumption about passengers",
+        "excerpt": "It is to be presumed that a passenger will not take with him anything dangerous to the lives and limbs of his co-passengers, not to speak of his own."
+      }
+    },
+    {
+      "id": "q-1503",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duty to Inspect",
+      "prompt": "In Nocum v. Laguna Tayabas Bus Co., why did the Court not rule on whether the explosion was a fortuitous event?",
+      "choices": {
+        "A": "Because fortuitous events never apply to common carriers.",
+        "B": "Because the carrier had already rebutted the presumption of negligence by showing extraordinary diligence according to the circumstances of the case.",
+        "C": "Because the issue was not raised.",
+        "D": "Because the bus had mechanical defects."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Since We hold that appellant has succeeded in rebutting the presumption of negligence by showing that it has exercised extraordinary diligence ... We deem it unnecessary to rule whether or not there was any fortuitous event in this case.\" **A is wrong:** the Court noted Article 1174 covers all obligors, including common carriers. **C is wrong:** the carrier invoked it. **D is wrong:** the bus was roadworthy. **Bar trap:** the case was won on diligence, not on caso fortuito.",
+      "caseIds": [
+        "case-0153"
+      ],
+      "source": {
+        "caseTitle": "Nocum v. Laguna Tayabas Bus Company",
+        "grNumber": "G.R. No. L-23733",
+        "url": "https://lawphil.net/judjuris/juri1969/oct1969/gr_l-23733_1969.html",
+        "part": "Decision, on fortuitous event",
+        "excerpt": "Appellant further invokes Article 1174 of the Civil Code which relieves all obligors, including, of course, common carriers like appellant, from the consequence of fortuitous events. … Since We hold that appellant has succeeded in rebutting the presumption of negligence by showing that it has exercised extraordinary diligence for the safety of its passengers, \"according to the circumstances of the (each) case\", We deem it unnecessary to rule whether or not there was any fortuitous event in this case."
       }
     }
   ]
