@@ -1051,6 +1051,21 @@
       "ruling": "The judgment was affirmed. (1) Parties may agree on a period shorter than the statute of limitations for bringing suit, and such a stipulation is valid if reasonable; but if the shipper could not, with reasonable diligence, sue within it, the limitation is void. Following Aguinaldo v. Daza, given the distance of Surigao and the need to investigate the facts and the law, the suit was brought within a reasonable time. (2) Stipulations limiting a carrier's liability are valid only if just, reasonable, freely and fairly made, and consistent with public policy. The ship was a common carrier; shipping silk between islands was ordinary business, and there was no fraud or concealment. A ₱300 limit for cases worth about ₱2,500 each would let the carrier take the whole cargo at less than one-eighth of its value; such a limitation is unconscionable and void as against public policy. A carrier also generally cannot limit liability for loss caused by its own or its employees' negligence, since the shipper and carrier are not on equal terms.",
       "keyDoctrine": "A stipulation shortening the period to sue a carrier is valid only if reasonable; if the shipper could not with reasonable diligence sue within it, it is void. A stipulation limiting the carrier's liability must be just, reasonable, freely and fairly made, and consistent with public policy; a per-package limit so low that the carrier could take the cargo at a fraction of its value is unconscionable and void. A carrier cannot contract away liability for its own or its employees' negligence.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html"
+    },
+    {
+      "id": "case-0178",
+      "status": "draft",
+      "name": "Sweet Lines, Inc. v. Teves",
+      "grNumber": "G.R. No. L-37750",
+      "year": 1978,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "Atty. Leovigildo Tandog and Rogelio Tiro bought Sweet Lines tickets in Cagayan de Oro for a voyage to Tagbilaran via Cebu. Their vessel did not go to Bohol, so they were moved to another vessel, which was full; they had to hide in the cargo section to avoid Coast Guard inspection, were exposed to the sun and the dust of corn grits, and had to buy other tickets. They sued Sweet Lines for breach of contract of carriage in the CFI of Misamis Oriental. Sweet Lines moved to dismiss for improper venue, invoking Condition No. 14 printed on the back of the tickets: all actions arising from the ticket \"shall be filed in the competent courts in the City of Cebu.\" The trial judge denied the motion, and Sweet Lines petitioned for prohibition.",
+      "issue": "Is Condition No. 14, limiting the venue of actions arising from the contract of carriage to Cebu City courts, valid and enforceable?",
+      "ruling": "No; the petition was dismissed. The ticket is a valid contract of carriage, but its printed conditions are contracts of adhesion, whose validity depends on the circumstances of each case and the nature of the terms; courts must be vigilant to protect the weaker party. Condition No. 14 is void because (1) it is not just and fair to bind passengers to fine-print conditions on the back of tickets bought at crowded counters, given the shortage of inter-island vessels, the shipping companies' virtual monopoly under their franchises, and the fact that most passengers are from low-income groups; the passengers had no say in its preparation and no real chance to consider it; and (2) it subverts the public policy on transfer of venue, whose purpose is the convenience of plaintiffs and the ends of justice: passengers outside Cebu would likely not sue at all, while the carrier has offices in its ports of call and can litigate there. It would make the courts inaccessible to those who need them.",
+      "keyDoctrine": "Conditions printed on passage tickets are contracts of adhesion, whose validity depends on the circumstances of each case and the terms involved. A fine-print condition limiting the venue of actions against an inter-island shipping company to a single city is void and unenforceable: it is unjust to bind passengers who had no real chance to consider it, and it is contrary to public policy because it would practically negate passengers' claims and make the courts inaccessible to them.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html"
     }
   ],
   "questions": [
@@ -15650,6 +15665,215 @@
         "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
         "part": "Decision, on why shippers are protected",
         "excerpt": "The shipper and the common carrier are not on equal terms; the shipper must send his freight by the common carrier, or not at all; he is therefore entirely at the mercy of the carrier, unless protected by the higher power of the law against being forced into contracts limiting the carrier's liability. Such contracts are wanting in the element of voluntary assent."
+      }
+    },
+    {
+      "id": "q-1672",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "An inter-island shipping company prints on the back of its passage tickets, in fine print, a condition that all actions arising from the ticket \"shall be filed in the competent courts in the City of Cebu.\" Two passengers from Cagayan de Oro, mistreated during the voyage, sued the company in Misamis Oriental. The company moved to dismiss for improper venue, arguing that the passengers agreed to the condition by buying the tickets. Should the motion be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The conditions printed on passage tickets are contracts of adhesion, whose validity depends on the circumstances of each case and the nature of the terms. The venue condition is void and unenforceable for two reasons. First, under the circumstances of inter-island shipping, it is not just and fair to bind passengers to fine-print conditions on the back of tickets bought at crowded counters, often in a rush, when vessels are scarce, the companies have a virtual monopoly over their routes, and most passengers come from low-income groups; the passengers had no say in its preparation and no real opportunity to consider it. Second, it subverts the public policy on transfer of venue: venue rules aim at the convenience of plaintiffs and the ends of justice, and passengers living outside Cebu would most likely not sue at all because of the expense, while the company, which has offices in its ports of call, would suffer no prejudice from being sued there.",
+        "legalBasis": "In Sweet Lines, Inc. v. Teves, \"Condition No. 14 printed at the back of the passage tickets should be held as void and unenforceable for the following reasons first, under circumstances obligation in the inter-island ship. ping industry, it is not just and fair to bind passengers to the terms of the conditions printed at the back of the passage tickets ... and second, Condition No. 14 subverts the public policy on transfer of venue of proceedings of this nature.\"",
+        "application": "Fine print on tickets from crowded counters; a single, distant venue.",
+        "conclusion": "The motion should be denied. **Bar trap:** venue may be agreed in writing, but not where the agreement practically negates the claimant's action."
+      },
+      "keyPoints": [
+        "Ticket conditions are contracts of adhesion",
+        "Validity depends on the circumstances",
+        "Unfair to bind passengers to fine print",
+        "Virtual monopoly; low-income passengers",
+        "Contrary to public policy on venue"
+      ],
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on the venue stipulation printed on passage tickets",
+        "excerpt": "Considered in the light Of the foregoing norms and in the context Of circumstances Prevailing in the inter-island ship. ping industry in the country today, We find and hold that Condition No. 14 printed at the back of the passage tickets should be held as void and unenforceable for the following reasons first, under circumstances obligation in the inter-island ship. ping industry, it is not just and fair to bind passengers to the terms of the conditions printed at the back of the passage tickets, on which Condition No. 14 is Printed in fine letters, and second, Condition No. 14 subverts the public policy on transfer of venue of proceedings of this nature, since the same will prejudice rights and interests of innumerable passengers in different s of the country who, under Condition No. 14, will have to file suits against petitioner only in the City of Cebu. … 2. Condition No. 14 is subversive of public policy on transfers of venue of actions. For, although venue may be changed or transferred from one province to another by agreement of the parties in writing t to Rule 4, Section 3, of the Rules of Court, such an agreement will not be held valid where it practically negates the action of the claimants, such as the private respondents herein. The philosophy underlying the provisions on transfer of venue of actions is the convenience of the plaintiffs as well as his witnesses and to promote the ends of justice. Considering the expense and trouble a passenger residing outside of Cebu City would incur to prosecute a claim in the City of Cebu, he would most probably decide not to file the action at all."
+      }
+    },
+    {
+      "id": "q-1673",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "What is a contract of adhesion? Is it void per se? Explain, with reference to the conditions printed on passage tickets and the duty of courts toward the weaker party.",
+      "suggestedAnswer": {
+        "answer": "A contract of adhesion is one almost all of whose provisions are drafted by only one party, usually a corporation, so that the other party's only participation is signing or adhering to it on a \"take it or leave it\" basis; insurance contracts and bills of lading are examples, as are the conditions printed on passage tickets. It is not void per se: its validity or enforceability is determined by the peculiar circumstances of each case and the nature of the conditions sought to be enforced. But because the weaker party cannot change its terms, such contracts call for greater strictness and vigilance by the courts, to protect the weaker party from abuse and imposition and to keep them from becoming traps for the unwary. The Civil Code likewise enjoins courts to be vigilant for the protection of a party at a disadvantage because of moral dependence, ignorance, indigence or other handicap.",
+        "legalBasis": "In Sweet Lines, Inc. v. Teves, the ticket conditions \"are commonly known as 'contracts of adhesion,' the validity and/or enforceability of which will have to be determined by the peculiar circumstances obtaining in each case and the nature of the conditions or terms sought to be enforced,\" and such contracts \"obviously cap for greater strictness and vigilance on the part of the courts of justice with a view to protecting the weaker party.\"",
+        "application": "Ticket conditions are drafted by the carrier and adhered to by passengers.",
+        "conclusion": "Not void per se; scrutinized strictly in favor of the weaker party. **Bar trap:** a contract of adhesion is struck down only when, in the circumstances, its terms are unjust or against public policy."
+      },
+      "keyPoints": [
+        "Drafted by one party; the other only adheres",
+        "Take it or leave it",
+        "Not void per se",
+        "Validity depends on the circumstances and terms",
+        "Courts vigilant to protect the weaker party"
+      ],
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on contracts of adhesion",
+        "excerpt": "It should be borne in mind, however, that with respect to the fourteen (14) conditions — one of which is \"Condition No. 14\" which is in issue in this case — printed at the back of the passage tickets, these are commonly known as \"contracts of adhesion,\" the validity and/or enforceability of which will have to be determined by the peculiar circumstances obtaining in each case and the nature of the conditions or terms sought to be enforced. For, \"(W)hile generally, stipulations in a contract come about after deliberate drafting by the parties thereto, ... there are certain contracts almost all the provisions of which have been drafted only by one party, usually a corporation. Such contracts are called contracts of adhesion, because the only participation of the party is the signing of his signature or his 'adhesion' thereto. … Such contracts (of which policies of insurance and international bill of lading are prime examples) obviously cap for greater strictness and vigilance on the part of the courts of justice with a view to protecting the weaker party from abuses and imposition, and prevent their becoming traps for the unwary. … In all contractual property or other relations, when one of the parties is at a disadvantage on account of his moral dependence, ignorance indigence, mental weakness, tender age and other handicap, the courts must be vigilant for his protection."
+      }
+    },
+    {
+      "id": "q-1674",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana's bus company sells tickets at crowded terminals. On the back of each ticket, in tiny print, is a condition that any suit against the company must be filed only in Ana's home city, hundreds of kilometers away from most of its routes. A passenger, Ben, who lives far from that city and was injured on one of its buses, sued in his own province. (a) Is the condition binding on Ben? (b) Would it matter if the company has offices in Ben's province? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not likely. The leading ruling was made for inter-island shipping, and it applies to the extent the same circumstances are shown. A condition printed on a ticket is part of a contract of adhesion, and its enforceability depends on the circumstances. Where passengers buy tickets at crowded counters, often in a rush, and the condition is in fine print that they had no say in and no real chance to examine, it is not just and fair to charge them with having consented to it. A venue condition that forces passengers living far away to sue only in one distant city would, given the expense and trouble, make most of them decide not to sue at all; it practically negates their claims and is contrary to the public policy of keeping the courts accessible, whose venue rules aim at the plaintiff's convenience and the ends of justice. (b) Yes, it reinforces the result: a carrier with offices in its ports of call or terminals can afford to litigate there, so suing in Ben's province causes it no real prejudice.",
+        "legalBasis": "In Sweet Lines, Inc. v. Teves, venue may be transferred by written agreement but \"such an agreement will not be held valid where it practically negates the action of the claimants,\" and since \"petitioner has branches or offices in the respective ports of call of its vessels and can afford to litigate in any of these places,\" suit there \"will not cause inconvenience to, much less prejudice, petitioner.\"",
+        "application": "(a) Fine print, crowded counters, distant venue. (b) The carrier has local offices.",
+        "conclusion": "(a) Not binding; (b) yes, it confirms there is no prejudice to the carrier. **Bar trap:** the Court relied on the realities of public transport, not on the mere existence of the clause."
+      },
+      "keyPoints": [
+        "Fine-print ticket conditions: contracts of adhesion",
+        "Unfair to charge passengers with consent",
+        "Distant single venue negates claims",
+        "Courts must remain accessible",
+        "Carrier's local offices: no prejudice"
+      ],
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on the circumstances making the condition unfair",
+        "excerpt": "Under these circumstances, it is hardly just and proper to expect the passengers to examine their tickets received from crowded/congested counters, more often than not during rush hours, for conditions that may be printed much charge them with having consented to the conditions, so printed, especially if there are a number of such conditions m fine print, as in this case. … Considering the expense and trouble a passenger residing outside of Cebu City would incur to prosecute a claim in the City of Cebu, he would most probably decide not to file the action at all. The condition will thus defeat, instead of enhance, the ends of justice. Upon the other hand, petitioner has branches or offices in the respective ports of call of its vessels and can afford to litigate in any of these places. Hence, the filing of the suit in the CFI of Misamis Oriental, as was done in the instant case, will not cause inconvenience to, much less prejudice, petitioner."
+      }
+    },
+    {
+      "id": "q-1675",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Carlo argues that freedom of contract allows a shipping company and its passengers to agree on anything not prohibited by law, including the place where suits must be filed, so courts should enforce the agreed venue. Is Carlo correct? Explain, defining public policy.",
+      "suggestedAnswer": {
+        "answer": "Not entirely. Public policy is that principle of the law which holds that no subject or citizen can lawfully do that which has a tendency to be injurious to the public or against the public good; under it, freedom of contract or private dealing is restricted by law for the good of the public. Although venue may be changed by written agreement of the parties under the Rules of Court, such an agreement will not be held valid where it practically negates the action of the claimants. A venue condition that would frustrate, in meritorious cases, the actions of passengers living outside the chosen city, placing the carrier at a decided advantage over them, is subversive of the public good and void as contrary to the public policy of making the courts accessible to all who need them.",
+        "legalBasis": "In Sweet Lines, Inc. v. Teves, \"[p]ublic policy is '. . . that principle of the law which holds that no subject or citizen can lawfully do that which has a tendency to be injurious to the public or against the public good ...' Under this principle '... freedom of contract or private dealing is restricted by law for the good of the public.'\"",
+        "application": "The venue condition would frustrate legitimate claims of passengers.",
+        "conclusion": "Carlo is wrong as to such a condition. **Bar trap:** a written venue agreement is generally allowed, but not one that practically shuts passengers out of court."
+      },
+      "keyPoints": [
+        "Definition of public policy",
+        "Freedom of contract restricted for the public good",
+        "Written venue agreements generally allowed",
+        "Invalid where it negates the claimant's action",
+        "Courts must be accessible to all"
+      ],
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on public policy and freedom of contract",
+        "excerpt": "Public policy is \". . . that principle of the law which holds that no subject or citizen can lawfully do that which has a tendency to be injurious to the public or against the public good ... Under this principle\" ... freedom of contract or private dealing is restricted by law for the good of the public. Clearly, Condition No. 14, if enforced, will be subversive of the public good or interest, since it will frustrate in meritorious cases, actions of passenger cants outside of Cebu City, thus placing petitioner company at a decided advantage over said persons, who may have perfectly legitimate claims against it. The said condition should, therefore, be declared void and unenforceable, as contrary to public policy — to make the courts accessible to all who may have need of their services."
+      }
+    },
+    {
+      "id": "q-1676",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Sweet Lines, Inc. v. Teves, quoting Peralta de Guerrero v. Madrigal Shipping, the Court said a passenger's ticket has all the elements of a written contract. Which describes the consent?",
+      "choices": {
+        "A": "The fare paid by the passenger.",
+        "B": "The passenger boards the ship and the shipper accepts him for transportation.",
+        "C": "The transportation from the place of departure to the destination.",
+        "D": "The signature of a notary on the ticket."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Consent is \"manifested by the fact that the passenger boards the ship and the shipper consents or accepts him in the ship for transportation.\" **A** is the cause or consideration; **C** is the object. **D is wrong.** **Bar trap:** a valid contract of carriage does not make every printed condition binding.",
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on the elements of the contract evidenced by the ticket",
+        "excerpt": "(1) the consent of the contracting parties manifested by the fact that the passenger boards the ship and the shipper consents or accepts him in the ship for transportation; (2) cause or consideration which is the fare paid by the passenger as stated in the ticket; (3) object, which is the transportation of the passenger from the place of departure to the place of destination which are stated in the ticket."
+      }
+    },
+    {
+      "id": "q-1677",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Sweet Lines, Inc. v. Teves, the Court noted that shipping companies engaged in inter-island shipping",
+      "choices": {
+        "A": "are private carriers.",
+        "B": "must always be sued in Manila.",
+        "C": "have, as franchise holders, a virtual monopoly of the business on their routes and may thus dictate their terms of passage.",
+        "D": "are not covered by the Civil Code."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Shipping companies \"engaged in inter-island shipping, have a virtual monopoly of the business of transporting passengers and may thus dictate their terms of passage, leaving passengers with no choice but to buy their tickets.\" **A, B and D are wrong.** **Bar trap:** this inequality is why ticket conditions are scrutinized.",
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on the shipping companies' position",
+        "excerpt": "This being so, shipping companies, like petitioner, engaged in inter-island shipping, have a virtual monopoly of the business of transporting passengers and may thus dictate their terms of passage, leaving passengers with no choice but to buy their tickets and avail of their vessels and facilities."
+      }
+    },
+    {
+      "id": "q-1678",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to Sweet Lines, Inc. v. Teves, the philosophy underlying the provisions on transfer of venue of actions is",
+      "choices": {
+        "A": "the convenience of the defendant corporation.",
+        "B": "to reduce the courts' workload.",
+        "C": "to favor the place where the ticket was issued.",
+        "D": "the convenience of the plaintiffs and their witnesses and the promotion of the ends of justice."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"The philosophy underlying the provisions on transfer of venue of actions is the convenience of the plaintiffs as well as his witnesses and to promote the ends of justice.\" **A, B and C are wrong.** **Bar trap:** a venue clause that defeats these ends is void.",
+      "caseIds": [
+        "case-0178"
+      ],
+      "source": {
+        "caseTitle": "Sweet Lines, Inc. v. Teves",
+        "grNumber": "G.R. No. L-37750",
+        "url": "https://lawphil.net/judjuris/juri1978/may1978/gr_37750_1978.html",
+        "part": "Decision, on the purpose of venue rules",
+        "excerpt": "The philosophy underlying the provisions on transfer of venue of actions is the convenience of the plaintiffs as well as his witnesses and to promote the ends of justice."
       }
     }
   ]
