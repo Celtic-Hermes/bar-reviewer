@@ -1036,6 +1036,21 @@
       "ruling": "The petition was denied. (1) Common carriers are presumed negligent when goods are lost, and must prove extraordinary diligence or an Article 1734 cause to be exempt. Delsan failed to prove Caltex's contributory negligence: the proximate cause was the severed mooring line and the shore tender's not closing the valve, which the vessel's crew should have prevented by promptly informing him; a red light and a distant whistle, not the agreed signal, were insufficient, and the lack of a boat was a lame excuse. (2) The cargo was still in Delsan's custody, since the discharge was not yet finished when the backflow occurred; there was no actual delivery. The carrier's extraordinary responsibility lasts until actual or constructive delivery to the consignee or the person entitled to receive the goods; until then it must guard and preserve them. Proof of delivery in good order and arrival in bad order makes a prima facie case, and the carrier must prove that the loss was due to an excepted cause.",
       "keyDoctrine": "A carrier's extraordinary responsibility continues until the goods are actually or constructively delivered to the consignee; cargo still being discharged remains in the carrier's custody, so oil that flows back from the consignee's shore tank before discharge is complete is the carrier's loss. To be exempt, the carrier must prove one of the Article 1734 causes, including the shipper's act or omission; a crew that fails to promptly warn the consignee's personnel of a danger cannot blame them for the resulting loss.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html"
+    },
+    {
+      "id": "case-0177",
+      "status": "draft",
+      "name": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+      "grNumber": "G.R. No. 28028",
+      "year": 1927,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "facts": "In October 1922, Juan Ysmael & Co. shipped 164 cases of silk, each worth nearly ₱2,500, on the steamship Andres from Manila to its consignee in Surigao; only 160 were delivered. The plaintiff claimed the loss within seven days of learning of it and again in December; the carrier refused payment on January 3, 1923, and suit was filed on April 17, 1923, a little under six months after shipment. The defendants invoked two printed conditions on the back of the bill of lading: paragraph 7, requiring suits for nondelivery to be filed within 60 days from accrual, and clause 12, limiting liability to ₱300 for any single package of silk unless its value was declared. These conditions were not printed on the triplicate copies given to the shipper. The trial court awarded the full value.",
+      "issue": "(1) Was the suit barred by the 60-day limitation in the bill of lading? (2) Was the carrier's liability limited to ₱300 per package of silk?",
+      "ruling": "The judgment was affirmed. (1) Parties may agree on a period shorter than the statute of limitations for bringing suit, and such a stipulation is valid if reasonable; but if the shipper could not, with reasonable diligence, sue within it, the limitation is void. Following Aguinaldo v. Daza, given the distance of Surigao and the need to investigate the facts and the law, the suit was brought within a reasonable time. (2) Stipulations limiting a carrier's liability are valid only if just, reasonable, freely and fairly made, and consistent with public policy. The ship was a common carrier; shipping silk between islands was ordinary business, and there was no fraud or concealment. A ₱300 limit for cases worth about ₱2,500 each would let the carrier take the whole cargo at less than one-eighth of its value; such a limitation is unconscionable and void as against public policy. A carrier also generally cannot limit liability for loss caused by its own or its employees' negligence, since the shipper and carrier are not on equal terms.",
+      "keyDoctrine": "A stipulation shortening the period to sue a carrier is valid only if reasonable; if the shipper could not with reasonable diligence sue within it, it is void. A stipulation limiting the carrier's liability must be just, reasonable, freely and fairly made, and consistent with public policy; a per-package limit so low that the carrier could take the cargo at a fraction of its value is unconscionable and void. A carrier cannot contract away liability for its own or its employees' negligence.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html"
     }
   ],
   "questions": [
@@ -15426,6 +15441,215 @@
         "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
         "part": "Decision, on the burden of proving an excepted cause",
         "excerpt": "To be sure, Delsan, as the owner of the vessel, was obliged to prove that the loss was caused by one of the excepted causes if it were to seek exemption from responsibility."
+      }
+    },
+    {
+      "id": "q-1665",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A common carrier's bill of lading provides that it shall not be liable \"for loss or damage from any cause or for any reason\" beyond ₱300 for any single package of silk unless its value is declared. A merchant shipped 164 cases of silk between islands, each worth about ₱2,500, without declaring the value but without any fraud or concealment; four cases were never delivered. Is the carrier's liability limited to ₱300 per case? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The validity of stipulations limiting a carrier's liability depends on their reasonableness and conformity to sound public policy; a carrier cannot stipulate for exemption unless it is just and reasonable and the contract is freely and fairly made, and no contractual limitation is reasonable if it is subversive of public policy. Shipping silk between islands is usual and ordinary business, and there was no fraud or concealment. A limit of ₱300 for cases worth about ₱2,500 each would let the carrier take the whole cargo at less than one-eighth of its actual value; if sustained, no silk would ever be shipped between islands. Such a limitation is unconscionable and void as against public policy.",
+        "legalBasis": "In Juan Ysmael & Co. v. Gabino Barretto & Co., \"[s]uch a limitation of value is unconscionable and void as against public policy,\" and the carrier \"cannot lawfully stipulate for exemption from liability, unless such exemption is just and reasonable, and unless the contract is freely and fairly made.\"",
+        "application": "The limit is a small fraction of the actual value of ordinary goods.",
+        "conclusion": "Not limited; the carrier pays the full value. **Bar trap:** a limitation clause is not valid merely because the shipper failed to declare the value; it must also be reasonable."
+      },
+      "keyPoints": [
+        "Validity depends on reasonableness and public policy",
+        "Must be just, reasonable, freely and fairly made",
+        "Silk shipping was ordinary business; no fraud",
+        "Limit less than one-eighth of value",
+        "Unconscionable and void"
+      ],
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on the clause limiting liability to ₱300 per package",
+        "excerpt": "The ship in question was a common carrier and, as such, must have been operated as a public utility. It is a matter of common knowledge that large quantities of silk are imported in the Philippine Islands, and that after being imported, they are sold by the merchants in Manila and other large seaports, and then shipped to different points and places in the Islands. Hence, there is nothing unusual about the shipment of silk. In truth and in fact, it is a matter of usual and ordinary business. There was no fraud or concealment in the shipment in question. … In this situation, the limit of defendants' liability for each case of silk \"for loss or damage from any cause or for any reason\" would put it in the power of the defendants to have taken the whole cargo of 164 cases of silk at a valuation of P300 for each case, or less than one-eight of its actual value. If that rule of law should be sustained, no silk would ever be shipped from one island to another in the Philippines. Such a limitation of value is unconscionable and void as against public policy. … The validity of stipulations limiting the carriers liability is to be determined by their reasonableness and their conformity to the sound public policy, in accordance with which the obligations of the carrier to the public are settled. It cannot lawfully stipulate for exemption from liability, unless such exemption is just and reasonable, and unless the contract is freely and fairly made. No contractual limitation is reasonable which is subversive of public policy."
+      }
+    },
+    {
+      "id": "q-1666",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "A bill of lading required suits for nondelivery to be filed within 60 days from the accrual of the right of action. The shipper, whose goods went missing on the way from Manila to a distant province, promptly made claims; the carrier rejected them, and the shipper sued about three and a half months later, after investigating the facts and the law. Is the suit barred? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Parties to a contract of shipment may agree on a period shorter than the statutory limitation for bringing suit, and such a stipulation is not against public policy and is enforced if reasonable. But the limitation must be reasonable: if under the facts of the case the shipper could not with reasonable diligence bring suit before it expired, the attempted limitation is void. Given the distance of the destination from Manila and the need for the shipper to make a full and careful investigation of the facts and the law before suing, the action was brought within a reasonable time, and the stipulation is no obstacle.",
+        "legalBasis": "In Juan Ysmael & Co. v. Gabino Barretto & Co., \"the limitation must be reasonable, and if the period of time specified is such that under the facts of the particular case the shipper could not with reasonable diligence be enabled to bring suit before it expired, the attempted limitation is void,\" and \"the action was brought with a 'reasonable time.'\"",
+        "application": "A distant destination and the need to investigate.",
+        "conclusion": "Not barred. **Bar trap:** shortened suit periods are not void per se; they fail only when unreasonable in the circumstances."
+      },
+      "keyPoints": [
+        "Parties may shorten the period to sue",
+        "Valid if reasonable; not against public policy",
+        "Void if suit could not be brought with reasonable diligence",
+        "Distance and need to investigate considered",
+        "Suit within a reasonable time"
+      ],
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on the 60-day period to sue",
+        "excerpt": "The parties may, if they see fit, fix by agreement a shorter time for the bringing of suit on the contract than that provided by the statute of limitations, and if the period therein limited is reasonable, suit must brought within that time or the shipper's right of action will be barred. … But the limitation must be reasonable, and if the period of time specified is such that under the facts of the particular case the shipper could not with reasonable diligence be enabled to bring suit before it expired, the attempted limitation is void. … All things considered, we are clearly of the opinion that the action was brought with a \"reasonable time\" as those words are specified and defined in the authorities cited. It is true that both the plaintiff and the defendants are residents of the City of Manila, but it is also true that Surigao where the goods in question were to be delivered is one of the most distant places from Manila in the Philippine Islands. In the very nature of things, plaintiff would not want to commence its action until such time as it had made a full and careful investigation of all of the material facts and even the law of the case, so as to determine whether or not defendants were liable for its loss."
+      }
+    },
+    {
+      "id": "q-1667",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ana's shipping line's bill of lading says: (a) \"Carrier shall not be liable for any loss of cargo caused by the negligence of its crew\"; and (b) \"Carrier's liability shall not exceed ₱10,000 per package unless a higher value is declared and a higher freight paid,\" in a trade where packages are usually worth around ₱8,000. A shipper, aware of the terms and free to declare a higher value, did not declare one. Ana's crew negligently lost a package worth ₱7,000. Are the clauses valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. A carrier cannot limit its liability for loss of goods caused by its own negligence or that of its servants; the undertaking is to carry the goods, and relieving the carrier from all liability for negligence would ignore the contract itself and induce want of care. The shipper and carrier are not on equal terms: the shipper must send his freight by the carrier or not at all, so such contracts lack voluntary assent. (b) It may be valid. The validity of a limitation depends on its reasonableness and conformity to public policy; a limitation that is just and reasonable and freely and fairly made may stand. Unlike a ₱300 limit for cases worth about ₱2,500, which let the carrier take the cargo at a fraction of its value and was void, a limit above the usual value of the goods, with the option to declare more, does not have that effect; here it would not even reduce the recovery below the ₱7,000 loss.",
+        "legalBasis": "In Juan Ysmael & Co. v. Gabino Barretto & Co., the Court quoted that a carrier \"cannot limit its liability for injury to or loss of goods shipped, where such injury or loss is caused by its own negligence,\" and that the validity of limitations \"is to be determined by their reasonableness and their conformity to the sound public policy.\"",
+        "application": "(a) A total exemption for negligence. (b) A reasonable limit with an option to declare value.",
+        "conclusion": "(a) Void; (b) may be valid. **Bar trap:** reasonableness, judged against the goods' real value, is the test, not the mere existence of a limit."
+      },
+      "keyPoints": [
+        "No exemption for the carrier's own or its servants' negligence",
+        "Shipper and carrier not on equal terms",
+        "Lack of voluntary assent",
+        "Limitations judged by reasonableness and public policy",
+        "A limit far below real value is unconscionable"
+      ],
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on limits of liability and the carrier's negligence",
+        "excerpt": "In the absence of statute, it is settled by the weight of authority in the United States, that whatever limitations against its common-law liability are permissible to a carrier, it cannot limit its liability for injury to or loss of goods shipped, where such injury or loss is caused by its own negligence. This is the common-law doctrine and it makes no difference that there is no statutory prohibition against contracts of this character. PAR. 196. bb. Considerations on Which Rule Based. — The rule, it is said, rests on considerations of public policy. The undertaking is to carry the goods, and to relieve the shipper from all liability for loss or damage arising from negligence in performing its contract is to ignore the contract itself. The natural effect of a limitation of liability against negligence is to induce want of care on the part of the carrier in the performance of its duty. The shipper and the common carrier are not on equal terms; the shipper must send his freight by the common carrier, or not at all; he is therefore entirely at the mercy of the carrier, unless protected by the higher power of the law against being forced into contracts limiting the carrier's liability. Such contracts are wanting in the element of voluntary assent."
+      }
+    },
+    {
+      "id": "q-1668",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "Ben's carrier's bill of lading requires suits for lost cargo to be filed within 60 days. (a) Ben, in Manila, shipped goods to a nearby town, learned of the loss the next day, received the carrier's denial the following week, and sued four months later without any reason for the delay. (b) Carlo shipped goods to a remote island with slow communications, learned of the loss weeks later, promptly claimed, and sued within three and a half months after investigating. Which suit is likely barred? Explain.",
+      "suggestedAnswer": {
+        "answer": "Ben's suit in (a) is likely barred. A contractual period shorter than the statute of limitations is valid and enforced if reasonable; it is void only if, under the facts of the particular case, the shipper could not with reasonable diligence bring suit before it expired. In (a), with a nearby destination, prompt knowledge of the loss and an early denial, nothing prevented Ben from suing within 60 days, so the stipulation is reasonable as applied and bars his late suit. In (b), as where goods were sent to one of the most distant places from Manila and the shipper needed to investigate the facts and the law, the circumstances may make the 60-day period unreasonable, so Carlo's suit, brought within a reasonable time, is not barred.",
+        "legalBasis": "In Juan Ysmael & Co. v. Gabino Barretto & Co., \"if the period therein limited is reasonable, suit must brought within that time or the shipper's right of action will be barred,\" but \"if the period of time specified is such that under the facts of the particular case the shipper could not with reasonable diligence be enabled to bring suit before it expired, the attempted limitation is void.\"",
+        "application": "(a) Nothing prevented timely suit. (b) Distance and slow communication.",
+        "conclusion": "(a) likely barred; (b) not barred. **Bar trap:** reasonableness is judged under the facts of each shipment."
+      },
+      "keyPoints": [
+        "Shortened suit period valid if reasonable",
+        "Judged under the facts of the particular case",
+        "Reasonable diligence of the shipper",
+        "Distance and slow communications matter",
+        "Unreasonable as applied: void"
+      ],
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on reasonable time to sue in the circumstances",
+        "excerpt": "The parties may, if they see fit, fix by agreement a shorter time for the bringing of suit on the contract than that provided by the statute of limitations, and if the period therein limited is reasonable, suit must brought within that time or the shipper's right of action will be barred. … But the limitation must be reasonable, and if the period of time specified is such that under the facts of the particular case the shipper could not with reasonable diligence be enabled to bring suit before it expired, the attempted limitation is void. … We are of the opinion that, having regard to the situation involved in this shipment, and the slowness of communication between Manila and Catbalogan, the contractual limitation stated in this bill of lading with respect to the time for presentation of the written claim was insufficient."
+      }
+    },
+    {
+      "id": "q-1669",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Juan Ysmael & Co. v. Gabino Barretto & Co., the Court held that the ₱300-per-package limit on the carrier's liability for silk was void because",
+      "choices": {
+        "A": "it was printed on the back of the bill of lading.",
+        "B": "it would allow the carrier to take the whole cargo at less than one-eighth of its actual value, making it unconscionable and against public policy.",
+        "C": "silk is a prohibited cargo.",
+        "D": "the shipper had declared the value."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The limit \"would put it in the power of the defendants to have taken the whole cargo ... at a valuation of P300 for each case, or less than one-eight of its actual value ... Such a limitation of value is unconscionable and void as against public policy.\" **A** was the trial court's separate point about the triplicate copies. **C and D are wrong.** **Bar trap:** silk shipping was ordinary business with no fraud or concealment.",
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on why the ₱300 limit was void",
+        "excerpt": "In this situation, the limit of defendants' liability for each case of silk \"for loss or damage from any cause or for any reason\" would put it in the power of the defendants to have taken the whole cargo of 164 cases of silk at a valuation of P300 for each case, or less than one-eight of its actual value. If that rule of law should be sustained, no silk would ever be shipped from one island to another in the Philippines. Such a limitation of value is unconscionable and void as against public policy."
+      }
+    },
+    {
+      "id": "q-1670",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "In Juan Ysmael & Co. v. Gabino Barretto & Co., the trial court, as quoted, also held the printed conditions not binding on the shipper because",
+      "choices": {
+        "A": "they were written in Spanish.",
+        "B": "the carrier was a private carrier.",
+        "C": "the shipper was a foreign corporation.",
+        "D": "they were not printed on the triplicate copies delivered to the shipper."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[I]n view of the fact that said conditions are not printed on the triplicate copies which were delivered to the plaintiff, such conditions are not binding upon the plaintiff.\" **A, C and D are wrong:** the plaintiff was a domestic corporation and the ship a common carrier. **Bar trap:** the Supreme Court also held the clauses void on their merits.",
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on the trial court's view of the printed conditions",
+        "excerpt": "Granting, without deciding, that said conditions appearing on the back of the originals might have legal effect, the court is of the opinion that in view of the fact that said conditions are not printed on the triplicate copies which were delivered to the plaintiff, such conditions are not binding upon the plaintiff."
+      }
+    },
+    {
+      "id": "q-1671",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Validity of Stipulations",
+      "prompt": "According to the authority quoted in Juan Ysmael & Co. v. Gabino Barretto & Co., contracts relieving a carrier from liability for its negligence lack voluntary assent because",
+      "choices": {
+        "A": "the shipper and the common carrier are not on equal terms; the shipper must send his freight by the carrier or not at all.",
+        "B": "they are always oral.",
+        "C": "carriers never read them.",
+        "D": "the government sets freight rates."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The shipper and the common carrier are not on equal terms; the shipper must send his freight by the common carrier, or not at all; he is therefore entirely at the mercy of the carrier ... Such contracts are wanting in the element of voluntary assent.\" **B, C and D are wrong.** **Bar trap:** this is why such exemptions are against public policy.",
+      "caseIds": [
+        "case-0177"
+      ],
+      "source": {
+        "caseTitle": "Juan Ysmael & Co., Inc. v. Gabino Barretto & Co., Ltd.",
+        "grNumber": "G.R. No. 28028",
+        "url": "https://lawphil.net/judjuris/juri1927/nov1927/gr_28028_1927.html",
+        "part": "Decision, on why shippers are protected",
+        "excerpt": "The shipper and the common carrier are not on equal terms; the shipper must send his freight by the common carrier, or not at all; he is therefore entirely at the mercy of the carrier, unless protected by the higher power of the law against being forced into contracts limiting the carrier's liability. Such contracts are wanting in the element of voluntary assent."
       }
     }
   ]
