@@ -1216,6 +1216,21 @@
       "ruling": "The Court of Appeals was affirmed with modifications. (1) The bus was at full stop when Cudiamat boarded, and he fell when it suddenly accelerated. When a bus is not moving, a person need not signal his intention to ride: a stopped public utility bus makes a continuous offer to riders, and the driver and conductor must do nothing to increase the peril to a passenger boarding; carriers must stop a reasonable time for passengers to board and are liable for injuries from sudden starting or jerking. Even if the bus was moving slowly, boarding it is not negligence per se. By stepping on the platform, Cudiamat was already a passenger entitled to all the protection of the contract; the carrier's duty extends to persons boarding and alighting. In an action on the contract of carriage, no express finding of fault is needed; the carrier must prove extraordinary diligence. The failure to rush the victim to the hospital was patent proof of negligence and callous indifference. (2) Lost earnings are based on net, not gross, earnings: with living expenses fixed at ₱6,000 a year, the award was reduced to ₱216,000; the death indemnity was raised to ₱50,000.",
       "keyDoctrine": "A person who steps on the platform of a bus is already a passenger entitled to the protection of the contract of carriage; the carrier's duty extends to those boarding and alighting. A stopped public utility bus makes a continuous offer to riders, so no signal to board is needed, and the carrier must wait a reasonable time and do nothing to increase the peril of boarding; it is liable for injuries from sudden starting. Boarding a slowly moving vehicle is not negligence per se. Lost earnings are computed on net, not gross, earnings.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1991/oct1991/gr_95582_1991.html"
+    },
+    {
+      "id": "case-0189",
+      "status": "draft",
+      "name": "La Mallorca v. Court of Appeals",
+      "grNumber": "G.R. No. L-20761",
+      "year": 1966,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "facts": "Mariano Beltran, his wife and three daughters rode a La Mallorca bus from San Fernando to Anao, Pampanga; the two youngest, including 4½-year-old Raquel, rode free because they were below the height for fares. At Anao the bus stopped and the family alighted; Mariano led them to a shaded spot four or five meters away, then went back to the bus for a bayong left under a seat. Raquel followed him unnoticed. While Mariano stood on the running board waiting for the conductor to hand him the bag, the bus, whose engine had not been shut off, suddenly started before the conductor gave the signal; Mariano jumped off, and Raquel, near the bus, was run over and killed. The trial court held La Mallorca liable for breach of contract of carriage (₱3,000); the Court of Appeals held the contract had ended but found it liable for quasi-delict and raised the award to ₱6,000.",
+      "issue": "(1) Was the child still a passenger, so that the carrier was liable under the contract of carriage? (2) Alternatively, was the carrier liable for quasi-delict? (3) Could the Court of Appeals increase the award though the plaintiffs did not appeal?",
+      "ruling": "The carrier was held liable, but the award was restored to ₱3,000 plus ₱400. (1) The relation of carrier and passenger does not cease the moment the passenger alights at the destination, but continues until the passenger has had a reasonable time or opportunity to leave the carrier's premises, judged from all the circumstances; it also continues where the passenger, after alighting, helps the carrier's employee remove his baggage. The father, returning for baggage not yet unloaded, remained a passenger, and the family's presence near the bus was not unreasonable, so they were still passengers. Starting the bus with the engine left on, before the conductor's signal and while he was still unloading baggage, was not the utmost diligence required by Article 1755. (2) Even if the contract had ended, the carrier was liable for its driver's negligence under Article 2180; the complaint alleged quasi-delict in the alternative, which the Rules allow, and proof of the employee's negligence raised a presumption, not overcome, that the employer failed in selection and supervision. (3) An appellate court generally considers only issues raised; the plaintiffs did not appeal the ₱3,000 award, so the increase was error.",
+      "keyDoctrine": "The carrier-passenger relation does not end the moment the passenger alights; it continues until the passenger has had a reasonable time or opportunity to leave the carrier's premises, judged by all the circumstances, and while he retrieves his baggage with the carrier's help. A family that alighted and was still near the bus while the father retrieved unloaded baggage remained passengers. A plaintiff may plead breach of contract and quasi-delict in the alternative; an appellee who did not appeal cannot obtain an increased award.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html"
     }
   ],
   "questions": [
@@ -18114,6 +18129,215 @@
         "url": "https://lawphil.net/judjuris/juri1991/oct1991/gr_95582_1991.html",
         "part": "Decision, on the death indemnity",
         "excerpt": "Applying the aforestated rule on computation based on the net earnings, said award must be, as it hereby is, rectified and reduced to P216,000.00. However, in accordance with prevailing jurisprudence, the death indemnity is hereby increased to P50,000.00."
+      }
+    },
+    {
+      "id": "q-1749",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "A family got off a bus at their destination and walked to a shaded spot a few meters away. The father went back for a bag still under a seat and stood on the running board waiting for the conductor to hand it to him; his small daughter followed him, unnoticed. The bus, its engine running, suddenly moved forward before the conductor signaled, and the child was run over and killed. The carrier argues that the contract of carriage ended when the family alighted. Is the carrier liable under the contract of carriage? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The relation of carrier and passenger does not cease the moment the passenger alights at a place selected by the carrier at the destination; it continues until the passenger has had a reasonable time or a reasonable opportunity to leave the carrier's premises, determined from all the circumstances. It also does not necessarily cease where the passenger, after alighting, aids the carrier's employee in removing his baggage. The father, returning for baggage not yet unloaded, remained a passenger, and the family's presence near the bus was not unreasonable, so they were still passengers entitled to protection under the contract. The carrier did not exercise the utmost diligence of very cautious persons: the driver left the engine running and started the bus before the conductor's signal, while baggage was still being unloaded.",
+        "legalBasis": "In La Mallorca v. Court of Appeals, \"the relation of carrier and passenger does not cease at the moment the passenger alights from the carrier's vehicle at a place selected by the carrier at the point of destination, but continues until the passenger has had a reasonable time or a reasonable opportunity to leave the carrier's premises,\" and \"[t]he presence of said passengers near the bus was not unreasonable and they are, therefore, to be considered still as passengers of the carrier.\"",
+        "application": "The family was still near the bus while baggage was being unloaded.",
+        "conclusion": "Liable on the contract of carriage. **Bar trap:** alighting does not instantly end the carrier's duty."
+      },
+      "keyPoints": [
+        "Relation continues after alighting",
+        "Until reasonable time or opportunity to leave the premises",
+        "Judged from all the circumstances",
+        "Retrieving baggage with the carrier's help",
+        "Engine left on; started before the signal"
+      ],
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on when the carrier-passenger relation ends",
+        "excerpt": "There can be no controversy that as far as the father is concerned, when he returned to the bus for his bayong which was not unloaded, the relation of passenger and carrier between him and the petitioner remained subsisting. For, the relation of carrier and passenger does not necessarily cease where the latter, after alighting from the car, aids the carrier's servant or employee in removing his baggage from the car. … It has been recognized as a rule that the relation of carrier and passenger does not cease at the moment the passenger alights from the carrier's vehicle at a place selected by the carrier at the point of destination, but continues until the passenger has had a reasonable time or a reasonable opportunity to leave the carrier's premises. And, what is a reasonable time or a reasonable delay within this rule is to be determined from all the circumstances. … In the circumstances, it cannot be claimed that the carrier's agent had exercised the \"utmost diligence\" of a \"very cautions person\" required by Article 1755 of the Civil Code to be observed by a common carrier in the discharge of its obligation to transport safely its passengers. In the first place, the driver, although stopping the bus, nevertheless did not put off the engine. Secondly, he started to run the bus even before the bus conductor gave him the signal to go and while the latter was still unloading part of the baggages of the passengers Mariano Beltran and family. The presence of said passengers near the bus was not unreasonable and they are, therefore, to be considered still as passengers of the carrier, entitled to the protection under their contract of carriage."
+      }
+    },
+    {
+      "id": "q-1750",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "The parents of a child killed by a bus after alighting sued the bus company for breach of contract of carriage, and in the same complaint alleged that the death was caused by the negligence of the company and its driver. The company argues that it cannot be held liable for quasi-delict because the complaint was for breach of contract, and that the two theories are incompatible. Is the company correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Even assuming the contract of carriage had terminated, the carrier may be held liable for its driver's negligence under Article 2180 of the Civil Code. An allegation that the death was caused by the negligence of the defendant and its agent is clearly an allegation of quasi-delict, and although incompatible with the claim under the contract, its inclusion is permissible under the Rules of Court, which allow a plaintiff to allege causes of action in the alternative, compatible or not, so that the real controversy may be resolved. The plaintiffs pleaded and proved the driver's negligence (starting the bus before the conductor's signal while people were on and near it), which gave rise to the presumption that the employer failed to exercise the diligence of a good father of a family in selecting and supervising its employees; the company did not overcome it.",
+        "legalBasis": "In La Mallorca v. Court of Appeals, \"[t]he inclusion of this averment for quasi-delict, while incompatible with the other claim under the contract of carriage, is permissible under Section 2 of Rule 8 of the New Rules of Court, which allows a plaintiff to allege causes of action in the alternative,\" and \"[t]he presentation of proof of the negligence of its employee gave rise to the presumption that the defendant employer did not exercise the diligence of a good father of the family in the selection and supervision of its employees.\"",
+        "application": "Quasi-delict was alleged in the alternative and proved.",
+        "conclusion": "The company is wrong. **Bar trap:** inconsistent causes of action may be pleaded in the alternative."
+      },
+      "keyPoints": [
+        "Liable under Art. 2180 even if the contract ended",
+        "Allegation of negligence pleads quasi-delict",
+        "Alternative causes of action allowed",
+        "Proof of employee's negligence: presumption against employer",
+        "Presumption not overcome"
+      ],
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on alternative causes of action and quasi-delict",
+        "excerpt": "But even assuming arguendo that the contract of carriage has already terminated, herein petitioner can be held liable for the negligence of its driver, as ruled by the Court of Appeals, pursuant to Article 2180 of the Civil Code. … is clearly an allegation for quasi-delict. The inclusion of this averment for quasi-delict, while incompatible with the other claim under the contract of carriage, is permissible under Section 2 of Rule 8 of the New Rules of Court, which allows a plaintiff to allege causes of action in the alternative, be they compatible with each other or not, to the end that the real matter in controversy may be resolved and determined. … This allegation was also proved when it was established during the trial that the driver, even before receiving the proper signal from the conductor, and while there were still persons on the running board of the bus and near it, started to run off the vehicle. The presentation of proof of the negligence of its employee gave rise to the presumption that the defendant employer did not exercise the diligence of a good father of the family in the selection and supervision of its employees. And this presumption, as the Court of Appeals found, petitioner had failed to overcome."
+      }
+    },
+    {
+      "id": "q-1751",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "Ana alighted from a train at her station. (a) She walked along the station platform toward the exit and, a minute later, tripped on a loose platform tile. (b) Ben alighted, left the station, went home, and returned two days later to complain about lost luggage, when he slipped on the station floor. Was each still a passenger of the train company when injured? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. The relation of carrier and passenger continues until the passenger has had a reasonable time or opportunity to leave the carrier's premises; a person who, after alighting from a train, walks along the station platform is considered still a passenger. (b) No. What is a reasonable time is determined from all the circumstances; having alighted, left the premises and gone home, Ben had already had more than a reasonable opportunity to leave, and his return two days later was not part of the carriage. He was no longer a passenger, so the carrier's contractual duty did not cover him then.",
+        "legalBasis": "In La Mallorca v. Court of Appeals, the relation \"continues until the passenger has had a reasonable time or a reasonable opportunity to leave the carrier's premises. And, what is a reasonable time or a reasonable delay within this rule is to be determined from all the circumstances. Thus, a person who, after alighting from a train, walks along the station platform is considered still a passenger.\"",
+        "application": "(a) Leaving the platform after alighting. (b) Returned days later.",
+        "conclusion": "(a) Still a passenger; (b) no longer a passenger. **Bar trap:** the test is a reasonable time or opportunity to leave, judged by the circumstances."
+      },
+      "keyPoints": [
+        "Relation continues after alighting",
+        "Reasonable time or opportunity to leave the premises",
+        "Walking along the platform: still a passenger",
+        "Reasonableness judged by the circumstances",
+        "After leaving and returning later: not a passenger"
+      ],
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on what is a reasonable time to leave the premises",
+        "excerpt": "It has been recognized as a rule that the relation of carrier and passenger does not cease at the moment the passenger alights from the carrier's vehicle at a place selected by the carrier at the point of destination, but continues until the passenger has had a reasonable time or a reasonable opportunity to leave the carrier's premises. And, what is a reasonable time or a reasonable delay within this rule is to be determined from all the circumstances. Thus, a person who, after alighting from a train, walks along the station platform is considered still a passenger."
+      }
+    },
+    {
+      "id": "q-1752",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "The trial court awarded ₱3,000 for a child's death in a suit against a bus company. Only the bus company appealed; the parents did not appeal and did not argue in their appellees' brief that the award was inadequate or a clerical error. The Court of Appeals increased the award to ₱6,000. Was this proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Generally, the appellate court can only pass upon and consider questions or issues raised and argued in the appellant's brief. The plaintiffs did not appeal from the portion of the judgment awarding them ₱3,000, and as appellees they did not point out in their brief that the award was inadequate or that the figure was a clerical error, which could have brought the matter within an exception to the general rule. The increase of the award was therefore error, and the ₱3,000 award should stand.",
+        "legalBasis": "In La Mallorca v. Court of Appeals, \"[g]enerally, the appellate court can only pass upon and consider questions or issues raised and argued in appellant's brief. Plaintiffs did not appeal from that portion of the judgment of the trial court awarding them on P3,000.00 damages.\"",
+        "application": "No appeal and no argument on the amount by the parents.",
+        "conclusion": "Not proper; ₱3,000 stands. **Bar trap:** an appellee who did not appeal cannot obtain affirmative relief like a higher award."
+      },
+      "keyPoints": [
+        "Appellate court considers issues raised",
+        "Plaintiffs did not appeal the award",
+        "No argument on inadequacy in appellees' brief",
+        "No clerical error shown",
+        "Increase was error"
+      ],
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on increasing an award not appealed",
+        "excerpt": "The increase of the award of damages from P3,000.00 to P6,000.00 by the Court of Appeals, however, cannot be sustained. Generally, the appellate court can only pass upon and consider questions or issues raised and argued in appellant's brief. Plaintiffs did not appeal from that portion of the judgment of the trial court awarding them on P3,000.00 damages for the death of their daughter. Neither does it appear that, as appellees in the Court of Appeals, plaintiffs have pointed out in their brief the inadequacy of the award, or that the inclusion of the figure P3,000.00 was merely a clerical error, in order that the matter may be treated as an exception to the general rule."
+      }
+    },
+    {
+      "id": "q-1753",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "In La Mallorca v. Court of Appeals, the Court held that when the father returned to the bus for his bag that had not been unloaded,",
+      "choices": {
+        "A": "he became a trespasser.",
+        "B": "the relation of passenger and carrier between him and the company remained subsisting.",
+        "C": "he needed to buy another ticket.",
+        "D": "the carrier owed him only ordinary diligence."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[W]hen he returned to the bus for his bayong which was not unloaded, the relation of passenger and carrier between him and the petitioner remained subsisting. For, the relation of carrier and passenger does not necessarily cease where the latter, after alighting from the car, aids the carrier's servant or employee in removing his baggage.\" **A, C and D are wrong.** **Bar trap:** the child near the bus was likewise still a passenger.",
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on the baggage rule",
+        "excerpt": "There can be no controversy that as far as the father is concerned, when he returned to the bus for his bayong which was not unloaded, the relation of passenger and carrier between him and the petitioner remained subsisting."
+      }
+    },
+    {
+      "id": "q-1754",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "In La Mallorca v. Court of Appeals, which circumstances showed that the carrier's agent did not exercise the utmost diligence required by Article 1755?",
+      "choices": {
+        "A": "The bus was overloaded and speeding.",
+        "B": "The conductor issued no ticket to the child.",
+        "C": "The driver did not turn off the engine when stopping, and started the bus before the conductor gave the signal while baggage was still being unloaded.",
+        "D": "The bus had no license plate."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"In the first place, the driver, although stopping the bus, nevertheless did not put off the engine. Secondly, he started to run the bus even before the bus conductor gave him the signal to go and while the latter was still unloading part of the baggages.\" **A and D** were not found. **B is wrong:** the child rode free under the company's rules, which did not matter. **Bar trap:** these facts made the carrier liable under the contract.",
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on the driver's lack of diligence",
+        "excerpt": "In the first place, the driver, although stopping the bus, nevertheless did not put off the engine. Secondly, he started to run the bus even before the bus conductor gave him the signal to go and while the latter was still unloading part of the baggages of the passengers Mariano Beltran and family."
+      }
+    },
+    {
+      "id": "q-1755",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Liability",
+      "prompt": "In La Mallorca v. Court of Appeals, the Court cited the rule that a passenger who alighted and was leaving the premises, but returned in good faith upon hearing that his brother, a fellow passenger, had been shot,",
+      "choices": {
+        "A": "is deemed reasonably and necessarily delayed and continues to be a passenger entitled to the carrier's protection.",
+        "B": "loses his status as a passenger.",
+        "C": "becomes the carrier's employee.",
+        "D": "assumes all risk."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Such a passenger \"is deemed reasonably and necessarily delayed and thus continues to be a passenger entitled as such to the protection of the railroad and company and its agents.\" **B, C and D are wrong.** **Bar trap:** reasonable delay is judged from all the circumstances.",
+      "caseIds": [
+        "case-0189"
+      ],
+      "source": {
+        "caseTitle": "La Mallorca v. Court of Appeals",
+        "grNumber": "G.R. No. L-20761",
+        "url": "https://lawphil.net/judjuris/juri1966/jul1966/gr_l-20761_1966.html",
+        "part": "Decision, on the passenger who returns to help a fellow passenger",
+        "excerpt": "So also, where a passenger has alighted at his destination and is proceeding by the usual way to leave the company's premises, but before actually doing so is halted by the report that his brother, a fellow passenger, has been shot, and he in good faith and without intent of engaging in the difficulty, returns to relieve his brother, he is deemed reasonably and necessarily delayed and thus continues to be a passenger entitled as such to the protection of the railroad and company and its agents."
       }
     }
   ]
