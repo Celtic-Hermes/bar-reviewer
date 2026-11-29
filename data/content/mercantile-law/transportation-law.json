@@ -121,6 +121,21 @@
       "ruling": "The petition was denied. (1) It is a common carrier: its principal business is lighterage and drayage, and it offers its barges to the public for carrying goods by water for compensation. Following De Guzman, it does not matter that its carriage is irregular or its clientele limited; a common carrier need not have fixed and publicly known routes, maintain terminals or issue tickets. It meets the Bascos test: whether the undertaking is part of the business held out to the public as its occupation, not the quantity or extent of the business. (2) It failed to exercise extraordinary diligence. To be excused by a typhoon, the carrier must prove that the typhoon was the proximate and only cause of the loss and that it exercised due diligence before, during and after the typhoon to prevent or minimize the loss. Here the barge had already been holed and only provisionally patched, the carrier sailed despite knowing of an incoming typhoon, and its own employees admitted that when the towing bits broke the barge was no longer affected by the typhoon. Negligence, a human factor, had intervened.",
       "keyDoctrine": "A common carrier need not have fixed and publicly known routes, maintain terminals or issue tickets; irregular carriage and a limited clientele do not matter. The test is whether the undertaking is part of the business held out to the public as its occupation, not the quantity or extent of the business. To be exempt for a natural disaster (Art. 1734(1)), the carrier must prove that it was the proximate and only cause of the loss and that it exercised due diligence before, during and after the occurrence to prevent or minimize the loss. Meeting a typhoon head-on falls short of the required diligence, and where negligence intervenes the typhoon is not the proximate cause.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html"
+    },
+    {
+      "id": "case-0116",
+      "status": "draft",
+      "name": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 147079",
+      "year": 2004,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Wyeth-Suaco imported oral contraceptives by air. On arrival at NAIA they were stored at the PSI warehouse. Wyeth-Suaco's licensed customs broker, A.F. Sanchez Brokerage, paid the duties and fees, received the cargo from PSI \"in good condition,\" and delivered it in hired trucks to Hizon Laboratories in Antipolo, where 44 cartons were found wet and later destroyed; rain had fallen during delivery. FGU Insurance paid Wyeth-Suaco and sued the broker as subrogee. The broker argued that it was only a customs broker, not a common carrier; that the damage came from improper packing and the goods' character; and that Wyeth-Suaco's employee told it by phone to deliver anyway after its people saw wet cartons outside the warehouse. The trial court dismissed the complaint; the Court of Appeals reversed. The broker filed a petition for certiorari after the period to appeal had lapsed.",
+      "issue": "(1) Was certiorari the proper remedy? (2) Is a customs broker that delivers its clients' goods a common carrier, and is it liable for the damage?",
+      "ruling": "The petition failed. (1) Certiorari cannot substitute for a lost appeal; the Court of Appeals' decision had become final when no petition for review was filed within 15 days, and the alleged error was one of judgment, not jurisdiction. (2) Even on the merits, the broker is a common carrier: its manager testified that its services include delivering the goods to the importer's warehouse, and Article 1732 does not distinguish carriage done only as an ancillary activity. It suffices that it undertakes to deliver goods for pecuniary consideration. It received the cargo in good order and delivered part of it in bad order, so it is presumed negligent. Article 1734(4) did not exempt it: a carrier that accepts goods without protest despite improper packing it knows of or can see is not relieved of liability, and the broker noted no protest or reservation on PSI's receipt, did not go back for bad-order documents, and had no documentary proof that the goods were wet when received. The rain during transit was the more likely cause. The presumption of negligence under Article 1735 remained unrebutted.",
+      "keyDoctrine": "A customs broker that also delivers its clients' goods for compensation is a common carrier; it suffices that it undertakes to deliver goods for pecuniary consideration, even if carriage is only ancillary to its main business (Art. 1732). Goods received in good order and delivered in bad order raise the presumption of negligence (Art. 1735). A carrier that accepts goods without protest or reservation despite improper packing known to it or apparent upon ordinary observation is not relieved of liability under Article 1734(4). Certiorari is not a substitute for a lost appeal, and errors of judgment are corrected by appeal.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html"
     }
   ],
   "questions": [
@@ -1778,6 +1793,212 @@
         "url": "https://lawphil.net/judjuris/juri2003/aug2003/gr_147246_2003.html",
         "part": "Decision, on the second issue (extraordinary diligence and the typhoon)",
         "excerpt": "However, petitioner failed to prove that the typhoon is the proximate and only cause of the loss of the goods, and that it has exercised due diligence before, during and after the occurrence of the typhoon to prevent or minimize the loss."
+      }
+    },
+    {
+      "id": "q-1238",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A licensed customs broker is sued for imported goods that were damaged while its hired trucks delivered them from the airport warehouse to the importer. It argues that it is not a common carrier but a customs broker whose principal function is to prepare the correct customs declarations and shipping documents required by law. Its manager admits that its services include delivering the goods to the importer's warehouse. Is the broker a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity. It suffices that the broker undertakes to deliver the goods for pecuniary consideration. As a common carrier, it must observe extraordinary diligence in the vigilance over the goods it transports, and if the goods are lost, destroyed or deteriorated, it is presumed to have been at fault unless it proves that it observed extraordinary diligence.",
+        "legalBasis": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, \"Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity. The contention, therefore, of petitioner that it is not a common carrier but a customs broker whose principal function is to prepare the correct customs declaration and proper shipping documents as required by law is bereft of merit. It suffices that petitioner undertakes to deliver the goods for pecuniary consideration.\"",
+        "application": "The broker's services include delivering the goods for a fee.",
+        "conclusion": "It is a common carrier, presumed negligent for the damage. **Bar trap:** the label of the business (customs broker) does not decide it; the undertaking to deliver goods for pay does."
+      },
+      "keyPoints": [
+        "Art. 1732: ancillary carriage is enough",
+        "It suffices to undertake delivery for pecuniary consideration",
+        "Extraordinary diligence (Art. 1733)",
+        "Presumption of negligence on loss or deterioration"
+      ],
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity. The contention, therefore, of petitioner that it is not a common carrier but a customs broker whose principal function is to prepare the correct customs declaration and proper shipping documents as required by law is bereft of merit. It suffices that petitioner undertakes to deliver the goods for pecuniary consideration. In this light, petitioner as a common carrier is mandated to observe, under Article 1733 of the Civil Code, extraordinary diligence in the vigilance over the goods it transports according to all the circumstances of each case. In the event that the goods are lost, destroyed or deteriorated, it is presumed to have been at fault or to have acted negligently, unless it proves that it observed extraordinary diligence."
+      }
+    },
+    {
+      "id": "q-1239",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A carrier signed the warehouse's receipt acknowledging that it received a shipment of cartons in good condition, with no protest or reservation. When the cartons arrived at the consignee, some were wet. The carrier now claims that the cartons were already wet when it received them because of improper packing, and that it has no documents to show this. Is the carrier exempt under Article 1734(4) of the Civil Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Article 1734(4) exempts a common carrier if the loss or damage is due to the character of the goods or defects in the packing or in the containers, but if the improper packing is known to the carrier or its employees or apparent upon ordinary observation, and it nevertheless accepts the goods without protest or exception, it is not relieved of liability for the resulting damage. If some cartons had been damaged on delivery to it, the carrier should naturally have received the cargo under protest or with reservations noted on the receipt. Having received the goods in good order and delivered them in bad order, and having failed to prove extraordinary diligence, it remains presumed negligent under Article 1735.",
+        "legalBasis": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, \"[i]f the claim of petitioner that some of the cartons were already damaged upon delivery to it were true, then it should naturally have received the cargo under protest or with reservations duly noted on the receipt issued by PSI. But it made no such protest or reservation.\" \"[I]t was incumbent on petitioner to prove that it exercised extraordinary diligence in the carriage of the goods. It did not, however. Hence, its presumed negligence under Article 1735 of the Civil Code remains unrebutted.\"",
+        "application": "The carrier signed for the goods in good condition and has no proof that they were wet before.",
+        "conclusion": "No exemption; the carrier is liable. **Bar trap:** a carrier that receives goods without reservation cannot later claim, without proof, that they were already damaged."
+      },
+      "keyPoints": [
+        "Art. 1734(4): character of the goods or defective packing may exempt",
+        "Not if known or apparent and accepted without protest",
+        "Should have received under protest or with reservations noted",
+        "Received in good order, delivered in bad order: presumed negligent (Art. 1735)"
+      ],
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on the defense of improper packing (Art. 1734(4))",
+        "excerpt": "While paragraph No. 4 of Article 1734 of the Civil Code exempts a common carrier from liability if the loss or damage is due to the character of the goods or defects in the packing or in the containers, the rule is that if the improper packing is known to the carrier or his employees or is apparent upon ordinary observation, but he nevertheless accepts the same without protest or exception notwithstanding such condition, he is not relieved of liability for the resulting damage. If the claim of petitioner that some of the cartons were already damaged upon delivery to it were true, then it should naturally have received the cargo under protest or with reservations duly noted on the receipt issued by PSI. But it made no such protest or reservation. … Since petitioner received all the cargoes in good order and condition at the time they were turned over by the PSI warehouseman, and upon their delivery to Hizon Laboratories, Inc. a portion thereof was found to be in bad order, it was incumbent on petitioner to prove that it exercised extraordinary diligence in the carriage of the goods. It did not, however. Hence, its presumed negligence under Article 1735 of the Civil Code remains unrebutted."
+      }
+    },
+    {
+      "id": "q-1240",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "(a) Ana's company mainly processes import papers, but for an extra fee it also picks up its clients' goods at the port and delivers them to their warehouses in its own trucks. A shipment is damaged in transit. (b) Ben's company also processes import papers, but it never transports anything: its clients' own trucks pick up the goods at the port after Ben releases the papers. A client's goods are damaged on the client's truck. Is each company a common carrier as to the goods? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Article 1732 does not distinguish between one whose principal business is carrying goods and one who carries only as an ancillary activity; it suffices that Ana's company undertakes to deliver the goods for pecuniary consideration. It therefore owes extraordinary diligence and is presumed negligent for the damage. (b) No. Common carriers are those engaged in the business of carrying or transporting goods for compensation; Ben's company does not undertake to carry or deliver the goods at all, so the rules on common carriers do not apply to it for the damage on the client's truck.",
+        "legalBasis": "Article 1732, applied in A.F. Sanchez Brokerage Inc. v. Court of Appeals: common carriers are those \"engaged in the business of carrying or transporting passengers or goods or both ... for compensation, offering their services to the public.\" \"It suffices that petitioner undertakes to deliver the goods for pecuniary consideration.\"",
+        "application": "(a) Ana's company delivers for a fee. (b) Ben's company carries nothing.",
+        "conclusion": "(a) Common carrier; (b) not a common carrier as to those goods. **Bar trap:** two companies with the same main business differ on one fact: whether they undertake to deliver the goods for pay."
+      },
+      "keyPoints": [
+        "Ancillary carriage for a fee is enough (Art. 1732)",
+        "It suffices to undertake delivery for pecuniary consideration",
+        "No carriage undertaken: not a common carrier as to the goods",
+        "Common carrier is presumed negligent for damage in transit"
+      ],
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "Art. 1732. Common carriers are persons, corporations, firms or associations engaged in the business of carrying or transporting passengers or goods or both, by land, water, or air, for compensation, offering their services to the public. … Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity. The contention, therefore, of petitioner that it is not a common carrier but a customs broker whose principal function is to prepare the correct customs declaration and proper shipping documents as required by law is bereft of merit. It suffices that petitioner undertakes to deliver the goods for pecuniary consideration."
+      }
+    },
+    {
+      "id": "q-1241",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Carla's trucking company picked up boxes of medicine from an airport warehouse and signed the receipt without any note of damage. Her driver says he noticed, just outside the warehouse, that some boxes were wet, and phoned the consignee's clerk, who told him to deliver anyway. He neither went back to the warehouse for a bad-order certification nor noted anything in writing. It rained during the trip, and the wet boxes were rejected on arrival. The clerk recalls a call but not when it was made. Has Carla's company overcome the presumption that it was negligent? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. If the boxes were truly already damaged when delivered to the carrier, it should have received them under protest or with reservations noted on the warehouse receipt; it made none. Had its people found wet boxes just outside the warehouse, they would have gone back, shown the warehouseman the damage and demanded bad-order documents, or presented the warehouse employees as witnesses. A phone call whose time cannot be determined, with no documentary evidence that the goods were wet when received, does not prove it; the rain during transit is the more likely cause. Having received the goods in good order and delivered them in bad order, the carrier had to prove extraordinary diligence, and it did not, so the presumption of negligence under Article 1735 remains unrebutted.",
+        "legalBasis": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, the Court noted that the carrier \"would certainly have gone back to PSI, showed to the warehouseman the damage, and demanded then and there for Bad Order documents,\" that the timing of the call \"is not determinable,\" and that \"petitioner admitted that it had no documentary evidence to prove that at the time it received the cargoes, a part of it was wet.\" The presumption \"under Article 1735 of the Civil Code remains unrebutted.\"",
+        "application": "No reservation, no bad-order documents, a call of unknown time, and rain during transit.",
+        "conclusion": "The presumption stands; Carla's company is liable. **Bar trap:** a carrier that discovers damage must document it at once; an undocumented phone call is weak proof."
+      },
+      "keyPoints": [
+        "No protest or reservation on the receipt",
+        "Should have demanded bad-order documents from the warehouse",
+        "Phone call of undeterminable time; no documents",
+        "Rain in transit the more likely cause",
+        "Presumption under Art. 1735 unrebutted"
+      ],
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on the defense of improper packing and the consignee's instruction",
+        "excerpt": "Moreover, as observed by the appellate court, if indeed petitioner's employees only examined the cargoes outside the PSI warehouse and found some to be wet, they would certainly have gone back to PSI, showed to the warehouseman the damage, and demanded then and there for Bad Order documents or a certification confirming the damage. … While Calicdan testified that he received the purported telephone call of Morales on July 29, 1992, he failed to specifically declare what time he received the call. As to whether the call was made at the PSI warehouse when the shipment was stripped from the airport containers, or when the cargoes were already in transit to Antipolo, it is not determinable. Aside from that phone call, petitioner admitted that it had no documentary evidence to prove that at the time it received the cargoes, a part of it was wet, damaged or in bad condition. … The possibility on the other hand that, as found by Hizon Laboratories, Inc., the oral contraceptives were damaged by rainwater while in transit to Antipolo City is more likely then."
+      }
+    },
+    {
+      "id": "q-1242",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, why was the customs broker held to be a common carrier?",
+      "choices": {
+        "A": "Because it held a certificate of public convenience.",
+        "B": "Because it undertook to deliver the goods for pecuniary consideration, and Article 1732 does not distinguish carriage done only as an ancillary activity.",
+        "C": "Because its principal business was transportation.",
+        "D": "Because it owned its own fleet of trucks."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity ... It suffices that petitioner undertakes to deliver the goods for pecuniary consideration.\" **A** was not the basis. **C is wrong:** its principal function was customs brokerage. **D is wrong:** it delivered in \"two transport vehicles hired by Sanchez Brokerage.\" **Bar trap:** owning vehicles is not required.",
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "Article 1732 does not distinguish between one whose principal business activity is the carrying of goods and one who does such carrying only as an ancillary activity. … It suffices that petitioner undertakes to deliver the goods for pecuniary consideration."
+      }
+    },
+    {
+      "id": "q-1243",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In A.F. Sanchez Brokerage Inc. v. Court of Appeals, the broker filed a petition for certiorari after the period to appeal the Court of Appeals' decision had lapsed. The Court held that",
+      "choices": {
+        "A": "certiorari cannot serve as a substitute for the lost remedy of appeal, and the alleged error was one of judgment, not of jurisdiction.",
+        "B": "certiorari is proper whenever the Court of Appeals reverses the trial court.",
+        "C": "certiorari may be used to review the intrinsic correctness of a judgment on the facts.",
+        "D": "the 15-day period to appeal does not apply to decisions of the Court of Appeals."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The filing by petitioner of a petition for certiorari on March 6, 2001 cannot serve as a substitute for the lost remedy of appeal,\" and \"[w]hat petitioner is ascribing is an error of judgment, not of jurisdiction, which is properly the subject of an ordinary appeal.\" **B and C are wrong:** certiorari \"cannot be exercised in order to review the judgment of lower courts as to its intrinsic correctness.\" **D is wrong:** the decision became final when no appeal was filed within 15 days. **Bar trap:** the Court still ruled on the merits, \"[p]rocedural technicalities aside.\"",
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on the procedural issue",
+        "excerpt": "The filing by petitioner of a petition for certiorari on March 6, 2001 cannot serve as a substitute for the lost remedy of appeal. … What petitioner is ascribing is an error of judgment, not of jurisdiction, which is properly the subject of an ordinary appeal."
+      }
+    },
+    {
+      "id": "q-1244",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under A.F. Sanchez Brokerage Inc. v. Court of Appeals, if cartons were already damaged when a carrier received them, what should the carrier naturally have done?",
+      "choices": {
+        "A": "Delivered them anyway, since the shipper bears the loss.",
+        "B": "Refused to issue a delivery receipt.",
+        "C": "Waited for the consignee to file a claim.",
+        "D": "Received the cargo under protest or with reservations duly noted on the receipt."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[I]t should naturally have received the cargo under protest or with reservations duly noted on the receipt issued by PSI. But it made no such protest or reservation.\" **A is wrong:** accepting known or apparent defects without protest does not relieve the carrier of liability. **B and C** are not what the Court said. **Bar trap:** the protest must be made at receipt, in writing.",
+      "caseIds": [
+        "case-0116"
+      ],
+      "source": {
+        "caseTitle": "A.F. Sanchez Brokerage Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 147079",
+        "url": "https://lawphil.net/judjuris/juri2004/dec2004/gr_147079_2004.html",
+        "part": "Decision, on the defense of improper packing (Art. 1734(4))",
+        "excerpt": "If the claim of petitioner that some of the cartons were already damaged upon delivery to it were true, then it should naturally have received the cargo under protest or with reservations duly noted on the receipt issued by PSI. But it made no such protest or reservation."
       }
     }
   ]
