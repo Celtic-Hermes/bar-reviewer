@@ -31,6 +31,21 @@
       "ruling": "The petition was dismissed, though not on the Court of Appeals' reasoning. A charter-party is either a contract of affreightment (a time or voyage charter of the vessel only) or a charter by demise or bareboat charter (the whole vessel with its command, possession and crew). A common carrier remains a common carrier in a time or voyage charter, because the shipowner keeps possession and control of the ship through its own master and crew; only a bareboat or demise charter makes it private, for that voyage. Common carriers must observe extraordinary diligence and are presumed negligent for lost or damaged goods; private carriers need only ordinary diligence, and the claimant must prove their negligence. Home Insurance v. American Steamship was distinguished. Still, the carrier overcame the presumption by clear and convincing proof: the holds were cleaned and sealed and stayed sealed, and the hull was sound. The loss came from the inherent character of the soluble bulk fertilizer and the unloading by the consignee under the F.I.O.S. clause, in bad weather, risks the shipper bears.",
       "keyDoctrine": "A common carrier remains a common carrier despite a time or voyage charter (a charter of the vessel only), since the shipowner keeps possession and control through its master and crew; it becomes a private carrier only under a bareboat or demise charter, for that voyage. Common carriers must observe extraordinary diligence and are presumed negligent for lost or damaged goods; private carriers need only ordinary diligence and are not presumed negligent. The presumption may be overcome by proof of extraordinary diligence or of an exempting cause such as the character of the goods or defects in packing (Art. 1734).",
       "sourceUrl": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html"
+    },
+    {
+      "id": "case-0110",
+      "status": "draft",
+      "name": "Bascos v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 101089",
+      "year": 1993,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Cipriano Trading Enterprises (CIPTRADE) contracted to haul soya bean meal for a shipping agency and subcontracted Estrellita Bascos, doing business as A.M. Bascos Trucking, to deliver 400 sacks worth ₱156,404 from the Manila port to Calamba, Laguna at ₱50 per metric ton. Her truck never delivered; she claimed it was hijacked. CIPTRADE paid the agency for the loss and sued Bascos for reimbursement. Bascos argued that the contract was only a lease of her truck, that she served a few customers rather than the public, and that the hijacking was force majeure. Her evidence of the hijacking consisted of affidavits, including one based on what the truck helper told her. The trial court and the Court of Appeals held her liable.",
+      "issue": "(1) Is Bascos a common carrier? (2) Was the hijacking a force majeure that excused her?",
+      "ruling": "The petition was dismissed. (1) She is a common carrier. The test is whether the undertaking is part of the business the carrier has held out to the general public as its occupation, not the quantity or extent of the business. She admitted in her answer that she was in the trucking business offering trucks to those with cargo to move, and judicial admissions are conclusive. Following De Guzman, Article 1732 does not distinguish a carrier serving a narrow segment of the public. A contract is what the law defines it to be, not what the parties call it, and she offered no real proof of a lease. (2) The hijacking did not excuse her. Hijacking is not among the exempting causes of Article 1734, so she is presumed negligent under Article 1735 and must prove that the hijackers acted with grave or irresistible threat, violence or force (Art. 1745(6)). Her affidavits did not do so: one was hearsay, another did not describe the hijacking, and an affidavit is not the best evidence when the affiant can testify; the filing of criminal charges did not prove their contents. Her failure to prove extraordinary diligence made the presumption conclusive.",
+      "keyDoctrine": "The test of a common carrier is whether the undertaking is part of the business held out to the general public as an occupation, not the quantity or extent of the business; serving only a few customers does not matter (Art. 1732). A contract is what the law defines it to be, not what the parties call it. A hijacking is not an exempting cause under Article 1734; the carrier is presumed negligent and is excused only by proof that the hijackers acted with grave or irresistible threat, violence or force (Art. 1745(6)). Failure to prove extraordinary diligence makes the presumption conclusive.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html"
     }
   ],
   "questions": [
@@ -447,6 +462,213 @@
         "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
         "part": "Decision, on whether the carrier overcame the presumption of negligence",
         "excerpt": "This is clear from the limitation clause agreed upon by the parties in the Addendum to the standard \"GENCON\" time charter-party which provided for an F.I.O.S., meaning, that the loading, stowing, trimming and discharge of the cargo was to be done by the charterer, free from all risk and expense to the carrier."
+      }
+    },
+    {
+      "id": "q-1196",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A small trucking business, sued for cargo lost in transit, argues that it is not a common carrier because it serves only a few regular customers, not the general public, and because its contract with the shipper was called a \"lease\" of its truck in affidavits it submitted. It admitted in its answer that it is in the trucking business, offering its trucks to those who have cargo to move. Is it a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The test of a common carrier is whether the undertaking is part of the business it has held out to the general public as its occupation, not the quantity or extent of the business transacted. Article 1732 does not distinguish a carrier that solicits business only from a narrow segment of the public. Its admission in its answer is a judicial admission, which is conclusive. And a contract is what the law defines it to be, not what the parties call it; self-serving affidavits labeling it a lease, without other proof, do not make it one.",
+        "legalBasis": "In Bascos v. Court of Appeals, \"[t]he test to determine a common carrier is 'whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.' ... petitioner herself has made the admission that she was in the trucking business, offering her trucks to those with cargo to move. Judicial admissions are conclusive.\" \"[A] contract is what the law defines it to be and not what it is called by the contracting parties.\"",
+        "application": "The business holds itself out as a trucker for those with cargo to move and carried the goods for a fee; the \"lease\" label changes nothing.",
+        "conclusion": "It is a common carrier. **Bar trap:** a small clientele and a contract labeled \"lease\" do not defeat common-carrier status when the business is held out as carriage for hire."
+      },
+      "keyPoints": [
+        "Test: business held out to the public as an occupation",
+        "Not the quantity or extent of the business",
+        "Narrow segment of the public still counts",
+        "Judicial admissions are conclusive",
+        "A contract is what the law defines it to be"
+      ],
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "The test to determine a common carrier is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\" In this case, petitioner herself has made the admission that she was in the trucking business, offering her trucks to those with cargo to move. Judicial admissions are conclusive and no evidence is required to prove the same. … Yet, granting that the said evidence were not self-serving, the same were not sufficient to prove that the contract was one of lease. It must be understood that a contract is what the law defines it to be and not what it is called by the contracting parties. Furthermore, petitioner presented no other proof of the existence of the contract of lease. He who alleges a fact has the burden of proving it."
+      }
+    },
+    {
+      "id": "q-1197",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In the same case, the trucker claimed that its truck was hijacked, and offered only (1) the owner's affidavit relating what the truck helper had told her, (2) another affidavit that did not describe how the hijacking happened, and (3) the helper's affidavit, although the helper was available to testify. It also showed that criminal charges had been filed against the alleged hijackers. Did the trucker overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Hijacking is not among the exempting causes of Article 1734, so the carrier is presumed at fault under Article 1735 and, to be excused, must prove that the hijackers acted with grave or irresistible threat, violence or force (Art. 1745(6)). Its evidence was insufficient: the owner's affidavit was not a first-hand account, the second did not describe the hijacking, and affidavits are not the best evidence when the affiants are available as witnesses. The filing of criminal charges did not prove the truth of the affidavits. Its failure to prove extraordinary diligence made the presumption conclusive.",
+        "legalBasis": "In Bascos v. Court of Appeals, hijacking \"not being included in the provisions of Article 1734, must be dealt with under the provisions of Article 1735 ... To exculpate the carrier from liability arising from hijacking, he must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force.\" \"Affidavits are not considered the best evidence if the affiants are available as witnesses.\" \"Her own failure to adduce sufficient proof of extraordinary diligence made the presumption conclusive against her.\"",
+        "application": "The trucker's proof of the hijacking was secondhand and incomplete.",
+        "conclusion": "The presumption stands, and the trucker is liable. **Bar trap:** the burden is on the carrier; the shipper need not prove the carrier's negligence once the presumption arises."
+      },
+      "keyPoints": [
+        "Hijacking is not an Art. 1734 exempting cause",
+        "Presumption of fault under Art. 1735",
+        "Must prove grave or irresistible threat, violence or force",
+        "Hearsay and incomplete affidavits insufficient",
+        "Failure to prove extraordinary diligence: presumption conclusive"
+      ],
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether the hijacking was a force majeure",
+        "excerpt": "In this case, petitioner alleged that hijacking constituted force majeure which exculpated her from liability for the loss of the cargo. In De Guzman vs. Court of Appeals, the Court held that hijacking, not being included in the provisions of Article 1734, must be dealt with under the provisions of Article 1735 and thus, the common carrier is presumed to have been at fault or negligent. To exculpate the carrier from liability arising from hijacking, he must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force. … Petitioner's affidavit about the hijacking was based on what had been told her by Juanito Morden. It was not a first-hand account. … Secondly, the affidavit of Jesus Bascos did not dwell on how the hijacking took place. Thirdly, while the affidavit of Juanito Morden, the truck helper in the hijacked truck, was presented as evidence in court, he himself was a witness as could be gleaned from the contents of the petition. Affidavits are not considered the best evidence if the affiants are available as witnesses. The subsequent filing of the information for carnapping and robbery against the accused named in said affidavits did not necessarily mean that the contents of the affidavits were true because they were yet to be determined in the trial of the criminal cases. The presumption of negligence was raised against petitioner. It was petitioner's burden to overcome it. Thus, contrary to her assertion, private respondent need not introduce any evidence to prove her negligence. Her own failure to adduce sufficient proof of extraordinary diligence made the presumption conclusive against her."
+      }
+    },
+    {
+      "id": "q-1198",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's trucking company lost two shipments to hijackers. (a) For the first, her driver and helper testified in court that four armed men blocked the truck, pointed guns at them, tied them up and drove off with the cargo. (b) For the second, she presented only her own affidavit repeating what her driver had told her, although the driver could have testified, and a copy of a criminal complaint filed against unknown persons. Can Ana avoid liability for either shipment? Explain.",
+      "suggestedAnswer": {
+        "answer": "For the first shipment, likely yes; for the second, no. A carrier presumed negligent for a hijacking is excused only by proof that the hijackers acted with grave or irresistible threat, violence or force. Direct testimony of armed men holding the crew at gunpoint can establish that. Ana's own secondhand affidavit, when the driver was available to testify, is not the best evidence, and a criminal complaint does not prove the truth of what it alleges, so the presumption becomes conclusive.",
+        "legalBasis": "In Bascos v. Court of Appeals, the carrier \"must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force.\" The owner's affidavit \"was based on what had been told her ... It was not a first-hand account,\" \"[a]ffidavits are not considered the best evidence if the affiants are available as witnesses,\" and the filing of a criminal case \"did not necessarily mean that the contents of the affidavits were true.\"",
+        "application": "(a) Direct, detailed proof of armed force. (b) Hearsay and an unproven criminal charge.",
+        "conclusion": "(a) May be excused; (b) liable. **Bar trap:** the law on hijacking is the same in both; what differs is whether the carrier actually proved grave or irresistible force."
+      },
+      "keyPoints": [
+        "Carrier must prove grave or irresistible force",
+        "Direct testimony can establish it",
+        "Secondhand affidavit is not the best evidence",
+        "Criminal complaint does not prove its own truth"
+      ],
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether the hijacking was a force majeure",
+        "excerpt": "To exculpate the carrier from liability arising from hijacking, he must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force. … Petitioner's affidavit about the hijacking was based on what had been told her by Juanito Morden. It was not a first-hand account. … Affidavits are not considered the best evidence if the affiants are available as witnesses. The subsequent filing of the information for carnapping and robbery against the accused named in said affidavits did not necessarily mean that the contents of the affidavits were true because they were yet to be determined in the trial of the criminal cases."
+      }
+    },
+    {
+      "id": "q-1199",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben owns two delivery trucks. (a) He advertises them to anyone who needs goods moved, and his drivers pick up and deliver cargo for a fee, though he has only five regular clients and calls each deal a \"truck lease.\" (b) Separately, Carla rents one of Ben's trucks without a driver for a month, drives it herself and carries her own goods. Is Ben a common carrier in each arrangement? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a), yes: the test is whether the undertaking is part of the business held out to the general public as an occupation, not how many customers there are; and a contract is what the law defines it to be, not what the parties call it, so calling it a \"lease\" does not change the carriage of goods by Ben's drivers for a fee. In (b), no: Carla takes the truck and carries her own goods, so Ben is not carrying goods for her; on the facts this is a genuine lease, which the decision contrasts with carriage.",
+        "legalBasis": "In Bascos v. Court of Appeals, the test is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted,\" Article 1732 does not distinguish one serving \"only ... a narrow segment of the general population,\" and \"a contract is what the law defines it to be and not what it is called by the contracting parties.\"",
+        "application": "(a) Ben's drivers carry others' cargo for a fee as his business. (b) Carla controls the truck and carries her own goods.",
+        "conclusion": "Common carrier in (a), not in (b). **Bar trap:** look at what actually happens (who carries whose goods), not at the label on the contract."
+      },
+      "keyPoints": [
+        "Held out to the public as an occupation",
+        "Number of clients is not the test",
+        "Label of 'lease' does not control",
+        "Truck rented without driver for one's own goods: not carriage by the owner"
+      ],
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "The test to determine a common carrier is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\" … It must be understood that a contract is what the law defines it to be and not what it is called by the contracting parties."
+      }
+    },
+    {
+      "id": "q-1200",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Bascos v. Court of Appeals, the test to determine whether one is a common carrier is",
+      "choices": {
+        "A": "the quantity or extent of the business transacted.",
+        "B": "whether the carrier holds a certificate of public convenience.",
+        "C": "whether the undertaking is part of the business held out to the general public as the carrier's occupation.",
+        "D": "whether the contract is called a contract of carriage."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The test is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\" **A is expressly rejected.** **B is wrong:** a certificate is not required (De Guzman). **D is wrong:** \"a contract is what the law defines it to be and not what it is called.\" **Bar trap:** a narrow clientele still counts.",
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether petitioner is a common carrier",
+        "excerpt": "The test to determine a common carrier is \"whether the given undertaking is a part of the business engaged in by the carrier which he has held out to the general public as his occupation rather than the quantity or extent of the business transacted.\""
+      }
+    },
+    {
+      "id": "q-1201",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Bascos v. Court of Appeals, to be exculpated from liability for cargo lost in a hijacking, the common carrier must prove that",
+      "choices": {
+        "A": "the hijacking was reported to the police.",
+        "B": "the hijackers acted with grave or irresistible threat, violence, or force.",
+        "C": "criminal charges were filed against the hijackers.",
+        "D": "hijacking is a force majeure under Article 1734."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"To exculpate the carrier from liability arising from hijacking, he must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force.\" **A and C are wrong:** reporting or filing charges does not prove the force used. **D is wrong:** hijacking is not in Article 1734. **Bar trap:** the presumption becomes conclusive if the carrier fails.",
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether the hijacking was a force majeure",
+        "excerpt": "To exculpate the carrier from liability arising from hijacking, he must prove that the robbers or the hijackers acted with grave or irresistible threat, violence, or force."
+      }
+    },
+    {
+      "id": "q-1202",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Bascos v. Court of Appeals, what was the effect of the carrier's failure to adduce sufficient proof of extraordinary diligence?",
+      "choices": {
+        "A": "The shipper had to prove the carrier's negligence.",
+        "B": "The case was remanded for a new trial.",
+        "C": "The loss was treated as a fortuitous event.",
+        "D": "The presumption of negligence became conclusive against the carrier."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Her own failure to adduce sufficient proof of extraordinary diligence made the presumption conclusive against her,\" and \"private respondent need not introduce any evidence to prove her negligence.\" **A is wrong:** the burden was on the carrier. **B and C are wrong.** **Bar trap:** once the presumption arises, silence or weak proof means liability.",
+      "caseIds": [
+        "case-0110"
+      ],
+      "source": {
+        "caseTitle": "Bascos v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101089",
+        "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
+        "part": "Decision, on whether the hijacking was a force majeure",
+        "excerpt": "The presumption of negligence was raised against petitioner. It was petitioner's burden to overcome it. Thus, contrary to her assertion, private respondent need not introduce any evidence to prove her negligence. Her own failure to adduce sufficient proof of extraordinary diligence made the presumption conclusive against her."
       }
     }
   ]
