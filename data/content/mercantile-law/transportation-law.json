@@ -901,6 +901,21 @@
       "ruling": "The decision was affirmed. The carrier and its driver were negligent in allowing Custodio to ride on the running board, but the truck's negligence (running at considerable speed on a sharp curve, in the middle of the road, so near the bus as to sideswipe a passenger) was as much a proximate cause. The findings on speed and position were factual and, in any case, confirmed by Lagunda's own admission that he saw the passengers in time to avoid them. Though independent in execution, both acts of negligence were proximate causes of the death; the carrier's negligence would not have produced the result without the truck's, and the truck's negligence was last in point of time, so it had the last clear chance. Where the concurrent or successive negligent acts of two or more persons, acting independently, combine as the direct and proximate cause of a single injury, and it is impossible to determine each one's share, each is responsible for the whole injury; hence they are solidarily liable even though one's liability is from contract and the other's from quasi-delict.",
       "keyDoctrine": "Where the concurrent or successive negligence of two or more persons, acting independently, combine as the direct and proximate cause of a single injury and their shares cannot be determined, each is responsible for the whole injury. A carrier that lets a passenger ride on the running board and another vehicle's driver who sideswipes him are solidarily liable, though one's liability is from breach of contract and the other's from quasi-delict. The driver whose negligence came last in time had the last clear chance to avoid the accident.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html"
+    },
+    {
+      "id": "case-0168",
+      "status": "draft",
+      "name": "Japan Airlines v. Asuncion",
+      "grNumber": "G.R. No. 161730",
+      "year": 2005,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "facts": "Michael and Jeanette Asuncion flew Japan Airlines from Manila to Los Angeles, with an overnight stop at Narita and vouchers for Hotel Nikko Narita. A shore pass is required of a foreigner aboard an aircraft who wishes to stay near the port of call for up to 72 hours. A JAL employee endorsed their shore pass applications, but a Japanese immigration official denied them because Michael looked shorter than the height in his passport. They were brought by the agency handling such passengers to the Narita Airport Rest House overnight, to be \"watched so as not to escape,\" and charged US$400 each. They sued JAL, claiming it did not fully inform them of the travel requirements, did not intercede with immigration, and that they were rudely detained. The trial court awarded actual, moral and exemplary damages and attorney's fees; the Court of Appeals affirmed.",
+      "issue": "Did JAL breach its contract of carriage?",
+      "ruling": "No; the petition was partly granted and all damages were deleted. A contract of carriage arises when an airline issues a ticket confirmed for a particular flight and date; the carrier breaches it if the passenger is not so transported or is injured or killed. JAL's duty to inspect that passengers have the necessary travel documents does not extend to checking the veracity of every entry in them; it cannot vouch for a passport's authenticity. The power to admit an alien is a sovereign act that even JAL cannot interfere with, and it is outside the contract of carriage. The passengers knew they had to secure shore passes, and the JAL employee had explained that this was their responsibility. The most JAL could do was to endorse their applications, which it did, and it reserved them a room at the rest house; no rude treatment by its employees was shown. Without a breach or bad faith, no damages may be awarded, and the US$800 was paid to a separate agency. JAL's counterclaim was also properly dismissed, as the suit was filed in good faith and the right to litigate should not be penalized.",
+      "keyDoctrine": "An airline's duty to inspect that its passengers have the necessary travel documents does not extend to checking the veracity of every entry in them. The denial of a shore pass by foreign immigration authorities is a sovereign act outside the contract of carriage; the carrier, which has no authority to interfere, fulfills its duty by endorsing the application, and is not liable. Moral and exemplary damages for breach of contract require fraud, bad faith or wanton conduct; a suit filed in good faith does not make the plaintiff liable for damages.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html"
     }
   ],
   "questions": [
@@ -13410,6 +13425,215 @@
         "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
         "part": "Decision, on the rule for concurrent negligence",
         "excerpt": "According to the great weight of authority, where the concurrent or successive negligent acts or omission of two or more persons, although acting independently of each other, are, in combination, the direct and proximate cause of a single injury to a third person, and it is impossible to determine in what proportion each contributed to the injury, either is responsible for the whole injury, even though his act alone might not have caused the entire injury, or the same damage might have resulted from the acts of the other tort-feasor ... ."
+      }
+    },
+    {
+      "id": "q-1602",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "Two Filipino passengers on a flight to the United States had a scheduled overnight stopover in Japan. The airline's ground staff endorsed their shore pass applications, but the Japanese immigration officer denied them because one passenger looked shorter than the height in his passport. They were kept overnight at an airport rest house. They sued the airline for breach of contract, arguing that it should have checked their passports beforehand and should have convinced the immigration officer to let them stay at their hotel. Is the airline liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A contract of carriage obliges the airline to carry its passengers safely to the agreed destination on the agreed flight; it is breached if the passenger is not transported or is injured or killed in transit. The airline may have the duty to inspect whether its passengers have the necessary travel documents, but that duty does not extend to checking the veracity of every entry in them; it cannot vouch for the authenticity of a passport or the correctness of its entries. The power to admit an alien into a country is a sovereign act that even the airline cannot interfere with, and it is not within the ambit of the contract of carriage. The airline had no authority to influence the immigration officer; the most it could do was endorse the applications, which it did.",
+        "legalBasis": "In Japan Airlines v. Asuncion, \"[i]t may be true that JAL has the duty to inspect whether its passengers have the necessary travel documents, however, such duty does not extend to checking the veracity of every entry in these documents,\" and \"[t]he power to admit or not an alien into the country is a sovereign act which cannot be interfered with even by JAL.\"",
+        "application": "The denial was a sovereign act; the airline endorsed the applications.",
+        "conclusion": "The airline is not liable. **Bar trap:** a foreign state's immigration decision is outside the contract of carriage."
+      },
+      "keyPoints": [
+        "Contract of carriage: confirmed flight and date",
+        "Duty to inspect travel documents",
+        "Duty does not extend to the veracity of every entry",
+        "Admission of aliens is a sovereign act",
+        "Airline's role: endorse the application"
+      ],
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on the carrier's duty regarding travel documents and the denial of a shore pass",
+        "excerpt": "We find that JAL did not breach its contract of carriage with respondents. It may be true that JAL has the duty to inspect whether its passengers have the necessary travel documents, however, such duty does not extend to checking the veracity of every entry in these documents. JAL could not vouch for the authenticity of a passport and the correctness of the entries therein. The power to admit or not an alien into the country is a sovereign act which cannot be interfered with even by JAL. This is not within the ambit of the contract of carriage entered into by JAL and herein respondents. As such, JAL should not be faulted for the denial of respondents' shore pass applications. … To reiterate, JAL or any of its representatives have no authority to interfere with or influence the immigration authorities. The most that could be expected of JAL is to endorse respondents' applications, which Mrs. Higuchi did immediately upon their arrival in Narita."
+      }
+    },
+    {
+      "id": "q-1603",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "Passengers sued an airline for moral and exemplary damages and attorney's fees after a foreign immigration officer kept them overnight in an airport rest house. The court found no breach of contract and no proof that the airline's staff acted rudely. The airline counterclaimed for litigation expenses, exemplary damages and attorney's fees, arguing the suit was baseless. (a) Are the passengers entitled to damages? (b) Is the airline entitled to its counterclaim? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Moral damages may be recovered in breach of contract only where the other party acted fraudulently or in bad faith; exemplary damages are imposed when the party to a contract acts in a wanton, fraudulent, oppressive or malevolent manner; attorney's fees are allowed when exemplary damages are awarded or when a party is compelled to incur expenses to protect his interest. With no breach of contract and no proof of wanton, fraudulent or malevolent conduct, there is no basis for any damages; nor must the airline reimburse amounts paid to a separate agency for the rest house. (b) No. The suit was filed in utmost good faith and was not manifestly frivolous; the passengers honestly believed the airline breached its contract. A person's right to litigate should not be penalized by holding him liable for damages, especially when he sues to enforce what he believes to be his rightful claim, even if it turns out to be erroneous.",
+        "legalBasis": "In Japan Airlines v. Asuncion, \"[t]here being no breach of contract nor proof that JAL acted in wanton, fraudulent or malevolent manner, there is no basis for the award of any form of damages,\" and \"[a] person's right to litigate should not be penalized by holding him liable for damages.\"",
+        "application": "(a) No breach, no bad faith. (b) A good-faith suit.",
+        "conclusion": "(a) No damages; (b) no counterclaim. **Bar trap:** losing a suit does not by itself make the plaintiff liable for the defendant's damages."
+      },
+      "keyPoints": [
+        "Moral damages for breach: fraud or bad faith",
+        "Exemplary: wanton, fraudulent, oppressive or malevolent",
+        "Attorney's fees with exemplary damages or to protect interest",
+        "No breach, no damages",
+        "Right to litigate in good faith not penalized"
+      ],
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on damages and the counterclaim",
+        "excerpt": "Moral damages may be recovered in cases where one willfully causes injury to property, or in cases of breach of contract where the other party acts fraudulently or in bad faith. Exemplary damages are imposed by way of example or correction for the public good, when the party to a contract acts in wanton, fraudulent, oppressive or malevolent manner. Attorney's fees are allowed when exemplary damages are awarded and when the party to a suit is compelled to incur expenses to protect his interest. There being no breach of contract nor proof that JAL acted in wanton, fraudulent or malevolent manner, there is no basis for the award of any form of damages. … The action was filed by respondents in utmost good faith and not manifestly frivolous. Respondents honestly believed that JAL breached its contract. A person's right to litigate should not be penalized by holding him liable for damages."
+      }
+    },
+    {
+      "id": "q-1604",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "Ana bought a ticket confirmed for a direct flight from Manila to Tokyo on a certain date. (a) At Tokyo, Japanese immigration refused her entry because of a discrepancy in her passport, after the airline had checked that she had a passport and visa. (b) On another trip, Ana arrived at the airport with a confirmed ticket and valid documents, but the airline gave her seat to someone else and she was not flown on that flight or that date. In which case did the airline breach its contract of carriage? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (b). When an airline issues a ticket confirmed for a particular flight on a certain date, a contract of carriage arises; the passenger has every right to expect to be transported on that flight and date, and it becomes the carrier's obligation to carry him and his luggage safely to the agreed destination. If the passenger is not so transported, the carrier may be held liable for breach of the contract of carriage, as in (b). In (a), the airline's duty to inspect that its passenger has the necessary travel documents does not extend to checking the veracity of every entry in them, and the decision whether to admit an alien is a sovereign act outside the contract of carriage, which the airline cannot interfere with.",
+        "legalBasis": "In Japan Airlines v. Asuncion, \"[w]hen an airline issues a ticket to a passenger, confirmed for a particular flight on a certain date, a contract of carriage arises. The passenger has every right to expect that he be transported on that flight and on that date ... If the passenger is not so transported or if in the process of transporting he dies or is injured, the carrier may be held liable for a breach of contract of carriage.\"",
+        "application": "(a) A sovereign immigration decision. (b) Not transported on the confirmed flight.",
+        "conclusion": "(b) is a breach; (a) is not. **Bar trap:** the contract covers carrying the passenger on the confirmed flight, not guaranteeing her admission by a foreign state."
+      },
+      "keyPoints": [
+        "Confirmed ticket creates the contract of carriage",
+        "Right to be transported on that flight and date",
+        "Not transported: breach",
+        "Duty to check documents, not every entry",
+        "Immigration decisions are sovereign acts"
+      ],
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on what the contract of carriage covers",
+        "excerpt": "When an airline issues a ticket to a passenger, confirmed for a particular flight on a certain date, a contract of carriage arises. The passenger has every right to expect that he be transported on that flight and on that date and it becomes the carrier's obligation to carry him and his luggage safely to the agreed destination. If the passenger is not so transported or if in the process of transporting he dies or is injured, the carrier may be held liable for a breach of contract of carriage. We find that JAL did not breach its contract of carriage with respondents. It may be true that JAL has the duty to inspect whether its passengers have the necessary travel documents, however, such duty does not extend to checking the veracity of every entry in these documents."
+      }
+    },
+    {
+      "id": "q-1605",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "Ben, an airline's ground employee at a foreign airport, endorsed two passengers' shore pass applications. When immigration denied them and designated an airport rest house as their place to wait, Ben immediately reserved them a room there; he did not ask immigration to let them stay at the hotel for which they had vouchers, since civilian personnel were forbidden to interfere with immigration officers. No one testified that Ben was rude. The passengers claim the airline failed to \"exhaust all means\" to prevent the denial. Did the airline fail in its obligations as a common carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The airline and its representatives have no authority to interfere with or influence the immigration authorities; the most that could be expected of it was to endorse the passengers' applications, which it did immediately. Once immigration designated the place where the passengers would wait, the airline employee could not interfere with that decision. Ben did all he could: he promptly reserved accommodations for them. And since there was no showing that the airline's employees treated the passengers rudely or behaved improperly, the airline was not remiss in its obligations as a common carrier.",
+        "legalBasis": "In Japan Airlines v. Asuncion, \"JAL or any of its representatives have no authority to interfere with or influence the immigration authorities. The most that could be expected of JAL is to endorse respondents' applications,\" and \"nowhere in respondent Michael's testimony did he state categorically that Mrs. Higuchi or any other employee of JAL treated them rudely ... We therefore find JAL not remiss in its obligations as a common carrier.\"",
+        "application": "Endorsement and prompt help; no rudeness shown.",
+        "conclusion": "No failure. **Bar trap:** a carrier is not required to do what it has no authority to do."
+      },
+      "keyPoints": [
+        "No authority to interfere with immigration",
+        "Endorsing the application is the most expected",
+        "Cannot override immigration's designation",
+        "Prompt assistance given",
+        "No rude treatment shown"
+      ],
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on the airline's assistance after the denial",
+        "excerpt": "To reiterate, JAL or any of its representatives have no authority to interfere with or influence the immigration authorities. The most that could be expected of JAL is to endorse respondents' applications, which Mrs. Higuchi did immediately upon their arrival in Narita. … Mrs. Higuchi did all she could to assist the respondents. Upon being notified of the denial of respondents' applications, Mrs. Higuchi immediately made reservations for respondents at the Narita Airport Rest House which is really more a hotel than a detention house as claimed by respondents. More importantly, nowhere in respondent Michael's testimony did he state categorically that Mrs. Higuchi or any other employee of JAL treated them rudely or exhibited improper behavior throughout their stay. We therefore find JAL not remiss in its obligations as a common carrier."
+      }
+    },
+    {
+      "id": "q-1606",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "As described in Japan Airlines v. Asuncion, a shore pass is required of",
+      "choices": {
+        "A": "every passenger who boards an international flight.",
+        "B": "a foreigner aboard a vessel or aircraft who desires to stay in the neighborhood of the port of call for not more than 72 hours.",
+        "C": "only crew members.",
+        "D": "citizens of the country of the port of call."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"A shore pass is required of a foreigner aboard a vessel or aircraft who desires to stay in the neighborhood of the port of call for not more than 72 hours.\" **A, C and D are wrong.** **Bar trap:** securing the shore pass is the passenger's responsibility; the airline only endorses the application.",
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on the shore pass",
+        "excerpt": "A shore pass is required of a foreigner aboard a vessel or aircraft who desires to stay in the neighborhood of the port of call for not more than 72 hours."
+      }
+    },
+    {
+      "id": "q-1607",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "In Japan Airlines v. Asuncion, the Court held that the airline's duty to inspect its passengers' travel documents",
+      "choices": {
+        "A": "includes verifying every entry, such as the passenger's height.",
+        "B": "makes the airline a guarantor of the passenger's admission.",
+        "C": "does not extend to checking the veracity of every entry in these documents.",
+        "D": "does not exist at all."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The duty to inspect whether passengers have the necessary travel documents \"does not extend to checking the veracity of every entry in these documents. JAL could not vouch for the authenticity of a passport and the correctness of the entries therein.\" **A and B are wrong.** **D is wrong:** the Court acknowledged the duty may exist. **Bar trap:** admission is a sovereign act.",
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on the extent of the duty to inspect documents",
+        "excerpt": "It may be true that JAL has the duty to inspect whether its passengers have the necessary travel documents, however, such duty does not extend to checking the veracity of every entry in these documents. JAL could not vouch for the authenticity of a passport and the correctness of the entries therein."
+      }
+    },
+    {
+      "id": "q-1608",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Shore Pass Requirement",
+      "prompt": "In Japan Airlines v. Asuncion, why was the airline not required to reimburse the US$800 the passengers paid for their stay at the airport rest house?",
+      "choices": {
+        "A": "Because the amount pertained to a separate and distinct agency for the accommodations, and did not accrue to the airline's benefit.",
+        "B": "Because the passengers waived it.",
+        "C": "Because the claim prescribed.",
+        "D": "Because the amount was paid in a foreign currency."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"It has been sufficiently proven that the amount pertained to ISC, an agency separate and distinct from JAL, in payment for the accommodations provided to respondents. The payments did not in any manner accrue to the benefit of JAL.\" **B, C and D are wrong.** **Bar trap:** with no breach, the carrier is not liable for costs caused by the sovereign act.",
+      "caseIds": [
+        "case-0168"
+      ],
+      "source": {
+        "caseTitle": "Japan Airlines v. Asuncion",
+        "grNumber": "G.R. No. 161730",
+        "url": "https://lawphil.net/judjuris/juri2005/jan2005/gr_161730_2005.html",
+        "part": "Decision, on the US$800 charge",
+        "excerpt": "Neither should JAL be held liable to reimburse respondents the amount of US$800.00. It has been sufficiently proven that the amount pertained to ISC, an agency separate and distinct from JAL, in payment for the accommodations provided to respondents. The payments did not in any manner accrue to the benefit of JAL."
       }
     }
   ]
