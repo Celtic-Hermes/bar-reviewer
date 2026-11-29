@@ -1126,6 +1126,21 @@
       "ruling": "The petition was denied. (1) By not impleading ATI, the parties impliedly accepted ATI's absolution as final; ESLI alone bears the proven loss. Its own evidence did not show that the cargo was in good order on arrival before discharge, and the turnover surveys its representatives signed showed damage before turnover. A clean bill of lading is prima facie evidence of receipt in good order; good order in, bad order out makes a prima facie case, and ESLI gave no adequate explanation. (2) The Civil Code, as the law of the destination, is primary and COGSA suppletory; a limitation to the value in the bill of lading binds unless a greater value is declared (Art. 1749), and an agreed limit is valid if reasonable, just and freely agreed (Art. 1750); COGSA limits liability to US$500 per package unless the nature and value are declared and inserted in the bill of lading. But the declaration need not be written on the bill of lading itself: it may be incorporated by reference to the invoice, duly admitted in evidence. The carrier, informed of the value and paid freight on it, cannot invoke the limit; ESLI was bound by its pre-trial admission of the invoices, a judicial admission requiring no proof.",
       "keyDoctrine": "Under the Civil Code (primary) and COGSA (suppletory), a carrier's liability is limited (US$500 per package under COGSA) unless the shipper declares the nature and value of the goods and they are inserted in the bill of lading; but the declaration may be made by incorporating, by reference, an invoice stating the value, and a carrier informed of the value and paid freight on it cannot invoke the limit. A clean bill of lading is prima facie evidence of receipt in good order, and good order in, bad order out makes a prima facie case against the carrier. Pre-trial admissions are binding judicial admissions.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html"
+    },
+    {
+      "id": "case-0183",
+      "status": "draft",
+      "name": "Diaz v. Court of Appeals",
+      "grNumber": "G.R. No. 149749",
+      "year": 2006,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "facts": "Agapita Diaz operated a Tamaraw FX taxi as a common carrier from Cagayan de Oro City. Her driver, moving at excessive speed, rammed the rear of a cargo truck; nine passengers died, including Sherly Moneño. Moneño's heirs sued Diaz and the driver for breach of contract of carriage; Diaz filed a third-party complaint against the truck's owner and driver. Notice of the pre-trial was sent to Diaz's counsel, but she and her counsel twice failed to appear, so the court allowed the heirs to present evidence ex parte. More than seven months later, Diaz asked leave to present her evidence, which was denied. The trial court held Diaz and her driver jointly and severally liable; the Court of Appeals affirmed.",
+      "issue": "(1) Did the courts err in denying Diaz leave to present her evidence after she failed to appear at pre-trial? (2) Was she correctly held liable for breach of contract of carriage?",
+      "ruling": "The petition was dismissed. (1) Under Rule 18, notice of pre-trial is served on counsel, who must notify the client; counsel's failure to do so is negligence that binds the client. Parties and counsel must appear at pre-trial, and a defendant's failure to appear allows the plaintiff to present evidence ex parte and the court to render judgment on it. (2) A common carrier must carry passengers safely as far as human care and foresight can provide, with the utmost diligence of very cautious persons. When a passenger dies or is injured, the carrier is presumed at fault, with no need for an express finding of negligence; the presumption is overcome only by proof of extraordinary diligence. Diaz offered no such proof, and the death was caused by her driver's reckless speed and gross negligence.",
+      "keyDoctrine": "In a contract of carriage, the common carrier is presumed at fault when a passenger dies or is injured; no express finding of negligence is needed, and the presumption is overcome only by proof of extraordinary diligence. A defendant who fails to appear at pre-trial may be declared to have lost the chance to present evidence, as the plaintiff may then present evidence ex parte; counsel's negligence in not notifying the client binds the client.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html"
     }
   ],
   "questions": [
@@ -16770,6 +16785,215 @@
         "url": "https://lawphil.net/judjuris/juri2015/jan2015/gr_182864_2015.html",
         "part": "Decision, on the effect of not impleading the arrastre operator",
         "excerpt": "By blaming each other for the exclusion of ATI, [ESLI] and [BPI/MS and Mitsui] impliedly agree that the absolution of ATI from liability isfinal and beyond review. Clearly, [ESLI] is the consequential loser. It alone must bear the proven liability for the loss of the shipment."
+      }
+    },
+    {
+      "id": "q-1707",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A taxi operating as a common carrier crashed into the rear of a truck while speeding, and a passenger died. In the heirs' suit for breach of contract of carriage, the operator argues that the court made no express finding that she herself was negligent. Is an express finding of negligence necessary to hold her liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A common carrier is bound to carry its passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, with due regard for all the circumstances. In a contract of carriage, the carrier is presumed to be at fault or negligent when a passenger dies or is injured, and there is no need for the court to make an express finding of fault or negligence on its part. This statutory presumption may be overcome only by evidence that the carrier exercised extraordinary diligence. The operator offered no such evidence, and the death was caused by her driver's reckless speed and gross negligence.",
+        "legalBasis": "In Diaz v. Court of Appeals, \"[i]n a contract of carriage, it is presumed that the common carrier is at fault or is negligent when a passenger dies or is injured. In fact, there is even no need for the court to make an express finding of fault or negligence on the part of the common carrier. This statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence.\"",
+        "application": "Death of a passenger; no proof of extraordinary diligence.",
+        "conclusion": "No express finding needed; the operator is liable. **Bar trap:** the burden is on the carrier to prove extraordinary diligence, not on the heirs to prove negligence."
+      },
+      "keyPoints": [
+        "Duty to carry safely as far as human care and foresight can provide",
+        "Presumption of fault on death or injury",
+        "No express finding of negligence needed",
+        "Rebutted only by extraordinary diligence",
+        "Driver's reckless speed and gross negligence"
+      ],
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on the presumption of negligence in a contract of carriage",
+        "excerpt": "Second, \"a common carrier is bound to carry the passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, with a due regard for all the circumstances.\" In a contract of carriage, it is presumed that the common carrier is at fault or is negligent when a passenger dies or is injured. In fact, there is even no need for the court to make an express finding of fault or negligence on the part of the common carrier. This statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence. In the case at bar, petitioner, as common carrier, failed to establish sufficient evidence to rebut the presumption of negligence. The findings of the trial court, as affirmed by the Court of Appeals, showed that the accident which led to the death of Sherly Moneño was caused by the reckless speed and gross negligence of petitioner's driver who demonstrated no regard for the safety of his passengers."
+      }
+    },
+    {
+      "id": "q-1708",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A defendant carrier and its counsel failed to attend two pre-trial settings; notice had been sent to counsel, who did not inform the carrier. The court allowed the plaintiffs to present evidence ex parte. Seven months later, the carrier asked leave to present its own evidence and its third-party complaint, arguing that it never knew of the pre-trial. Should leave be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Section 3, Rule 18 of the Rules of Court, notice of pre-trial is served on counsel, who is charged with the duty of notifying the party he represents; counsel's failure to do so is negligence that binds the client. It is the duty of the parties and their counsel to appear at the pre-trial; non-appearance may be excused only for valid cause or if a duly authorized representative appears. A defendant's failure to appear is cause to allow the plaintiff to present evidence ex parte and the court to render judgment on that basis. The court therefore did not err in allowing ex parte evidence and denying the belated motion.",
+        "legalBasis": "In Diaz v. Court of Appeals, \"[p]etitioner was represented by Atty. Cipriano Lupeba to whom the notice was sent. It was incumbent on the latter to advise petitioner accordingly. His failure to do so constituted negligence which bound petitioner,\" and under Rule 18, Section 5, a defendant's failure to appear \"shall be cause to allow the plaintiff to present his evidence ex parte and the court to render judgment on the basis thereof.\"",
+        "application": "Notice to counsel; counsel's negligence binds the client.",
+        "conclusion": "Leave should be denied. **Bar trap:** notice to counsel is notice to the client."
+      },
+      "keyPoints": [
+        "Notice of pre-trial served on counsel",
+        "Counsel must notify the client",
+        "Counsel's negligence binds the client",
+        "Duty to appear at pre-trial",
+        "Defendant's absence: plaintiff's evidence ex parte"
+      ],
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on failure to appear at pre-trial",
+        "excerpt": "Petitioner was represented by Atty. Cipriano Lupeba to whom the notice was sent. It was incumbent on the latter to advise petitioner accordingly. His failure to do so constituted negligence which bound petitioner. Further, Sections 4 and 5 of Rule 18 read: Sec. 4. Appearance of Parties. – It shall be the duty of the parties and their counsel to appear at the pre-trial. The non-appearance of the party may be excused only if a valid cause is shown therefore or if a representative shall appear in his behalf fully authorized in writing to enter into an amicable settlement, to submit to alternative modes of dispute resolution, and to enter into stipulations or admissions of facts and of documents. Sec. 5. Effect of failure to appear. – The failure of the plaintiff to appear when so required pursuant to the next preceding section shall be cause for the dismissal of the action. The dismissal shall be with prejudice, unless otherwise ordered by the court. A similar failure on the defendant shall be cause to allow the plaintiff to present his evidence ex parte and the court to render judgment on the basis thereof. Consequently, it was no error for the trial court to allow private respondents to present their evidence ex parte when petitioner and her counsel failed to appear for the scheduled pre-trial conference."
+      }
+    },
+    {
+      "id": "q-1709",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Ana operates a van service as a common carrier. (a) Her driver, speeding, crashed into the back of a truck, and a passenger died; Ana argues the truck's sudden stop contributed, but offers no evidence of her own diligence. (b) In another accident, Ana proves that her driver was well trained and rested, the van was recently inspected, and it was running within the speed limit in its lane when a truck suddenly crossed the center line and hit it head-on; a passenger was injured. In which case does the presumption of negligence stand against Ana? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). When a passenger dies or is injured, the common carrier is presumed at fault, and the presumption may only be overcome by evidence that it exercised extraordinary diligence, the utmost diligence of very cautious persons as far as human care and foresight can provide. In (a), Ana offered no proof of diligence, and her driver's reckless speed shows gross negligence; pointing to the truck does not rebut the presumption. In (b), Ana offers evidence of extraordinary diligence on several points; whether it suffices is for the court to weigh, but unlike (a) she has evidence capable of overcoming the presumption.",
+        "legalBasis": "In Diaz v. Court of Appeals, \"[t]his statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence,\" and the carrier \"failed to establish sufficient evidence to rebut the presumption of negligence.\"",
+        "application": "(a) No evidence of diligence; reckless speed. (b) Evidence of diligence offered.",
+        "conclusion": "The presumption stands in (a). **Bar trap:** blaming the other vehicle is not proof of the carrier's own extraordinary diligence."
+      },
+      "keyPoints": [
+        "Presumption on death or injury",
+        "Overcome only by extraordinary diligence",
+        "Burden on the carrier",
+        "Reckless speed is gross negligence",
+        "Evidence of diligence may rebut"
+      ],
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on rebutting the presumption",
+        "excerpt": "In a contract of carriage, it is presumed that the common carrier is at fault or is negligent when a passenger dies or is injured. In fact, there is even no need for the court to make an express finding of fault or negligence on the part of the common carrier. This statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence. In the case at bar, petitioner, as common carrier, failed to establish sufficient evidence to rebut the presumption of negligence."
+      }
+    },
+    {
+      "id": "q-1710",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Ben, a passenger, was injured when the taxi he rode, driven by an employee of the taxi operator, crashed because of the driver's speeding. Ben sued the operator and the driver for breach of the contract of carriage. The trial court held them jointly and severally liable for damages. The operator argues that liability on the contract of carriage can only be hers. Was the joint and several liability affirmed in the decided case? What was the basis of the operator's liability? Explain.",
+      "suggestedAnswer": {
+        "answer": "In the decided case, the trial court held the operator and her driver jointly and severally liable to the passenger's heirs, and the Court of Appeals affirmed; the Supreme Court dismissed the operator's petition, which challenged only the denial of her chance to present evidence and her own liability for breach of contract. The operator's liability rested on the contract of carriage: as a common carrier bound to carry passengers safely with the utmost diligence, she was presumed at fault for the passenger's death and failed to rebut the presumption with proof of extraordinary diligence, the accident having been caused by her driver's reckless speed and gross negligence.",
+        "legalBasis": "In Diaz v. Court of Appeals, the trial court held \"petitioner and Arman Retes jointly and severally liable,\" the Court of Appeals affirmed, and the Supreme Court held that \"[i]t was thus correct to hold petitioner guilty of breach of the contract of carriage.\"",
+        "application": "The operator was presumed at fault and did not rebut it.",
+        "conclusion": "The joint and several judgment stood; the operator's liability was contractual. **Bar trap:** the Court ruled only on the issues raised; it did not separately pass on the driver's liability."
+      },
+      "keyPoints": [
+        "Trial court: operator and driver jointly and severally liable",
+        "Affirmed on appeal",
+        "Operator's liability on the contract of carriage",
+        "Presumption of fault not rebutted",
+        "Driver's reckless speed and gross negligence"
+      ],
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on the parties liable",
+        "excerpt": "On October 29, 1999, the trial court rendered a decision holding petitioner and Arman Retes jointly and severally liable to pay private respondent heirs of Sherly Moneño P50,000 for her death, P50,000 as moral damages, P20,000 as exemplary damages and P20,000 as attorney's fees. … In the case at bar, petitioner, as common carrier, failed to establish sufficient evidence to rebut the presumption of negligence. The findings of the trial court, as affirmed by the Court of Appeals, showed that the accident which led to the death of Sherly Moneño was caused by the reckless speed and gross negligence of petitioner's driver who demonstrated no regard for the safety of his passengers. It was thus correct to hold petitioner guilty of breach of the contract of carriage."
+      }
+    },
+    {
+      "id": "q-1711",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "According to Diaz v. Court of Appeals, the statutory presumption that a common carrier is at fault when a passenger dies or is injured may only be overcome by",
+      "choices": {
+        "A": "proof that the driver had a valid license.",
+        "B": "proof of diligence of a good father of a family in selecting the driver.",
+        "C": "evidence that the carrier exercised extraordinary diligence.",
+        "D": "proof that the passenger paid a reduced fare."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"This statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence.\" **A and B** do not suffice. **D** is irrelevant. **Bar trap:** no express finding of negligence is needed to hold the carrier liable.",
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on how the presumption may be overcome",
+        "excerpt": "This statutory presumption may only be overcome by evidence that the carrier exercised extraordinary diligence."
+      }
+    },
+    {
+      "id": "q-1712",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Under Section 3, Rule 18 of the Rules of Court, as applied in Diaz v. Court of Appeals, the notice of pre-trial",
+      "choices": {
+        "A": "shall be served on counsel, or on the party who has no counsel, and counsel must notify the party.",
+        "B": "must always be personally served on the party.",
+        "C": "is optional.",
+        "D": "may be given only by publication."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The notice of pre-trial shall be served on counsel, or on the party who has no counsel. The counsel served with such notice is charged with the duty of notifying the party represented by him.\" **B, C and D are wrong.** **Bar trap:** counsel's failure to notify the client binds the client.",
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on notice of pre-trial",
+        "excerpt": "The notice of pre-trial shall be served on counsel, or on the party who has no counsel. The counsel served with such notice is charged with the duty of notifying the party represented by him."
+      }
+    },
+    {
+      "id": "q-1713",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Under Section 5, Rule 18 of the Rules of Court, as quoted in Diaz v. Court of Appeals, a defendant's failure to appear at pre-trial",
+      "choices": {
+        "A": "results in automatic dismissal of the complaint.",
+        "B": "has no effect.",
+        "C": "requires a new summons.",
+        "D": "is cause to allow the plaintiff to present evidence ex parte and the court to render judgment on that basis."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"A similar failure on the defendant shall be cause to allow the plaintiff to present his evidence ex parte and the court to render judgment on the basis thereof.\" **A** describes the plaintiff's failure to appear. **B and C are wrong.** **Bar trap:** a belated motion to present evidence may be denied.",
+      "caseIds": [
+        "case-0183"
+      ],
+      "source": {
+        "caseTitle": "Diaz v. Court of Appeals",
+        "grNumber": "G.R. No. 149749",
+        "url": "https://lawphil.net/judjuris/juri2006/jul2006/gr_149749_2006.html",
+        "part": "Decision, on the effect of the defendant's failure to appear",
+        "excerpt": "A similar failure on the defendant shall be cause to allow the plaintiff to present his evidence ex parte and the court to render judgment on the basis thereof."
       }
     }
   ]
