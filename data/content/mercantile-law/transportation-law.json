@@ -586,6 +586,21 @@
       "ruling": "The petition was denied. (1) The payment waived the insurer's right to enforce the implied warranty of seaworthiness against the shipper under the policy, but it was not an admission of the vessel's seaworthiness that would foreclose recourse against the carrier. Payment gives the insurer the right of subrogation under Article 2207, which is rooted in equity, does not depend on privity of contract or written assignment, and accrues simply upon payment. (2) The carrier was presumed negligent and did not prove extraordinary diligence. The PAGASA report, from an independent government agency, belied the officers' story of bad weather, and they could not be expected to testify against their employer; the vessel sank because it was unseaworthy. Coast Guard certificates from dry-docking do not show the vessel's actual condition at the start of the voyage and do not negate the presumption of unseaworthiness raised by an unexplained sinking; diligence in securing certificates, or the shipper's approval, does not satisfy the owner's obligation. The officers' exoneration by the Board of Marine Inquiry concerned only their administrative liability. (3) The subrogation receipt alone established the insurer-assured relationship and the amount paid; the policy was needed in Home Insurance Corp. v. CA only because there the cargo passed through several handlers and it was unclear at what stage the damage occurred.",
       "keyDoctrine": "An insurer's payment to the shipper does not admit the vessel's seaworthiness so as to bar recovery from the carrier; it subrogates the insurer under Article 2207, a right rooted in equity that accrues simply upon payment, without need of privity or written assignment. An unexplained sinking raises a presumption of unseaworthiness and of the carrier's negligence; certificates of seaworthiness from inspection do not prove the vessel's actual condition at the voyage's start, and the cargo owner has no obligation as to seaworthiness. Exoneration of the crew by the Board of Marine Inquiry does not absolve the carrier of civil liability. The subrogation receipt suffices to prove the insurer's right; the policy is needed only where it is unclear at what stage of multiple handlings the loss occurred.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2001/nov2001/gr_127897_2001.html"
+    },
+    {
+      "id": "case-0147",
+      "status": "draft",
+      "name": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 114167",
+      "year": 1995,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "facts": "Pag-asa Sales contracted with Coastwise Lighterage to carry molasses from Negros to Manila in Coastwise's dumb barges, towed in tandem by Coastwise's tugboat. Approaching Pier 18 in Manila Bay, the barge \"Coastwise 9\" struck a submerged derelict vessel, was holed, and took in water that contaminated the molasses, which the consignee rejected as a total loss. Its insurer, PhilGen, paid ₱700,000 and sued Coastwise as subrogee. Coastwise argued that its \"charter agreement\" with Pag-asa made it a private carrier, that the uncharted wreck, which the Coast Guard had failed to map, was the efficient cause, and that subrogation did not apply. The barge's patron admitted he was not licensed. The trial court and the Court of Appeals held Coastwise liable.",
+      "issue": "(1) Did the contract of affreightment make Coastwise a private carrier? (2) Did Coastwise overcome the presumption of negligence? (3) Was the insurer subrogated to the consignee's rights?",
+      "ruling": "The petition was denied. (1) Home Insurance itself treated a charter of the whole vessel as one of affreightment, under which the owner remains liable for its captain's and crew's acts absent stipulation. Under Puromines, a demise requires that the owner completely and exclusively relinquish possession, command and navigation to the charterer; a contract of affreightment, in which the owner leases space to haul goods and retains possession, command and navigation, does not transform a common carrier into a private one, and an owner that retains possession remains liable as carrier for the care, loading and unloading of the cargo. Pag-asa leased three barges, but Coastwise kept their possession, command and navigation, so it remained a common carrier. (2) Proof of delivery in good order and arrival in bad order makes a prima facie case; the presumption of negligence was unrebutted. Far from rendering service with the greatest skill and utmost foresight, Coastwise sailed with an unlicensed patron, contrary to Article 609 of the Code of Commerce (which applies subsidiarily to common carriers), so it could not claim extraordinary diligence; a licensed patron could be presumed to have the skill and knowledge of safe routes that would have avoided the wreck. (3) Under Article 2207, the insurer that paid was subrogated to the consignee's rights against the carrier; subrogation accrues simply upon payment, without privity or written assignment.",
+      "keyDoctrine": "A contract of affreightment, in which the owner leases space and retains possession, command and navigation of the vessel, does not convert a common carrier into a private one; only a demise, where the owner completely relinquishes possession, command and navigation, does. An owner who retains possession remains liable as carrier for the care, loading and unloading of the cargo. A carrier that sails with an unlicensed patron, contrary to Article 609 of the Code of Commerce, cannot claim extraordinary diligence, even if the vessel struck an uncharted submerged wreck. Under Article 2207, the paying insurer is subrogated to the insured's rights against the carrier, to the extent of its payment.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html"
     }
   ],
   "questions": [
@@ -8706,6 +8721,215 @@
         "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_127897_2001.html",
         "part": "Decision, on seaworthiness certificates",
         "excerpt": "These pieces of evidence do not necessarily take into account the actual condition of the vessel at the time of the commencement of the voyage. As correctly observed by the Court of appeals: At the time of dry-docking and inspection, the ship may have appeared fit. The certificates issued, however, do not negate the presumption of unseaworthiness triggered by an unexplained sinking."
+      }
+    },
+    {
+      "id": "q-1455",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "A lighterage company that carries cargo for the public entered into what it called a \"charter agreement\" with a sugar trader, leasing three of its barges, towed by its own tugboat and manned by its own crew, to carry the trader's molasses. When the cargo was lost, the company argued that under Home Insurance Co. v. American Steamship Agencies, a carrier chartered to a special person becomes a private carrier. Is the company a private carrier? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Home Insurance itself held that the charter there was one of affreightment over the whole vessel rather than a demise, so the shipowner's liability for its captain's and crew's acts remained absent stipulation. To create a demise or bareboat charter, under which the charterer becomes owner pro hac vice, the owner must completely and exclusively relinquish possession, command and navigation of the vessel to the charterer; anything short of that is a contract of affreightment. In a contract of affreightment, the owner leases part or all of the vessel's space to haul goods for others, retaining possession, command and navigation, and the charterer merely uses the space; an owner who retains possession remains liable as carrier for the care, loading and unloading of the cargo. While a charter party may transform a common carrier into a private one, a contract of affreightment does not. Since the company kept possession, command and navigation of its barges, it remained a common carrier.",
+        "legalBasis": "In Coastwise Lighterage Corp. v. Court of Appeals, \"[a]lthough a charter party may transform a common carrier into a private one, the same however is not true in a contract of affreightment.\" \"Pag-asa Sales, Inc. only leased three of petitioner's vessels, in order to carry cargo from one point to another, but the possession, command and navigation of the vessels remained with petitioner.\"",
+        "application": "Barges leased for carriage, but the company kept command and navigation.",
+        "conclusion": "It remains a common carrier. **Bar trap:** the label \"charter agreement\" does not matter; a contract of affreightment leaves the carrier common."
+      },
+      "keyPoints": [
+        "Home Insurance itself found affreightment, not demise",
+        "Demise: complete relinquishment of possession, command and navigation",
+        "Affreightment: owner leases space, keeps command",
+        "Owner in possession remains liable as carrier",
+        "Affreightment does not make a common carrier private"
+      ],
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on the contract of affreightment",
+        "excerpt": "Under the demise or bareboat charter of the vessel, the charterer will generally be regarded as the owner for the voyage or service stipulated. The charterer mans the vessel with his own people and becomes the owner pro hac vice, subject to liability to others for damages caused by negligence. to create a demise, the owner of a vessel must completely and exclusively relinquish possession, command and navigation thereof to the charterer, anything short of such a complete transfer is a contract of affreightment (time or voyage charter party) or not a charter party at all. On the other hand a contract of affreightment is one in which the owner of the vessel leases part or all of its space to haul goods for others. It is a contract for special service to be rendered by the owner of the vessel and under such contract the general owner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of the charter hire. … An owner who retains possession of the ship though the hold is the property of the charterer, remains liable as carrier and must answer for any breach of duty as to the care, loading and unloading of the cargo. … Although a charter party may transform a common carrier into a private one, the same however is not true in a contract of affreightment on account of the aforementioned distinctions between the two. Petitioner admits that the contract it entered into with the consignee was one of affreightment. We agree. Pag-asa Sales, Inc. only leased three of petitioner's vessels, in order to carry cargo from one point to another, but the possession, command and navigation of the vessels remained with petitioner Coastwise Lighterage."
+      }
+    },
+    {
+      "id": "q-1456",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "A barge carrying molasses struck a submerged derelict vessel while approaching a Manila pier, and the cargo was ruined. The carrier argues that the hidden wreck, which the Coast Guard had never charted, was the efficient cause and could not have been avoided even with extraordinary diligence. The barge's patron admitted he had no license. Has the carrier overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Mere proof of delivery of the goods in good order and their arrival in bad order makes a prima facie case against the carrier, and the presumption of negligence is overcome only by proof of extraordinary diligence. Far from rendering service with the greatest skill and utmost foresight, the carrier was culpably remiss: Article 609 of the Code of Commerce, which subsidiarily governs common carriers, requires captains, masters or patrons to prove the skill, capacity and qualifications to command and direct the vessel as established by marine and navigation laws and regulations. Embarking with an unlicensed patron violates this rule, and a carrier that puts a person of questionable navigational skill at the helm cannot claim extraordinary diligence. An unlicensed person lacks not only the skill but also the utmost familiarity with the usual and safe routes; a licensed patron could be presumed to have the skill and knowledge that would have avoided the sunken derelict.",
+        "legalBasis": "In Coastwise Lighterage Corp. v. Court of Appeals, \"petitioner Coastwise Lighterage's embarking on a voyage with an unlicensed patron violates this rule. It cannot safely claim to have exercised extraordinary diligence, by placing a person whose navigational skills are questionable, at the helm of the vessel which eventually met the fateful accident.\"",
+        "application": "An unlicensed patron at the helm when the barge hit the wreck.",
+        "conclusion": "The presumption stands; the carrier is liable. **Bar trap:** an outside hazard does not excuse a carrier whose own lapse (an unqualified crew) made the accident possible."
+      },
+      "keyPoints": [
+        "Good order in, bad order out: prima facie case",
+        "Presumption overcome only by extraordinary diligence",
+        "Art. 609 Code of Commerce: qualified patron required",
+        "Code of Commerce governs carriers subsidiarily",
+        "Unlicensed patron: no extraordinary diligence"
+      ],
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on the unlicensed patron and the sunken derelict",
+        "excerpt": "The law and jurisprudence on common carriers both hold that the mere proof of delivery of goods in good order to a carrier and the subsequent arrival of the same goods at the place of destination in bad order makes for a prima facie case against the carrier. It follows then that the presumption of negligence that attaches to common carriers, once the goods it transports are lost, destroyed or deteriorated, applies to the petitioner. This presumption, which is overcome only by proof of the exercise of extraordinary diligence, remained unrebutted in this case. … However, petitioner's assertion is belied by the evidence on record where it appeared that far from having rendered service with the greatest skill and utmost foresight, and being free from fault, the carrier was culpably remiss in the observance of its duties. Jesus R. Constantino, the patron of the vessel \"Coastwise 9\" admitted that he was not licensed. The Code of Commerce, which subsidiarily governs common carriers (which are primarily governed by the provisions of the Civil Code) provides: Art. 609. — Captains, masters, or patrons of vessels must be Filipinos, have legal capacity to contract in accordance with this code, and prove the skill capacity and qualifications necessary to command and direct the vessel, as established by marine and navigation laws, ordinances or regulations, and must not be disqualified according to the same for the discharge of the duties of the position. … Clearly, petitioner Coastwise Lighterage's embarking on a voyage with an unlicensed patron violates this rule. It cannot safely claim to have exercised extraordinary diligence, by placing a person whose navigational skills are questionable, at the helm of the vessel which eventually met the fateful accident. It may also logically, follow that a person without license to navigate, lacks not just the skill to do so, but also the utmost familiarity with the usual and safe routes taken by seasoned and legally authorized ones. Had the patron been licensed, he could be presumed to have both the skill and the knowledge that would have prevented the vessel's hitting the sunken derelict ship that lay on their way to Pier 18."
+      }
+    },
+    {
+      "id": "q-1457",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "Ana's barge company sent a loaded barge into a busy harbor under a crewman who had never been licensed to navigate, to save on wages. The barge hit an old wreck lying underwater near the pier. Ana argues that the Coast Guard's failure to chart the wrecks in the harbor contributed to the accident, so it was beyond even extraordinary diligence. Will this defense succeed? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Whatever the Coast Guard's failure to chart sunken derelicts, Ana's company must prove that it exercised extraordinary diligence, rendering service with the greatest skill and utmost foresight and being itself free from fault. A carrier that places at the helm a person without a license, whose navigational skills are questionable, violates the requirement that masters and patrons prove the skill and qualifications to command the vessel, and cannot claim extraordinary diligence. An unlicensed navigator lacks both the skill and the familiarity with the usual and safe routes that a licensed one is presumed to have, which would have helped avoid the wreck. Since the carrier itself was at fault, the hazard is not an excuse.",
+        "legalBasis": "In Coastwise Lighterage Corp. v. Court of Appeals, the carrier argued that the Coast Guard had not charted sunken derelicts, but \"far from having rendered service with the greatest skill and utmost foresight, and being free from fault, the carrier was culpably remiss in the observance of its duties,\" since \"embarking on a voyage with an unlicensed patron violates\" Article 609 of the Code of Commerce.",
+        "application": "An unlicensed crewman at the helm, chosen to save money.",
+        "conclusion": "The defense fails; Ana's company is liable. **Bar trap:** proper manning is part of the carrier's own duty; it cannot be offset by another's lapse."
+      },
+      "keyPoints": [
+        "Carrier must prove extraordinary diligence",
+        "Greatest skill and utmost foresight; free from fault",
+        "Unlicensed navigator violates Art. 609",
+        "Licensed navigator presumed to know safe routes",
+        "Government's lapse does not excuse the carrier's fault"
+      ],
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on proper manning and the government's failure to chart hazards",
+        "excerpt": "Further it asserts that the fact that the Philippine Coastguard \"has not exerted any effort to prepare a chart to indicate the location of sunken derelicts within Manila North Harbor to avoid navigational accidents\" effectively contributed to the happening of this mishap. … However, petitioner's assertion is belied by the evidence on record where it appeared that far from having rendered service with the greatest skill and utmost foresight, and being free from fault, the carrier was culpably remiss in the observance of its duties. … It may also logically, follow that a person without license to navigate, lacks not just the skill to do so, but also the utmost familiarity with the usual and safe routes taken by seasoned and legally authorized ones. Had the patron been licensed, he could be presumed to have both the skill and the knowledge that would have prevented the vessel's hitting the sunken derelict ship that lay on their way to Pier 18."
+      }
+    },
+    {
+      "id": "q-1458",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "Ben's cargo, worth ₱1,000,000, was destroyed through a common carrier's negligence. His insurer paid him ₱700,000 under his policy. (a) Against whom, and for how much, may the insurer recover? (b) Does it need a written assignment from Ben? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Against the carrier, up to ₱700,000. Under Article 2207, if the insured property is destroyed or damaged through the fault or negligence of a party other than the assured, the insurer, upon payment to the assured, is subrogated to the assured's rights to recover from the wrongdoer to the extent that the insurer has been obligated to pay; payment operates as an equitable assignment to the insurer of all the remedies the assured has against the party who caused the loss. (Ben may recover the ₱300,000 deficiency from the carrier himself.) (b) No. The right of subrogation does not depend upon, or grow out of, any privity of contract or written assignment of claim; it accrues simply upon payment of the insurance claim by the insurer.",
+        "legalBasis": "In Coastwise Lighterage Corp. v. Court of Appeals, quoting Pan Malayan, \"the insurer, upon payment to the assured will be subrogated to the rights of the assured to recover from the wrongdoer to the extent that the insurer has been obligated to pay ... The right of subrogation is not dependent upon, nor does it grow out of, any privity of contract or upon written assignment of claim. It accrues simply upon payment of the insurance claim by the insurer.\"",
+        "application": "The insurer paid ₱700,000 of a ₱1,000,000 loss caused by the carrier.",
+        "conclusion": "(a) Up to ₱700,000 from the carrier; (b) no assignment needed. **Bar trap:** the insurer recovers only what it paid; the deficiency belongs to the insured (Art. 2207)."
+      },
+      "keyPoints": [
+        "Art. 2207: insurer subrogated upon payment",
+        "To the extent it was obligated to pay",
+        "Equitable assignment of the assured's remedies",
+        "No privity or written assignment needed",
+        "Insured keeps the deficiency claim"
+      ],
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, second issue, on subrogation",
+        "excerpt": "Art. 2207. If the plaintiffs property has been insured, and he has received indemnity from the insurance company for the injury or loss arising out of the wrong or breach of contract complained of, the insurance company shall be subrogated to the rights of the insured against the wrongdoer or the person who violated the contract. . . . … Article 2207 of the Civil Code is founded on the well-settled principle of subrogation. If the insured property is destroyed or damaged through the fault or negligence of a party other than the assured, then the insurer, upon payment to the assured will be subrogated to the rights of the assured to recover from the wrongdoer to the extent that the insurer has been obligated to pay. Payment by the insurer to the assured operated as an equitable assignment to the former of all remedies which the latter may have against the third party whose negligence or wrongful act caused the loss. The right of subrogation is not dependent upon, nor does it grow out of, any privity of contract or upon written assignment of claim. It accrues simply upon payment of the insurance claim by the insurer."
+      }
+    },
+    {
+      "id": "q-1459",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "As explained in Coastwise Lighterage Corp. v. Court of Appeals (quoting Puromines), a contract of affreightment is one in which",
+      "choices": {
+        "A": "the charterer takes complete possession, command and navigation of the vessel.",
+        "B": "the charterer becomes the owner pro hac vice.",
+        "C": "the owner leases part or all of the vessel's space to haul goods for others, retaining the possession, command and navigation of the ship.",
+        "D": "the carrier becomes a private carrier."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[A] contract of affreightment is one in which the owner of the vessel leases part or all of its space to haul goods for others ... the general owner retains the possession, command and navigation of the ship.\" **A and B** describe a demise. **D is wrong:** \"the same however is not true in a contract of affreightment.\" **Bar trap:** the owner remains liable as carrier.",
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on the contract of affreightment",
+        "excerpt": "On the other hand a contract of affreightment is one in which the owner of the vessel leases part or all of its space to haul goods for others. It is a contract for special service to be rendered by the owner of the vessel and under such contract the general owner retains the possession, command and navigation of the ship, the charterer or freighter merely having use of the space in the vessel in return for his payment of the charter hire."
+      }
+    },
+    {
+      "id": "q-1460",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "According to Coastwise Lighterage Corp. v. Court of Appeals, common carriers are",
+      "choices": {
+        "A": "primarily governed by the provisions of the Civil Code, with the Code of Commerce governing subsidiarily.",
+        "B": "governed only by the Code of Commerce.",
+        "C": "governed only by special laws.",
+        "D": "governed by the Code of Commerce first, then the Civil Code."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"The Code of Commerce, which subsidiarily governs common carriers (which are primarily governed by the provisions of the Civil Code) provides ...\" **B, C and D are wrong.** **Bar trap:** Article 609 of the Code of Commerce (qualified patrons) was applied subsidiarily.",
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on the law governing common carriers",
+        "excerpt": "The Code of Commerce, which subsidiarily governs common carriers (which are primarily governed by the provisions of the Civil Code) provides:"
+      }
+    },
+    {
+      "id": "q-1461",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Seaworthiness",
+      "prompt": "In Coastwise Lighterage Corp. v. Court of Appeals, why could the carrier not claim extraordinary diligence even though its barge struck an uncharted sunken derelict?",
+      "choices": {
+        "A": "Because the cargo was perishable.",
+        "B": "Because the barge was overloaded.",
+        "C": "Because the consignee rejected the shipment.",
+        "D": "Because it sailed with an unlicensed patron, contrary to Article 609 of the Code of Commerce, placing a person of questionable navigational skill at the helm."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[E]mbarking on a voyage with an unlicensed patron violates this rule. It cannot safely claim to have exercised extraordinary diligence, by placing a person whose navigational skills are questionable, at the helm.\" **A, B and C** were not the reasons. **Bar trap:** a licensed patron is presumed to know the safe routes.",
+      "caseIds": [
+        "case-0147"
+      ],
+      "source": {
+        "caseTitle": "Coastwise Lighterage Corporation v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 114167",
+        "url": "https://lawphil.net/judjuris/juri1995/jul1995/gr_114167_1995.html",
+        "part": "Resolution, first issue, on the unlicensed patron",
+        "excerpt": "Clearly, petitioner Coastwise Lighterage's embarking on a voyage with an unlicensed patron violates this rule. It cannot safely claim to have exercised extraordinary diligence, by placing a person whose navigational skills are questionable, at the helm of the vessel which eventually met the fateful accident."
       }
     }
   ]
