@@ -16,6 +16,21 @@
       "ruling": "The petition was denied, though on different grounds from the Court of Appeals. (1) Cendana is a common carrier. Article 1732 makes no distinction between one whose principal business is carrying goods and one who does it only as a sideline; between regular, scheduled service and occasional, unscheduled service; or between a carrier serving the general public and one serving only a narrow segment of it. The concept coincides with \"public service\" under the Public Service Act. A certificate of public convenience is not needed for liability as a common carrier; holding otherwise would reward non-compliance. (2) But he is not liable. The list of exempting causes in Article 1734 is closed, so a hijacking falls under Article 1735, which presumes the carrier at fault unless it proves extraordinary diligence. Under Article 1745(6), a carrier remains liable even for thieves and robbers, except those who act with grave or irresistible threat, violence or force; that is where the duty of extraordinary diligence reaches its limit. Here the armed robbers kidnapped the driver and helper, so the loss was a fortuitous event beyond the carrier's control. Extraordinary diligence did not require hiring a guard to fight brigands, and common carriers are not absolute insurers.",
       "keyDoctrine": "Under Article 1732, a common carrier includes one who carries goods for compensation as a sideline, occasionally, or for a narrow segment of the public; no certificate of public convenience is needed for liability. The exempting causes in Article 1734 are a closed list; any other cause of loss falls under Article 1735's presumption of fault, rebuttable only by proof of extraordinary diligence. The duty of extraordinary diligence ends where goods are lost to robbers acting with grave or irresistible threat, violence or force (cf. Art. 1745(6)); a common carrier is not an absolute insurer.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1988/dec1988/gr_l-47822_1988.html"
+    },
+    {
+      "id": "case-0109",
+      "status": "draft",
+      "name": "Planters Products, Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 101503",
+      "year": 1993,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Planters Products bought urea fertilizer from Mitsubishi, which shipped it in bulk from Alaska to La Union on the M/V \"Sun Plum,\" owned by Kyosei Kisen Kabushiki Kaisha (KKKK), under a time charter-party between Mitsubishi and KKKK. The charterer's stevedores loaded the fertilizer; the hatches were sealed with iron lids and tarpaulins throughout the voyage. Under an F.I.O.S. clause, the consignee itself unloaded the cargo over eleven days, with scoops and dump trucks, in windy, sandy and occasionally rainy conditions. A survey showed a shortage of about 106 metric tons and some fertilizer contaminated with dirt. The trial court held the carrier liable; the Court of Appeals reversed, treating the vessel as a private carrier because of the charter-party.",
+      "issue": "Does a charter-party make a common carrier a private one, removing the presumption of negligence? If not, did the carrier overcome the presumption?",
+      "ruling": "The petition was dismissed, though not on the Court of Appeals' reasoning. A charter-party is either a contract of affreightment (a time or voyage charter of the vessel only) or a charter by demise or bareboat charter (the whole vessel with its command, possession and crew). A common carrier remains a common carrier in a time or voyage charter, because the shipowner keeps possession and control of the ship through its own master and crew; only a bareboat or demise charter makes it private, for that voyage. Common carriers must observe extraordinary diligence and are presumed negligent for lost or damaged goods; private carriers need only ordinary diligence, and the claimant must prove their negligence. Home Insurance v. American Steamship was distinguished. Still, the carrier overcame the presumption by clear and convincing proof: the holds were cleaned and sealed and stayed sealed, and the hull was sound. The loss came from the inherent character of the soluble bulk fertilizer and the unloading by the consignee under the F.I.O.S. clause, in bad weather, risks the shipper bears.",
+      "keyDoctrine": "A common carrier remains a common carrier despite a time or voyage charter (a charter of the vessel only), since the shipowner keeps possession and control through its master and crew; it becomes a private carrier only under a bareboat or demise charter, for that voyage. Common carriers must observe extraordinary diligence and are presumed negligent for lost or damaged goods; private carriers need only ordinary diligence and are not presumed negligent. The presumption may be overcome by proof of extraordinary diligence or of an exempting cause such as the character of the goods or defects in packing (Art. 1734).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html"
     }
   ],
   "questions": [
@@ -224,6 +239,214 @@
         "url": "https://lawphil.net/judjuris/juri1988/dec1988/gr_l-47822_1988.html",
         "part": "Decision, on the carrier's liability for the hijacked cargo",
         "excerpt": "We believe and so hold that the limits of the duty of extraordinary diligence in the vigilance over the goods carried are reached where the goods are lost as a result of a robbery which is attended by \"grave or irresistible threat, violence or force.\""
+      }
+    },
+    {
+      "id": "q-1189",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A shipping company that ordinarily carries goods for anyone chartered one of its vessels to a single shipper for a voyage, under a time charter-party; the company's own master and crew sailed the ship. When part of the cargo was found short on arrival, the company argued that the charter made it a private carrier, so it is not presumed negligent. Is the argument correct? Distinguish the kinds of charter-parties in your answer.",
+      "suggestedAnswer": {
+        "answer": "No. A charter-party is either (a) a contract of affreightment, the use of shipping space, which may be a time charter (for a fixed period) or a voyage charter (for a single voyage), or (b) a charter by demise or bareboat charter, where the whole vessel is let with its command, possession and control, including the master and crew. A common carrier remains a common carrier in a time or voyage charter, because the charter is limited to the ship and the shipowner keeps possession and control through its own master and crew. Only in a bareboat or demise charter does a common carrier become private, for that voyage.",
+        "legalBasis": "In Planters Products, Inc. v. Court of Appeals, \"a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned.\"",
+        "application": "The company's own master and crew ran the ship under a time charter, so it stayed a common carrier and is presumed negligent.",
+        "conclusion": "The argument is wrong. **Bar trap:** who controls the vessel and crew decides; a single shipper chartering the ship does not by itself make the carrier private."
+      },
+      "keyPoints": [
+        "Contract of affreightment: time charter or voyage charter",
+        "Charter by demise or bareboat: vessel with command, possession and crew",
+        "Time or voyage charter: carrier remains common",
+        "Bareboat or demise: carrier becomes private for that voyage",
+        "Shipowner's control through master and crew decides"
+      ],
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on whether a charter-party makes a common carrier private",
+        "excerpt": "Charter parties are of two types: (a) contract of affreightment which involves the use of shipping space on vessels leased by the owner in part or as a whole, to carry goods for others; and, (b) charter by demise or bareboat charter, by the terms of which the whole vessel is let to the charterer with a transfer to him of its entire command and possession and consequent control over its navigation, including the master and the crew, who are his servants. Contract of affreightment may either be time charter, wherein the vessel is leased to the charterer for a fixed period of time, or voyage charter, wherein the ship is leased for a single voyage. … It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned. Indubitably, a shipowner in a time or voyage charter retains possession and control of the ship, although her holds may, for the moment, be the property of the charterer."
+      }
+    },
+    {
+      "id": "q-1190",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Distinguish a common carrier from a private carrier as to (a) the diligence required and (b) the burden of proving negligence when goods are lost. In a suit against a common carrier for lost goods, what must the shipper first prove? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Common carriers must observe extraordinary diligence in the vigilance over the goods; for private carriers, ordinary diligence suffices. (b) In case of loss, destruction or deterioration, common carriers are presumed at fault and must prove otherwise; no such presumption applies to private carriers, so whoever alleges damage must prove the carrier's negligence. Against a common carrier, the shipper or consignee first proves the shipment and its loss or damage while in the carrier's actual or constructive possession; the burden then shifts to the carrier to prove extraordinary diligence, a fortuitous event, or some other circumstance inconsistent with liability.",
+        "legalBasis": "In Planters Products v. Court of Appeals, \"common carriers ... should observe extraordinary diligence ... In the case of private carriers, however, the exercise of ordinary diligence in the carriage of goods will suffice. Moreover, in the case of loss, destruction or deterioration of the goods, common carriers are presumed to have been at fault ... On the contrary, no such presumption applies to private carriers.\" \"[T]he shipper or consignee should first prove the fact of shipment and its consequent loss or damage while the same was in the possession, actual or constructive, of the carrier. Thereafter, the burden of proof shifts.\"",
+        "application": "Whether a carrier is common or private thus decides both the standard of care and who must prove negligence.",
+        "conclusion": "As stated. **Bar trap:** the shipper's initial burden is light (shipment and loss); the heavy burden of proving diligence falls on the common carrier."
+      },
+      "keyPoints": [
+        "Common carrier: extraordinary diligence",
+        "Private carrier: ordinary diligence",
+        "Common carrier presumed at fault; private carrier not",
+        "Shipper first proves shipment and loss in the carrier's possession",
+        "Burden then shifts to the carrier"
+      ],
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on the diligence required and the burden of proof",
+        "excerpt": "Article 1733 of the New Civil Code mandates that common carriers, by reason of the nature of their business, should observe extraordinary diligence in the vigilance over the goods they carry. In the case of private carriers, however, the exercise of ordinary diligence in the carriage of goods will suffice. Moreover, in the case of loss, destruction or deterioration of the goods, common carriers are presumed to have been at fault or to have acted negligently, and the burden of proving otherwise rests on them. On the contrary, no such presumption applies to private carriers, for whosoever alleges damage to or deterioration of the goods carried has the onus of proving that the cause was the negligence of the carrier. … In an action for recovery of damages against a common carrier on the goods shipped, the shipper or consignee should first prove the fact of shipment and its consequent loss or damage while the same was in the possession, actual or constructive, of the carrier. Thereafter, the burden of proof shifts to respondent to prove that he has exercised extraordinary diligence required by law or that the loss, damage or deterioration of the cargo was due to fortuitous event, or some other circumstances inconsistent with its liability."
+      }
+    },
+    {
+      "id": "q-1191",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's shipping line ordinarily carries cargo for the public. (a) She leases one of her ships to Ben's company for a single voyage; Ana's captain and crew sail it. (b) In another deal, she leases a ship to Carla's company for a year, turning over the whole vessel; Carla's company hires its own captain and crew and controls the navigation. In each voyage, cargo is damaged. Is Ana's line a common carrier in each, and who bears the burden of proving negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Ana's line remains a common carrier: a voyage charter is limited to the ship, and Ana keeps possession and control through her own master and crew, so her line is presumed negligent and must prove extraordinary diligence. (b) It becomes a private carrier for that charter: a bareboat or demise charter includes both the vessel and its crew, with command and control passing to the charterer, so no presumption arises against Ana's line, and the claimant must prove negligence.",
+        "legalBasis": "In Planters Products v. Court of Appeals, \"a public carrier shall remain as such ... provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private.\" For private carriers, \"no such presumption applies ... whosoever alleges damage ... has the onus of proving that the cause was the negligence of the carrier.\"",
+        "application": "(a) Ana controls the ship. (b) Carla's company controls the ship and crew.",
+        "conclusion": "(a) Common carrier, presumed negligent; (b) private carrier, no presumption. **Bar trap:** the length of the charter is not decisive; whether the crew and control pass to the charterer is."
+      },
+      "keyPoints": [
+        "Voyage or time charter: carrier stays common",
+        "Bareboat charter with crew and control: carrier becomes private",
+        "Common carrier: presumption of negligence",
+        "Private carrier: claimant proves negligence"
+      ],
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on whether a charter-party makes a common carrier private",
+        "excerpt": "It is therefore imperative that a public carrier shall remain as such, notwithstanding the charter of the whole or portion of a vessel by one or more persons, provided the charter is limited to the ship only, as in the case of a time-charter or voyage-charter. It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned."
+      }
+    },
+    {
+      "id": "q-1192",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Dino shipped bulk sugar on a common carrier's vessel. The carrier proved that the holds were cleaned and sealed before the voyage, the seals stayed intact, and the hull was sound. Under the contract, Dino's own stevedores unloaded the cargo over several rainy, windy days, carrying it in open trucks to his warehouse; part of it was lost or wet. In another shipment, Eva's sugar was found wet inside the holds because the carrier's crew left a hatch open during a storm. Is the carrier liable to Dino or to Eva? Explain.",
+      "suggestedAnswer": {
+        "answer": "Not to Dino; yes to Eva. A common carrier is presumed negligent, but it may overcome the presumption by proving extraordinary diligence, or that the loss was due to the character of the goods or defects in packing. The carrier's duty ran from the time the goods were unconditionally placed in its charge until the vessel reached its destination, before unloading by the consignee. Dino's loss arose from the soluble bulk cargo and his own unloading in bad weather, risks the shipper bears. Eva's loss came from the crew's own negligence while the goods were in the carrier's care.",
+        "legalBasis": "In Planters Products v. Court of Appeals, the carrier \"sufficiently overcome, by clear and convincing proof, the prima facie presumption of negligence\": the hatches were sealed and the hull sound. The carrier's period of diligence ran \"from the time the cargo was unconditionally placed in its charge ... up to and until the vessel reached its destination and its hull was reexamined by the consignee, but prior to unloading,\" given the F.I.O.S. clause. \"[B]ulk shipment of highly soluble goods like fertilizer carries with it the risk of loss or damage ... This is a risk the shipper or the owner of the goods has to face.\"",
+        "application": "Dino's loss occurred during his own unloading and from the goods' nature; Eva's occurred through the crew's fault in transit.",
+        "conclusion": "Carrier not liable to Dino; liable to Eva. **Bar trap:** under an F.I.O.S. clause the consignee's unloading is at its own risk, but the carrier still answers for losses caused by its crew during the voyage."
+      },
+      "keyPoints": [
+        "Presumption rebutted by clear and convincing proof of extraordinary diligence",
+        "Sealed holds and sound hull",
+        "F.I.O.S.: loading and unloading by the charterer, at its risk",
+        "Character of the goods and packing: shipper's risk",
+        "Crew's negligence in transit: carrier liable"
+      ],
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on whether the carrier overcame the presumption of negligence",
+        "excerpt": "To our mind, respondent carrier has sufficiently overcome, by clear and convincing proof, the prima facie presumption of negligence. … The period during which private respondent was to observe the degree of diligence required of it as a public carrier began from the time the cargo was unconditionally placed in its charge after the vessel's holds were duly inspected and passed scrutiny by the shipper, up to and until the vessel reached its destination and its hull was reexamined by the consignee, but prior to unloading. This is clear from the limitation clause agreed upon by the parties in the Addendum to the standard \"GENCON\" time charter-party which provided for an F.I.O.S., meaning, that the loading, stowing, trimming and discharge of the cargo was to be done by the charterer, free from all risk and expense to the carrier. … Indeed, we agree with respondent carrier that bulk shipment of highly soluble goods like fertilizer carries with it the risk of loss or damage. More so, with a variable weather condition prevalent during its unloading, as was the case at bar. This is a risk the shipper or the owner of the goods has to face."
+      }
+    },
+    {
+      "id": "q-1193",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Planters Products v. Court of Appeals, a common carrier becomes a private carrier, insofar as the particular voyage is concerned, when",
+      "choices": {
+        "A": "it carries the goods of only one shipper.",
+        "B": "the vessel is chartered under a time charter.",
+        "C": "the charter includes both the vessel and its crew, as in a bareboat or demise charter.",
+        "D": "the vessel is chartered under a voyage charter."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private.\" **A is wrong:** the Court rejected the U.S. rule on a single shipper. **B and D are wrong:** in a time or voyage charter, the carrier \"shall remain as such.\" **Bar trap:** control of the vessel and crew decides.",
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on whether a charter-party makes a common carrier private",
+        "excerpt": "It is only when the charter includes both the vessel and its crew, as in a bareboat or demise that a common carrier becomes private, at least insofar as the particular voyage covering the charter-party is concerned."
+      }
+    },
+    {
+      "id": "q-1194",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Planters Products v. Court of Appeals, for a private carrier,",
+      "choices": {
+        "A": "extraordinary diligence is required and negligence is presumed.",
+        "B": "ordinary diligence suffices, and whoever alleges damage to the goods must prove the carrier's negligence.",
+        "C": "it is an absolute insurer of the goods.",
+        "D": "the Civil Code's presumption of negligence applies in full."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"In the case of private carriers, however, the exercise of ordinary diligence in the carriage of goods will suffice ... no such presumption applies to private carriers, for whosoever alleges damage to or deterioration of the goods carried has the onus of proving that the cause was the negligence of the carrier.\" **A and D describe common carriers.** **C is wrong:** no carrier is an absolute insurer. **Bar trap:** the classification of the carrier shifts the burden of proof.",
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on the diligence required and the burden of proof",
+        "excerpt": "In the case of private carriers, however, the exercise of ordinary diligence in the carriage of goods will suffice. Moreover, in the case of loss, destruction or deterioration of the goods, common carriers are presumed to have been at fault or to have acted negligently, and the burden of proving otherwise rests on them. On the contrary, no such presumption applies to private carriers, for whosoever alleges damage to or deterioration of the goods carried has the onus of proving that the cause was the negligence of the carrier."
+      }
+    },
+    {
+      "id": "q-1195",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Planters Products v. Court of Appeals, what does an \"F.I.O.S.\" clause in the charter-party mean?",
+      "choices": {
+        "A": "The carrier bears all risk of loading and unloading.",
+        "B": "The loading, stowing, trimming and discharge of the cargo is done by the charterer, free from all risk and expense to the carrier.",
+        "C": "The shipowner waives the presumption of negligence.",
+        "D": "The cargo is fully insured by the carrier."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The clause \"provided for an F.I.O.S., meaning, that the loading, stowing, trimming and discharge of the cargo was to be done by the charterer, free from all risk and expense to the carrier.\" **A is the opposite.** **C and D are wrong:** the clause does neither. **Bar trap:** the carrier's period of diligence ended before the consignee's unloading.",
+      "caseIds": [
+        "case-0109"
+      ],
+      "source": {
+        "caseTitle": "Planters Products, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 101503",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_101503_1993.html",
+        "part": "Decision, on whether the carrier overcame the presumption of negligence",
+        "excerpt": "This is clear from the limitation clause agreed upon by the parties in the Addendum to the standard \"GENCON\" time charter-party which provided for an F.I.O.S., meaning, that the loading, stowing, trimming and discharge of the cargo was to be done by the charterer, free from all risk and expense to the carrier."
       }
     }
   ]
