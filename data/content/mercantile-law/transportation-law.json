@@ -46,6 +46,21 @@
       "ruling": "The petition was dismissed. (1) She is a common carrier. The test is whether the undertaking is part of the business the carrier has held out to the general public as its occupation, not the quantity or extent of the business. She admitted in her answer that she was in the trucking business offering trucks to those with cargo to move, and judicial admissions are conclusive. Following De Guzman, Article 1732 does not distinguish a carrier serving a narrow segment of the public. A contract is what the law defines it to be, not what the parties call it, and she offered no real proof of a lease. (2) The hijacking did not excuse her. Hijacking is not among the exempting causes of Article 1734, so she is presumed negligent under Article 1735 and must prove that the hijackers acted with grave or irresistible threat, violence or force (Art. 1745(6)). Her affidavits did not do so: one was hearsay, another did not describe the hijacking, and an affidavit is not the best evidence when the affiant can testify; the filing of criminal charges did not prove their contents. Her failure to prove extraordinary diligence made the presumption conclusive.",
       "keyDoctrine": "The test of a common carrier is whether the undertaking is part of the business held out to the general public as an occupation, not the quantity or extent of the business; serving only a few customers does not matter (Art. 1732). A contract is what the law defines it to be, not what the parties call it. A hijacking is not an exempting cause under Article 1734; the carrier is presumed negligent and is excused only by proof that the hijackers acted with grave or irresistible threat, violence or force (Art. 1745(6)). Failure to prove extraordinary diligence makes the presumption conclusive.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html"
+    },
+    {
+      "id": "case-0111",
+      "status": "draft",
+      "name": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 111127",
+      "year": 1996,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "The spouses Fabre owned a minibus used mainly to bring school children to and from St. Scholastica's College; their driver, Porfirio Cabil, was hired after a two-week trial. A church group paid them ₱3,000 to take 33 members from Manila to La Union and back. Cabil, on his first trip outside Manila, took a detour, and at night, in the rain, on a dark and slippery road, approached a sharp curve at 50 km/h, where the normal speed was about 20 km/h. The bus skidded, hit a fence and a coconut tree, and overturned. Passenger Amyline Antonio was left permanently paralyzed from the waist down. The trial court and the Court of Appeals held the Fabres and Cabil solidarily liable.",
+      "issue": "(1) Are the Fabres and their driver liable, and on what theory? (2) Were the damages properly awarded?",
+      "ruling": "The decision was affirmed with modification of the damages. The relation of passenger and carrier is contractual, but the act that breaks the contract may also be a tort; either way the question is negligence. Cabil was grossly negligent given the rain, darkness, unfamiliar road and excessive speed. Under Articles 2176 and 2180, this raised a presumption that the Fabres were negligent in selecting and supervising him, which they did not overcome: due diligence in selection requires examining qualifications, experience and record, not just a license, and in supervision, rules and their actual enforcement. The Fabres were also common carriers: under Article 1732, one need not be in the business of public transportation, as carriage done as a sideline or occasionally suffices. As common carriers they owed extraordinary diligence, and under Article 1759 their liability for employees' negligence does not cease on proof of a good father's diligence in selection and supervision. The church group's role in the trip did not excuse them. Moral damages were proper under Article 2219(2) (quasi-delict) or Articles 1764 and 2220 (gross negligence amounting to bad faith). The carrier and driver were solidarily liable since the claim was pleaded on both theories.",
+      "keyDoctrine": "One who carries passengers for compensation, even as a sideline or occasionally, is a common carrier under Article 1732. The contract of carriage may be breached by an act that is also a tort. A common carrier's liability for its employees' negligence toward passengers does not cease upon proof of a good father's diligence in their selection and supervision (Art. 1759). Due diligence in selection requires examining qualifications, experience and record, not merely a license; in supervision, rules and their actual enforcement. Moral damages in carriage may rest on gross negligence amounting to bad faith (Arts. 1764, 2220). Carrier and driver may be solidarily liable where the claim is pleaded both in contract and in quasi-delict.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html"
     }
   ],
   "questions": [
@@ -669,6 +684,212 @@
         "url": "https://lawphil.net/judjuris/juri1993/apr1993/gr_101089_1993.html",
         "part": "Decision, on whether the hijacking was a force majeure",
         "excerpt": "The presumption of negligence was raised against petitioner. It was petitioner's burden to overcome it. Thus, contrary to her assertion, private respondent need not introduce any evidence to prove her negligence. Her own failure to adduce sufficient proof of extraordinary diligence made the presumption conclusive against her."
+      }
+    },
+    {
+      "id": "q-1203",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Spouses who own a minibus used mainly as a school service accepted a one-time payment from a church group to take its members on an out-of-town trip. Their driver's gross negligence caused an accident that paralyzed a passenger. The spouses argue that (1) they are not common carriers because they are not in the business of public transportation, and (2) in any event they exercised the diligence of a good father of a family in selecting and supervising their driver. Are these defenses valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. (1) One need not be engaged in the business of public transportation for the Civil Code provisions on common carriers to apply; Article 1732 makes no distinction for carriage done only as a sideline or on an occasional basis. (2) As common carriers, they owe extraordinary diligence for the safety of passengers, and under Article 1759 their liability for the death of or injuries to passengers caused by their employees' negligence does not cease upon proof that they exercised the diligence of a good father of a family in selecting and supervising them.",
+        "legalBasis": "In Fabre, Jr. v. Court of Appeals, \"[p]etitioners, the Fabres, did not have to be engaged in the business of public transportation for the provisions of the Civil Code on common carriers to apply to them.\" \"As common carriers, the Fabres were found to exercise 'extraordinary diligence' for the safe transportation of the passengers to their destination. This duty of care is not excused by proof that they exercise the diligence of a good father of the family in the selection and supervision of their employee.\" Article 1759: this liability \"does not cease upon proof that they exercised all the diligence of a good father of a family.\"",
+        "application": "The spouses carried passengers for compensation on this trip, and the driver's gross negligence injured a passenger.",
+        "conclusion": "Both defenses fail. **Bar trap:** the good-father defense works for an employer in quasi-delict (Art. 2180), but not for a common carrier sued for injuries to passengers (Art. 1759)."
+      },
+      "keyPoints": [
+        "No need to be in the public transportation business",
+        "Sideline or occasional carriage counts (Art. 1732)",
+        "Extraordinary diligence for passengers' safety",
+        "Art. 1759: good-father diligence is no defense for a carrier",
+        "Contrast with Art. 2180 in quasi-delict"
+      ],
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on the Fabres' liability as common carriers",
+        "excerpt": "As already stated, this case actually involves a contract of carriage. Petitioners, the Fabres, did not have to be engaged in the business of public transportation for the provisions of the Civil Code on common carriers to apply to them. … As common carriers, the Fabres were found to exercise \"extraordinary diligence\" for the safe transportation of the passengers to their destination. This duty of care is not excused by proof that they exercise the diligence of a good father of the family in the selection and supervision of their employee. As Art. 1759 of the Code provides: Common carriers are liable for the death of or injuries to passengers through the negligence or willful acts of the former's employees although such employees may have acted beyond the scope of their authority or in violation of the orders of the common carriers. This liability of the common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees."
+      }
+    },
+    {
+      "id": "q-1204",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "(a) What does due diligence in the selection and in the supervision of employees require, according to Fabre v. Court of Appeals? (b) The bus owners in that case showed that their driver held a professional license and had passed a two-week trial in which he was tested on remembering the names of school children. Did they prove due diligence for a long-distance trip? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Due diligence in selection is not satisfied by finding that the applicant has a professional driver's license; the employer must also examine his qualifications, experience and record of service. Due diligence in supervision requires formulating rules and regulations, issuing proper instructions, and actually implementing and monitoring consistent compliance. (b) No. The tests were irrelevant to long-distance driving, the driver had only driven school children in Metro Manila, and the trip was his first outside it; the mere existence of hiring procedures cannot casually overturn the presumption of the employer's negligence.",
+        "legalBasis": "In Fabre, Jr. v. Court of Appeals, \"[d]ue diligence in selection of employees is not satisfied by finding that the applicant possessed a professional driver's license. The employer should also examine the applicant for his qualifications, experience and record of service. Due diligence in supervision, on the other hand, requires the formulation of rules and regulations for the guidance of employees and issuance of proper instructions as well as actual implementation and monitoring of consistent compliance with the rules.\" \"The existence of hiring procedures and supervisory policies cannot be casually invoked to overturn the presumption of negligence on the part of an employer.\"",
+        "application": "The owners' screening tested matters unrelated to safe long-distance driving.",
+        "conclusion": "They did not prove due diligence. **Bar trap:** a license proves only minimum competence; the employer must check fitness for the actual task."
+      },
+      "keyPoints": [
+        "Selection: qualifications, experience and record, not just a license",
+        "Supervision: rules, instructions, actual implementation and monitoring",
+        "Tests must be relevant to the task",
+        "Hiring procedures cannot casually overturn the presumption"
+      ],
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on negligence and the employer's diligence in selection and supervision",
+        "excerpt": "Due diligence in selection of employees is not satisfied by finding that the applicant possessed a professional driver's license. The employer should also examine the applicant for his qualifications, experience and record of service. Due diligence in supervision, on the other hand, requires the formulation of rules and regulations for the guidance of employees and issuance of proper instructions as well as actual implementation and monitoring of consistent compliance with the rules. In the case at bar, the Fabres, in allowing Cabil to drive the bus to La Union, apparently did not consider the fact that Cabil had been driving for school children only, from their homes to the St. Scholastica's College in Metro Manila. … The existence of hiring procedures and supervisory policies cannot be casually invoked to overturn the presumption of negligence on the part of an employer."
+      }
+    },
+    {
+      "id": "q-1205",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana owns a van she uses for her family. (a) A neighbor's group pays her ₱2,000 to drive them and their bags to a provincial wedding; on the way, her careless driving injures a passenger. (b) On another occasion she drives her own cousins to the same province for free as a family favor, and an accident happens through her careless driving. Which provisions on liability apply to her in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a), the rules on common carriers apply: one need not be engaged in the business of public transportation, and carriage for compensation, even occasionally or as a sideline, makes one a common carrier under Article 1732, so Ana owed extraordinary diligence to her passengers. In (b), she carried her cousins without compensation as a favor, so she is not a common carrier under Article 1732; her liability, if any, would rest on ordinary negligence (quasi-delict), not on the rules for common carriers.",
+        "legalBasis": "In Fabre, Jr. v. Court of Appeals, \"[p]etitioners ... did not have to be engaged in the business of public transportation for the provisions of the Civil Code on common carriers to apply to them,\" since Article 1732 covers those who carry passengers \"for compensation\" and makes no distinction for carriage \"only as an ancillary activity\" or \"on an occasional, episodic or unscheduled basis.\"",
+        "application": "(a) A paid trip for others. (b) A free family favor.",
+        "conclusion": "(a) Common-carrier rules; (b) not common-carrier rules. **Bar trap:** compensation is an element of Article 1732; a free ride is not common carriage, even if the trip is the same."
+      },
+      "keyPoints": [
+        "Common carriers carry for compensation (Art. 1732)",
+        "Occasional or sideline carriage counts",
+        "Paid trip: extraordinary diligence",
+        "Free favor: not common carriage"
+      ],
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on the Fabres' liability as common carriers",
+        "excerpt": "Petitioners, the Fabres, did not have to be engaged in the business of public transportation for the provisions of the Civil Code on common carriers to apply to them. As this Court has held: Art. 1732. Common carriers are persons, corporations, firms or associations engaged in the business of carrying or transporting passengers or goods or both, by land, water, or air for compensation, offering their services to the public. The above article makes no distinction between one whose principal business activity is the carrying of persons or goods or both, and one who does such carrying only as an ancillary activity (in local idiom, as \"a sideline\"). Article 1732 also carefully avoids making any distinction between a person or enterprise offering transportation service on a regular or scheduled basis and one offering such service on an occasional, episodic or unscheduled basis."
+      }
+    },
+    {
+      "id": "q-1206",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben, a passenger, was injured when the jeepney he rode collided with a truck because of the negligence of both drivers. (a) Ben sued the jeepney owner, its driver, and the truck's owner and driver, alleging both breach of contract of carriage and quasi-delict. (b) Carla, injured in a similar collision, sued the jeepney owner and its driver strictly and only for breach of contract of carriage. Who may be held solidarily liable in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) All four may be held jointly and severally liable, because their separate and distinct acts concurred to produce the same injury, and Ben may plead alternative causes of action and join all parties who may be liable, so long as he does not recover twice. (b) Only the jeepney owner (the carrier) is liable on the contract; the driver cannot be held jointly and severally liable with the carrier in an action based exclusively on breach of the contract of carriage, since the contract is between the carrier and the passenger.",
+        "legalBasis": "In Fabre, Jr. v. Court of Appeals, in collisions caused by both drivers' negligence, \"the bus company, its driver, the operator of the other vehicle and the driver of the vehicle were jointly and severally held liable.\" Philippine Rabbit exonerated the driver \"because that case was expressly tried and decided exclusively on the theory of culpa contractual,\" as \"[t]he driver cannot be held jointly and severally liable with carrier in case of breach of the contract of carriage.\" Plaintiffs may \"allege alternative causes of action and join as many parties as may be liable ... so long as [they] do not recover twice.\"",
+        "application": "(a) Ben pleaded both theories against everyone. (b) Carla relied on contract alone.",
+        "conclusion": "(a) All four solidarily; (b) the carrier only. **Bar trap:** how the claim is pleaded matters; a purely contractual suit does not reach the driver."
+      },
+      "keyPoints": [
+        "Concurrent negligence of both drivers",
+        "Carrier, driver, other owner and driver solidarily liable",
+        "Alternative causes of action allowed, no double recovery",
+        "Purely contractual suit: driver not solidarily liable with carrier"
+      ],
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on the solidary liability of carrier and driver",
+        "excerpt": "The same rule of liability was applied in situations where the negligence of the driver of the bus on which plaintiff was riding concurred with the negligence of a third party who was the driver of another vehicle, thus causing an accident. In Anuran v. Buño, Batangas Laguna Tayabas Bus Co. v. Intermediate Appellate Court, and Metro Manila Transit Corporation v. Court of Appeals, the bus company, its driver, the operator of the other vehicle and the driver of the vehicle were jointly and severally held liable to the injured passenger or the latters' heirs. … It is true that in Philippine Rabbit Bus Lines, Inc. v. Court of Appeals this Court exonerated the jeepney driver from liability to the injured passengers and their families while holding the owners of the jeepney jointly and severally liable, but that is because that case was expressly tried and decided exclusively on the theory of culpa contractual. … As in the case of BLTB, private respondents in this case and her coplaintiffs did not stake out their claim against the carrier and the driver exclusively on one theory, much less on that of breach of contract alone. After all, it was permitted for them to allege alternative causes of action and join as many parties as may be liable on such causes of action so long as private respondent and her coplaintiffs do not recover twice for the same injury."
+      }
+    },
+    {
+      "id": "q-1207",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Article 1759 of the Civil Code, as applied in Fabre v. Court of Appeals, the liability of common carriers for injuries to passengers caused by their employees' negligence",
+      "choices": {
+        "A": "ceases upon proof that they exercised the diligence of a good father of a family in selecting and supervising their employees.",
+        "B": "does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees.",
+        "C": "applies only if the employees acted within the scope of their authority.",
+        "D": "applies only to carriers engaged in public transportation as their main business."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Article 1759: \"This liability of the common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees.\" **A is the opposite.** **C is wrong:** they are liable \"although such employees may have acted beyond the scope of their authority.\" **D is wrong:** the Fabres \"did not have to be engaged in the business of public transportation.\" **Bar trap:** compare Article 2180, where good-father diligence is a defense.",
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on the Fabres' liability as common carriers",
+        "excerpt": "Common carriers are liable for the death of or injuries to passengers through the negligence or willful acts of the former's employees although such employees may have acted beyond the scope of their authority or in violation of the orders of the common carriers. This liability of the common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees."
+      }
+    },
+    {
+      "id": "q-1208",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Fabre v. Court of Appeals, due diligence in the selection of a driver is",
+      "choices": {
+        "A": "satisfied once the applicant shows a professional driver's license.",
+        "B": "not satisfied by a professional driver's license alone; the employer must also examine the applicant's qualifications, experience and record of service.",
+        "C": "unnecessary for a family-owned business.",
+        "D": "shown by the mere existence of written hiring procedures."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Due diligence in selection of employees is not satisfied by finding that the applicant possessed a professional driver's license. The employer should also examine the applicant for his qualifications, experience and record of service.\" **A is the point rejected.** **C is wrong:** no such exception. **D is wrong:** \"[t]he existence of hiring procedures ... cannot be casually invoked to overturn the presumption.\" **Bar trap:** supervision also requires actual enforcement of rules.",
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on negligence and the employer's diligence in selection",
+        "excerpt": "Due diligence in selection of employees is not satisfied by finding that the applicant possessed a professional driver's license. The employer should also examine the applicant for his qualifications, experience and record of service."
+      }
+    },
+    {
+      "id": "q-1209",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Fabre v. Court of Appeals, on the theory of breach of contract of carriage, what authorized the award of moral damages to the injured passenger?",
+      "choices": {
+        "A": "Article 1764, in relation to Article 2220, since the driver's gross negligence amounted to bad faith.",
+        "B": "The mere fact of injury in a contract of carriage.",
+        "C": "The death of a passenger.",
+        "D": "A stipulation in the contract with the church group."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"On the theory that petitioners are liable for breach of contract of carriage, the award of moral damages is authorized by Art. 1764, in relation to Art. 2220, since Cabil's gross negligence amounted to bad faith.\" Viewed as quasi-delict, Article 2219(2) applied. **B is wrong:** injury alone is not enough in contract. **C is wrong:** no passenger died. **D is wrong.** **Bar trap:** the same facts supported moral damages on both theories.",
+      "caseIds": [
+        "case-0111"
+      ],
+      "source": {
+        "caseTitle": "Fabre, Jr., et al. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 111127",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_111127_1996.html",
+        "part": "Decision, on the award of moral damages",
+        "excerpt": "Viewed as an action for quasi delict, this case falls squarely within the purview of Art. 2219(2) providing for the payment of moral damages in cases of quasi delict. On the theory that petitioners are liable for breach of contract of carriage, the award of moral damages is authorized by Art. 1764, in relation to Art. 2220, since Cabil's gross negligence amounted to bad faith."
       }
     }
   ]
