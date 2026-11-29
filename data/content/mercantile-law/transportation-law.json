@@ -1021,6 +1021,21 @@
       "ruling": "Yes; the petition was denied. (1) A stipulation requiring a formal claim within a set period is valid and a condition precedent to suit, but the shipper's diligent follow-ups and FedEx's evasive run-around meant that the 45-day requirement was substantially complied with; under Article 1186, a condition is deemed fulfilled when the obligor voluntarily prevents its fulfillment (as in PAL v. CA). The two-year period to sue was also met. (2) A common carrier's extraordinary responsibility lasts until delivery to the consignee or the person who has a right to receive the goods; it must ascertain the recipient's identity, and failing to deliver to the designated recipient is a failure to deliver, so the goods are deemed lost. Delivery to an unidentified neighbor shown only by an internal code is no proof of extraordinary diligence. (3) The waybill's prohibition is on money; negotiable instruments are only examples, and checks with named payees, being order instruments needing indorsement, are not legal tender nor \"negotiable instruments equivalent to cash.\" The air waybill is a contract of adhesion whose ambiguities are construed strictly against the carrier, so shipping the checks did not breach it.",
       "keyDoctrine": "A stipulated period for filing a formal claim is a valid condition precedent, but it is deemed fulfilled (substantial compliance) when the carrier's own run-around prevents timely filing (Art. 1186). A carrier's extraordinary responsibility lasts until delivery to the consignee or the person who has a right to receive the goods; it must ascertain the recipient's identity, and delivery to anyone else is a failure to deliver, making the goods lost. Ambiguities in an air waybill, a contract of adhesion, are construed against the carrier; checks payable to named payees are not \"money\" or \"negotiable instruments equivalent to cash.\"",
       "sourceUrl": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html"
+    },
+    {
+      "id": "case-0176",
+      "status": "draft",
+      "name": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+      "grNumber": "G.R. No. 149019",
+      "year": 2006,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "facts": "Delsan's tanker MT Larusan carried diesel oil from Bataan to Caltex's bulk depot in Bacolod City. While the oil was being pumped ashore, unknown persons cut the vessel's port bow mooring line; the vessel drifted, broke the hose connection and spilled oil into the sea. The crew signaled only a \"red light\" (which meant pumping was finished) and blew a whistle over 2 km away, and did not send anyone ashore, claiming no boat was available. The shore tender, unaware, left the storage tank gate valve open, and oil already pumped into the shore tank flowed back. American Home Assurance paid Caltex for the spillage and the backflow and sued Delsan as subrogee. The trial court and the Court of Appeals held Delsan liable.",
+      "issue": "(1) Was the loss partly due to Caltex's contributory negligence, exempting Delsan? (2) Had the oil that backflowed already been delivered to Caltex?",
+      "ruling": "The petition was denied. (1) Common carriers are presumed negligent when goods are lost, and must prove extraordinary diligence or an Article 1734 cause to be exempt. Delsan failed to prove Caltex's contributory negligence: the proximate cause was the severed mooring line and the shore tender's not closing the valve, which the vessel's crew should have prevented by promptly informing him; a red light and a distant whistle, not the agreed signal, were insufficient, and the lack of a boat was a lame excuse. (2) The cargo was still in Delsan's custody, since the discharge was not yet finished when the backflow occurred; there was no actual delivery. The carrier's extraordinary responsibility lasts until actual or constructive delivery to the consignee or the person entitled to receive the goods; until then it must guard and preserve them. Proof of delivery in good order and arrival in bad order makes a prima facie case, and the carrier must prove that the loss was due to an excepted cause.",
+      "keyDoctrine": "A carrier's extraordinary responsibility continues until the goods are actually or constructively delivered to the consignee; cargo still being discharged remains in the carrier's custody, so oil that flows back from the consignee's shore tank before discharge is complete is the carrier's loss. To be exempt, the carrier must prove one of the Article 1734 causes, including the shipper's act or omission; a crew that fails to promptly warn the consignee's personnel of a danger cannot blame them for the resulting loss.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html"
     }
   ],
   "questions": [
@@ -15202,6 +15217,215 @@
         "url": "https://lawphil.net/judjuris/juri2018/jun2018/gr_199455_2018.html",
         "part": "Decision, on contracts of adhesion",
         "excerpt": "Although not automatically void, any ambiguity in a contract of adhesion is construed strictly against the party that prepared it. Accordingly, the prohibition against transporting money must be restrictively construed against petitioner and liberally for respondents."
+      }
+    },
+    {
+      "id": "q-1658",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "A tanker was pumping diesel oil into a consignee's shore tank when its mooring line was cut and its hose connection broke. Because the shore valve was left open, oil already pumped into the shore tank flowed back out and was lost. The carrier argues that the oil that had entered the shore tank was already delivered to the consignee, so its loss is the consignee's. Is the carrier correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The extraordinary responsibility of a common carrier lasts from the time the goods are unconditionally placed in its possession for transportation until they are delivered, actually or constructively, to the consignee or the person who has the right to receive them. The discharge of the oil had not been finished when the backflow occurred, so the cargo was still in the carrier's custody and there was no actual delivery to the consignee. Until delivery, the carrier still has the duty to guard and preserve the goods, a duty incident to its having them transported. The loss from the backflow is therefore the carrier's.",
+        "legalBasis": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., \"[s]ince the discharging of the cargo into the depot has not yet been completed at the time of the spillage when the backflow occurred, there is no reason to imply that there was actual delivery of the cargo to the consignee,\" and \"Delsan still has the duty to guard and to preserve the cargo.\"",
+        "application": "Discharge was incomplete; the oil was still in the carrier's custody.",
+        "conclusion": "The carrier is wrong and is liable. **Bar trap:** goods entering the consignee's tank mid-discharge are not yet delivered."
+      },
+      "keyPoints": [
+        "Responsibility until actual or constructive delivery",
+        "Discharge not yet finished",
+        "Cargo still in the carrier's custody",
+        "No actual delivery",
+        "Duty to guard and preserve the goods"
+      ],
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on whether the backflowed oil had been delivered",
+        "excerpt": "It had been settled that the subject cargo was still in the custody of Delsan because the discharging thereof has not yet been finished when the backflow occurred. Since the discharging of the cargo into the depot has not yet been completed at the time of the spillage when the backflow occurred, there is no reason to imply that there was actual delivery of the cargo to the consignee. Delsan is straining the issue by insisting that when the diesel oil entered into the tank of Caltex on shore, there was legally, at that moment, a complete delivery thereof to Caltex. To be sure, the extraordinary responsibility of common carrier lasts from the time the goods are unconditionally placed in the possession of, and received by, the carrier for transportation until the same are delivered, actually or constructively, by the carrier to the consignee, or to a person who has the right to receive them. The discharging of oil products to Caltex Bulk Depot has not yet been finished, Delsan still has the duty to guard and to preserve the cargo. The carrier still has in it the responsibility to guard and preserve the goods, a duty incident to its having the goods transported."
+      }
+    },
+    {
+      "id": "q-1659",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "When a tanker's mooring line was cut during unloading, its crew signaled only a red light (which meant pumping was finished) and blew a whistle from more than 2 km away, and sent no one ashore, saying no boat was available. The consignee's shore tender, unaware, left the tank valve open, and oil flowed back. The carrier argues that the loss was caused by the act or omission of the shipper-owner (Article 1734(3)) through its shore tender. Is the carrier exempt? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Common carriers are presumed at fault when the goods are lost, and to be exempt the carrier must prove one of the causes in Article 1734, including the act or omission of the shipper or owner. The carrier failed to prove the consignee's negligence. The crew should have promptly informed the shore tender that the mooring line had been cut; the lack of a boat was a lame excuse. A red light was not a sufficient warning, since it only meant that pumping was finished, and a whistle at that distance was neither adequate nor the agreed signal. The shore tender learned what happened only because the consignee's own gauger and surveyor went aboard to inquire. The carrier must bear the loss.",
+        "legalBasis": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., \"[t]he crew of the vessel should have exerted utmost effort to immediately inform the shore tender that the port bow mooring line was severed,\" and \"Delsan, as the owner of the vessel, was obliged to prove that the loss was caused by one of the excepted causes if it were to seek exemption from responsibility.\"",
+        "application": "The crew's inadequate warning, not the consignee's fault.",
+        "conclusion": "Not exempt. **Bar trap:** the carrier cannot blame the consignee for a mistake caused by the carrier's own failure to warn."
+      },
+      "keyPoints": [
+        "Presumption of the carrier's fault",
+        "Carrier must prove an Art. 1734 cause",
+        "Crew should have promptly warned the shore tender",
+        "Red light and distant whistle insufficient",
+        "Lack of a boat is a lame excuse"
+      ],
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on the claimed contributory negligence of the consignee",
+        "excerpt": "As we see it, the crew of the vessel should have promptly informed the shore tender that the port mooring line was cut off. However, Delsan did not do so on the lame excuse that there was no available banca. As it is, Delsan's personnel signaled a \"red light\" which was not a sufficient warning because such signal only meant that the pumping of diesel oil had been finished. Neither did the blowing of whistle suffice considering the distance of more than 2 kilometers between the vessel and the Caltex Bulk Depot, aside from the fact that it was not the agreed signal. Had the gauger and the escort surveyor from Caltex Bulk Depot not gone aboard the vessel to make inquiries, the shore tender would have not known what really happened. The crew of the vessel should have exerted utmost effort to immediately inform the shore tender that the port bow mooring line was severed. To be sure, Delsan, as the owner of the vessel, was obliged to prove that the loss was caused by one of the excepted causes if it were to seek exemption from responsibility. Unfortunately, it miserably failed to discharge this burden by the required quantum of proof."
+      }
+    },
+    {
+      "id": "q-1660",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "Ana's tanker carried fuel to Ben's depot. (a) Halfway through pumping, a hose broke on Ana's side and fuel spilled into the sea. (b) On another trip, pumping was completed, Ben's depot staff checked and accepted the full quantity in the shore tank, and Ana's tanker disconnected and left; two days later, a valve failure in Ben's tank caused a leak. Is Ana's company liable for the lost fuel in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A carrier's extraordinary responsibility lasts until the goods are actually or constructively delivered to the consignee or the person entitled to receive them. While discharge is not yet completed, the cargo remains in the carrier's custody and it must guard and preserve it; loss then raises the presumption of the carrier's fault, and it must prove an excepted cause under Article 1734 to be exempt. (b) No. Discharge was completed and the consignee accepted the cargo in its own tank, so the goods had been actually delivered; the carrier's extraordinary responsibility had ended before the later leak in the consignee's tank.",
+        "legalBasis": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., \"the extraordinary responsibility of common carrier lasts from the time the goods are unconditionally placed in the possession of, and received by, the carrier for transportation until the same are delivered, actually or constructively, by the carrier to the consignee, or to a person who has the right to receive them.\"",
+        "application": "(a) Mid-discharge, still in custody. (b) Discharge completed and accepted.",
+        "conclusion": "(a) Liable; (b) not liable. **Bar trap:** the test is completed delivery, not merely that the goods have entered the consignee's facilities."
+      },
+      "keyPoints": [
+        "Responsibility until actual or constructive delivery",
+        "Incomplete discharge: still in custody",
+        "Duty to guard and preserve",
+        "Presumption of fault for loss",
+        "Completed and accepted delivery ends responsibility"
+      ],
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on when delivery ends the carrier's responsibility",
+        "excerpt": "To be sure, the extraordinary responsibility of common carrier lasts from the time the goods are unconditionally placed in the possession of, and received by, the carrier for transportation until the same are delivered, actually or constructively, by the carrier to the consignee, or to a person who has the right to receive them. The discharging of oil products to Caltex Bulk Depot has not yet been finished, Delsan still has the duty to guard and to preserve the cargo. The carrier still has in it the responsibility to guard and preserve the goods, a duty incident to its having the goods transported."
+      }
+    },
+    {
+      "id": "q-1661",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "Carlo's shipping line received drums of lubricating oil in good order and delivered several of them leaking and partly empty. In the consignee's suit, Carlo's line gives no explanation of how the leaks happened, but points out that someone could have tampered with the drums at port. Is Carlo's line liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Common carriers, from the nature of their business and for reasons of public policy, are bound to observe extraordinary diligence in vigilance over the goods. Mere proof of delivery of the goods in good order to the carrier and their arrival at destination in bad order makes out a prima facie case against the carrier, so that if no explanation is given as to how the injury occurred, the carrier must be held responsible. It is incumbent upon the carrier to prove that the loss was due to accident or some other circumstance inconsistent with its liability, or one of the excepted causes of Article 1734. Speculating that someone might have tampered with the drums is not proof.",
+        "legalBasis": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., \"[t]he mere proof of delivery of goods in good order to the carrier, and their arrival in the place of destination in bad order, make out a prima facie case against the carrier, so that if no explanation is given as to how the injury occurred, the carrier must be held responsible.\"",
+        "application": "Good order in, bad order out; no explanation.",
+        "conclusion": "Liable. **Bar trap:** the carrier, not the consignee, must explain the loss."
+      },
+      "keyPoints": [
+        "Extraordinary diligence over the goods",
+        "Good order in, bad order out: prima facie case",
+        "No explanation: carrier responsible",
+        "Carrier must prove accident or excepted cause",
+        "Speculation is not proof"
+      ],
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on the prima facie case against the carrier",
+        "excerpt": "To recapitulate, common carriers, from the nature of their business and for reasons of public policy, are bound to observe extraordinary diligence in vigilance over the goods and for the safety of the passengers transported by them, according to all the circumstances of each case. The mere proof of delivery of goods in good order to the carrier, and their arrival in the place of destination in bad order, make out a prima facie case against the carrier, so that if no explanation is given as to how the injury occurred, the carrier must be held responsible. It is incumbent upon the carrier to prove that the loss was due to accident or some other circumstances inconsistent with its liability."
+      }
+    },
+    {
+      "id": "q-1662",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., the courts found that the proximate cause of the spillage and backflow was",
+      "choices": {
+        "A": "a typhoon.",
+        "B": "the defective packing of the oil.",
+        "C": "the severance of the vessel's port bow mooring line and the shore tender's failure to close the storage tank gate valve.",
+        "D": "an order of the Coast Guard."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[T]he proximate cause of the spillage and backflow of the diesel oil was due to the severance of the port bow mooring line of the vessel and the failure of the shore tender to close the storage tank gate valve.\" The crew's failure to warn the shore tender meant the carrier could not blame the consignee. **A, B and D are wrong.** **Bar trap:** no Article 1734 cause was proved.",
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on the proximate cause",
+        "excerpt": "As aptly pointed out by the CA, it had been established that the proximate cause of the spillage and backflow of the diesel oil was due to the severance of the port bow mooring line of the vessel and the failure of the shore tender to close the storage tank gate valve even as a check on the drain cock showed that there was still a product on the pipeline."
+      }
+    },
+    {
+      "id": "q-1663",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "In Delsan Transport Lines, Inc. v. American Home Assurance Corp., why was the vessel's \"red light\" signal not a sufficient warning?",
+      "choices": {
+        "A": "Because such signal only meant that the pumping of diesel oil had been finished.",
+        "B": "Because it was given in daytime.",
+        "C": "Because the consignee had no lights.",
+        "D": "Because signals are never allowed at ports."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The red light \"was not a sufficient warning because such signal only meant that the pumping of diesel oil had been finished.\" The whistle, too, was insufficient at over 2 km and was not the agreed signal. **B, C and D are wrong.** **Bar trap:** the crew should have exerted utmost effort to inform the shore tender.",
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on the red light signal",
+        "excerpt": "As it is, Delsan's personnel signaled a \"red light\" which was not a sufficient warning because such signal only meant that the pumping of diesel oil had been finished."
+      }
+    },
+    {
+      "id": "q-1664",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Duration of Responsibility",
+      "prompt": "According to Delsan Transport Lines, Inc. v. American Home Assurance Corp., a common carrier seeking exemption from responsibility for the loss of its cargo",
+      "choices": {
+        "A": "need only deny negligence.",
+        "B": "is obliged to prove that the loss was caused by one of the excepted causes.",
+        "C": "may shift the burden to the shipper by alleging contributory negligence.",
+        "D": "is automatically exempt if the cargo was insured."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Delsan, as the owner of the vessel, was obliged to prove that the loss was caused by one of the excepted causes if it were to seek exemption from responsibility.\" **A, C and D are wrong.** **Bar trap:** alleging the consignee's negligence is not proving it.",
+      "caseIds": [
+        "case-0176"
+      ],
+      "source": {
+        "caseTitle": "Delsan Transport Lines, Inc. v. American Home Assurance Corporation",
+        "grNumber": "G.R. No. 149019",
+        "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_149019_2006.html",
+        "part": "Decision, on the burden of proving an excepted cause",
+        "excerpt": "To be sure, Delsan, as the owner of the vessel, was obliged to prove that the loss was caused by one of the excepted causes if it were to seek exemption from responsibility."
       }
     }
   ]
