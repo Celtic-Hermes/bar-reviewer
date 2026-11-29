@@ -226,6 +226,21 @@
       "ruling": "The Court reversed and held the resort liable. (1) It is a common carrier: its ferry services are so intertwined with its main business as to be ancillary to it, it keeps its own boats, and its packages, which include the ferry, are open to anyone who can pay. That no separate fare is charged does not matter, since the transport fee is factored into the package price; guests who do not use the ferry merely overpay. (2) Common carriers must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons; on a passenger's death they are presumed negligent. A very cautious person would not have braved the weather given PAGASA's warnings, under which squalls were to be expected. The squall was not a fortuitous event: it was foreseeable, the boat had engine trouble, and the incident was not free from human intervention. (3) Under Articles 1764 and 2206 the carrier owes indemnity for death (₱50,000), loss of earning capacity (computed as life expectancy of 2/3 x (80 minus age at death) times gross annual income less living expenses, fixed at half of gross income absent proof that they were smaller: ₱8,316,000), and moral damages (₱100,000). Having failed to prove extraordinary diligence, it is presumed reckless, so exemplary damages (₱100,000) and 10% attorney's fees were also awarded.",
       "keyDoctrine": "A resort whose ferry services are ancillary to its business and included in packages open to anyone who can pay is a common carrier, even if it charges no separate fare. Common carriers must carry passengers safely as far as human care and foresight can provide, with the utmost diligence of very cautious persons, and are presumed negligent when a passenger dies. A squall that was expected under the weather forecasts, with engine trouble contributing, is not a fortuitous event. For a passenger's death, Articles 1764 and 2206 allow indemnity for death, loss of earning capacity and moral damages; net earning capacity = 2/3 x (80 - age at death) x (gross annual income - living expenses, at half of gross income absent proof of less).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html"
+    },
+    {
+      "id": "case-0123",
+      "status": "draft",
+      "name": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 166250",
+      "year": 2010,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "A shipper in New York delivered 27 drums of raw materials for pharmaceutical manufacturing to Unsworth Transport International (UTI), a freight forwarder, which issued its bill of lading for delivery to the consignee, Unilab, in Manila. The goods were shipped in a sealed container on American President Lines' vessels and received in the Philippine forwarder's warehouse. A survey there found one drum of Vitamin B Complex with a cut and spilling; on arrival at Unilab, the drum was punctured and retaped with contents lacking, and other drums were missing. Pioneer Insurance paid Unilab and sued the carriers as subrogee. The lower courts held the forwarder and APL solidarily liable for ₱76,231.27, rejecting the forwarder's claim that it was a mere forwarder and that its liability was limited to $500 per package under the Carriage of Goods by Sea Act (COGSA).",
+      "issue": "(1) Is a freight forwarder that issued a bill of lading liable as a common carrier? (2) Is its liability limited to $500 per package under COGSA?",
+      "ruling": "The petition was partly granted. (1) A freight forwarder's liability is generally limited to damages from its own negligence, including negligence in choosing the carrier; but where it contracts to deliver goods to their destination instead of merely arranging their transportation, it becomes liable as a common carrier. UTI issued a bill of lading undertaking to transport and deliver the goods. A bill of lading is both a receipt and a contract. The goods were received in apparent good order and one drum arrived damaged while in petitioner's possession, which raised a prima facie case of negligence that it did not rebut. (2) The Civil Code does not limit liability to a fixed amount per package; in matters it does not regulate, the Code of Commerce and special laws apply, so COGSA supplements it. Under COGSA Section 4(5), liability is limited to $500 per package unless the shipper declares the goods' nature and value before shipment and the declaration is inserted in the bill of lading. Inserting a letter of credit number and the description of the goods, or an invoice number, is not such a declaration. Liability was reduced to $500 for the one damaged drum, with interest and attorney's fees.",
+      "keyDoctrine": "A freight forwarder is liable only for its own negligence, including in choosing the carrier, unless it contracts to deliver the goods to their destination rather than merely arranging their transport; then it is liable as a common carrier. A bill of lading is both a receipt and a contract. Proof of delivery to the carrier in good order and arrival in bad order makes a prima facie case of negligence. The Civil Code sets no per-package limit, and COGSA supplements it: liability is limited to $500 per package unless the shipper declared the nature and value of the goods before shipment and the declaration was inserted in the bill of lading; a letter of credit or invoice number is not a declaration.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html"
     }
   ],
   "questions": [
@@ -3333,6 +3348,214 @@
         "url": "https://lawphil.net/judjuris/juri2010/jun2010/gr_186312_2010.html",
         "part": "Decision, on the damages for the passenger's death",
         "excerpt": "The loss is not equivalent to the entire earnings of the deceased, but only such portion as he would have used to support his dependents or heirs. … there is no showing that the living expenses constituted the smaller percentage of the gross income, the living expenses are fixed at half of the gross income."
+      }
+    },
+    {
+      "id": "q-1287",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A freight forwarder received a shipment from a shipper abroad and issued its own bill of lading undertaking to transport the goods and deliver them to the consignee in Manila; the goods were carried on another company's vessels. One package arrived damaged. The forwarder argues that, being a mere forwarder, it is not a common carrier. (a) What is the liability of a freight forwarder, and when is it liable as a common carrier? (b) Is the forwarder liable here? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) A freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier. But where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier for loss or damage to the goods; it assumes the responsibility of a carrier that actually executes the transport, even though it does not carry the merchandise itself. (b) Yes. By issuing its bill of lading, it undertook to transport, ship and deliver the goods to the consignee, so it is liable as a common carrier; since the goods were received in apparent good order and one package arrived damaged without explanation, it is presumed negligent and did not prove extraordinary diligence.",
+        "legalBasis": "In Unsworth Transport International (Phils.), Inc. v. Court of Appeals, \"[a] freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier; however, where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier for loss or damage to goods.\"",
+        "application": "The forwarder issued its own bill of lading undertaking delivery.",
+        "conclusion": "It is liable as a common carrier. **Bar trap:** \"forwarder\" is not a shield; the question is whether it merely arranged the transport or undertook to deliver."
+      },
+      "keyPoints": [
+        "Forwarder: liable for own negligence, including choice of carrier",
+        "Contracting to deliver makes it liable as a common carrier",
+        "Assumes the carrier's responsibility though it does not carry",
+        "Issued its own bill of lading undertaking delivery",
+        "Presumed negligent; did not prove extraordinary diligence"
+      ],
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on whether petitioner, a freight forwarder, is a common carrier",
+        "excerpt": "A freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier; however, where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier for loss or damage to goods. A freight forwarder assumes the responsibility of a carrier, which actually executes the transport, even though the forwarder does not carry the merchandise itself. It is undisputed that UTI issued a bill of lading in favor of Unilab. Pursuant thereto, petitioner undertook to transport, ship, and deliver the 27 drums of raw materials for pharmaceutical manufacturing to the consignee."
+      }
+    },
+    {
+      "id": "q-1288",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A drum of imported chemicals was lost in sea carriage from the United States to Manila. The shipper did not declare the value of the goods in the bill of lading, which only bore the letter of credit number with a description of the goods and an invoice number. The consignee's insurer claims the full value of the drum, arguing that the Civil Code fixes no limit per package. Is the carrier's liability limited? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes, to $500 for the drum. The Civil Code does not limit the common carrier's liability to a fixed amount per package, but in all matters not regulated by it, the rights and obligations of common carriers are governed by the Code of Commerce and special laws, so the Carriage of Goods by Sea Act supplements the Civil Code. Under Section 4(5) of COGSA, the carrier is not liable in an amount exceeding $500 per package, unless the nature and value of the goods have been declared by the shipper before shipment and inserted in the bill of lading. The insertion of a letter of credit number and a description of the goods is not such a declaration, and an invoice number does not by itself sufficiently show that the carrier knew the value of the cargo.",
+        "legalBasis": "In Unsworth Transport International (Phils.), Inc. v. Court of Appeals, \"the COGSA supplements the Civil Code by establishing a provision limiting the carrier's liability in the absence of a shipper's declaration of a higher value in the bill of lading.\" \"[T]he insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo.\"",
+        "application": "No declaration of value was inserted in the bill of lading.",
+        "conclusion": "Liability is limited to $500. **Bar trap:** a reference number that could lead to the value is not a declaration of the value."
+      },
+      "keyPoints": [
+        "Civil Code sets no per-package limit",
+        "Code of Commerce and special laws fill the gaps",
+        "COGSA Sec. 4(5): $500 per package",
+        "Unless nature and value declared before shipment and inserted in the bill of lading",
+        "L/C or invoice number is not a declaration"
+      ],
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on the Package Limitation Rule under the COGSA",
+        "excerpt": "It is to be noted that the Civil Code does not limit the liability of the common carrier to a fixed amount per package. In all matters not regulated by the Civil Code, the rights and obligations of common carriers are governed by the Code of Commerce and special laws. Thus, the COGSA supplements the Civil Code by establishing a provision limiting the carrier's liability in the absence of a shipper's declaration of a higher value in the bill of lading. Section 4(5) of the COGSA provides: (5) Neither the carrier nor the ship shall in any event be or become liable for any loss or damage to or in connection with the transportation of goods in an amount exceeding $500 per package of lawful money of the United States, or in case of goods not shipped in packages, per customary freight unit, or the equivalent of that sum in other currency, unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading. … In the present case, the shipper did not declare a higher valuation of the goods to be shipped. Contrary to the CA's conclusion, the insertion of the words \"L/C No. LC No. 1-187-008394/ NY 69867 covering shipment of raw materials for pharmaceutical Mfg. x x x\" cannot be the basis of petitioner's liability. Furthermore, the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo."
+      }
+    },
+    {
+      "id": "q-1289",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana runs a freight forwarding business. (a) For one client, she only booked space on a reputable shipping line, which issued its own bill of lading to the client; the shipping line lost the cargo, and nothing shows Ana was careless in choosing it. (b) For another client, Ana received the goods and issued her own bill of lading undertaking to deliver them to the consignee's door, then used a shipping line for the sea leg; the cargo was damaged at sea. Is Ana liable to the client in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. A freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier; since Ana merely arranged the transportation and was not negligent in choosing the shipping line, she is not liable for the line's loss. (b) Yes. Where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier for loss or damage to the goods, assuming the responsibility of the carrier that actually executes the transport even though it does not carry the goods itself. Her bill of lading is both a receipt and a contract to transport and deliver.",
+        "legalBasis": "In Unsworth Transport International (Phils.), Inc. v. Court of Appeals, \"[a] freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier; however, where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier.\" A bill of lading \"operates both as a receipt and as a contract.\"",
+        "application": "(a) Ana only arranged, carefully. (b) Ana undertook delivery under her own bill of lading.",
+        "conclusion": "(a) Not liable; (b) liable as a common carrier. **Bar trap:** the same forwarder can be an arranger in one deal and a carrier in another; look at what it undertook."
+      },
+      "keyPoints": [
+        "Merely arranging: liable only for own negligence",
+        "Includes negligence in choosing the carrier",
+        "Contracting to deliver: liable as a common carrier",
+        "Bill of lading is a receipt and a contract"
+      ],
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on whether petitioner, a freight forwarder, is a common carrier",
+        "excerpt": "A freight forwarder's liability is limited to damages arising from its own negligence, including negligence in choosing the carrier; however, where the forwarder contracts to deliver goods to their destination instead of merely arranging for their transportation, it becomes liable as a common carrier for loss or damage to goods. A freight forwarder assumes the responsibility of a carrier, which actually executes the transport, even though the forwarder does not carry the merchandise itself. … A bill of lading is a written acknowledgement of the receipt of goods and an agreement to transport and to deliver them at a specified place to a person named or on his or her order. It operates both as a receipt and as a contract. It is a receipt for the goods shipped and a contract to transport and deliver the same as therein stipulated."
+      }
+    },
+    {
+      "id": "q-1290",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben shipped two crates of machine parts from the United States to Manila, each worth about $4,000. (a) For the first crate, Ben declared its nature and value before shipment, and the declaration was inserted in the bill of lading. (b) For the second crate, he declared nothing; the bill of lading only carried the invoice number. Both crates were lost through the carrier's fault. How much may Ben recover for each crate under the Carriage of Goods by Sea Act? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Its proven value. Under Section 4(5) of COGSA, the $500-per-package limit does not apply where the nature and value of the goods have been declared by the shipper before shipment and inserted in the bill of lading; that declaration is prima facie, though not conclusive, evidence of the value. (b) At most $500. Without such a declaration, the carrier is not liable in an amount exceeding $500 per package, and the insertion of an invoice number does not in itself sufficiently show that the carrier knew the value of the cargo.",
+        "legalBasis": "Section 4(5) of COGSA, quoted in Unsworth Transport International (Phils.), Inc. v. Court of Appeals: the carrier is not liable \"in an amount exceeding $500 per package ... unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading. This declaration, if embodied in the bill of lading, shall be prima facie evidence, but shall not be conclusive on the carrier.\"",
+        "application": "(a) Value declared and inserted. (b) Only an invoice number.",
+        "conclusion": "(a) Proven value; (b) $500. **Bar trap:** the declaration must be made before shipment and appear in the bill of lading itself."
+      },
+      "keyPoints": [
+        "COGSA Sec. 4(5): $500 per package",
+        "Unless nature and value declared before shipment",
+        "And inserted in the bill of lading",
+        "Declaration is prima facie, not conclusive",
+        "Invoice number alone is not a declaration"
+      ],
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on the Package Limitation Rule under the COGSA",
+        "excerpt": "(5) Neither the carrier nor the ship shall in any event be or become liable for any loss or damage to or in connection with the transportation of goods in an amount exceeding $500 per package of lawful money of the United States, or in case of goods not shipped in packages, per customary freight unit, or the equivalent of that sum in other currency, unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading. This declaration, if embodied in the bill of lading, shall be prima facie evidence, but shall not be conclusive on the carrier. … Furthermore, the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo."
+      }
+    },
+    {
+      "id": "q-1291",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "As explained in Unsworth Transport International (Phils.), Inc. v. Court of Appeals, a bill of lading",
+      "choices": {
+        "A": "is only a receipt for the goods.",
+        "B": "is only a contract of carriage.",
+        "C": "operates both as a receipt for the goods and as a contract to transport and deliver them as stipulated.",
+        "D": "is a mere invoice of the goods' value."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"It operates both as a receipt and as a contract. It is a receipt for the goods shipped and a contract to transport and deliver the same as therein stipulated.\" **A and B** give only half. **D is wrong.** **Bar trap:** in a charter of the entire vessel, the charter party governs between charterer and owner (Cebu Salvage); in ordinary carriage, the bill of lading is both.",
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on the bill of lading",
+        "excerpt": "A bill of lading is a written acknowledgement of the receipt of goods and an agreement to transport and to deliver them at a specified place to a person named or on his or her order. It operates both as a receipt and as a contract. It is a receipt for the goods shipped and a contract to transport and deliver the same as therein stipulated."
+      }
+    },
+    {
+      "id": "q-1292",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Section 4(5) of the Carriage of Goods by Sea Act, as applied in Unsworth Transport International (Phils.), Inc. v. Court of Appeals, the carrier's liability is limited to $500 per package",
+      "choices": {
+        "A": "unless the nature and value of the goods were declared by the shipper before shipment and inserted in the bill of lading.",
+        "B": "in all cases, without exception.",
+        "C": "only if the goods were carried between two Philippine ports.",
+        "D": "unless the bill of lading bears the invoice number."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The limit applies \"unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading.\" **B is wrong:** a declared value removes the limit. **C is wrong:** the case involved carriage from New York to Manila. **D is wrong:** \"the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo.\" **Bar trap:** COGSA supplements, not replaces, the Civil Code.",
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on the Package Limitation Rule under the COGSA",
+        "excerpt": "unless the nature and value of such goods have been declared by the shipper before shipment and inserted in the bill of lading. … Furthermore, the insertion of an invoice number does not in itself sufficiently and convincingly show that petitioner had knowledge of the value of the cargo."
+      }
+    },
+    {
+      "id": "q-1293",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "According to Unsworth Transport International (Phils.), Inc. v. Court of Appeals, what constitutes a prima facie case of fault or negligence against a common carrier of goods?",
+      "choices": {
+        "A": "Proof that the carrier failed to insure the goods.",
+        "B": "Proof that the carrier was a freight forwarder.",
+        "C": "Proof of the shipper's declared value.",
+        "D": "Mere proof of delivery of the goods in good order to the carrier and of their arrival in bad order at their destination."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Mere proof of delivery of the goods in good order to a common carrier and of their arrival in bad order at their destination constitutes a prima facie case of fault or negligence against the carrier. If no adequate explanation is given ... the transporter shall be held responsible.\" **A, B and C** are not the test. **Bar trap:** the shipper need not prove how the damage happened; the carrier must explain it.",
+      "caseIds": [
+        "case-0123"
+      ],
+      "source": {
+        "caseTitle": "Unsworth Transport International (Phils.), Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 166250",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_166250_2010.html",
+        "part": "Decision, on the presumption of negligence",
+        "excerpt": "Mere proof of delivery of the goods in good order to a common carrier and of their arrival in bad order at their destination constitutes a prima facie case of fault or negligence against the carrier. If no adequate explanation is given as to how the deterioration, loss, or destruction of the goods happened, the transporter shall be held responsible."
       }
     }
   ]
