@@ -646,6 +646,21 @@
       "ruling": "The judgment was reversed, and ESLI was ordered to refund what the insurer paid. (1) Fire is not a natural disaster or calamity, as it almost always arises from human acts; it is not an act of God unless caused by lightning or a natural disaster not attributable to human agency. The fire was due to the fault and negligence of ESLI and its crew: the fully loaded acetylene cylinder should not have been stored in the accommodation area near the engine room, whose heat could make it explode, and storing it where passengers stay exposed them to grave danger. That the cylinder was tested and certified safe before loading only showed that the negligence occurred in its handling on board. (2) The captain's documents were hearsay, as he did not testify and the branch manager had no personal knowledge; hearsay, objected to or not, has no probative value unless it falls under an exception, because the adverse party cannot cross-examine. (3) General average covers damages and expenses deliberately caused to save the vessel, its cargo or both from a real and known risk, but the formalities of Articles 813 and 814 of the Code of Commerce were not complied with, so ESLI could not claim contribution, and the consignees were not liable for the additional freight and salvage charges.",
       "keyDoctrine": "Fire is not a natural disaster or calamity under Article 1734 unless caused by lightning or another natural disaster not attributable to human agency. A carrier that stores a highly flammable cylinder near the engine room and in the passenger area is negligent, and prior certification of the cylinder's safety only shows that the negligence occurred on board. Hearsay evidence, objected to or not, has no probative value unless it falls under an exception. General average comprises damages and expenses deliberately caused to save the vessel and cargo from a real and known risk, but contribution cannot be claimed without complying with the formalities of Articles 813 and 814 of the Code of Commerce.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/jun1996/gr_106999_1996.html"
+    },
+    {
+      "id": "case-0151",
+      "status": "draft",
+      "name": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+      "grNumber": "G.R. No. 116940",
+      "year": 1997,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "facts": "Coca-Cola Bottlers loaded 7,500 cases of softdrink bottles on Felman Shipping Lines' MV Asilda, a vessel designed as a fishing vessel, for carriage from Zamboanga City to Cebu City. About 2,500 cases were stowed on deck. The vessel left in fine weather, later listed in strong winds and waves, and sank with its entire cargo. The insurer, PhilAmGen, paid the shipper ₱755,250 and sued Felman as subrogee. Felman claimed the vessel was seaworthy, as certified by the Coast Guard, invoked the limited liability rule by abandoning the vessel under Article 587 of the Code of Commerce, and argued that the shipper's breach of the implied warranty of seaworthiness made the insurer's payment voluntary, so no subrogation arose. The policy stated that the vessel's seaworthiness as between the assured and the insurer was admitted. The Court of Appeals found the vessel unseaworthy (top-heavy) but denied the claim on the warranty and abandonment grounds.",
+      "issue": "(1) Was the vessel seaworthy? (2) Could the shipowner limit its liability by abandonment? (3) Was the insurer subrogated to the shipper's rights?",
+      "ruling": "The petition was granted, and Felman was ordered to pay ₱755,250 with legal interest. (1) The proximate cause of the sinking was the vessel's being top-heavy: about 2,500 cases were stowed on deck, as shown by the empty cases recovered near the site, although the vessel was not designed to carry substantial deck cargo; the deck cargo lowered its metacentric height and made it unstable. Carrying deck cargo raises a presumption of unseaworthiness unless it is shown that the deck cargo will not interfere with the proper management of the ship. The winds and waves were only the ordinary vicissitudes of a sea voyage. (2) Article 587 limits the ship agent's liability for the captain's negligence through abandonment, but it applies only where the fault is solely the captain's; where the shipowner is also at fault, the Civil Code on common carriers applies. Closer supervision by the owner could have prevented the overloading of the deck, so it could not escape liability. (3) In marine insurance the assured impliedly warrants seaworthiness (Insurance Code Sec. 113), a ship being seaworthy when reasonably fit to perform the service and encounter the ordinary perils of the voyage (Sec. 114). But the warranty may be excluded in writing in the clearest language, and where the policy admits seaworthiness as between assured and insurer, the insurer cannot raise it without showing concealment or misrepresentation; by such a clause it accepted the risk of unseaworthiness. Its payment subrogated it under Article 2207.",
+      "keyDoctrine": "Carrying deck cargo raises a presumption of unseaworthiness unless the deck cargo is shown not to interfere with the proper management of the ship; a vessel made top-heavy by deck cargo it was not designed for is unseaworthy, and wind and waves are ordinary perils of the voyage. The limitation of liability by abandonment under Article 587 of the Code of Commerce applies only where the fault is solely the captain's; where the shipowner is also at fault, the Civil Code on common carriers applies. In marine insurance the assured impliedly warrants seaworthiness, but a policy clause admitting seaworthiness as between assured and insurer means the insurer assumes the risk of unseaworthiness and is subrogated upon payment.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html"
     }
   ],
   "questions": [
@@ -9602,6 +9617,215 @@
         "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_106999_1996.html",
         "part": "Decision, on the hearsay documents",
         "excerpt": "Consequently, hearsay evidence, whether objected to or not, has no probative value unless the proponent can show that the evidence falls within the exceptions to the hearsay evidence rule."
+      }
+    },
+    {
+      "id": "q-1483",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "A small vessel designed as a fishing boat was loaded with a heavy cargo of bottled drinks, about a third of it stowed on deck. It left port in fine weather, listed repeatedly when the wind and waves strengthened, and sank. Its Coast Guard certificates attested to its seaworthiness. The carrier blames the weather. Was the vessel seaworthy? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Carrying deck cargo raises a presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship. The vessel was not designed to carry a substantial amount of cargo on deck; the heavy deck cargo decreased its metacentric height and made it unstable and top-heavy, which was the proximate cause of the sinking. Even if the vessel had the necessary certification as to the structure of the ship itself, it was not seaworthy with respect to the cargo. The strong winds and waves were but the ordinary vicissitudes of a sea voyage and merely contributed to its already unstable and unseaworthy condition.",
+        "legalBasis": "In The Philippine American General Insurance Co. v. Court of Appeals, \"[i]t is settled that carrying a deck cargo raises the presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship. However, in this case it was established that 'MV Asilda' was not designed to carry substantial amount of cargo on deck.\" \"The strong winds and waves encountered by the vessel are but the ordinary vicissitudes of a sea voyage.\"",
+        "application": "Heavy deck cargo on a vessel not built for it.",
+        "conclusion": "The vessel was unseaworthy; the carrier is liable. **Bar trap:** a vessel may be structurally certified yet unseaworthy for the cargo as stowed."
+      },
+      "keyPoints": [
+        "Deck cargo raises a presumption of unseaworthiness",
+        "Unless it does not interfere with managing the ship",
+        "Vessel not designed for deck cargo; top-heavy",
+        "Wind and waves are ordinary perils",
+        "Certified structure but unseaworthy for the cargo"
+      ],
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on the seaworthiness of the vessel",
+        "excerpt": "We subscribe to the findings of the Elite Adjusters, Inc., and the Court of Appeals that the proximate cause of the sinking of \"MV Asilda\" was its being top-heavy. Contrary to the ship captain's allegations, evidence shows that approximately 2,500 cases of softdrink bottles were stowed on deck. … It is settled that carrying a deck cargo raises the presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship. However, in this case it was established that \"MV Asilda\" was not designed to carry substantial amount of cargo on deck. The inordinate loading of cargo deck resulted in the decrease of the vessel's metacentric height thus making it unstable. The strong winds and waves encountered by the vessel are but the ordinary vicissitudes of a sea voyage and as such merely contributed to its already unstable and unseaworthy condition."
+      }
+    },
+    {
+      "id": "q-1484",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "A shipowner whose vessel sank with its cargo, because it had been loaded top-heavy with excessive deck cargo, filed a notice of abandonment of the vessel, its equipment and freight, invoking Article 587 of the Code of Commerce to limit its liability. Will the abandonment limit its liability? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Article 587, the ship agent is liable for the negligent acts of the captain in the care of goods, but this liability may be limited through abandonment of the vessel, its equipment and freightage. There are exceptions, as where the loss was due to the fault of the shipowner and the captain; the right of abandonment does not apply where the injury was occasioned by the shipowner's own fault. Article 587 speaks only of situations where the fault or negligence is committed solely by the captain; where the shipowner is also to blame, Article 587 does not apply, and the Civil Code provisions on common carriers govern. Closer supervision by the shipowner could have prevented the excessive deck loading, so it was equally negligent and cannot escape liability by abandonment.",
+        "legalBasis": "In The Philippine American General Insurance Co. v. Court of Appeals, \"Art. 587 speaks only of situations where the fault or negligence is committed solely by the captain. Where the shipowner is likewise to be blamed, Art. 587 will not apply, and such situation will be covered by the provisions of the Civil Code on common carrier.\"",
+        "application": "The owner's lack of supervision contributed to the unseaworthy loading.",
+        "conclusion": "No limitation; full liability under the Civil Code. **Bar trap:** the limited liability rule covers the captain's sole fault, not the owner's."
+      },
+      "keyPoints": [
+        "Art. 587: liability for the captain's negligence",
+        "Limited by abandonment of vessel, equipment and freight",
+        "Only where the fault is solely the captain's",
+        "Owner also at fault: Civil Code on common carriers",
+        "Closer supervision could have prevented the loss"
+      ],
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on Article 587 of the Code of Commerce",
+        "excerpt": "Simply put, the ship agent is liable for the negligent acts of the captain in the care of goods loaded on the vessel. This liability however can be limited through abandonment of the vessel, its equipment and freightage as provided in Art. 587. Nonetheless, there are exceptional circumstances wherein the ship agent could still be held answerable despite the abandonment, as where the loss or injury was due to the fault of the shipowner and the captain. The international rule is to the effect that the right of abandonment of vessels, as a legal limitation of a shipowner's liability, does not apply to cases where the injury or average was occasioned by the shipowner's own fault. It must be stressed at this point that Art. 587 speaks only of situations where the fault or negligence is committed solely by the captain. Where the shipowner is likewise to be blamed, Art. 587 will not apply, and such situation will be covered by the provisions of the Civil Code on common carrier. … Closer supervision on the part of the shipowner could have prevented this fatal miscalculation. As such, FELMAN was equally negligent. It cannot therefore escape liability through the expedient of filing a notice of abandonment of the vessel by virtue of Art. 587 of the Code of Commerce."
+      }
+    },
+    {
+      "id": "q-1485",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Ana's company insured a cargo of canned goods under a marine policy. The goods were lost when the carrying vessel, found unseaworthy, sank. (a) Ana's policy contained the clause \"The seaworthiness of the vessel as between the Assured and the Assurers is hereby admitted,\" and the insurer paid her claim. The carrier argues that Ana breached the implied warranty of seaworthiness, so the insurer's payment was voluntary and gave it no right of subrogation. (b) Ben's policy on a similar shipment had no such clause, and nothing in it excluded the warranty. Is the carrier's argument valid against Ana's insurer? What is the position under Ben's policy? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. In every marine insurance policy the assured impliedly warrants that the vessel is seaworthy, a ship being seaworthy when reasonably fit to perform the service and encounter the ordinary perils of the voyage (Insurance Code Secs. 113 and 114). But where the policy stipulates that seaworthiness as between the assured and the insurer is admitted, the question cannot be raised by the insurer without showing concealment or misrepresentation; the clause means either that the warranty is taken as fulfilled or that the insurer assumes the risk of unseaworthiness. Having accepted that risk, the insurer was liable to pay, and its payment subrogated it under Article 2207 to Ana's rights against the carrier. (b) Without such a clause, the implied warranty of seaworthiness is as much a term of Ben's policy as if written on it; it can be excluded only by terms in writing in the clearest language. Since none excluded it here, the warranty applies between Ben and his insurer.",
+        "legalBasis": "In The Philippine American General Insurance Co. v. Court of Appeals, \"where the policy stipulates that the seaworthiness of the vessel as between the assured and the assurer is admitted, the question of seaworthiness cannot be raised by the assurer without showing concealment or misrepresentation by the assured.\" \"In policies where the law will generally imply a warranty of seaworthiness, it can only be excluded by terms in writing in the policy in the clearest language.\"",
+        "application": "(a) A clause admitting seaworthiness. (b) No exclusion of the implied warranty.",
+        "conclusion": "(a) The insurer is subrogated and may sue the carrier; (b) the implied warranty applies. **Bar trap:** the admitted-seaworthiness clause shifts the risk to the insurer; it does not help the carrier."
+      },
+      "keyPoints": [
+        "Implied warranty of seaworthiness in marine insurance (Sec. 113)",
+        "Seaworthy: reasonably fit for the service and ordinary perils (Sec. 114)",
+        "Excluded only in writing in the clearest language",
+        "Admission clause: insurer assumes the risk",
+        "Payment subrogates the insurer (Art. 2207)"
+      ],
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on the implied warranty of seaworthiness and subrogation",
+        "excerpt": "It is generally held that in every marine insurance policy the assured impliedly warrants to the assurer that the vessel is seaworthy and such warranty is as much a term of the contract as if expressly written on the face of the policy. Thus Sec. 113 of the Insurance Code provides that \"(i)n every marine insurance upon a ship or freight, or freightage, or upon anything which is the subject of marine insurance, a warranty is implied that the ship is seaworthy.\" Under Sec. 114, a ship is \"seaworthy when reasonably fit to perform the service, and to encounter the ordinary perils of the voyage, contemplated by the parties to the policy.\" … In policies where the law will generally imply a warranty of seaworthiness, it can only be excluded by terms in writing in the policy in the clearest language. And where the policy stipulates that the seaworthiness of the vessel as between the assured and the assurer is admitted, the question of seaworthiness cannot be raised by the assurer without showing concealment or misrepresentation by the assured. … The result of the admission of seaworthiness by the assurer PHILAMGEN may mean one or two things: (a) that the warranty of the seaworthiness is to be taken as fulfilled; or, (b) that the risk of unseaworthiness is assumed by the insurance company. The insertion of such waiver clauses in cargo policies is in recognition of the realistic fact that cargo owners cannot control the state of the vessel."
+      }
+    },
+    {
+      "id": "q-1486",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Carla's shipping line carries cargo on two vessels. (a) A small vessel not designed to carry cargo on deck was loaded with heavy sacks on its deck, became top-heavy, and capsized in rough but ordinary seas. (b) A large cargo ship built with reinforced decks and lashing points for deck containers carried a few properly secured containers on deck; the evidence shows they did not affect its stability or handling, and it was lost when struck by a sudden, extraordinary storm. Does a presumption of unseaworthiness arise from the deck cargo in each case, and is it overcome? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes, and it is not overcome. Carrying deck cargo raises a presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship. A vessel not designed to carry substantial deck cargo, loaded so that its metacentric height decreased and it became unstable, is unseaworthy, and rough seas are only the ordinary vicissitudes of a voyage. (b) The presumption arises from the deck cargo but may be overcome, since the evidence shows that the properly secured deck containers, on a ship built to carry them, did not interfere with its proper management. Whether Carla's line is then excused depends on its proof regarding the storm and its own diligence.",
+        "legalBasis": "In The Philippine American General Insurance Co. v. Court of Appeals, \"carrying a deck cargo raises the presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship.\"",
+        "application": "(a) A vessel unfit for deck cargo, top-heavy. (b) A ship designed for deck containers, with stability unaffected.",
+        "conclusion": "(a) Unseaworthy; (b) presumption overcome on proof. **Bar trap:** the presumption is rebuttable; what matters is whether the deck cargo interfered with managing the ship."
+      },
+      "keyPoints": [
+        "Deck cargo: presumption of unseaworthiness",
+        "Rebuttable by showing no interference with managing the ship",
+        "Vessel not designed for deck cargo: top-heavy, unseaworthy",
+        "Ordinary rough seas are no excuse",
+        "Ship designed for deck cargo, stability unaffected: presumption overcome"
+      ],
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on deck cargo and seaworthiness",
+        "excerpt": "It is settled that carrying a deck cargo raises the presumption of unseaworthiness unless it can be shown that the deck cargo will not interfere with the proper management of the ship. However, in this case it was established that \"MV Asilda\" was not designed to carry substantial amount of cargo on deck. The inordinate loading of cargo deck resulted in the decrease of the vessel's metacentric height thus making it unstable. The strong winds and waves encountered by the vessel are but the ordinary vicissitudes of a sea voyage and as such merely contributed to its already unstable and unseaworthy condition."
+      }
+    },
+    {
+      "id": "q-1487",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "Under Section 114 of the Insurance Code, as quoted in The Philippine American General Insurance Co. v. Court of Appeals, a ship is seaworthy when it is",
+      "choices": {
+        "A": "certified by the Coast Guard.",
+        "B": "reasonably fit to perform the service, and to encounter the ordinary perils of the voyage, contemplated by the parties to the policy.",
+        "C": "able to withstand any storm.",
+        "D": "newly built."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A ship is \"seaworthy when reasonably fit to perform the service, and to encounter the ordinary perils of the voyage, contemplated by the parties to the policy.\" **A is wrong:** the vessel had Coast Guard certification yet was unseaworthy with respect to its cargo. **C and D are wrong.** **Bar trap:** seaworthiness is judged against the particular voyage and cargo.",
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on the implied warranty of seaworthiness",
+        "excerpt": "Under Sec. 114, a ship is \"seaworthy when reasonably fit to perform the service, and to encounter the ordinary perils of the voyage, contemplated by the parties to the policy.\""
+      }
+    },
+    {
+      "id": "q-1488",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "According to The Philippine American General Insurance Co. v. Court of Appeals, the limitation of liability by abandonment under Article 587 of the Code of Commerce applies",
+      "choices": {
+        "A": "whenever the vessel is a total loss.",
+        "B": "to all common carriers by land and sea.",
+        "C": "even if the shipowner was negligent.",
+        "D": "only where the fault or negligence is committed solely by the captain; where the shipowner is also at fault, the Civil Code on common carriers applies."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"Art. 587 speaks only of situations where the fault or negligence is committed solely by the captain. Where the shipowner is likewise to be blamed, Art. 587 will not apply, and such situation will be covered by the provisions of the Civil Code on common carrier.\" **A, B and C are wrong.** **Bar trap:** total loss of the vessel does not by itself trigger the limitation.",
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on Article 587 of the Code of Commerce",
+        "excerpt": "It must be stressed at this point that Art. 587 speaks only of situations where the fault or negligence is committed solely by the captain. Where the shipowner is likewise to be blamed, Art. 587 will not apply, and such situation will be covered by the provisions of the Civil Code on common carrier."
+      }
+    },
+    {
+      "id": "q-1489",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proper Storage",
+      "prompt": "A cargo policy states, \"The seaworthiness of the vessel as between the Assured and the Assurers is hereby admitted.\" Under The Philippine American General Insurance Co. v. Court of Appeals, this clause means",
+      "choices": {
+        "A": "the carrier is relieved of liability for unseaworthiness.",
+        "B": "the policy is void.",
+        "C": "the warranty of seaworthiness is taken as fulfilled, or the insurer assumes the risk of unseaworthiness, and the insurer cannot raise seaworthiness without showing concealment or misrepresentation.",
+        "D": "the shipper must prove the vessel's seaworthiness before claiming."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The admission may mean \"(a) that the warranty of the seaworthiness is to be taken as fulfilled; or, (b) that the risk of unseaworthiness is assumed by the insurance company,\" and the insurer cannot raise seaworthiness \"without showing concealment or misrepresentation by the assured.\" **A is wrong:** the carrier remained liable to the subrogated insurer. **B and D are wrong.** **Bar trap:** such clauses recognize that cargo owners cannot control the state of the vessel.",
+      "caseIds": [
+        "case-0151"
+      ],
+      "source": {
+        "caseTitle": "The Philippine American General Insurance Company, Inc. v. Court of Appeals, et al.",
+        "grNumber": "G.R. No. 116940",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_116940_1997.html",
+        "part": "Decision, on the clause admitting seaworthiness",
+        "excerpt": "The result of the admission of seaworthiness by the assurer PHILAMGEN may mean one or two things: (a) that the warranty of the seaworthiness is to be taken as fulfilled; or, (b) that the risk of unseaworthiness is assumed by the insurance company."
       }
     }
   ]
