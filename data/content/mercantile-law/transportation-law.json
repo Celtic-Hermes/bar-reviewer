@@ -706,6 +706,21 @@
       "ruling": "The petition was denied. (1) The Manchester ruling that a court acquires jurisdiction only upon payment of the prescribed docket fee, and its requirement that the amount of damages be specified in the pleading, became final in 1987 and has no retroactive effect; it cannot be invoked against a complaint filed in 1984. Jurisdiction, once it attaches, continues until the case ends. (2) The motion for a bill of particulars was filed late and was moot, the carrier having already answered. On the merits, both courts clearly stated their bases: a contract of carriage existed, and the carrier failed to carry Mercader safely. A common carrier must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons, and is presumed negligent when a passenger dies or is injured unless it proves extraordinary diligence. The carrier did not: it presented no evidence on the driver's skill or expertise or the bus's condition; the bus was overloaded, with people standing; and it was overspeeding, having overtaken several buses and accelerated toward the bridge. The lost-earnings award was computed on net earnings.",
       "keyDoctrine": "When a passenger dies or is injured, the common carrier is presumed at fault unless it proves extraordinary diligence; it fails to do so when it presents no evidence of its driver's skill or expertise or the vehicle's condition, and the vehicle was overloaded and overspeeding. The Manchester rule on docket fees has no retroactive effect.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html"
+    },
+    {
+      "id": "case-0155",
+      "status": "draft",
+      "name": "Sanico v. Colipano",
+      "grNumber": "G.R. No. 209969",
+      "year": 2017,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "facts": "On Christmas Day 1993, Werherlina Colipano and her daughter rode a jeepney owned and operated by Jose Sanico and driven by Vicente Castro. She was made to sit on an empty beer case at the edge of the rear entrance, with her sleeping child on her lap. On an uphill road in Carmen, Cebu, the jeepney lost power and slid backwards; her foot slipped on the wet step board and was crushed between it and a coconut tree, and her leg was later amputated. Sanico paid her hospital bills of ₱44,900, and she signed an Affidavit of Desistance and Release of Claim. She sued Sanico and Castro for breach of contract of carriage. The trial court held both solidarily liable; the Court of Appeals affirmed, reducing the award for loss of earning capacity to ₱200,000.",
+      "issue": "(1) Who breached the contract of carriage, and is the operator liable? (2) Is the Affidavit of Desistance and Release of Claim binding? (3) Was the award of damages correct?",
+      "ruling": "The petition was partly granted. (1) Only Sanico, the owner and operator, was a party to the contract of carriage; the driver Castro, a mere employee, was not, and the complaint against him was dismissed. Sanico failed to rebut the presumption of negligence under Article 1756; more than this, the evidence showed actual negligence: seating a passenger with a child on a beer case at the rear exit put her in greater peril than the others (Calalas), and the engine failure hinted at a lack of regular check and maintenance for a route through mountains. Making her sit there also contravened the tenor of his obligation (Art. 1170). Proof that he chose an experienced driver does not help, for under Article 1759 the liability of common carriers does not cease upon proof of diligence in the selection and supervision of employees; their only defenses are extraordinary diligence and fortuitous event. (2) The waiver was void: it was not clear and unequivocal, since she did not understand English and the document was not explained to her, and it was contrary to public policy, since waivers by injured passengers are construed strictly against the carrier so as not to dilute the standard of extraordinary diligence (Gatchalian v. Delim). (3) A party's sworn testimony in court is not self-serving, and her testimony on earnings fell within an exception to documentary proof; but loss of earning capacity must be computed from her age when injured (27), not when she testified, so it was ₱212,000, with 6% interest from the trial court's decision.",
+      "keyDoctrine": "In a breach of contract of carriage, only the owner and operator, not the driver, is the party liable. A carrier that seats a passenger on an improvised seat at the rear exit, or whose vehicle fails for lack of maintenance on its route, is not only presumed but actually negligent. Diligence in selecting and supervising employees is no defense for a common carrier (Art. 1759); its only defenses are extraordinary diligence and fortuitous event. A waiver of damages by an injured passenger is strictly construed against the carrier and is void when not clear and unequivocal or contrary to public policy.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html"
     }
   ],
   "questions": [
@@ -10498,6 +10513,215 @@
         "url": "https://lawphil.net/judjuris/juri2001/jan2001/gr_136048_2001.html",
         "part": "The Court's Ruling, Second Issue, on the computation of lost earnings",
         "excerpt": "Finally, we cannot fault the appellate court in its computation of the damages and lost earnings, since it effectively computed only net earnings in accordance with existing jurisprudence."
+      }
+    },
+    {
+      "id": "q-1511",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "A jeepney passenger was made to sit on an improvised seat at the edge of the rear exit with her child on her lap. On a steep mountain road, the jeepney lost power and slid backwards, and her leg was crushed. The operator argues that (a) he carefully chose an experienced driver, whom he had personally test-driven with, and (b) the engine failure was beyond his control. Are these defenses valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. (a) Under Article 1759 of the Civil Code, the liability of common carriers for the death of or injuries to passengers through their employees' negligence does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees. The only defenses available to common carriers are proof of extraordinary diligence and a fortuitous event. (b) The engine failure, instead of exonerating the operator, aggravates his position: it hints at a lack of regular check and maintenance to keep the engine at its best on a route through mountainous areas, and is itself proof of fault. Besides, seating the passenger on an improvised seat at the rear exit exposed her to greater peril than the other passengers, showing actual negligence.",
+        "legalBasis": "In Sanico v. Colipano, \"the liability of common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees,\" and \"[t]he only defenses available to common carriers are (1) proof that they observed extraordinary diligence as prescribed in Article 1756, and (2) following Article 1174 of the Civil Code, proof that the injury or death was brought about by an event which 'could not be foreseen, or which, though foreseen, were inevitable,' or a fortuitous event.\"",
+        "application": "Choosing a good driver is no defense; the engine failure shows poor maintenance.",
+        "conclusion": "Neither defense is valid. **Bar trap:** diligence in selection and supervision is a defense in quasi-delict, not for a common carrier sued on the contract of carriage."
+      },
+      "keyPoints": [
+        "Art. 1759: no defense of diligence in selection and supervision",
+        "Only defenses: extraordinary diligence and fortuitous event",
+        "Engine failure shows lack of regular check and maintenance",
+        "Improvised seat at the rear exposed her to greater peril",
+        "Actual negligence, not just presumed"
+      ],
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on the operator's liability and the defenses of a common carrier",
+        "excerpt": "The CA also correctly held that the!defense of engine failure, instead of exonerating Sanico, only aggravated his already precarious position. The engine failure \"hinted lack of regular check and maintenance to ensure that the engine is at its best, considering that the jeepney regularly passes through a mountainous area.\" This failure to ensure that the jeepney can safely transport passengers through its route which required navigation through a mountainous area is proof of fault on Sanico's part. … are not enough to exonerate him from liability - because the liability of common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees. … The only defenses available to common carriers are (1) proof that they observed extraordinary diligence as prescribed in Article 1756, and (2) following Article 1174 of the Civil Code, proof that the injury or death was brought about by an event which \"could not be foreseen, or which, though foreseen, were inevitable,\" or a fortuitous event."
+      }
+    },
+    {
+      "id": "q-1512",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "After a passenger's leg was amputated following a jeepney accident, the operator paid her hospital bills and had her sign an English-language Affidavit of Desistance and Release of Claim. She did not understand English, and no one explained the document to her. When she later sued, the operator invoked the release. Is she bound by it? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A valid waiver requires that (1) the person waiving possesses the right, (2) has the capacity and power to dispose of it, (3) the waiver is clear and unequivocal, and (4) it is not contrary to law, public policy, public order, morals, good customs or prejudicial to a third person. The third requisite is lacking: to waive clearly and unequivocally, the person must understand what she is waiving and its effect, and she was made to sign a document in a language she did not understand, with nothing explained. The fourth is also lacking: because a common carrier must exercise extraordinary diligence for its passengers' safety, a waiver by an injured passenger is construed most strictly against the carrier; upholding it here would dilute and weaken that standard, so it is contrary to public policy and void.",
+        "legalBasis": "In Sanico v. Colipano, \"in instances of injury or death, a waiver of the right to claim damages is strictly construed against the common carrier so as not to dilute or weaken the public policy behind the required standard of extraordinary diligence,\" and \"[t]o uphold waivers taken from injured passengers who have no knowledge of their entitlement under the law and the extent of liability of common carriers would indeed dilute the extraordinary diligence required from common carriers.\"",
+        "application": "She did not understand the document, and it was not explained.",
+        "conclusion": "The release is void. **Bar trap:** paying the hospital bills does not make a misunderstood waiver valid."
+      },
+      "keyPoints": [
+        "Four requisites of a valid waiver",
+        "Clear and unequivocal: must understand the right waived",
+        "Document in a language she did not understand",
+        "Strictly construed against the carrier",
+        "Contrary to public policy; void"
+      ],
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on the Affidavit of Desistance and Release of Claim",
+        "excerpt": "For there to be a valid waiver, the following requisites are essential: (1) that the person making the waiver possesses the right, (2) that he has the capacity and power to dispose of the right, (3) that the waiver must be clear and unequivocal although it may be made expressly or impliedly, and (4) that the waiver is not contrary to law, public policy, public order, morals, good customs or prejudicial to a third person with a right recognized by law. … For the waiver to be clear and unequivocal, the person waiving the right should understand what she is waiving and the effect of such waiver. … Thus, in instances of injury or death, a waiver of the right to claim damages is strictly construed against the common carrier so as not to dilute or weaken the public policy behind the required standard of extraordinary diligence. … To uphold waivers taken from injured passengers who have no knowledge of their entitlement under the law and the extent of liability of common carriers would indeed dilute the extraordinary diligence required from common carriers, and contravene a public policy reflected in the Civil Code."
+      }
+    },
+    {
+      "id": "q-1513",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "Ana rode a jeepney owned and operated by Ben and driven by his employee Carlo. Carlo let Ana sit on an overturned crate at the rear step, and she fell and was hurt when he braked suddenly. Ana sued both Ben and Carlo for breach of the contract of carriage, and the trial court held them solidarily liable. (a) Is Carlo liable to Ana in that suit? (b) Is Ben liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Since the cause of action is breach of the contract of carriage, liability rests on the parties to the contract. The driver, a mere employee of the owner and operator, is not a party to it, so Ana has no cause of action against him in this suit, and the complaint against him should be dismissed. The contract was perfected between Ana and Ben: consent (Carlo, as Ben's employee, accepted her as a passenger, and she boarded), consideration (her fare) and object (her transportation to her destination). (b) Yes. Ben's liability is direct, as the contract is between him and Ana. As a common carrier, he is presumed negligent for her injury, and the improvised seat at the rear step, which put her in greater peril than the other passengers, shows actual negligence.",
+        "legalBasis": "In Sanico v. Colipano, \"[s]ince the cause of action is based on a breach of a contract of carriage, the liability of Sanico is direct as the contract is between him and Colipano. Castro, being merely the driver of Sanico's jeepney, cannot be made liable as he is not a party to the contract of carriage.\"",
+        "application": "Carlo is only Ben's employee; Ben is the carrier.",
+        "conclusion": "(a) Carlo is not liable in this suit; (b) Ben is. **Bar trap:** owner and driver are not solidarily liable on the contract of carriage; the driver is not a party to it."
+      },
+      "keyPoints": [
+        "Liability on the contract rests on its parties",
+        "Driver is a mere employee, not a party",
+        "No cause of action against the driver on the contract",
+        "Elements: consent, consideration, object",
+        "Owner-operator's liability is direct"
+      ],
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on who is liable for breach of the contract of carriage",
+        "excerpt": "Since the cause of action is based on a breach of a contract of carriage, the liability of Sanico is direct as the contract is between him and Colipano. Castro, being merely the driver of Sanico's jeepney, cannot be made liable as he is not a party to the contract of carriage. … Since Castro was not a party to the contract of carriage, Colipano had no cause of action against him and the complaint against him should be dismissed. Although he was driving the jeepney, he was a mere employee of Sanico, who was the operator and owner of the jeepney. The obligation to carry Colipano safely to her destination was with Sanico. In fact, the elements of a contract of carriage existeid between Colipano and Sanico: consent, as shown when Castro, as employee of Sanico, accepted Colipano as a passenger when he allowed Colipano to board the jeepney, and as to Colipano, when she boarded the jeepney; cause or consideration, when Colipano, for her part, paid her fare; and, object, the transportation of Colipano from the place of departure to the place of destination."
+      }
+    },
+    {
+      "id": "q-1514",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "Dina, a self-employed vendor earning less than the minimum wage, lost a leg in a jeepney accident when she was 27. She sued the operator, and testified about her annual income when she was 30. The operator argues that (a) her testimony on her income and age is self-serving and unsupported by documents, and (b) her loss of earning capacity should be computed from her age when she testified. Rule on both arguments. Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not correct. Self-serving evidence refers only to a party's declarations made in his own interest out of court; a party's sworn testimony in court, subject to cross-examination, is not objectionable on that ground. And while documentary evidence is generally required to prove loss of earning capacity, it may be awarded without it when the person is self-employed earning less than the minimum wage and judicial notice may be taken that no documentary evidence is available in that line of work, or is a daily wage worker earning less than the minimum wage. (b) Not correct. The loss of earning capacity began when the injury was sustained, so the computation uses her age then (27), not when she testified, under the formula: net earning capacity = life expectancy [2/3 × (80 − age)] × (gross annual income − living expenses of 50%).",
+        "legalBasis": "In Sanico v. Colipano, \"a party's testimony in court is sworn and subject to cross-examination by the other party, and therefore, not susceptible to an objection on the ground that it is self-serving,\" and \"the CA erred when it used Colipano's age at the time she testified as basis for computing the loss of earning capacity. The loss of earning capacity commenced when Colipano's leg was crushed.\"",
+        "application": "Her in-court testimony counts, and the computation starts from the injury.",
+        "conclusion": "Both arguments fail. **Bar trap:** use the age at the time of the injury, not at the time of trial."
+      },
+      "keyPoints": [
+        "Self-serving evidence: out-of-court declarations only",
+        "Sworn testimony subject to cross-examination is not self-serving",
+        "Exceptions to documentary proof of earnings",
+        "Loss begins at the injury",
+        "Formula: 2/3 × (80 − age) × 50% of gross income"
+      ],
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on proof and computation of loss of earning capacity",
+        "excerpt": "In contrast, a party's testimony in court is sworn and subject to cross-examination by the other party, and therefore, not susceptible to an objection on the ground that it is self-serving. … By way of exception, damages for loss of earning capacity may be awarded despite the absence of documentary evidence when (1) the deceased is self-employed earning less than the minimum wage under current labor laws, and judicial notice may be taken of the fact that in the deceased's line of work no documentary evidence is available; or (2) the deceased is employed as a daily wage worker earning less than the minimum wage under current labor laws. … However, the CA erred when it used Colipano's age at the time she testified as basis for computing the loss of earning capacity. The loss of earning capacity commenced when Colipano's leg was crushed on December 25, 1993."
+      }
+    },
+    {
+      "id": "q-1515",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In Sanico v. Colipano, the Court cited Magat v. Medialdea on the phrase \"in any manner contravene the tenor\" of an obligation under Article 1170. That phrase includes",
+      "choices": {
+        "A": "only acts done with fraud.",
+        "B": "any illicit act or omission which impairs the strict and faithful fulfillment of the obligation and every kind of defective performance.",
+        "C": "only delay in performance.",
+        "D": "only acts of third persons."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"The phrase 'in any manner contravene the tenor' of the obligation includes any illicit act or omission which impairs the strict and faithful fulfillment of the obligation and every kind of defective performance.\" Making the passenger sit on an empty beer case contravened the tenor of the carrier's obligation. **A and C are wrong:** fraud and delay are separate grounds in Article 1170. **D is wrong.** **Bar trap:** defective performance alone can make the obligor liable.",
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on Article 1170",
+        "excerpt": "The phrase 'in any manner contravene the tenor' of the obligation includes any illicit act or omission which impairs the strict and faithful fulfillment of the obligation and every kind of defective performance."
+      }
+    },
+    {
+      "id": "q-1516",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In Sanico v. Colipano, the Court applied Calalas v. Court of Appeals in holding that seating a passenger on an empty beer case at the edge of the jeepney's rear exit",
+      "choices": {
+        "A": "was a fortuitous event.",
+        "B": "shifted liability to the passenger.",
+        "C": "placed her in a peril greater than that to which the other passengers were exposed, showing actual negligence.",
+        "D": "was allowed because the jeepney was full."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Sanico failed to rebut the presumption of negligence; \"[m]ore than this, the evidence indubitably established Sanico's negligence when Castro made Colipano sit on an empty beer case ... which put her and her child in greater peril than the other passengers.\" **A, B and D are wrong.** **Bar trap:** the improvised seat itself shows negligence, apart from the presumption.",
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on the extension seat",
+        "excerpt": "Calalas squarely applies here. Sanico failed to rebut the presumption of fault or negligence under the Civil Code. More than this, the evidence indubitably established Sanico's negligence when Castro made Colipano sit on an empty beer case at the edge of the rear entrance/exit of the jeepney with her sleeping child on her lap, which put her and her child in greater peril than the other passengers."
+      }
+    },
+    {
+      "id": "q-1517",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Skill of Driver, Condition of Vehicle and Prudence",
+      "prompt": "In Sanico v. Colipano, interest on the damages awarded for breach of the contract of carriage was imposed",
+      "choices": {
+        "A": "at 12% per annum from the accident.",
+        "B": "at 6% per annum from the date of the accident only.",
+        "C": "not at all, since interest is never awarded for breach of contract.",
+        "D": "at 6% per annum from the date of the trial court's decision until finality, and 6% on the total from finality until full payment."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Under Article 2210, interest may in the court's discretion be allowed upon damages for breach of contract; given the gravity of the breach, the Court awarded 6% from October 27, 2006 (the trial court's decision), and 6% on the total from finality until full payment, following Nacar. **A is wrong:** Nacar lowered 12% to 6%. **C is wrong:** Article 2210 allows it. **B is wrong** on the starting date. **Bar trap:** interest is a form of actual or compensatory damages.",
+      "caseIds": [
+        "case-0155"
+      ],
+      "source": {
+        "caseTitle": "Sanico v. Colipano",
+        "grNumber": "G.R. No. 209969",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_209969_2017.html",
+        "part": "The Court's Ruling, on interest",
+        "excerpt": "Under Article 2210 of the Civil Code, \"[i]nterest may, in the discretion of the court, be allowed upon damages awarded for breach of contract.\" Here, given the gravity of the breach of the contract of carriage causing the serious injury to the leg of Colipano that resulted in its amputation, the Court deems it just and equitable to award interest from the date of the RTC decision."
       }
     }
   ]
