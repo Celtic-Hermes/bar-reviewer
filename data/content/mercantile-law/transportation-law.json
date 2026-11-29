@@ -781,6 +781,21 @@
       "ruling": "Yes; the petition was denied. Whether MV Doña Paz was at fault is a question of fact, outside a Rule 45 petition, and the Court is not a trier of facts. The Court took judicial notice of Caltex v. Sulpicio Lines, which upheld Vector's and Soriano's liability to reimburse Sulpicio, and of later rulings sustaining it. MT Vector is a common carrier; carriers impliedly warrant the seaworthiness of the ship, which must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew, and a shipper or passenger need not inspect the ship. All the evidence pointed to MT Vector's negligent officers and crew as the cause: it carried an expired coastwise license and permits, was not properly manned, and had a defect in its ignition system with no convincing showing that the needed repairs were made before it sailed; it was unseaworthy, and letting it sail when it was known to be unfit was rashness and imprudence. Awaiting the Department of National Defense's review of the Board's findings would delay speedy justice.",
       "keyDoctrine": "A common carrier impliedly warrants the seaworthiness of its ship: it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew, and passengers and shippers need not inspect it. A vessel with a known defect (here, in its ignition system) and no convincing proof that repairs were made before sailing, with expired licenses and an improper crew, is unseaworthy, and letting it sail is rashness and imprudence. Whether a vessel was at fault in a collision is a question of fact not reviewable under Rule 45.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html"
+    },
+    {
+      "id": "case-0160",
+      "status": "draft",
+      "name": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+      "grNumber": "G.R. No. 168402",
+      "year": 2008,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "facts": "Wooden workbenches and work tools in a crate, insured under an all-risk open marine policy issued by ICNA UK, were shipped from Hamburg to Manila and received by Aboitiz on July 26, 1993 for carriage to Cebu. Aboitiz's bill of lading bore the notation \"grounded outside warehouse,\" and the goods stayed in its custody outside a container until July 31, a period of heavy rain in Manila. Delivered in Cebu on August 11 to the consignee, a school project, the goods were found soaked and corroded. The consignee's representative telephoned Aboitiz's claims head on August 13, and he inspected the goods at once; the written claim reached Aboitiz only on September 21. ICNA's Manila office paid the consignee and sued Aboitiz as subrogee. The trial court dismissed the suit, holding that ICNA had not shown it was the real party in interest or licensed to do business; the Court of Appeals reversed.",
+      "issue": "(a) Is ICNA the real party in interest with a right of subrogation? (b) Was notice of the claim timely given under Article 366 of the Code of Commerce? (c) Is Aboitiz liable for the water damage?",
+      "ruling": "All three were answered yes; the petition was denied. (a) An unlicensed foreign corporation may sue on an isolated transaction; it is doing business without a license, not the lack of license per se, that bars suit. In any case, the suit was filed by the company's authorized Manila agent named in the policy, and the policy, payable \"to the Assured or Order,\" inured to the benefit of the consignee (Insurance Code, Sec. 57). Under Article 2207, payment by the insurer operates as an equitable assignment of the assured's remedies; subrogation does not depend on privity of contract or written assignment, but the insurer is bound by the bill of lading and acquires only the insured's rights. (b) Notice of loss is a condition precedent meant to let the carrier investigate while the matter is fresh. Notice provisions are given a reasonable and practical construction; the telephone call to the claims head two days after delivery, who inspected immediately, was substantial compliance, a ruling made pro hac vice. (c) Under Article 1735 the carrier is presumed negligent. Extraordinary diligence is the extreme care persons of unusual prudence use to secure their own property; to prove it, the carrier must do more than show that someone else could be responsible: it must prove it used all reasonable means to ascertain the nature of the goods and exercised due care in handling them, including safeguarding them from natural elements such as rainfall. Aboitiz never showed where the goods were stored while grounded outside during the rains.",
+      "keyDoctrine": "To prove extraordinary diligence, a common carrier must do more than show that another party could be responsible; it must prove that it used all reasonable means to ascertain the nature and characteristics of the goods and exercised due care in handling them, including safeguarding them from natural elements such as rainfall. Subrogation under Article 2207 accrues simply upon the insurer's payment and does not depend on privity or written assignment. Notice-of-claim requirements are given a reasonable and practical construction; a prompt telephone notice to the carrier's claims head, who inspected immediately, was held to be substantial compliance (pro hac vice).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html"
     }
   ],
   "questions": [
@@ -11618,6 +11633,215 @@
         "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
         "part": "This Court's Ruling, on why MT Vector was unseaworthy",
         "excerpt": "More so, MT Vector was found to be carrying expired coastwise license and permits and was not properly manned. As the records would also disclose, there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea."
+      }
+    },
+    {
+      "id": "q-1546",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "A carrier received a crate of woodworking tools at the Manila port and kept it in its custody, outside any container van, for five days of heavy rain before loading it for Cebu; its bill of lading noted \"grounded outside warehouse.\" The tools arrived soaked and corroded. The carrier argues that the notation referred only to the empty container van, that other handlers could have caused the damage, and that rain is a natural event. It does not say where the crate was stored during those five days. Has the carrier overcome the presumption of negligence? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Under Article 1735, when goods are lost, destroyed or deteriorated, common carriers are presumed at fault unless they prove extraordinary diligence, that extreme measure of care and caution which persons of unusual prudence and circumspection use to secure and preserve their own property. To prove it, the carrier must do more than merely show the possibility that some other party could be responsible for the damage; it must prove that it used all reasonable means to ascertain the nature and characteristics of the goods and exercised due care in handling them. Extraordinary diligence includes safeguarding the shipment from damage from natural elements such as rainfall. The carrier failed to show where the goods were stored or that they were properly kept indoors while in its custody during the rains, so the presumption stands.",
+        "legalBasis": "In Aboitiz Shipping Corp. v. Insurance Company of North America, \"[t]o prove the exercise of extraordinary diligence, petitioner must do more than merely show the possibility that some other party could be responsible for the damage. It must prove that it used 'all reasonable means to ascertain the nature and characteristic of the goods tendered for transport and that it exercised due care in handling them. Extraordinary diligence must include safeguarding the shipment from damage coming from natural elements such as rainfall.\"",
+        "application": "Grounded outside during the rains; no account of where the goods were kept.",
+        "conclusion": "The carrier is liable. **Bar trap:** pointing to others who could have caused the damage is not proof of extraordinary diligence; protecting the goods from rain is part of it."
+      },
+      "keyPoints": [
+        "Art. 1735 presumption",
+        "Extraordinary diligence: care of persons of unusual prudence",
+        "More than showing another could be responsible",
+        "All reasonable means; due care in handling",
+        "Safeguarding from natural elements such as rainfall"
+      ],
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on proof of extraordinary diligence and safeguarding goods from rain",
+        "excerpt": "Extraordinary diligence is that extreme measure of care and caution which persons of unusual prudence and circumspection use for securing and preserving their own property rights. This standard is intended to grant favor to the shipper who is at the mercy of the common carrier once the goods have been entrusted to the latter for shipment. … To prove the exercise of extraordinary diligence, petitioner must do more than merely show the possibility that some other party could be responsible for the damage. It must prove that it used \"all reasonable means to ascertain the nature and characteristic of the goods tendered for transport and that it exercised due care in handling them. Extraordinary diligence must include safeguarding the shipment from damage coming from natural elements such as rainfall. Aside from denying that the \"grounded outside warehouse\" notation referred not to the crate for shipment but only to the carrier van, petitioner failed to mention where exactly the goods were stored during the period in question. It failed to show that the crate was properly stored indoors during the time when it exercised custody before shipment to Cebu."
+      }
+    },
+    {
+      "id": "q-1547",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "A foreign insurer, not licensed to do business in the Philippines, issued a marine policy abroad covering cargo shipped to the Philippines. Its Manila office, listed in the policy as one of its agents, paid the consignee for water damage and sued the local carrier as subrogee. The carrier argues that (a) the insurer cannot sue for lack of a license, and (b) there is no subrogation because the consignee never signed a written assignment of its claim and the insurer had no contract with the carrier. Rule on both arguments. Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not correct. A foreign corporation not licensed to do business in the Philippines is not absolutely incapacitated from suing; a license is needed only when it is doing business in the country, and it may sue on isolated transactions. A foreign insurer may sue on marine policies it issued abroad to cover cargo shipped by a Philippine carrier even without a license; it is engaging in business without the license, not the lack of license per se, that bars access to the courts. Besides, the suit here was filed by the authorized Manila agent named in the policy. (b) Not correct. Under Article 2207 of the Civil Code, the insurer that indemnifies the insured is subrogated to the insured's rights against the wrongdoer or the party who violated the contract. Payment operates as an equitable assignment of all the assured's remedies; subrogation does not depend on privity of contract or on a written assignment, and accrues simply upon payment. The insurer, however, is bound by the bill of lading's stipulations and acquires only the rights the insured has.",
+        "legalBasis": "In Aboitiz Shipping Corp. v. Insurance Company of North America, \"[i]t is the act of engaging in business without the prescribed license, and not the lack of license per se, which bars a foreign corporation from access to our courts,\" and subrogation \"is not dependent upon, nor does it grow out of, any privity of contract or upon written assignment of claim. It accrues simply upon payment of the insurance claim by the insurer.\"",
+        "application": "(a) An isolated transaction, and the agent sued. (b) Payment was made.",
+        "conclusion": "Both arguments fail. **Bar trap:** subrogation needs payment, not a deed of assignment, but it gives no greater rights than the insured had."
+      },
+      "keyPoints": [
+        "Unlicensed foreign corporation may sue on isolated transactions",
+        "Bar is doing business without a license",
+        "Art. 2207: subrogation upon indemnity",
+        "Equitable assignment; no privity or written assignment needed",
+        "Insurer bound by the bill of lading; no greater rights"
+      ],
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on subrogation and the foreign insurer's capacity to sue",
+        "excerpt": "A foreign corporation not licensed to do business in the Philippines is not absolutely incapacitated from filing a suit in local courts. Only when that foreign corporation is \"transacting\" or \"doing business\" in the country will a license be necessary before it can institute suits. It may, however, bring suits on isolated business transactions, which is not prohibited under Philippine law. Thus, this Court has held that a foreign insurance company may sue in Philippine courts upon the marine insurance policies issued by it abroad to cover international-bound cargoes shipped by a Philippine carrier, even if it has no license to do business in this country. It is the act of engaging in business without the prescribed license, and not the lack of license per se, which bars a foreign corporation from access to our courts. … As this Court held in the case of Pan Malayan Insurance Corporation v. Court of Appeals, payment by the insurer to the assured operates as an equitable assignment of all remedies the assured may have against the third party who caused the damage. Subrogation is not dependent upon, nor does it grow out of, any privity of contract or upon written assignment of claim. It accrues simply upon payment of the insurance claim by the insurer. … This right of subrogation, however, has its limitations. First, both the insurer and the consignee are bound by the contractual stipulations under the bill of lading. Second, the insurer can be subrogated only to the rights as the insured may have against the wrongdoer."
+      }
+    },
+    {
+      "id": "q-1548",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "Ana's goods were damaged in transit by Ben's shipping line. Ana's insurer paid her in full. (a) Afterwards, Ana signed a document releasing Ben's line from all liability for the damage. (b) In a second shipment, Ana's insurer paid her for damage to other goods, and she released no one; the bill of lading, which she had accepted, required claims to be filed in a stated manner. May the insurer sue Ben's line in each case, and on what terms? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Subrogation under Article 2207 accrues upon payment, but it has limitations: the insurer can be subrogated only to the rights that the insured has against the wrongdoer. If, by her own acts after receiving payment from the insurer, the insured releases the wrongdoer who caused the loss from liability, the insurer loses its claim against it. (b) Yes, but subject to the bill of lading. Upon payment, the insurer is equipped with a cause of action against the carrier for breach of contract or negligence, but both the insurer and the consignee are bound by the contractual stipulations in the bill of lading, so the insurer must comply with them as Ana would have had to.",
+        "legalBasis": "In Aboitiz Shipping Corp. v. Insurance Company of North America, \"[f]irst, both the insurer and the consignee are bound by the contractual stipulations under the bill of lading. Second, the insurer can be subrogated only to the rights as the insured may have against the wrongdoer. If by its own acts after receiving payment from the insurer, the insured releases the wrongdoer who caused the loss from liability, the insurer loses its claim against the latter.\"",
+        "application": "(a) A release after payment. (b) No release, but the bill of lading binds.",
+        "conclusion": "(a) No claim; (b) a claim on the bill of lading's terms. **Bar trap:** the insurer can lose its claim through the insured's own release of the wrongdoer."
+      },
+      "keyPoints": [
+        "Subrogation accrues upon payment",
+        "Insurer bound by the bill of lading",
+        "Only the insured's rights against the wrongdoer",
+        "Insured's release after payment defeats the insurer's claim",
+        "Cause of action for breach or negligence"
+      ],
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on the limits of subrogation",
+        "excerpt": "Upon payment to the consignee of indemnity for damage to the insured goods, ICNA's entitlement to subrogation equipped it with a cause of action against petitioner in case of a contractual breach or negligence. This right of subrogation, however, has its limitations. First, both the insurer and the consignee are bound by the contractual stipulations under the bill of lading. Second, the insurer can be subrogated only to the rights as the insured may have against the wrongdoer. If by its own acts after receiving payment from the insurer, the insured releases the wrongdoer who caused the loss from liability, the insurer loses its claim against the latter."
+      }
+    },
+    {
+      "id": "q-1549",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "Damaged goods were delivered to a public school, whose rules required clearance before packages could be opened. Two days after delivery, the school's representative telephoned the carrier's claims head to report water damage, and the claims head inspected the goods himself that same day. The written claim reached the carrier more than a month later. The carrier invokes Article 366 of the Code of Commerce. (a) What does Article 366 require, and what is its purpose? (b) Was the requirement met here? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Article 366 requires the claim against the carrier for damage found upon opening the packages to be made within 24 hours following receipt, where the damage cannot be seen from the outside; damage visible from the outside must be claimed at the time of receipt. Notice of loss is a condition precedent to enforcing the carrier's liability; it protects the carrier by giving it an opportunity to investigate the claim while the matter is still fresh, and safeguards it from false and fraudulent claims. The periods and manner may be modified by the bill of lading. (b) Yes, by substantial compliance, as the Court held pro hac vice on similar peculiar facts. Notice provisions are given a reasonable and practical, rather than strict, construction, adapted to the circumstances. The goods were delivered to a school that needed clearance before opening; the call came two days after delivery, a reasonable time given that the damage could only have occurred in transit; and it went to the carrier's claims head, who inspected immediately while the matter was fresh, so the purpose of the rule was fulfilled.",
+        "legalBasis": "In Aboitiz Shipping Corp. v. Insurance Company of North America, \"[p]rovisions specifying a time to give notice of damage to common carriers are ordinarily to be given a reasonable and practical, rather than a strict construction,\" and since the carrier \"was able to immediately inspect the damage while the matter was still fresh ... the main objective of the prescribed time period was fulfilled. Thus, there was substantial compliance with the notice requirement in this case.\"",
+        "application": "Prompt call to the claims head, who inspected at once; a school's clearance rules.",
+        "conclusion": "(a) 24 hours for hidden damage, to allow fresh investigation; (b) substantially complied with. **Bar trap:** the ruling was pro hac vice; a telephone notice not shown to have been timely or relayed to the carrier's responsible authority was held insufficient in PCIC v. Chemoil."
+      },
+      "keyPoints": [
+        "Art. 366: 24 hours for damage not visible outside",
+        "Visible damage: at receipt",
+        "Notice is a condition precedent",
+        "Purpose: fresh investigation; guard against fraud",
+        "Reasonable and practical construction; pro hac vice"
+      ],
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on the notice of claim under Article 366 of the Code of Commerce",
+        "excerpt": "The giving of notice of loss or injury is a condition precedent to the action for loss or injury or the right to enforce the carrier's liability. Circumstances peculiar to this case lead Us to conclude that the notice requirement was complied with. As held in the case of Philippine American General Insurance Co., Inc. v. Sweet Lines, Inc., this notice requirement protects the carrier by affording it an opportunity to make an investigation of the claim while the matter is still fresh and easily investigated. It is meant to safeguard the carrier from false and fraudulent claims. … In the case of Philippine Charter Insurance Corporation (PCIC) v. Chemoil Lighterage Corporation, the notice was allegedly made by the consignee through telephone. The claim for damages was denied. This Court ruled that such a notice did not comply with the notice requirement under the law. There was no evidence presented that the notice was timely given. Neither was there evidence presented that the notice was relayed to the responsible authority of the carrier. As adverted to earlier, there are peculiar circumstances in the instant case that constrain Us to rule differently from the PCIC case, albeit this ruling is being made pro hac vice, not to be made a precedent for other cases. … Provisions specifying a time to give notice of damage to common carriers are ordinarily to be given a reasonable and practical, rather than a strict construction. … The call to petitioner was made two days from delivery, a reasonable period considering that the goods could not have corroded instantly overnight such that it could only have sustained the damage during transit. Moreover, petitioner was able to immediately inspect the damage while the matter was still fresh. In so doing, the main objective of the prescribed time period was fulfilled. Thus, there was substantial compliance with the notice requirement in this case."
+      }
+    },
+    {
+      "id": "q-1550",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "Aboitiz Shipping Corp. v. Insurance Company of North America defines extraordinary diligence as",
+      "choices": {
+        "A": "the care an ordinary person gives his own affairs.",
+        "B": "that extreme measure of care and caution which persons of unusual prudence and circumspection use for securing and preserving their own property rights.",
+        "C": "the care required only for passengers.",
+        "D": "the diligence of a good father of a family in selecting employees."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Extraordinary diligence is that extreme measure of care and caution which persons of unusual prudence and circumspection use for securing and preserving their own property rights.\" It is meant to favor the shipper, who is at the carrier's mercy once the goods are entrusted. **A and D** describe lower standards. **C is wrong:** it applies to goods too. **Bar trap:** it includes protecting goods from rain.",
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on the definition of extraordinary diligence",
+        "excerpt": "Extraordinary diligence is that extreme measure of care and caution which persons of unusual prudence and circumspection use for securing and preserving their own property rights. This standard is intended to grant favor to the shipper who is at the mercy of the common carrier once the goods have been entrusted to the latter for shipment."
+      }
+    },
+    {
+      "id": "q-1551",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "In Aboitiz Shipping Corp. v. Insurance Company of North America, the open policy insured the shipper \"in behalf of the title holder: - Loss, if any, payable to the Assured or Order.\" The Court held that a formal indorsement to the consignee was unnecessary because",
+      "choices": {
+        "A": "the consignee had paid the premium.",
+        "B": "the carrier had consented.",
+        "C": "under Section 57 of the Insurance Code, a policy may be so framed that it will inure to the benefit of whoever, during the continuance of the risk, becomes the owner of the interest insured.",
+        "D": "marine policies never need an assured."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"The policy benefits any subsequent assignee, or holder, including the consignee, who may file claims on behalf of the assured,\" in keeping with Section 57 of the Insurance Code. **A, B and D** have no basis. **Bar trap:** the shipper's acceptance of the policy also accepted the authority of the insurer's listed agents.",
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on the policy payable to order",
+        "excerpt": "The policy benefits any subsequent assignee, or holder, including the consignee, who may file claims on behalf of the assured. This is in keeping with Section 57 of the Insurance Code which states: A policy may be so framed that it will inure to the benefit of whosoever, during the continuance of the risk, may become the owner of the interest insured."
+      }
+    },
+    {
+      "id": "q-1552",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Use of All Reasonable Means",
+      "prompt": "Under Article 366 of the Code of Commerce, as explained in Aboitiz Shipping Corp. v. Insurance Company of North America, when must a claim be made for damage that is NOT apparent from the outside of the package?",
+      "choices": {
+        "A": "Within twenty-four hours from receipt of the cargo.",
+        "B": "Within one year from delivery.",
+        "C": "Within thirty days from delivery.",
+        "D": "Only at the time of receipt."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he notice of claim must be made within twenty four (24) hours from receipt of the cargo if the damage is not apparent from the outside of the package. For damages that are visible from the outside of the package, the claim must be made immediately.\" **D** applies to visible damage. **B and C** are not Article 366's periods. **Bar trap:** the bill of lading may modify the periods and manner of notice.",
+      "caseIds": [
+        "case-0160"
+      ],
+      "source": {
+        "caseTitle": "Aboitiz Shipping Corporation v. Insurance Company of North America",
+        "grNumber": "G.R. No. 168402",
+        "url": "https://lawphil.net/judjuris/juri2008/aug2008/gr_168402_2008.html",
+        "part": "Our Ruling, on Article 366 of the Code of Commerce",
+        "excerpt": "Under the Code of Commerce, the notice of claim must be made within twenty four (24) hours from receipt of the cargo if the damage is not apparent from the outside of the package. For damages that are visible from the outside of the package, the claim must be made immediately."
       }
     }
   ]
