@@ -766,6 +766,21 @@
       "ruling": "The Court of Appeals was affirmed. (1) The insurer later complied with the appellate court's order to submit copies of the decision; subsequent and substantial compliance may call for relaxing the rules where strict application would impair justice. (2) The damage to the packaging while in the carrier's custody made the cargo unfit to be sent to the consignee, and that is damage to the owner; no distinction is made between the packaging and the contents. The falling of the crate during unloading is evidence of the carrier's negligence in handling the cargo. Extraordinary diligence is considerably more demanding than the diligence of a good father of a family; it requires the carrier to know and to follow the required precaution for avoiding damage, and to use all reasonable means to ascertain the nature of the goods and exercise due care in handling and stowage. Under Articles 1735 and 1752 the carrier is presumed negligent when goods are lost, destroyed or deteriorated, and Sulpicio offered no evidence of extraordinary diligence. As subrogee, the insurer steps into the shoes of the insured and may recover only what the insured could. But since Delbros had already paid the insurer in full, recovering again from Sulpicio would be unjust enrichment; Delbros' claim for reimbursement was not passed upon, it not being a party, without barring a separate action.",
       "keyDoctrine": "Extraordinary diligence requires a common carrier to know and to follow the required precaution for avoiding damage to the goods, and to exercise due care in their handling. A crate falling during the carrier's unloading is evidence of negligence, and the carrier is presumed at fault under Articles 1735 and 1752 unless it proves extraordinary diligence. Damage to the packaging that makes the goods unfit for shipment to the consignee is damage for which the carrier is liable. A subrogated insurer has the same rights as the insured, no greater, and cannot recover twice.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/jun2005/gr_140349_2005.html"
+    },
+    {
+      "id": "case-0159",
+      "status": "draft",
+      "name": "Vector Shipping Corporation v. Macasa",
+      "grNumber": "G.R. No. 160219",
+      "year": 2008,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "facts": "In December 1987, Cornelio and Anacleta Macasa and their grandson Ritchie were passengers of Sulpicio Lines' MV Doña Paz when it collided in Tablas Strait with MT Vector, an oil tanker of Vector Shipping and Francisco Soriano carrying 860,000 gallons of gasoline and other petroleum products. Only 26 people survived; the three were never found. Their heirs sued Sulpicio Lines for breach of contract of carriage. Sulpicio filed a third-party complaint against Vector Shipping, Soriano and the charterer Caltex, citing the Board of Marine Inquiry's finding that MT Vector sailed with an expired coastwise license and certificate of inspection and an unqualified crew. The trial court held Sulpicio liable to the heirs and Vector and Soriano liable to reimburse Sulpicio; the Court of Appeals affirmed, exonerating Caltex. Vector and Soriano argued that the Board's findings were not final and that MV Doña Paz was at fault.",
+      "issue": "Are Vector Shipping and Soriano liable to reimburse and indemnify Sulpicio Lines for what it must pay the victims' heirs?",
+      "ruling": "Yes; the petition was denied. Whether MV Doña Paz was at fault is a question of fact, outside a Rule 45 petition, and the Court is not a trier of facts. The Court took judicial notice of Caltex v. Sulpicio Lines, which upheld Vector's and Soriano's liability to reimburse Sulpicio, and of later rulings sustaining it. MT Vector is a common carrier; carriers impliedly warrant the seaworthiness of the ship, which must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew, and a shipper or passenger need not inspect the ship. All the evidence pointed to MT Vector's negligent officers and crew as the cause: it carried an expired coastwise license and permits, was not properly manned, and had a defect in its ignition system with no convincing showing that the needed repairs were made before it sailed; it was unseaworthy, and letting it sail when it was known to be unfit was rashness and imprudence. Awaiting the Department of National Defense's review of the Board's findings would delay speedy justice.",
+      "keyDoctrine": "A common carrier impliedly warrants the seaworthiness of its ship: it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew, and passengers and shippers need not inspect it. A vessel with a known defect (here, in its ignition system) and no convincing proof that repairs were made before sailing, with expired licenses and an improper crew, is unseaworthy, and letting it sail is rashness and imprudence. Whether a vessel was at fault in a collision is a question of fact not reviewable under Rule 45.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html"
     }
   ],
   "questions": [
@@ -11394,6 +11409,215 @@
         "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_140349_2005.html",
         "part": "Ruling of the Court, on the forwarder's claim for reimbursement",
         "excerpt": "With respect to Delbros, Inc.'s prayer contained in its manifestation that, in case the decision in the instant case be adverse to petitioner-carrier, a pronouncement as to the matter of reimbursement, indemnification or contribution in favor of Delbros, Inc. be included in the decision, this Court will not pass upon said issue since Delbros, Inc. has no personality before this Court, it not being a party to the instant case. Notwithstanding, this shall not bar any action Delbros, Inc. may institute against petitioner-carrier Sulpicio Lines, Inc. with respect to the damages the latter is liable to pay."
+      }
+    },
+    {
+      "id": "q-1539",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "An oil tanker that collided with a passenger ship had a known defect in its ignition system; there was no convincing proof that the needed repairs were made before it sailed. It also carried an expired coastwise license and permits and was not properly manned. The tanker's owner, sued for reimbursement by the passenger ship's operator, argues that it is not a common carrier and that no one proved the defect caused the collision. Is the tanker's owner liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. A tanker like this one was held to fit the definition of a common carrier under Article 1732. Common carriers are deemed to warrant impliedly the seaworthiness of the ship: it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew, and failing to keep it seaworthy is a clear breach of the duty under Article 1755. This rests on the special public duty of common carriers: the public must rely on their care and skill, so a passenger or shipper need not inspect the ship and its crew. With a defect in the ignition system and no convincing showing that the repairs were made before sailing, expired licenses and an improper crew, the tanker was unseaworthy; allowing it to sail when it was known to be unfit was rashness and imprudence, and its negligent officers and crew caused it to ram the passenger ship.",
+        "legalBasis": "In Vector Shipping Corp. v. Macasa, quoting the Court of Appeals, \"there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea. In short, MT Vector was unseaworthy at the time of the mishap. That the said vessel was allowed to set sail when it was, to everyone in the group's knowledge, not fit to do so translates into rashness and imprudence.\"",
+        "application": "A known defect, no proof of repair, expired permits, improper manning.",
+        "conclusion": "The tanker's owner is liable. **Bar trap:** a known defect with no convincing proof that it was repaired before sailing is enough to make the vessel unseaworthy."
+      },
+      "keyPoints": [
+        "Tanker is a common carrier (Art. 1732)",
+        "Implied warranty of seaworthiness",
+        "Adequately equipped and properly manned",
+        "No convincing proof of repairs before sailing",
+        "Sailing a known unfit vessel: rashness and imprudence"
+      ],
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on the implied warranty of seaworthiness and the unproved repairs",
+        "excerpt": "Thus, the carriers are deemed to warrant impliedly the seaworthiness of the ship. For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew. The failure of a common carrier to maintain in seaworthy condition the vessel involved in its contract of carriage is a clear breach of its duty prescribed in Article 1755 of the Civil Code. … All evidence points to the fact that it was MT Vector's negligent officers and crew which caused it to ram into MV Doña Paz. More so, MT Vector was found to be carrying expired coastwise license and permits and was not properly manned. As the records would also disclose, there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea. In short, MT Vector was unseaworthy at the time of the mishap. That the said vessel was allowed to set sail when it was, to everyone in the group's knowledge, not fit to do so translates into rashness and imprudence."
+      }
+    },
+    {
+      "id": "q-1540",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "In a Rule 45 petition, a shipowner asks the Supreme Court to hold that the other vessel, not its own, was at fault in a collision, pointing to the other vessel's speed and size and the absence of its officers on the bridge. It also argues that the courts should wait for the Department of National Defense to finish reviewing the Board of Marine Inquiry's findings. Should the Court grant the petition? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. In a petition for review under Rule 45, only questions of law may be raised. A question of law arises when there is doubt as to what the law is on a given set of facts; a question of fact arises when the doubt is as to the truth or falsity of the alleged facts. The test is whether the appellate court can resolve the issue without reviewing or evaluating the evidence. Asking which vessel was at fault requires weighing the evidence already passed upon by the trial court and the Court of Appeals, so it is a question of fact; the Supreme Court is not a trier of facts, and the findings of the Court of Appeals, especially when they affirm the trial court, are generally binding. Nor must the courts await the Department of National Defense's review of the Board's findings: that would limit the courts' jurisdiction to expeditiously hear and decide the cases before them, at the expense of speedy justice.",
+        "legalBasis": "In Vector Shipping Corp. v. Macasa, \"the test of whether a question is one of law or of fact is not the appellation given to such question by the party raising the same; rather, it is whether the appellate court can determine the issue raised without reviewing or evaluating the evidence,\" and awaiting the DND's review \"would, in effect, limit the courts' jurisdiction to expeditiously try, hear and decide cases filed before them.\"",
+        "application": "Fault in the collision requires re-weighing the evidence.",
+        "conclusion": "The petition should be denied. **Bar trap:** calling an issue a question of law does not make it one; the test is whether the evidence must be reviewed."
+      },
+      "keyPoints": [
+        "Rule 45: questions of law only",
+        "Question of law vs. question of fact",
+        "Test: can it be decided without reviewing the evidence?",
+        "The Court is not a trier of facts",
+        "No need to await the DND's review of BMI findings"
+      ],
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on questions of fact and the Board of Marine Inquiry's findings",
+        "excerpt": "A question of law arises when there is doubt as to what the law is on a certain state of facts, while there is a question of fact when the doubt arises as to the truth or falsity of the alleged facts. For a question to be one of law, the same must not involve an examination of the probative value of the evidence presented by the litigants or any of them. The resolution of the issue must rest solely on what the law provides on the given set of circumstances. Once it is clear that the issue invites a review of the evidence presented, the question posed is one of fact. Thus, the test of whether a question is one of law or of fact is not the appellation given to such question by the party raising the same; rather, it is whether the appellate court can determine the issue raised without reviewing or evaluating the evidence, in which case, it is a question of law; otherwise it is a question of fact. … To accept petitioners' submission that this Court, along with the RTC and the CA, should await the review by the Department of National Defense of the BMI findings, would, in effect, limit the courts' jurisdiction to expeditiously try, hear and decide cases filed before them."
+      }
+    },
+    {
+      "id": "q-1541",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "Ana's cargo vessel had a fault in its steering gear reported by the crew a week before a voyage. (a) Ana's company let it sail without any record that the fault was fixed, and it ran aground when the steering failed, damaging the cargo. (b) Ana's company had the fault repaired by a shipyard, which certified the repair; its licenses were current and its crew complete and qualified. On the voyage, it was damaged when another vessel rammed it. In which case is Ana's company shown to have sailed an unseaworthy vessel? Explain.",
+      "suggestedAnswer": {
+        "answer": "In (a). A common carrier impliedly warrants the seaworthiness of its ship, which must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew; failing to keep the vessel seaworthy is a clear breach of the duty under Article 1755. Where a vessel has a known defect and it is not convincingly shown that the necessary repairs were made before it set to sea, the vessel is unseaworthy, and letting it sail when it is known to be unfit is rashness and imprudence. In (b), the defect was repaired and the repair certified, and the licenses and crew were in order; on these facts, the vessel was not shown to be unseaworthy, and any liability for the ramming would turn on other proof.",
+        "legalBasis": "In Vector Shipping Corp. v. Macasa, the vessel was unseaworthy because \"there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea.\"",
+        "application": "(a) Known defect, no proof of repair. (b) Repaired, certified, licensed and properly manned.",
+        "conclusion": "(a) Unseaworthy; (b) not shown to be. **Bar trap:** a known defect without convincing proof of repair before sailing makes the vessel unseaworthy."
+      },
+      "keyPoints": [
+        "Implied warranty of seaworthiness",
+        "Adequately equipped and manned",
+        "Known defect without proof of repair = unseaworthy",
+        "Sailing a known unfit vessel: rashness and imprudence",
+        "Proof of repair and proper manning answers the charge"
+      ],
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on unseaworthiness from unproved repairs",
+        "excerpt": "For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew. The failure of a common carrier to maintain in seaworthy condition the vessel involved in its contract of carriage is a clear breach of its duty prescribed in Article 1755 of the Civil Code. … As the records would also disclose, there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea. In short, MT Vector was unseaworthy at the time of the mishap. That the said vessel was allowed to set sail when it was, to everyone in the group's knowledge, not fit to do so translates into rashness and imprudence."
+      }
+    },
+    {
+      "id": "q-1542",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "Ben shipped goods on a coastal tanker. After the tanker caught fire because of a defect in its engine, its owner argued that Ben should have inspected the vessel and its crew before entrusting his goods to it, and that his failure to do so shares the blame. Is the owner's argument correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The business of common carriers is impressed with a special public duty. The public must of necessity rely on the care and skill of common carriers in the vigilance over the goods and the safety of passengers, especially because modern transportation has become more rapid, more complicated and more hazardous. For these reasons, a passenger or a shipper of goods is under no obligation to conduct an inspection of the ship and its crew; the carrier is obliged by law to impliedly warrant its seaworthiness. Ben therefore had no duty to inspect, and the owner cannot shift the blame to him for not doing so.",
+        "legalBasis": "In Vector Shipping Corp. v. Macasa, quoting Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., \"a passenger or a shipper of goods is under no obligation to conduct an inspection of the ship and its crew, the carrier being obliged by law to impliedly warrant its seaworthiness.\"",
+        "application": "The carrier, not the shipper, warrants the vessel's fitness.",
+        "conclusion": "The argument is wrong. **Bar trap:** the implied warranty of seaworthiness puts the duty on the carrier, not on the shipper or passenger."
+      },
+      "keyPoints": [
+        "Business impressed with a special public duty",
+        "Public must rely on the carrier's care and skill",
+        "Transport more rapid, complicated and hazardous",
+        "No duty on shipper or passenger to inspect",
+        "Carrier impliedly warrants seaworthiness"
+      ],
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on the shipper's and passenger's duty to inspect",
+        "excerpt": "The provisions owed their conception to the nature of the business of common carriers. This business is impressed with a special public duty. The public must of necessity rely on the care and skill of common carriers in the vigilance over the goods and safety of the passengers, especially because with the modern development of science and invention, transportation has become more rapid, more complicated and somehow more hazardous. For these reasons, a passenger or a shipper of goods is under no obligation to conduct an inspection of the ship and its crew, the carrier being obliged by law to impliedly warrant its seaworthiness."
+      }
+    },
+    {
+      "id": "q-1543",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "According to Vector Shipping Corp. v. Macasa, quoting Caltex (Philippines), Inc. v. Sulpicio Lines, Inc., for a vessel to be seaworthy, it must be",
+      "choices": {
+        "A": "newly built.",
+        "B": "adequately equipped for the voyage and manned with a sufficient number of competent officers and crew.",
+        "C": "insured against all risks.",
+        "D": "inspected by every shipper."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew.\" **A and C** are not required. **D is wrong:** shippers have no obligation to inspect. **Bar trap:** manning is part of seaworthiness.",
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on what makes a vessel seaworthy",
+        "excerpt": "For a vessel to be seaworthy, it must be adequately equipped for the voyage and manned with a sufficient number of competent officers and crew."
+      }
+    },
+    {
+      "id": "q-1544",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "In Vector Shipping Corp. v. Macasa, the Court said that the test of whether a question is one of law or of fact is",
+      "choices": {
+        "A": "whether the appellate court can determine the issue raised without reviewing or evaluating the evidence.",
+        "B": "the label the party gives the question.",
+        "C": "whether the amount involved exceeds a fixed sum.",
+        "D": "whether the Board of Marine Inquiry ruled on it."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The test \"is not the appellation given to such question by the party raising the same; rather, it is whether the appellate court can determine the issue raised without reviewing or evaluating the evidence.\" **B is wrong** for that reason. **C and D** are not the test. **Bar trap:** which vessel was at fault is a question of fact.",
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on the test for a question of law",
+        "excerpt": "Thus, the test of whether a question is one of law or of fact is not the appellation given to such question by the party raising the same; rather, it is whether the appellate court can determine the issue raised without reviewing or evaluating the evidence, in which case, it is a question of law; otherwise it is a question of fact."
+      }
+    },
+    {
+      "id": "q-1545",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "No Proof of Repairs",
+      "prompt": "In Vector Shipping Corp. v. Macasa, which of the following was NOT a ground the Court relied on in finding MT Vector unseaworthy?",
+      "choices": {
+        "A": "It carried an expired coastwise license and permits.",
+        "B": "It was not properly manned.",
+        "C": "It had a defect in its ignition system, and it was not convincingly shown that the repairs were made before it sailed.",
+        "D": "It had no radar on board."
+      },
+      "correct": "D",
+      "explanation": "**D is correct** because it was not a ground. The Court relied on **A**, **B** and **C**: \"MT Vector was found to be carrying expired coastwise license and permits and was not properly manned ... there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken.\" **Bar trap:** a known defect without proof of repair makes the ship unseaworthy.",
+      "caseIds": [
+        "case-0159"
+      ],
+      "source": {
+        "caseTitle": "Vector Shipping Corporation v. Macasa",
+        "grNumber": "G.R. No. 160219",
+        "url": "https://lawphil.net/judjuris/juri2008/jul2008/gr_160219_2008.html",
+        "part": "This Court's Ruling, on why MT Vector was unseaworthy",
+        "excerpt": "More so, MT Vector was found to be carrying expired coastwise license and permits and was not properly manned. As the records would also disclose, there is a defect in the ignition system of the vessel, and it was not convincingly shown whether the necessitated repairs were in fact undertaken before the said ship had set to sea."
       }
     }
   ]
