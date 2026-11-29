@@ -271,6 +271,21 @@
       "ruling": "Both petitions were denied. (1) A common carrier's extraordinary responsibility lasts until the goods are actually or constructively delivered to the consignee or the person entitled to receive them. Under Article 619 of the Code of Commerce and Sections 2 and 3(2) of COGSA, the carrier must properly load, handle, care for and discharge the goods, a non-delegable duty covering the acts of the stevedores. Cargoes being unloaded generally remain under the carrier's custody. Actual delivery requires that possession be turned over to the consignee or its authorized agent with a reasonable time to remove the goods; since the discharge under the single bill of lading was not yet complete when the damage occurred, there was no delivery to the arrastre yet. The arrastre operator, akin to a warehouseman, has custody of goods discharged from the vessel, and the arrastre and the carrier are not always solidarily liable. (2) OFII is a common carrier: a customs broker for whom transportation is an integral part of its business is one, whether or not it owns or hires the vehicle, and its own witness admitted that delivery to the consignee was part of its services. Having received nine containers in good order and delivered them damaged, it was presumed negligent and could not escape by blaming others without proving extraordinary diligence.",
       "keyDoctrine": "Cargoes, while being unloaded, generally remain in the carrier's custody; its extraordinary responsibility lasts until actual or constructive delivery to the consignee or one entitled to receive them, and its duty to properly discharge the goods is non-delegable, covering the stevedores' acts. Actual delivery requires that possession be turned over to the consignee or its authorized agent with a reasonable time to remove the goods. The consignee-arrastre relationship is akin to that of depositor and warehouseman; arrastre and carrier are not always solidarily liable. A customs broker that undertakes delivery is a common carrier, whether it owns or hires the vehicle.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2013/nov2013/gr_200289_2013.html"
+    },
+    {
+      "id": "case-0126",
+      "status": "draft",
+      "name": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+      "grNumber": "G.R. No. 188118",
+      "year": 2015,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "facts": "Fortune Sea Carrier, a common carrier, leased its vessel M/V Ricky Rey to Northern Mindanao Transport under a \"Time Charter Party\" for 90 days, later extended, to carry cement. Under the agreement, the charterer assumed operational control for the dispatch and direction of the vessel's voyages, the master was under the charterer's orders, and the charterer furnished all instructions and sailing directions. On the charterer's orders, given by radio and through its supercargo on board, the vessel loaded abaca fiber for Iligan City, although the captain warned that abaca was combustible. During unloading, a fire caused by a stevedore's cigarette damaged 60 bales. The insurer, Federal Phoenix, paid the consignee and sued Fortune Sea. The trial court held Fortune Sea liable; the Court of Appeals dismissed the complaint, holding the contract to be a bareboat charter.",
+      "issue": "Did the charter party, though called a time charter, convert Fortune Sea into a private carrier?",
+      "ruling": "Yes; the Court of Appeals was affirmed and the complaint dismissed. In determining the nature of a contract, courts are not bound by the name the parties give it; the decisive factor is their intention, shown by their conduct, words, actions and deeds before, during and immediately after executing it. The charter's terms (operational control, the master under the charterer's orders, all instructions and sailing directions from the charterer) and the captain's testimony that the orders came from the charterer showed that Fortune Sea had completely and exclusively relinquished possession, command and navigation of the vessel, making the charterer owner pro hac vice. Since the agreement was not limited to the ship but extended to the control of its crew, it was in reality a bareboat charter, and the vessel became a private carrier. That the master and crew remained the shipowner's did not change this, as they were all subject to the charterer's direct control and supervision.",
+      "keyDoctrine": "Courts are not bound by the name the parties give a contract; its nature is determined by their intention, shown by their conduct, words, actions and deeds before, during and immediately after its execution. A charter called a \"time charter\" is in reality a bareboat or demise charter, converting the vessel into a private carrier, where it extends to the control of the crew and the owner completely and exclusively relinquishes possession, command and navigation to the charterer, who becomes owner pro hac vice, even if the master and crew remain the shipowner's.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html"
     }
   ],
   "questions": [
@@ -4004,6 +4019,214 @@
         "url": "https://lawphil.net/judjuris/juri2013/nov2013/gr_200289_2013.html",
         "part": "Decision, on the arrastre operator",
         "excerpt": "The legal relationship between the consignee and the arrastre operator is akin to that of a depositor and warehouseman."
+      }
+    },
+    {
+      "id": "q-1308",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "A shipping company that carries cargo for the public leased its vessel to a trading firm under an agreement titled \"Time Charter Party.\" The agreement provided that the trading firm assumes operational control for the dispatch and direction of the vessel's voyages, that the master is under the firm's orders, and that the firm furnishes the master all instructions and sailing directions. Cargo was damaged during a voyage, and the cargo insurer argues that, the agreement being a time charter, the company remained a common carrier. (a) How do courts determine the nature of a contract? (b) Is the insurer correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Courts are not bound by the title or name given by the parties. The decisive factor is the intention of the parties, as shown not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds prior to, during and immediately after executing the agreement. (b) No. Despite its title, the agreement shows that the company completely and exclusively relinquished possession, command and navigation of the vessel to the trading firm, making the firm the owner pro hac vice during the charter. Since the agreement was not limited to the ship only but extended to the control of its crew, it was in reality a bareboat charter, and the vessel was converted into a private carrier.",
+        "legalBasis": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., \"[i]n determining the nature of a contract, courts are not bound by the title or name given by the parties. The decisive factor in evaluating an agreement is the intention of the parties.\" \"M/V Ricky Rey was converted into a private carrier notwithstanding the existence of the Time Charter Party agreement ... since the said agreement was not limited to the ship only but extends even to the control of its crew.\"",
+        "application": "Operational control, the master under the firm's orders and all sailing directions from the firm.",
+        "conclusion": "It is a bareboat charter; the vessel became a private carrier. **Bar trap:** a time charter normally leaves the carrier common, but a label cannot save a contract whose terms transfer command of the crew."
+      },
+      "keyPoints": [
+        "Courts are not bound by the contract's name",
+        "Intention shown by conduct before, during and after",
+        "Operational control, master under charterer's orders, charterer's directions",
+        "Complete and exclusive relinquishment: owner pro hac vice",
+        "Charter extends to the crew: bareboat, private carrier"
+      ],
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the nature of the charter party",
+        "excerpt": "Time and again, this Court have ruled that \"[i]n determining the nature of a contract, courts are not bound by the title or name given by the parties. The decisive factor in evaluating an agreement is the intention of the parties, as shown, not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds prior to, during and immediately alter executing the agreement.\" As correctly observed by the CA, the Time Charter Party agreement executed by Fortune Sea and Northern Transport clearly shows that the charter includes both the vessel and its crew thereby making Northern Transport the owner pro hac vice of M/V Ricky Rey during the whole period of the voyage … Conformably, M/V Ricky Rey was converted into a private carrier notwithstanding the existence of the Time Charter Party agreement with Northern Transport since the said agreement was not limited to the ship only but extends even to the control of its crew. Despite the denomination as Time Charter by the parties, their agreement undoubtedly reflected that their intention was to enter into a Bareboat Charter Agreement."
+      }
+    },
+    {
+      "id": "q-1309",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In a charter of a cargo ship, the master and all the crew remained the shipowner's employees. The insurer of damaged cargo argues that, because the owner kept its own master and crew, there could be no bareboat or demise charter. The evidence shows that the charterer issued all voyage instructions and orders, by radio and through its supercargo on board, and that the master, though he warned that a cargo was combustible, was told to just follow the charterer's orders. Is the insurer correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Although the master and crew of the vessel were those of the shipowner, what matters is whether the owner completely relinquished possession, command and navigation of the vessel to the charterer. Here the master and all the crew were subject to the direct control and supervision of the charterer, which handed out the instructions on the voyage and the other directions or orders; the charterer effectively subjected not only the ship but also its crew to its own exclusive control. The charter is therefore one of bareboat or demise, and the vessel became a private carrier.",
+        "legalBasis": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., \"although the master and crew of the vessel were those of the shipowner, records show that at the time of the execution of the charter party, Fortune Sea had completely relinquished possession, command, and navigation of M/V Ricky Rey to Northern Transport. As such, the master and all the crew of the ship were all made subject to the direct control and supervision of the charterer.\"",
+        "application": "The charterer gave all the orders, and the master obeyed over his own objection.",
+        "conclusion": "It is a demise; the insurer is wrong. **Bar trap:** whose payroll the crew is on does not decide it; whose command they are under does."
+      },
+      "keyPoints": [
+        "Master and crew may remain the owner's employees",
+        "Test: complete relinquishment of possession, command and navigation",
+        "Crew under the charterer's direct control and supervision",
+        "Charterer gave all voyage instructions",
+        "Bareboat or demise: private carrier"
+      ],
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the master and crew remaining the shipowner's",
+        "excerpt": "The above-cited testimonies of Capt. Canon undoubtedly show that Northern Transport effectively subjected not only the ship but including its crew under its own exclusive control. Moreover, although the master and crew of the vessel were those of the shipowner, records show that at the time of the execution of the charter party, Fortune Sea had completely relinquished possession, command, and navigation of M/V Ricky Rey to Northern Transport. As such, the master and all the crew of the ship were all made subject to the direct control and supervision of the charterer. In fact, the instructions on the voyage and other relative directions or orders were handed out by Northern Transport. Thus, the CA correctly ruled that the nature of the vessel's charter is one of bareboat or demise charter."
+      }
+    },
+    {
+      "id": "q-1310",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ana's shipping company carries cargo for the public. (a) It signed a contract titled \"Time Charter\" with Ben's firm, under which Ben's firm took operational control of Ana's vessel, its master obeyed Ben's orders, and Ben's firm gave all sailing directions. (b) It signed another contract titled \"Bareboat Charter\" with Carla's firm, but Ana's captain kept full command and navigation, choosing the routes and ports, while Carla's firm only used the cargo space. In each case, is the vessel a common or a private carrier during the charter? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) A private carrier. Courts are not bound by the name the parties give their contract; the decisive factor is their intention, shown by their conduct and the terms. Ana's company completely and exclusively relinquished possession, command and navigation to Ben's firm, and the charter extended to the control of the crew, so it is in reality a bareboat charter. (b) A common carrier. Despite the title, Ana's company did not relinquish possession, command and navigation; the agreement was limited to the ship's space and did not extend to the control of the crew, so it is not a bareboat charter, and the company remains a common carrier.",
+        "legalBasis": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., \"courts are not bound by the title or name given by the parties. The decisive factor in evaluating an agreement is the intention of the parties, as shown, not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds.\" The vessel became private \"since the said agreement was not limited to the ship only but extends even to the control of its crew.\"",
+        "application": "(a) A \"time charter\" that transfers command. (b) A \"bareboat charter\" that transfers only space.",
+        "conclusion": "(a) Private; (b) common. **Bar trap:** the label works in neither direction; read what the contract and the parties' conduct actually do."
+      },
+      "keyPoints": [
+        "The contract's name does not bind the court",
+        "Intention shown by terms and conduct",
+        "Transfer of command and navigation, crew included: bareboat, private",
+        "Owner keeps command: not a bareboat, still common"
+      ],
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the nature of the charter party",
+        "excerpt": "Time and again, this Court have ruled that \"[i]n determining the nature of a contract, courts are not bound by the title or name given by the parties. The decisive factor in evaluating an agreement is the intention of the parties, as shown, not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds prior to, during and immediately alter executing the agreement.\" … Conformably, M/V Ricky Rey was converted into a private carrier notwithstanding the existence of the Time Charter Party agreement with Northern Transport since the said agreement was not limited to the ship only but extends even to the control of its crew. Despite the denomination as Time Charter by the parties, their agreement undoubtedly reflected that their intention was to enter into a Bareboat Charter Agreement."
+      }
+    },
+    {
+      "id": "q-1311",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Ben's cargo ship was leased to Dan's firm for six months. In a suit over cargo burned on board, Ben's captain testified that during the lease all orders on what to load and where to sail came from Dan's firm, by radio and through its representative on board; that when he warned that one cargo was combustible, Dan's representative told him to just follow orders; and that he did so because of the charter party. The written charter says Dan's firm assumes operational control and that the master is under its orders. What does this evidence show about the nature of the charter? Explain.",
+      "suggestedAnswer": {
+        "answer": "It shows a bareboat or demise charter. The intention of the parties is shown by the terms of the contract and by their conduct, words, actions and deeds before, during and after its execution. The charter's terms on operational control and on the master being under the charterer's orders, together with the captain's testimony that the entire command and control over navigation was in fact exercised by Dan's firm, show that Ben completely and exclusively relinquished possession, command and navigation of the ship, and that Dan's firm subjected not only the ship but also its crew to its own exclusive control. Dan's firm thus became the owner pro hac vice, and the ship became a private carrier during the charter.",
+        "legalBasis": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., the captain's testimony \"confirmed that when the whole vessel was leased to Northern Transport, the entire command and control over its navigation was likewise transferred to it,\" and \"undoubtedly show[s] that Northern Transport effectively subjected not only the ship but including its crew under its own exclusive control.\"",
+        "application": "Both the written terms and the actual conduct put command in Dan's firm.",
+        "conclusion": "A bareboat charter; the ship was a private carrier. **Bar trap:** look at conduct during the charter, not only the paper; here both point the same way."
+      },
+      "keyPoints": [
+        "Intention shown by terms and by conduct during the charter",
+        "Charterer gave all orders on loading and sailing",
+        "Master followed the charterer's orders over his objection",
+        "Ship and crew under the charterer's exclusive control",
+        "Owner pro hac vice: private carrier"
+      ],
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the captain's testimony and the charter terms",
+        "excerpt": "Moreover, the CA likewise correctly ruled that the testimony of Captain Alfredo Canon (Capt. Canon) of M/V Ricky Rey confirmed that when the whole vessel was leased to Northern Transport, the entire command and control over its navigation was likewise transferred to it … The above-cited testimonies of Capt. Canon undoubtedly show that Northern Transport effectively subjected not only the ship but including its crew under its own exclusive control."
+      }
+    },
+    {
+      "id": "q-1312",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "Under Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., in determining the nature of a contract, the decisive factor is",
+      "choices": {
+        "A": "the title or name the parties gave it.",
+        "B": "the form in which it was executed.",
+        "C": "the intention of the parties, as shown by their conduct, words, actions and deeds prior to, during and immediately after executing it.",
+        "D": "the industry's standard form."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"The decisive factor in evaluating an agreement is the intention of the parties, as shown, not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds prior to, during and immediately alter executing the agreement.\" **A is wrong:** \"courts are not bound by the title or name given by the parties.\" **B and D** are not the test. **Bar trap:** a \"Time Charter\" label did not stop the Court from finding a bareboat charter.",
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the nature of the charter party",
+        "excerpt": "\"[i]n determining the nature of a contract, courts are not bound by the title or name given by the parties. The decisive factor in evaluating an agreement is the intention of the parties, as shown, not necessarily by the terminology used in the contract but by their conduct, words, actions and deeds prior to, during and immediately alter executing the agreement.\""
+      }
+    },
+    {
+      "id": "q-1313",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., why was the vessel converted into a private carrier despite the parties' \"Time Charter Party\"?",
+      "choices": {
+        "A": "Because the agreement was not limited to the ship only but extended even to the control of its crew.",
+        "B": "Because the charter lasted more than 90 days.",
+        "C": "Because the cargo was combustible.",
+        "D": "Because the fire was caused by a stevedore."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The vessel \"was converted into a private carrier notwithstanding the existence of the Time Charter Party agreement ... since the said agreement was not limited to the ship only but extends even to the control of its crew.\" **B is wrong:** the length of the charter was not the basis. **C and D** concern the loss, not the charter's nature. **Bar trap:** a true time charter (ship only) keeps the carrier common.",
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the conversion into a private carrier",
+        "excerpt": "Conformably, M/V Ricky Rey was converted into a private carrier notwithstanding the existence of the Time Charter Party agreement with Northern Transport since the said agreement was not limited to the ship only but extends even to the control of its crew."
+      }
+    },
+    {
+      "id": "q-1314",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage",
+      "prompt": "In Federal Phoenix Assurance Co. v. Fortune Sea Carrier, Inc., the master and crew were the shipowner's. The Court held that",
+      "choices": {
+        "A": "this alone made the charter a time charter.",
+        "B": "this made the shipowner a common carrier as a matter of law.",
+        "C": "this made the charterer liable as a common carrier.",
+        "D": "this did not prevent a demise, since the owner had completely relinquished possession, command and navigation, and the master and crew were under the charterer's direct control and supervision."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[A]lthough the master and crew of the vessel were those of the shipowner, records show that ... Fortune Sea had completely relinquished possession, command, and navigation ... As such, the master and all the crew of the ship were all made subject to the direct control and supervision of the charterer.\" **A, B and C are wrong:** the Court held the charter to be a bareboat or demise charter. **Bar trap:** control, not employment, decides it.",
+      "caseIds": [
+        "case-0126"
+      ],
+      "source": {
+        "caseTitle": "Federal Phoenix Assurance Co., Ltd. v. Fortune Sea Carrier, Inc.",
+        "grNumber": "G.R. No. 188118",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_188118_2015.html",
+        "part": "Ruling of the Court, on the master and crew remaining the shipowner's",
+        "excerpt": "Moreover, although the master and crew of the vessel were those of the shipowner, records show that at the time of the execution of the charter party, Fortune Sea had completely relinquished possession, command, and navigation of M/V Ricky Rey to Northern Transport. As such, the master and all the crew of the ship were all made subject to the direct control and supervision of the charterer."
       }
     }
   ]
