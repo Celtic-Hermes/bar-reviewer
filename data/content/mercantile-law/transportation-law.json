@@ -886,6 +886,21 @@
       "ruling": "Yes; the decision was affirmed. The appellate court anchored liability both on contract and on quasi-delict. The proximate cause of the collision was the sole negligence of the BLTB driver, who overtook on an ascending curve in a no-overtaking zone; a driver leaving his lane to overtake must see that the road is clear and must slow down or even stop if he cannot pass safely, and a driver violating a traffic regulation is presumed negligent (Art. 2165). The driver is liable for his own negligence (Art. 2176). The carrier's liability is primary, direct and immediate, based on its contractual obligation to carry passengers safely with the utmost diligence; it is presumed at fault (Art. 1756) and failed to prove extraordinary diligence, and its liability does not cease upon proof of diligence in selecting and supervising employees (Art. 1759). The carrier is solidarily liable with the driver even though the driver's liability is from quasi-delict and the carrier's from contract. In an action on the contract of carriage, no express finding of the carrier's fault is needed. The defense of force majeure fails, for it requires that the accident be due to natural causes, exclusively without human intervention.",
       "keyDoctrine": "When the proximate cause of a collision is the carrier's own driver's negligence (overtaking on a curve in a no-overtaking zone), the carrier is liable to its passengers on the contract of carriage without need of an express finding of its fault, cannot raise diligence in selecting and supervising its driver, and is solidarily liable with the driver, whose liability arises from quasi-delict. Force majeure requires that the accident be due to natural causes, exclusively without human intervention.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1988/nov1988/gr_l-74387_1988.html"
+    },
+    {
+      "id": "case-0167",
+      "status": "draft",
+      "name": "Sabido v. Custodio",
+      "grNumber": "G.R. No. L-21512",
+      "year": 1966,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "facts": "On a sharp, bumpy downhill curve in Lumban, Laguna, a fully loaded Laguna-Tayabas Bus Co. (LTB) bus met a six-by-six truck owned by Prospero Sabido and driven by Aser Lagunda. Agripino Custodio, an LTB passenger, was riding on the bus's left running board because the bus was full. The truck, climbing uphill at a fast speed and not keeping to its right, sideswiped him, and he died. Lagunda admitted seeing the passengers hanging on the side of the bus 5 to 7 meters away but did not swerve onto the shallow canal on his right because it was \"not a passage of trucks.\" The trial court and the Court of Appeals held LTB and its driver liable for breach of the contract of carriage and Sabido and Lagunda liable for quasi-delict, all solidarily. Only Sabido and Lagunda appealed.",
+      "issue": "(1) Was the death due exclusively to the carrier's negligence? (2) May the truck owner and driver, liable for quasi-delict, be held solidarily liable with the carrier, liable for breach of contract?",
+      "ruling": "The decision was affirmed. The carrier and its driver were negligent in allowing Custodio to ride on the running board, but the truck's negligence (running at considerable speed on a sharp curve, in the middle of the road, so near the bus as to sideswipe a passenger) was as much a proximate cause. The findings on speed and position were factual and, in any case, confirmed by Lagunda's own admission that he saw the passengers in time to avoid them. Though independent in execution, both acts of negligence were proximate causes of the death; the carrier's negligence would not have produced the result without the truck's, and the truck's negligence was last in point of time, so it had the last clear chance. Where the concurrent or successive negligent acts of two or more persons, acting independently, combine as the direct and proximate cause of a single injury, and it is impossible to determine each one's share, each is responsible for the whole injury; hence they are solidarily liable even though one's liability is from contract and the other's from quasi-delict.",
+      "keyDoctrine": "Where the concurrent or successive negligence of two or more persons, acting independently, combine as the direct and proximate cause of a single injury and their shares cannot be determined, each is responsible for the whole injury. A carrier that lets a passenger ride on the running board and another vehicle's driver who sideswipes him are solidarily liable, though one's liability is from breach of contract and the other's from quasi-delict. The driver whose negligence came last in time had the last clear chance to avoid the accident.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html"
     }
   ],
   "questions": [
@@ -13186,6 +13201,215 @@
         "url": "https://lawphil.net/judjuris/juri1988/nov1988/gr_l-74387_1988.html",
         "part": "Decision, on the presumption from traffic violations",
         "excerpt": "Unless there is proof to the contrary, it is presumed that a person driving a motor vehicle has been negligent if at the time of the mishap, he was violating any traffic regulation. (Art. 2165, Civil Code)."
+      }
+    },
+    {
+      "id": "q-1595",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "A bus company allowed a passenger to ride on the running board of its full bus. On a sharp curve, an oncoming truck, running fast and not keeping to its right, sideswiped and killed him. The truck's owner and driver argue that (a) the bus company's negligence was the sole proximate cause, and (b) they cannot be solidarily liable with the bus company, since its liability arises from breach of contract while theirs arises from quasi-delict. Rule on both arguments. Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) The argument fails. Although the carrier's negligence in letting the passenger ride on the running board is independent in its execution from the truck's negligence, both were proximate causes of the death; the carrier's negligence would not have produced the result without the truck's negligence, which was as much a proximate cause, since the truck ran fast on a sharp curve in the middle of the road, close enough to sideswipe a passenger on the bus's running board. (b) The argument also fails. Where the concurrent or successive negligent acts or omissions of two or more persons, although acting independently, are in combination the direct and proximate cause of a single injury to a third person, and it is impossible to determine in what proportion each contributed, each is responsible for the whole injury. So the truck owner and driver are solidarily liable with the carrier and its driver, though the sources of their liability differ.",
+        "legalBasis": "In Sabido v. Custodio, \"[a]lthough the negligence of the carrier and its driver is independent, in its execution, of the negligence of the truck driver and its owner, both acts of negligence are the proximate cause of the death,\" and \"where the concurrent or successive negligent acts or omission of two or more persons, although acting independently of each other, are, in combination, the direct and proximate cause of a single injury to a third person, and it is impossible to determine in what proportion each contributed to the injury, either is responsible for the whole injury.\"",
+        "application": "Two independent negligent acts combined to cause one death.",
+        "conclusion": "Both arguments fail. **Bar trap:** a contract-based and a quasi-delict-based tortfeasor can be solidarily liable for a single indivisible injury."
+      },
+      "keyPoints": [
+        "Both negligent acts were proximate causes",
+        "Independent in execution, combined in effect",
+        "Carrier's negligence alone would not have caused the death",
+        "Each responsible for the whole injury",
+        "Solidary despite different sources of liability"
+      ],
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on concurrent negligence and solidary liability",
+        "excerpt": "Although the negligence of the carrier and its driver is independent, in its execution, of the negligence of the truck driver and its owner, both acts of negligence are the proximate cause of the death of Agripino Custodio. In fact, the negligence of the first two (2) would not have produced this result without the negligence of petitioners' herein. … Petitioners contend that they should not be held solidarily liable with the carrier and its driver, because the latter's liability arises from a breach of contract, whereas that of the former springs from a quasi delict. The rule is, however, that According to the great weight of authority, where the concurrent or successive negligent acts or omission of two or more persons, although acting independently of each other, are, in combination, the direct and proximate cause of a single injury to a third person, and it is impossible to determine in what proportion each contributed to the injury, either is responsible for the whole injury, even though his act alone might not have caused the entire injury, or the same damage might have resulted from the acts of the other tort-feasor ... ."
+      }
+    },
+    {
+      "id": "q-1596",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "Explain how the doctrine of last clear chance applied to a truck driver who, 5 to 7 meters away, saw passengers hanging on the side of an oncoming bus but did not swerve onto the shallow canal on his right because it was \"not a passage of trucks,\" and then sideswiped one of them. Did the bus company's earlier negligence in letting the passenger hang there excuse the truck driver?",
+      "suggestedAnswer": {
+        "answer": "No. The truck driver's negligence was the last in point of time: the passenger was already on the running board some time before the truck came from the opposite direction, so the truck had the last clear chance to avoid the accident. The driver admitted he saw the hanging passengers while still 5 to 7 meters away; the distance was such that he could have avoided sideswiping them if his truck were not running at great speed, and he could easily have passed over the shallow canal on his right. The bus company's earlier negligence did not excuse him; both acts of negligence were proximate causes, and he and the truck owner were held solidarily liable with the carrier.",
+        "legalBasis": "In Sabido v. Custodio, \"petitioners' negligence was the last, in point of time, for Custodio was on the running board of the carrier's bus sometime before petitioners' truck came from the opposite direction, so that, in this sense, petitioners' truck had the last clear chance.\"",
+        "application": "He saw the danger in time and could have avoided it.",
+        "conclusion": "The truck had the last clear chance; the bus company's negligence did not excuse it. **Bar trap:** here the last clear chance did not free the carrier; both were held liable for the single injury."
+      },
+      "keyPoints": [
+        "Truck's negligence last in point of time",
+        "Passenger already on the running board earlier",
+        "Driver saw the passengers 5 to 7 meters away",
+        "Could have swerved onto the canal",
+        "Both negligent parties liable"
+      ],
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on the last clear chance",
+        "excerpt": "At any rate, the correctness of said findings is borne out by the very testimony of petitioner Lagunda to the effect that he saw the passengers riding on the running board of the bus while the same was still five (5) or seven (7) meters away from the truck driven by him. Indeed, the distance between the two (2) vehicles was such that he could have avoided sideswiping said passengers if his truck were not running at a great speed. Although the negligence of the carrier and its driver is independent, in its execution, of the negligence of the truck driver and its owner, both acts of negligence are the proximate cause of the death of Agripino Custodio. In fact, the negligence of the first two (2) would not have produced this result without the negligence of petitioners' herein. What is more, petitioners' negligence was the last, in point of time, for Custodio was on the running board of the carrier's bus sometime before petitioners' truck came from the opposite direction, so that, in this sense, petitioners' truck had the last clear chance."
+      }
+    },
+    {
+      "id": "q-1597",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "Ana's jeepney was so full that her conductor let Ben ride hanging on the rear step. (a) On a curve, a speeding van that drifted to the middle of the road sideswiped Ben, injuring him. (b) On another trip, Ana's conductor let Carlo ride inside, seated; a speeding van that drifted to the middle of the road sideswiped the jeepney's side, and Carlo was unhurt but another seated passenger, Dina, was cut by broken glass. In (a), may Ana's line escape liability by blaming the van alone? In (b), against whom may Dina proceed? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) No. Allowing a passenger to ride hanging outside a full vehicle is negligence of the carrier and its employees, who should not have allowed him to ride that way; had he been inside, he could not have been struck. Where the carrier's negligence and the other driver's negligence, though independent, combine as the proximate cause of a single injury and their shares cannot be determined, each is responsible for the whole injury; so the carrier, liable on the contract of carriage, is solidarily liable with the van's driver and owner, liable for quasi-delict. (b) Dina may proceed against Ana's line on the contract of carriage, under which the carrier is presumed at fault for a passenger's injury unless it proves extraordinary diligence, and against the van's driver and owner for quasi-delict. Unlike (a), no negligence of the carrier in seating Dina appears, so the outcome against Ana's line depends on whether it can prove extraordinary diligence.",
+        "legalBasis": "In Sabido v. Custodio, the lower court found that \"[t]his fact alone, of allowing Agripino Custodio to hang on the side of the truck, makes the defendant Laguna Tayabas Bus Company liable for damages,\" and the Supreme Court held that both acts of negligence were the proximate cause of the death, making each responsible for the whole injury.",
+        "application": "(a) Carrier and van both negligent. (b) Only the presumption against the carrier, plus the van's quasi-delict.",
+        "conclusion": "(a) Solidarily liable with the van; (b) both may be sued, the carrier subject to its proof of extraordinary diligence. **Bar trap:** another driver's negligence does not excuse a carrier whose own negligence also caused the injury."
+      },
+      "keyPoints": [
+        "Letting a passenger hang outside is negligence",
+        "Concurrent proximate causes",
+        "Each liable for the whole injury",
+        "Carrier on contract; other driver on quasi-delict",
+        "Carrier presumed at fault for passenger injury"
+      ],
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on the carrier's negligence in allowing a passenger to ride outside",
+        "excerpt": "\"It appears clear from the evidence that Agripino Custodio was hanging on the left side of the LTB bus. Otherwise, were he sitting inside the truck, he could not have been struck by the six by six truck driven by Aser Lagunda. This fact alone, of allowing Agripino Custodio to hang on the side of the truck, makes the defendant Laguna Tayabas Bus Company liable for damages. For certainly its employees, who are the driver and conductor were negligent. They should not have allowed Agripino Custodio to ride their truck in that manner. … Although the negligence of the carrier and its driver is independent, in its execution, of the negligence of the truck driver and its owner, both acts of negligence are the proximate cause of the death of Agripino Custodio."
+      }
+    },
+    {
+      "id": "q-1598",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "In a petition for review on certiorari, a truck driver asks the Supreme Court to reject the lower courts' findings that his truck was running fast and in the middle of the road when it sideswiped a bus passenger. He also admitted at trial that he saw the passengers hanging on the bus 5 to 7 meters away. Will the Supreme Court revisit these findings? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The appellate court's views on the speed of the truck and its location at the time of the accident are findings of fact, which the Supreme Court cannot disturb in a petition for review by certiorari. In any event, their correctness is borne out by the driver's own testimony that he saw the passengers on the bus's running board while still 5 to 7 meters away; at that distance he could have avoided sideswiping them if his truck were not running at great speed.",
+        "legalBasis": "In Sabido v. Custodio, \"[t]he views of the Court of Appeals on the speed of the truck and its location at the time of the accident are in the nature of findings of fact, which we cannot disturb in a petition for review by certiorari, such as the one at bar.\"",
+        "application": "Speed and position are factual; his own admission confirms them.",
+        "conclusion": "The findings stand. **Bar trap:** a driver's own admission can confirm the very negligence he denies."
+      },
+      "keyPoints": [
+        "Speed and position are findings of fact",
+        "Not disturbed in a petition for review on certiorari",
+        "Driver's admission confirms the findings",
+        "He saw the passengers 5 to 7 meters away",
+        "Could have avoided them if not speeding"
+      ],
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on findings of fact in a petition for review",
+        "excerpt": "The views of the Court of Appeals on the speed of the truck and its location at the time of the accident are in the nature of findings of fact, which we cannot disturb in a petition for review by certiorari, such as the one at bar. At any rate, the correctness of said findings is borne out by the very testimony of petitioner Lagunda to the effect that he saw the passengers riding on the running board of the bus while the same was still five (5) or seven (7) meters away from the truck driven by him. Indeed, the distance between the two (2) vehicles was such that he could have avoided sideswiping said passengers if his truck were not running at a great speed."
+      }
+    },
+    {
+      "id": "q-1599",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "In Sabido v. Custodio, the lower courts held the bus company and its driver liable for breach of the contract of carriage, and the truck owner and driver liable for",
+      "choices": {
+        "A": "breach of the same contract.",
+        "B": "a quasi-delict.",
+        "C": "a crime only.",
+        "D": "nothing, since the bus was at fault."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The courts \"concluded that the Laguna-Tayabas Bus Co. ... and its driver ... had violated the contract of carriage with Agripino Custodio, whereas petitioners Sabido and Lagunda were guilty of a quasi delict.\" All were held solidarily liable. **A, C and D are wrong.** **Bar trap:** different sources of liability do not prevent solidary liability for a single injury.",
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on the source of each party's liability",
+        "excerpt": "Based upon these facts, the Court of First Instance of Laguna and the Court of Appeals concluded that the Laguna-Tayabas Bus Co. — hereinafter referred to as the carrier — and its driver Nicasio Mudales (none of whom has appealed), had violated the contract of carriage with Agripino Custodio, whereas petitioners Sabido and Lagunda were guilty of a quasi delict, by reason of which all of them were held solidarity liable in the manner above indicated."
+      }
+    },
+    {
+      "id": "q-1600",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "In Sabido v. Custodio, why did the Court say the truck had the last clear chance?",
+      "choices": {
+        "A": "Because the truck was larger than the bus.",
+        "B": "Because the truck owner was on board.",
+        "C": "Because the petitioners' negligence was the last in point of time, the passenger having been on the running board some time before the truck came.",
+        "D": "Because the bus had stopped."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** \"[P]etitioners' negligence was the last, in point of time, for Custodio was on the running board of the carrier's bus sometime before petitioners' truck came from the opposite direction, so that, in this sense, petitioners' truck had the last clear chance.\" **A, B and D are wrong.** **Bar trap:** both negligent parties were still held liable.",
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on the last clear chance",
+        "excerpt": "What is more, petitioners' negligence was the last, in point of time, for Custodio was on the running board of the carrier's bus sometime before petitioners' truck came from the opposite direction, so that, in this sense, petitioners' truck had the last clear chance."
+      }
+    },
+    {
+      "id": "q-1601",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Proximate Cause",
+      "prompt": "Under the rule applied in Sabido v. Custodio, where the concurrent or successive negligent acts of two or more persons, acting independently, combine as the direct and proximate cause of a single injury and it is impossible to determine each one's share,",
+      "choices": {
+        "A": "each is responsible for the whole injury.",
+        "B": "each pays only half.",
+        "C": "only the last negligent party is liable.",
+        "D": "the injured party must choose one defendant."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[E]ither is responsible for the whole injury, even though his act alone might not have caused the entire injury.\" **B, C and D are wrong.** **Bar trap:** this applies even if one is liable on contract and the other on quasi-delict.",
+      "caseIds": [
+        "case-0167"
+      ],
+      "source": {
+        "caseTitle": "Sabido v. Custodio",
+        "grNumber": "G.R. No. L-21512",
+        "url": "https://lawphil.net/judjuris/juri1966/aug1966/gr_l-21512_1966.html",
+        "part": "Decision, on the rule for concurrent negligence",
+        "excerpt": "According to the great weight of authority, where the concurrent or successive negligent acts or omission of two or more persons, although acting independently of each other, are, in combination, the direct and proximate cause of a single injury to a third person, and it is impossible to determine in what proportion each contributed to the injury, either is responsible for the whole injury, even though his act alone might not have caused the entire injury, or the same damage might have resulted from the acts of the other tort-feasor ... ."
       }
     }
   ]
