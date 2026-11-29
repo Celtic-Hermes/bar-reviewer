@@ -991,6 +991,21 @@
       "ruling": "No; the dismissal was affirmed. Even assuming that a telephone call to a responsible official could substantially comply with the notice requirement, compliance with the period is essential: immediately if the damage is apparent, or within 24 hours from receipt if not. There was no proof that the call was made within that period, and the employee had no personal knowledge that the drivers were told. The requirement is not an empty formality: it lets the carrier verify claims while the matter is fresh and guards it against false and fraudulent claims. Filing the claim within the time limit is a condition precedent to the accrual of a right of action against the carrier, which the shipper or consignee must allege and prove; it is not a limitation of action. Under Article 366's second paragraph, no claim may be admitted after the transportation charges have been paid either, and the charges were paid. The Court found it unnecessary to rule on the carrier's negligence.",
       "keyDoctrine": "Under Article 366 of the Code of Commerce, a claim for damage must be made immediately if apparent, or within 24 hours from receipt if not apparent from the outside; compliance with the period is essential, and no claim is admitted after the period lapses or after transportation charges are paid. Timely notice is a condition precedent to the accrual of a right of action against the carrier, which the claimant must allege and prove; its purpose is to let the carrier investigate while the matter is fresh and protect it from false claims.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html"
+    },
+    {
+      "id": "case-0174",
+      "status": "draft",
+      "name": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+      "grNumber": "G.R. No. 168433",
+      "year": 2009,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "facts": "San Miguel Corporation imported three waste water treatment units, which arrived in Manila on a foreign vessel and were transshipped to Cebu on Aboitiz's vessel. When the shipment was discharged and opened at the Manila container terminal, in the presence of a representative of Eagle Express (the freight consolidator's agent), one electrical motor was already found damaged; a bad order survey was requested. The cargo was repacked, shipped to Cebu, and received by SMC on August 2, 1991, still damaged. SMC's claims were dated October 30, 1991. UCPB paid SMC ₱1,703,381.40 and sued Aboitiz, Eagle Express, the foreign carrier DAMCO and a customs broker as subrogee; the complaint against DAMCO's agent, East Asiatic, was dismissed for prescription. The trial court held DAMCO, Eagle Express and Aboitiz solidarily liable; the Court of Appeals reversed for lack of a claim within 24 hours under Article 366 of the Code of Commerce.",
+      "issue": "(1) Was Article 366 properly raised? (2) Is Aboitiz liable? (3) Was the 24-hour notice requirement met or dispensed with?",
+      "ruling": "The petition was denied, with double costs. (1) The Article 366 defense was raised in the answers; UCPB grossly misrepresented that it was not. (2) Aboitiz was not liable: by UCPB's own admission the damage existed when the cargo was unloaded in Manila, before transshipment, and there was no evidence of further damage in transit; even extraordinary diligence could not undo damage already there. (3) Under Article 366, which applies to overland, river and maritime transport, a claim for damage not ascertainable from the outside must be made within 24 hours from receipt; this is a condition precedent to the accrual of a right of action, which the claimant must allege and prove, and its purpose is to let the carrier investigate while the matter is fresh. The claim, dated three months after receipt, was late. Knowledge of the damage by Eagle Express, the freight consolidator's agent and not the carrier's, did not dispense with the notice, nor did the inspection in its presence waive written notice under the COGSA's joint-survey provision, which UCPB raised only late. The customs broker, which never handled the cargo, was also absolved.",
+      "keyDoctrine": "A carrier is not liable for damage that already existed before the goods came into its custody; extraordinary diligence cannot undo damage already there. Under Article 366 of the Code of Commerce, a claim for damage not apparent from the outside must be made within 24 hours from receipt; this is a condition precedent the claimant must prove. Knowledge of the damage by the agent of a freight consolidator, not of the carrier, does not dispense with the notice to the carrier, and an inspection with such an agent is not a joint survey with the carrier under COGSA Section 3(6).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html"
     }
   ],
   "questions": [
@@ -14754,6 +14769,215 @@
         "url": "https://lawphil.net/judjuris/juri2005/jun2005/gr_136888_2005.html",
         "part": "Decision, on the second issue",
         "excerpt": "Considering that we have resolved the first issue in the negative, it is therefore unnecessary to make a resolution on the second issue."
+      }
+    },
+    {
+      "id": "q-1644",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "An imported machine was found damaged when it was unloaded and opened at the Manila port, in the presence of a forwarder's representative, and a bad order survey was requested. It was repacked and transshipped to Cebu on a domestic carrier's vessel, and arrived in the same damaged condition. There is no evidence that it suffered further damage during the trip to Cebu. The consignee's insurer sues the domestic carrier, invoking the presumption of negligence against common carriers. Is the domestic carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The damage was already existent when the cargo was unloaded in Manila, before it was transshipped on the domestic carrier's vessel; it was not incurred during the domestic carrier's custody, and there was no evidence that the cargo was further damaged during the transshipment to Cebu. Even by the exercise of extraordinary diligence, the domestic carrier could not have undone damage that was already there when the cargo was loaded on its vessel. Holding it liable would condone a wrongful suit against a carrier to whom the damage could not be attributed.",
+        "legalBasis": "In UCPB General Insurance Co. v. Aboitiz Shipping Corp., \"the trial court condoned UCPB's wrongful suit against Aboitiz to whom the damage could not have been attributable since there was no evidence presented that the cargo was further damaged during its transshipment to Cebu. Even by the exercise of extraordinary diligence, Aboitiz could not have undone the damage to the cargo that had already been there when the same was shipped on board its vessel.\"",
+        "application": "The damage pre-dated the domestic carrier's custody.",
+        "conclusion": "The domestic carrier is not liable. **Bar trap:** the presumption of negligence covers loss or damage while the goods are in the carrier's custody, not damage that already existed."
+      },
+      "keyPoints": [
+        "Damage existed before transshipment",
+        "No evidence of further damage in transit",
+        "Extraordinary diligence cannot undo existing damage",
+        "Damage not attributable to the domestic carrier",
+        "Wrongful suit against it"
+      ],
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on the liability of the domestic carrier for pre-existing damage",
+        "excerpt": "Interestingly enough, UCPB itself has revealed that when the shipment was discharged and opened at the ICTSI in Manila in the presence of an Eagle Express representative, the cargo had already been found damaged. In fact, a request for bad order survey was then made and a turnover survey of bad order cargoes was issued, pursuant to the procedure in the discharge of bad order cargo. The shipment was then repacked and transshipped from Manila to Cebu on board MV Aboitiz Supercon II. When the cargo was finally received by SMC at its Mandaue City warehouse, it was found in bad order, thereby confirming the damage already uncovered in Manila. In charging Aboitiz with liability for the damaged cargo, the trial court condoned UCPB's wrongful suit against Aboitiz to whom the damage could not have been attributable since there was no evidence presented that the cargo was further damaged during its transshipment to Cebu. Even by the exercise of extraordinary diligence, Aboitiz could not have undone the damage to the cargo that had already been there when the same was shipped on board its vessel."
+      }
+    },
+    {
+      "id": "q-1645",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "A shipment was opened at the port of discharge in the presence of a representative of a freight consolidator's agent, and damage was found. The consignee received the goods on August 2 but filed its claim only on October 30. Its insurer argues that (a) the 24-hour notice under Article 366 of the Code of Commerce was unnecessary because the agent already knew of the damage, and (b) the inspection was a joint survey that dispensed with written notice under Section 3(6) of COGSA. Rule on both arguments. Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Not correct. Under Article 366, a claim for damage that cannot be ascertained from the outside packaging must be made within 24 hours from receipt; this is a condition precedent to the accrual of a right of action against the carrier, which the claimant must allege and prove. A claim three months after receipt is clearly late. The agent present at the opening acted for the freight consolidator, not for the carrier to whom notice should have been made, so its knowledge cannot preclude or dispense with the notice to the carrier. (b) Not correct. Although COGSA Section 3(6) provides that written notice need not be given if the state of the goods at receipt has been the subject of a joint survey or inspection, an inspection with the consolidator's agent, not the carrier's, is not a joint survey with the carrier; besides, the insurer raised this provision only belatedly, not before the trial court.",
+        "legalBasis": "In UCPB General Insurance Co. v. Aboitiz Shipping Corp., \"[n]either did the inspection of the cargo in which Eagle Express's representative had participated lead to the waiver of the written notice under the Sec. 3(6) of the COGSA. Eagle Express, after all, had acted as the agent of the freight consolidator, not that of the carrier to whom the notice should have been made.\"",
+        "application": "(a) Late claim; the knowledge was of the consolidator's agent. (b) Not a joint survey with the carrier.",
+        "conclusion": "Both arguments fail. **Bar trap:** notice must reach the carrier or its agent; knowledge of the cargo side's agent does not count."
+      },
+      "keyPoints": [
+        "Art. 366: 24 hours when damage not apparent",
+        "Condition precedent; claimant must prove it",
+        "Claim three months later is late",
+        "Agent of the consolidator, not of the carrier",
+        "No joint survey with the carrier under COGSA Sec. 3(6)"
+      ],
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on whether the forwarder's knowledge dispensed with notice",
+        "excerpt": "The law clearly requires that the claim for damage or average must be made within 24 hours from receipt of the merchandise if, as in this case, damage cannot be ascertained merely from the outside packaging of the cargo. … We have construed the 24-hour claim requirement as a condition precedent to the accrual of a right of action against a carrier for loss of, or damage to, the goods. The shipper or consignee must allege and prove the fulfillment of the condition. Otherwise, no right of action against the carrier can accrue in favor of the former. The shipment in this case was received by SMC on August 2, 1991. However, as found by the Court of Appeals, the claims were dated October 30, 1991, more than three (3) months from receipt of the shipment and, at that, even after the extent of the loss had already been determined by SMC's surveyor. … It would be unjust to hold that Eagle Express's knowledge of the damage to the cargo is such that it served to preclude or dispense with the 24-hour notice to the carrier required by Art. 366 of the Code of Commerce. Neither did the inspection of the cargo in which Eagle Express's representative had participated lead to the waiver of the written notice under the Sec. 3(6) of the COGSA. Eagle Express, after all, had acted as the agent of the freight consolidator, not that of the carrier to whom the notice should have been made."
+      }
+    },
+    {
+      "id": "q-1646",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Ana's company imported goods by sea from abroad. (a) At the port of discharge, the carrier's own ship agent and Ana's surveyor jointly inspected the cargo and signed a report noting damage; Ana gave no separate written notice. (b) On another import, damage not apparent from the outside was discovered a week after delivery; Ana gave written notice to the carrier the day she discovered it. Under Section 3(6) of COGSA, as quoted in the decision, did Ana comply with the notice requirement in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. Section 3(6) of COGSA provides that written notice need not be given if the state of the goods at the time of their receipt has been the subject of a joint survey or inspection; an inspection jointly conducted with the carrier's own agent at the port of discharge falls within that provision. (Contrast an inspection with an agent of the cargo side, such as a freight consolidator's agent, which does not dispense with notice to the carrier.) (b) No. Under Section 3(6), if the loss or damage is not apparent, the notice must be given within three days of the delivery; notice a week after delivery is late, and without timely notice, removal of the goods is prima facie evidence of delivery as described in the bill of lading.",
+        "legalBasis": "In UCPB General Insurance Co. v. Aboitiz Shipping Corp., COGSA Section 3(6), as quoted, \"prescribes a period of three (3) days within which notice of claim must be given if the loss or damage is not apparent,\" and \"[t]he notice in writing need not be given if the state of the goods has at the time of their receipt been the subject of joint survey or inspection.\"",
+        "application": "(a) Joint inspection with the carrier's agent. (b) Notice after the three-day period.",
+        "conclusion": "(a) Complied; (b) did not. **Bar trap:** the joint survey must involve the carrier or its agent."
+      },
+      "keyPoints": [
+        "COGSA Sec. 3(6): three days if damage not apparent",
+        "Notice in writing to the carrier or its agent",
+        "No written notice needed after a joint survey",
+        "Joint survey must be with the carrier's side",
+        "Late notice: removal is prima facie evidence of proper delivery"
+      ],
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on COGSA Section 3(6) and joint survey",
+        "excerpt": "Sec. 3(6) of the COGSA provides a similar claim mechanism as the Code of Commerce but prescribes a period of three (3) days within which notice of claim must be given if the loss or damage is not apparent. It states: Sec. 3(6). Unless notice of loss or damage and the general nature of such loss or damage be given in writing to the carrier or his agent at the port of discharge or at the time of the removal of the goods into the custody of the person entitled to delivery thereof under the contract of carriage, such removal shall be prima facie evidence of the delivery by the carrier of the goods as descibed in the bill of lading. If the loss or damage is not apparent, the notice must be given within three days of the delivery. Said notice of loss or damage may be endorsed upon the receipt of the goods given by the person taking delivery thereof. The notice in writing need not be given if the state of the goods has at the time of their receipt been the subject of joint survey or inspection."
+      }
+    },
+    {
+      "id": "q-1647",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "Ben's insurance company, as subrogee, sued several parties for cargo damage. On appeal, it argued that the defense of late notice under Article 366 of the Code of Commerce could not be considered because it was not raised before the trial court. The defendants' answers had in fact alleged that the consignee made no claim within 24 hours of receipt. One defendant, a customs broker, never physically handled, loaded or delivered the cargo. (a) Could the appellate court consider the Article 366 defense? (b) Is the customs broker liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. The issue was squarely raised before the trial court in the defendants' answers, which alleged that the consignee made no claim within 24 hours following receipt; the claim that it was raised only on appeal was a gross misrepresentation, which in a similar case warranted double costs against the insurer. The appellate court correctly looked into the defense after the trial court had centered its decision only on extraordinary diligence. (b) No. A customs broker that had no participation in the physical handling, loading and delivery of the damaged cargo should be absolved of liability.",
+        "legalBasis": "In UCPB General Insurance Co. v. Aboitiz Shipping Corp., \"UCPB obviously made a gross misrepresentation to the Court when it claimed that the issue regarding the applicability of the Code of Commerce, particularly the 24-hour formal claim rule, was not raised as an issue before the trial court,\" and Pimentel Customs \"had no participation in the physical handling, loading and delivery of the damaged cargo and should, therefore, be absolved of liability.\"",
+        "application": "(a) Raised in the answers. (b) No handling of the cargo.",
+        "conclusion": "(a) Yes; (b) no. **Bar trap:** a defense pleaded in the answer is not raised for the first time on appeal."
+      },
+      "keyPoints": [
+        "Art. 366 defense raised in the answers",
+        "Gross misrepresentation by the insurer",
+        "Appellate court may consider it",
+        "Double costs for misrepresentation",
+        "Broker with no handling of the cargo absolved"
+      ],
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on raising the Article 366 defense and the customs broker",
+        "excerpt": "UCPB obviously made a gross misrepresentation to the Court when it claimed that the issue regarding the applicability of the Code of Commerce, particularly the 24-hour formal claim rule, was not raised as an issue before the trial court. The appellate court, therefore, correctly looked into the validity of the arguments raised by Eagle Express, Aboitiz and Pimentel Customs on this point after the trial court had so ill-advisedly centered its decision merely on the matter of extraordinary diligence. … As regards respondent Pimentel Customs, it is sufficient to acknowledge that it had no participation in the physical handling, loading and delivery of the damaged cargo and should, therefore, be absolved of liability. Finally, UCPB's misrepresentation that the applicability of the Code of Commerce was not raised as an issue before the trial court warrants the assessment of double costs of suit against it."
+      }
+    },
+    {
+      "id": "q-1648",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "According to UCPB General Insurance Co. v. Aboitiz Shipping Corp., the provisions of the Code of Commerce on the notice of claim apply to",
+      "choices": {
+        "A": "air transportation only.",
+        "B": "overland, river and maritime transportation.",
+        "C": "foreign trade only.",
+        "D": "passenger transportation only."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"The provisions of the Code of Commerce, which apply to overland, river and maritime transportation, come into play.\" **A, C and D are wrong.** **Bar trap:** COGSA has its own three-day notice period for foreign trade.",
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on the scope of the Code of Commerce",
+        "excerpt": "The provisions of the Code of Commerce, which apply to overland, river and maritime transportation, come into play."
+      }
+    },
+    {
+      "id": "q-1649",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "As quoted in UCPB General Insurance Co. v. Aboitiz Shipping Corp., Section 3(6) of COGSA requires that if the loss or damage is not apparent, notice must be given",
+      "choices": {
+        "A": "within 24 hours of delivery.",
+        "B": "within one year of delivery.",
+        "C": "within three days of the delivery.",
+        "D": "only when suit is filed."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** COGSA \"prescribes a period of three (3) days within which notice of claim must be given if the loss or damage is not apparent.\" **A** is the Code of Commerce period. **B** is not a notice period. **D is wrong.** **Bar trap:** no written notice is needed after a joint survey.",
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on the COGSA notice period",
+        "excerpt": "Sec. 3(6) of the COGSA provides a similar claim mechanism as the Code of Commerce but prescribes a period of three (3) days within which notice of claim must be given if the loss or damage is not apparent."
+      }
+    },
+    {
+      "id": "q-1650",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Notice of Claim",
+      "prompt": "In UCPB General Insurance Co. v. Aboitiz Shipping Corp., the consignee received the shipment on August 2, 1991. When were its claims dated?",
+      "choices": {
+        "A": "October 30, 1991, more than three months from receipt, even after the extent of loss had been determined by its surveyor.",
+        "B": "August 2, 1991, the day of receipt.",
+        "C": "August 3, 1991, within 24 hours.",
+        "D": "There was no claim at all."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he claims were dated October 30, 1991, more than three (3) months from receipt of the shipment and, at that, even after the extent of the loss had already been determined by SMC's surveyor.\" **B, C and D are wrong.** **Bar trap:** this was clearly beyond the 24-hour period of Article 366.",
+      "caseIds": [
+        "case-0174"
+      ],
+      "source": {
+        "caseTitle": "UCPB General Insurance Co., Inc. v. Aboitiz Shipping Corp.",
+        "grNumber": "G.R. No. 168433",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_168433_2009.html",
+        "part": "Decision, on the timeliness of the claim",
+        "excerpt": "The shipment in this case was received by SMC on August 2, 1991. However, as found by the Court of Appeals, the claims were dated October 30, 1991, more than three (3) months from receipt of the shipment and, at that, even after the extent of the loss had already been determined by SMC's surveyor. The claim was, therefore, clearly filed beyond the 24-hour time frame prescribed by Art. 366 of the Code of Commerce."
       }
     }
   ]
