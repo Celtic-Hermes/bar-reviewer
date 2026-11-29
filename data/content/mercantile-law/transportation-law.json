@@ -331,6 +331,21 @@
       "ruling": "No; the petition was denied. A bill of lading is the legal evidence of the contract of carriage and defines the parties' rights; its stipulations bind unless contrary to law. This one contained no requirement that the goods be released only upon surrender of the original. Under Article 353 of the Code of Commerce, the consignee ordinarily surrenders the bill of lading on receiving the goods, but if it cannot, because of loss or any other cause, it must give the carrier a receipt, which has the same effect. Surrender of the original is not a condition precedent to the carrier's discharge, and non-surrender does not violate its extraordinary diligence. The Indemnity Agreement, under which the goods were released, operated as a receipt in substantial compliance with Article 353. Articles 1733 to 1735 did not apply, as the goods were timely delivered to the proper consignee. Articles 1503 and 1523, on the seller's reservation of possession or ownership, govern the contract of sale between seller and buyer, not the contract of carriage, and do not oblige the carrier to withhold delivery. The contracts of sale and of carriage are separate; once the carrier delivers, any question of payment is not its concern. Only the buyer was liable for the price.",
       "keyDoctrine": "A bill of lading is the legal evidence of the contract of carriage. Under Article 353 of the Code of Commerce, surrender of the original bill of lading is not an absolute requirement: if the consignee cannot return it because of loss or any other cause, it must give the carrier a receipt with the same effect; non-surrender does not breach the carrier's extraordinary diligence. An indemnity agreement under which the goods are released may operate as such a receipt. Articles 1503 and 1523 govern the contract of sale, not the contract of carriage. A contract of sale is separate and distinct from a contract of carriage; once the carrier delivers, the buyer's payment is not its concern.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html"
+    },
+    {
+      "id": "case-0130",
+      "status": "draft",
+      "name": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+      "grNumber": "G.R. No. L-25599",
+      "year": 1968,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "facts": "A Peruvian shipper sent 21,740 bags of fish meal to San Miguel Brewery on the SS Crowborough, owned and operated by American Steamship Agencies, under bills of lading that made them subject to the terms of a charter party. The vessel had been chartered to its full and complete capacity; the charterer could choose the route and did the loading, stowing and discharging at its own risk and expense, although possession and control of the ship were not entirely transferred. The charter party made the owner liable only for its own personal want of due diligence to make the vessel seaworthy and properly manned, or its own personal act or default, and exempted it from loss arising from any other source, even the neglect or fault of the captain or crew. The cargo arrived short. Home Insurance paid the consignee and sued the shipowner and the lighterage company. The trial court absolved the lighterage company but held the shipowner liable, ruling the exemption contrary to public policy.",
+      "issue": "Is the charter party's stipulation exempting the shipowner from liability for the negligence of its captain and crew valid?",
+      "ruling": "Yes; the judgment was reversed and the shipowner absolved. The charter was one of affreightment over the whole vessel rather than a demise, so the owner's liability for its captain's and crew's negligence would remain absent stipulation. But following American law, from which the Civil Code's provisions on common carriers were taken, a common carrier undertaking to carry a special cargo or chartered to a special person only becomes a private carrier, and for a private carrier a stipulation exempting the owner from liability for its agent's negligence is not against public policy. The strict public policy on common carriers has no force where the public at large is not involved, as with a ship totally chartered for a single party. In a charter of the entire vessel, the bill of lading issued to the charterer is merely a receipt and document of title; the charter party is the contract. The consignee, whose bills of lading expressly referred to the charter party, was bound by it, so recovery against the shipowner lay only for its own personal acts or negligence, which were not proved.",
+      "keyDoctrine": "Home Insurance held that a common carrier undertaking to carry a special cargo or chartered to a special person only becomes a private carrier, and that a charter party stipulation exempting the owner from liability for the negligence of its captain and crew is then valid, since the public policy on common carriers does not apply where the public at large is not involved. In a charter of the entire vessel, the bill of lading is merely a receipt and document of title, the charter party being the contract, and a consignee whose bill of lading refers to the charter party is bound by it. Later decisions (Planters Products, 1993; Loadstar v. Pioneer Asia, 2006) hold that a time or voyage charter of the ship only leaves a common carrier common; only a bareboat or demise charter makes it private.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html"
     }
   ],
   "questions": [
@@ -4899,6 +4914,215 @@
         "url": "https://lawphil.net/judjuris/juri2016/mar2016/gr_184513_2016.html",
         "part": "Our Ruling, on the indemnity agreement",
         "excerpt": "The execution of this Agreement, and the undisputed fact that the shipment was released to Ambiente pursuant to it, to our mind, operates as a receipt in substantial compliance with the last paragraph of Article 353 of the Code of Commerce."
+      }
+    },
+    {
+      "id": "q-1336",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "In Home Insurance Co. v. American Steamship Agencies, Inc., a vessel was chartered to its full capacity for a single party, and the charter party exempted the shipowner from liability for loss caused by the neglect or fault of its captain or crew. (a) Why did the Court hold the stipulation valid? (b) Is the view that a charter of the whole vessel to one party makes the carrier private still the rule? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) The Civil Code's provisions on common carriers were taken from Anglo-American law, under which a common carrier undertaking to carry a special cargo or chartered to a special person only becomes a private carrier; as a private carrier, a stipulation exempting the owner from liability for the negligence of its agent is not against public policy and is valid. The Civil Code provisions on common carriers should not be applied where the carrier is acting as a private carrier: the strict public policy governing common carriers has no force where the public at large is not involved, as in the case of a ship totally chartered for the use of a single party. (b) Not as broadly. Later decisions (Planters Products, 1993, and Loadstar v. Pioneer Asia, 2006) hold that a common carrier remains such despite the charter of the whole or a portion of a vessel, provided the charter is limited to the ship only, as in a time or voyage charter; only a charter of both the vessel and its crew (bareboat or demise) makes it private. Loadstar v. Pioneer Asia explained that Home Insurance involved a private carrier and the validity of a stipulation absolving it, not the effect of a voyage charter on a common carrier.",
+        "legalBasis": "In Home Insurance Co. v. American Steamship Agencies, Inc., \"[t]he stipulation in the charter party absolving the owner from liability for loss due to the negligence of its agent would be void only if the strict public policy governing common carriers is applied. Such policy has no force where the public at large is not involved, as in the case of a ship totally chartered for the use of a single party.\"",
+        "application": "The vessel was chartered to full capacity for one party; the Court treated it as private carriage.",
+        "conclusion": "(a) Valid, as private carriage; (b) later cases confine private carriage to bareboat or demise charters. **Bar trap:** Home Insurance itself called the charter one of affreightment, not a demise; under the later rule such a charter would leave the carrier common."
+      },
+      "keyPoints": [
+        "Civil Code on common carriers taken from Anglo-American law",
+        "Special cargo or special person: private carrier (as held then)",
+        "Exemption for agent's negligence valid for a private carrier",
+        "Public policy has no force where the public is not involved",
+        "Later rule: only a bareboat or demise charter makes the carrier private"
+      ],
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the validity of the stipulation in the charter party",
+        "excerpt": "The provisions of our Civil Code on common carriers were taken from Anglo-American law. Under American jurisprudence, a common carrier undertaking to carry a special cargo or chartered to a special person only, becomes a private carrier. As a private carrier, a stipulation exempting the owner from liability for the negligence of its agent is not against public policy, and is deemed valid. Such doctrine We find reasonable. The Civil Code provisions on common carriers should not be applied where the carrier is not acting as such but as a private carrier. The stipulation in the charter party absolving the owner from liability for loss due to the negligence of its agent would be void only if the strict public policy governing common carriers is applied. Such policy has no force where the public at large is not involved, as in the case of a ship totally chartered for the use of a single party."
+      }
+    },
+    {
+      "id": "q-1337",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "A vessel was chartered in its entirety. The bills of lading issued for the cargo stated on their face that they were subject to all the terms, conditions and exceptions of the charter party. The consignee, suing the shipowner for a shortage, argues that it is not bound by the charter party, to which it was not a party, but only by its bills of lading. Is it correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. In a charter of the entire vessel, the bill of lading issued by the master to the charterer, as shipper, is in fact and in legal contemplation merely a receipt and a document of title, not a contract, for the contract is the charter party. The consignee may not claim ignorance of the charter party because the bills of lading expressly referred to it; accordingly, the consignee under the bills of lading must likewise abide by the terms of the charter party. Where the charter party allows recovery against the shipowner only for loss due to the personal acts or negligence of the owner or its manager, as distinguished from its other agents or employees, the consignee cannot recover unless such personal act or negligence is proved.",
+        "legalBasis": "In Home Insurance Co. v. American Steamship Agencies, Inc., \"in a charter of the entire vessel, the bill of lading issued by the master to the charterer, as shipper, is in fact and legal contemplation merely a receipt and a document of title not a contract, for the contract is the charter party. The consignee may not claim ignorance of said charter party because the bills of lading expressly referred to the same.\"",
+        "application": "The bills expressly incorporated the charter party's terms.",
+        "conclusion": "The consignee is bound by the charter party. **Bar trap:** a bill of lading that refers to the charter party carries the charter's terms with it to the consignee."
+      },
+      "keyPoints": [
+        "Charter of the entire vessel: the charter party is the contract",
+        "Bill of lading is merely a receipt and document of title",
+        "Bills expressly referred to the charter party",
+        "Consignee cannot claim ignorance; bound by it",
+        "Recovery only for the owner's personal acts or negligence"
+      ],
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the bill of lading and the consignee's being bound by the charter party",
+        "excerpt": "And furthermore, in a charter of the entire vessel, the bill of lading issued by the master to the charterer, as shipper, is in fact and legal contemplation merely a receipt and a document of title not a contract, for the contract is the charter party. The consignee may not claim ignorance of said charter party because the bills of lading expressly referred to the same. Accordingly, the consignees under the bills of lading must likewise abide by the terms of the charter party. And as stated, recovery cannot be had thereunder, for loss or damage to the cargo, against the shipowners, unless the same is due to personal acts or negligence of said owner or its manager, as distinguished from its other agents or employees. In this case, no such personal act or negligence has been proved."
+      }
+    },
+    {
+      "id": "q-1338",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Ana's trading company chartered Ben's entire cargo ship for one voyage. Ben's captain and crew stayed on board, and Ben kept paying the crew's overtime and the ship's taxes, but Ana's company could choose the route and did all the loading, stowing and discharging at its own risk and expense. Is this a demise (bareboat) charter or a contract of affreightment? What follows for Ben's liability for his captain's and crew's negligence if the charter party says nothing on the matter? Explain.",
+      "suggestedAnswer": {
+        "answer": "It is a contract of affreightment over the whole vessel rather than a demise. Although the vessel was chartered to its full and complete capacity and the charterer chose the route and did the loading, stowing and discharging at its own risk and expense, the possession and control of the ship were not entirely transferred to the charterer: Ben's captain and crew remained, and Ben still bore expenses of the ship and crew. As a contract of affreightment, the liability of the shipowner for the acts or negligence of its captain and crew would remain in the absence of stipulation.",
+        "legalBasis": "In Home Insurance Co. v. American Steamship Agencies, Inc., \"while the possession and control of the ship were not entirely transferred to the charterer, the vessel was chartered to its full and complete capacity ... Accordingly, the charter party contract is one of affreightment over the whole vessel rather than a demise. As such, the liability of the shipowner for acts or negligence of its captain and crew, would remain in the absence of stipulation.\"",
+        "application": "Ana's company got the ship's whole capacity and some operational rights, but not complete possession and control.",
+        "conclusion": "Affreightment; Ben remains liable for his crew's negligence unless validly stipulated otherwise. **Bar trap:** chartering the full capacity, choosing the route and handling the cargo do not make a demise without a complete transfer of possession and control."
+      },
+      "keyPoints": [
+        "Chartered to full and complete capacity",
+        "Charterer chose the route; loaded and discharged at its risk",
+        "Possession and control not entirely transferred",
+        "Affreightment over the whole vessel, not a demise",
+        "Owner's liability for captain and crew remains absent stipulation"
+      ],
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the classification of the charter party",
+        "excerpt": "A perusal of the charter party referred to shows that while the possession and control of the ship were not entirely transferred to the charterer, the vessel was chartered to its full and complete capacity (Exh. 3). Furthermore, the, charter had the option to go north or south or vice-versa, loading, stowing and discharging at its risk and expense. Accordingly, the charter party contract is one of affreightment over the whole vessel rather than a demise. As such, the liability of the shipowner for acts or negligence of its captain and crew, would remain in the absence of stipulation."
+      }
+    },
+    {
+      "id": "q-1339",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Carla's mining company chartered Dan's whole ship for a single shipment of ore. The charter party, referred to in the bill of lading, made Dan liable only for loss caused by his own personal want of due diligence to make the ship seaworthy and properly manned, or by his own personal act or default, and exempted him from loss arising from any other source, even the neglect of the captain or crew. (a) Part of the ore was lost through the crew's careless stowage. (b) Another part was lost because Dan personally sent the ship out knowing it was undermanned. Under the older doctrine that a ship chartered entirely to a single party is a private carrier, is Dan liable in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Under Home Insurance, no. A carrier chartered to a special person only was treated as a private carrier, and for a private carrier a stipulation exempting the owner from liability for the negligence of its agents is not against public policy and is valid; recovery against the shipowner could be had only for the personal acts or negligence of the owner or its manager, as distinguished from its other agents or employees. (b) Yes. The charter party itself kept the owner liable for loss caused by his personal want of due diligence to make the vessel seaworthy and properly manned, and recovery lies for the owner's personal acts or negligence.",
+        "legalBasis": "In Home Insurance Co. v. American Steamship Agencies, Inc., the charter party made \"the owner ... liable for loss or damage to the goods caused by personal want of due diligence on its part or its manager to make the vessel in all respects seaworthy and to secure that she be properly manned,\" and \"recovery cannot be had thereunder ... against the shipowners, unless the same is due to personal acts or negligence of said owner or its manager, as distinguished from its other agents or employees.\"",
+        "application": "(a) The crew's negligence, which the stipulation covers. (b) The owner's own negligence, which it excludes.",
+        "conclusion": "(a) Not liable under Home Insurance; (b) liable. **Bar trap:** under the later rule (Planters, Loadstar v. Pioneer Asia), a charter of the ship only leaves the carrier common, and a stipulation exempting a common carrier from liability for its own negligence is void (Loadstar v. Court of Appeals, 1999); so on current law, (a) may come out differently."
+      },
+      "keyPoints": [
+        "Home Insurance: charter to a special person treated as private carriage",
+        "Exemption for the crew's negligence valid for a private carrier",
+        "Owner still liable for his personal want of diligence",
+        "Recovery only for the owner's personal acts or negligence",
+        "Check the later rule on charters of the ship only"
+      ],
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the stipulation and on the owner's personal negligence",
+        "excerpt": "Section 2, paragraph 2 of the charter party, provides that the owner is liable for loss or damage to the goods caused by personal want of due diligence on its part or its manager to make the vessel in all respects seaworthy and to secure that she be properly manned, equipped and supplied or by the personal act or default of the owner or its manager. Said paragraph, however, exempts the owner of the vessel from any loss or damage or delay arising from any other source, even from the neglect or fault of the captain or crew or some other person employed by the owner on board, for whose acts the owner would ordinarily be liable except for said paragraph. … As a private carrier, a stipulation exempting the owner from liability for the negligence of its agent is not against public policy, and is deemed valid. … And as stated, recovery cannot be had thereunder, for loss or damage to the cargo, against the shipowners, unless the same is due to personal acts or negligence of said owner or its manager, as distinguished from its other agents or employees."
+      }
+    },
+    {
+      "id": "q-1340",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "In Home Insurance Co. v. American Steamship Agencies, Inc., the vessel was chartered to its full capacity, but its possession and control were not entirely transferred to the charterer. The Court classified the charter as",
+      "choices": {
+        "A": "a contract of affreightment over the whole vessel rather than a demise.",
+        "B": "a bareboat charter.",
+        "C": "a demise charter making the charterer owner pro hac vice.",
+        "D": "not a charter party at all."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"[T]he charter party contract is one of affreightment over the whole vessel rather than a demise. As such, the liability of the shipowner for acts or negligence of its captain and crew, would remain in the absence of stipulation.\" **B and C are wrong:** possession and control were not entirely transferred. **D is wrong.** **Bar trap:** the owner escaped liability only because of the stipulation and the Court's view of private carriage, not because of a demise.",
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the classification of the charter party",
+        "excerpt": "Accordingly, the charter party contract is one of affreightment over the whole vessel rather than a demise. As such, the liability of the shipowner for acts or negligence of its captain and crew, would remain in the absence of stipulation."
+      }
+    },
+    {
+      "id": "q-1341",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "According to Home Insurance Co. v. American Steamship Agencies, Inc., in a charter of the entire vessel, the bill of lading issued by the master to the charterer, as shipper, is",
+      "choices": {
+        "A": "the contract of carriage, prevailing over the charter party.",
+        "B": "void.",
+        "C": "binding only on the shipowner.",
+        "D": "merely a receipt and a document of title, not a contract, for the contract is the charter party."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The bill of lading \"is in fact and legal contemplation merely a receipt and a document of title not a contract, for the contract is the charter party.\" **A is the opposite.** **B and C are wrong.** **Bar trap:** the consignee is bound by the charter party when the bills of lading expressly refer to it.",
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the bill of lading in a charter of the entire vessel",
+        "excerpt": "in a charter of the entire vessel, the bill of lading issued by the master to the charterer, as shipper, is in fact and legal contemplation merely a receipt and a document of title not a contract, for the contract is the charter party."
+      }
+    },
+    {
+      "id": "q-1342",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Common Carriage and Private Carriage",
+      "prompt": "Home Insurance Co. v. American Steamship Agencies, Inc. held that the strict public policy governing common carriers has no force where",
+      "choices": {
+        "A": "the cargo is insured.",
+        "B": "the public at large is not involved, as in the case of a ship totally chartered for the use of a single party.",
+        "C": "the bill of lading is clean.",
+        "D": "the carrier is a foreign corporation."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Such policy has no force where the public at large is not involved, as in the case of a ship totally chartered for the use of a single party.\" **A, C and D** were not the basis. **Bar trap:** later decisions (Planters, Loadstar v. Pioneer Asia) hold that a charter of the ship only, even of the whole vessel, does not make a common carrier private; only a bareboat or demise charter does.",
+      "caseIds": [
+        "case-0130"
+      ],
+      "source": {
+        "caseTitle": "Home Insurance Company v. American Steamship Agencies, Inc., et al.",
+        "grNumber": "G.R. No. L-25599",
+        "url": "https://lawphil.net/judjuris/juri1968/apr1968/gr_l-25599_1968.html",
+        "part": "Decision, on the validity of the stipulation in the charter party",
+        "excerpt": "The stipulation in the charter party absolving the owner from liability for loss due to the negligence of its agent would be void only if the strict public policy governing common carriers is applied. Such policy has no force where the public at large is not involved, as in the case of a ship totally chartered for the use of a single party."
       }
     }
   ]
