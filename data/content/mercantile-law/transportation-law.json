@@ -1156,6 +1156,21 @@
       "ruling": "The writ was denied. A frivolous appeal, presenting no justiciable question or so plainly devoid of merit that it has little prospect of success, may be dismissed, and mandamus will not issue to revive it. Whether Abello was negligent is a question of fact, not reviewable. And there can be no doubt of the company's liability even though Abello was not its employee: under Article 1763, a common carrier is responsible for injuries to a passenger caused by the willful acts or negligence of other passengers or strangers if its employees, through the diligence of a good father of a family, could have prevented or stopped the act; and the Motor Vehicle Law forbids a professional chauffeur from allowing an unlicensed person to drive or anyone to interfere with his control of the vehicle. The driver let Abello drive though he could have taken over on two occasions.",
       "keyDoctrine": "Under Article 1763, a common carrier is liable for injuries to passengers caused by the willful acts or negligence of other passengers or strangers if its employees, by the diligence of a good father of a family, could have prevented or stopped the act. A carrier whose driver let a non-employee take the wheel and did not retake it when he could have is liable for the resulting accident. A frivolous appeal, interposed for delay, may be dismissed, and mandamus will not issue to compel its approval.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html"
+    },
+    {
+      "id": "case-0185",
+      "status": "draft",
+      "name": "Bacarro v. Castaño",
+      "grNumber": "G.R. No. L-34597",
+      "year": 1982,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "facts": "Gerundio Castaño rode as a paying passenger in a jeepney, full with twelve passengers, driven by Felario Montefalcon, going from Oroquieta to Jimenez, Misamis Occidental. Approaching the narrow Sumasap Bridge at about 40 kph, the jeepney gave way to an overtaking cargo truck by swerving right but did not slow down; the two ran side by side for about 20 meters, and the jeepney, unable to return to its lane, ran diagonally into a ditch, crushing Castaño's right leg, which became shorter by an inch and a half. The carrier's side claimed the truck, driven by an unlicensed driver, sideswiped the jeepney. The trial court held the defendants jointly and severally liable for medical expenses, lost salary and permanent deformity; the Court of Appeals affirmed.",
+      "issue": "(1) Was the jeepney driver negligent? (2) Was the carrier held only to the diligence of a good father of a family under Article 1763 because a stranger (the truck driver) caused the injury? (3) Was the accident a fortuitous event?",
+      "ruling": "The decision was affirmed. (1) The driver did not slow down but kept running at 40 kph side by side with the truck toward a bridge too narrow for both; had he slackened his speed, there would have been no contact. He should have foreseen that the vehicles could not cross the bridge at the same time. (2) Because there was a contract of carriage with the passenger, Articles 1733, 1755 and 1766 apply, requiring extraordinary diligence; the hazards of modern transportation demand it, and a common carrier is vested with public interest. Once a passenger is injured or does not reach his destination safely, the carrier and driver are presumed at fault. (3) The sideswiping was not a fortuitous event, since it could have been avoided given the narrowness of the bridge, and the driver contributed to the mishap.",
+      "keyDoctrine": "When a passenger is injured, the carrier cannot reduce its duty to the diligence of a good father of a family under Article 1763 by blaming a stranger, where its own driver contributed to the accident; the contract of carriage requires extraordinary diligence (Arts. 1733, 1755), and the carrier and driver are presumed at fault. A sideswipe that the carrier's driver could have avoided (by slowing down before a narrow bridge) is not a fortuitous event.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html"
     }
   ],
   "questions": [
@@ -17218,6 +17233,215 @@
         "url": "https://lawphil.net/judjuris/juri1966/apr1966/gr_l-19161_1966.html",
         "part": "Decision, on the outcome",
         "excerpt": "These are no longer justiciable questions which would justify our issuing the peremptory writ prayed for."
+      }
+    },
+    {
+      "id": "q-1721",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "A jeepney passenger was injured when the jeepney, giving way to an overtaking truck near a narrow bridge without slowing down, ran side by side with the truck and fell into a ditch. The jeepney operator argues that the truck driver, a stranger, caused the injury, so under Article 1763 of the Civil Code the operator need only prove the diligence of a good father of a family. Is the operator correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Because there was a contract of carriage between the passenger and the operator, Articles 1733, 1755 and 1766 of the Civil Code apply and require extraordinary diligence: a common carrier must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons. The hazards of modern transportation demand extraordinary diligence, and a common carrier is vested with public interest. Once a passenger is injured in the course of travel or does not reach his destination safely, the carrier and driver are presumed at fault. Here the jeepney driver himself contributed to the accident by not slowing down, so the operator cannot shift the case to Article 1763 by blaming the truck driver.",
+        "legalBasis": "In Bacarro v. Castaño, \"the fact is, there was a contract of carriage between the private respondent and the herein petitioners in which case the Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence on the part of petitioner Montefalcon,\" and \"[o]nce a passenger in the course of travel is injured, or does not reach his destination safely, the carrier and driver are presumed to be at fault.\"",
+        "application": "The carrier's own driver contributed to the accident.",
+        "conclusion": "The operator is wrong. **Bar trap:** Article 1763's lower standard applies to preventing a stranger's act, not to the carrier's own driving."
+      },
+      "keyPoints": [
+        "Contract of carriage: extraordinary diligence",
+        "Arts. 1733, 1755, 1766",
+        "Hazards of modern transportation",
+        "Carrier vested with public interest",
+        "Carrier and driver presumed at fault"
+      ],
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on the standard of diligence when a stranger is involved",
+        "excerpt": "The second assigned error is centered on the alleged failure on the part of the jeepney driver to exercise extraordinary diligence, human care, foresight and utmost diligence of a very cautious person, when the diligence required pursuant to Article 1763 of the Civil Code is only that of a good father of a family. Petitioners contend that the proximate cause of the accident was the negligence of the driver of the truck. However, the fact is, there was a contract of carriage between the private respondent and the herein petitioners in which case the Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence on the part of petitioner Montefalcon. … Indeed, the hazards of modern transportation demand extraordinary diligence. A common carrier is vested with public interest. Under the new Civil Code, instead of being required to exercise mere ordinary diligence a common carrier is exhorted to carry the passengers safely as far as human care and foresight can provide \"using the utmost diligence of very cautious persons.\" (Article 1755). Once a passenger in the course of travel is injured, or does not reach his destination safely, the carrier and driver are presumed to be at fault."
+      }
+    },
+    {
+      "id": "q-1722",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "A jeepney driver, approaching a bridge too narrow for two vehicles, gave way to an overtaking truck by moving right but kept his speed at about 40 kph, so that the two ran side by side for 20 meters before the jeepney ran into a ditch. The carrier argues that the truck's sideswiping was a fortuitous event. Is the carrier exempt? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Had the jeepney driver slackened his speed while the truck was overtaking, instead of running side by side with it, there would have been no contact and no accident. He should have foreseen that, at his speed, the vehicles were nearing the bridge and the road was getting narrower, so the truck would come too close and sideswipe the jeepney; the two vehicles could not cross the bridge at the same time. The alleged fortuitous event, the sideswiping, could have been avoided given the narrowness of the bridge, and the driver contributed to the mishap, so it is not a fortuitous event that exempts the carrier.",
+        "legalBasis": "In Bacarro v. Castaño, \"had Montefalcon slackened the speed of the jeep at the time the truck was overtaking it, instead of running side by side with the cargo truck, there would have been no contact and accident,\" and \"the alleged fortuitous event in this case - the sideswiping of the jeepney by the cargo truck, was something which could have been avoided considering the narrowness of the Sumasap Bridge.\"",
+        "application": "The driver could have avoided the sideswipe by slowing down.",
+        "conclusion": "Not exempt. **Bar trap:** an event the carrier's driver could have avoided is not a fortuitous event."
+      },
+      "keyPoints": [
+        "Driver did not slow down",
+        "Ran side by side toward a narrow bridge",
+        "Should have foreseen the danger",
+        "Avoidable sideswipe is not a fortuitous event",
+        "Driver contributed to the mishap"
+      ],
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on the driver's negligence and fortuitous event",
+        "excerpt": "Thus, had Montefalcon slackened the speed of the jeep at the time the truck was overtaking it, instead of running side by side with the cargo truck, there would have been no contact and accident. He should have foreseen that at the speed he was running, the vehicles were getting nearer the bridge and as the road was getting narrower the truck would be to close to the jeep and would eventually sideswiped it. Otherwise stated, he should have slackened his jeep when he swerved it to the right to give way to the truck because the two vehicles could not cross the bridge at the same time. … But, We repeat that the alleged fortuitous event in this case - the sideswiping of the jeepney by the cargo truck, was something which could have been avoided considering the narrowness of the Sumasap Bridge which was not wide enough to admit two vehicles. As found by the Court of Appeals, Montefalcon contributed to the occurrence of the mishap."
+      }
+    },
+    {
+      "id": "q-1723",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Ana's bus line faced two incidents. (a) A truck tried to overtake Ana's bus near a narrow bridge; Ana's driver moved over but kept his speed, and the truck sideswiped the bus into a ditch, injuring passenger Ben. (b) A stranger on the roadside suddenly threw a rock through the window of Ana's bus, which was moving normally in its lane, injuring passenger Carlo; nothing could have warned the crew. What standard of diligence governs Ana's liability in each case? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Extraordinary diligence. Under the contract of carriage, the carrier must carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons (Arts. 1733, 1755); the carrier and driver are presumed at fault for the injury. Where the carrier's own driver contributed to the accident, as by keeping his speed beside an overtaking truck at a narrow bridge, the carrier cannot reduce its duty by blaming the other driver, and the sideswipe, being avoidable, is no fortuitous event. (b) The diligence of a good father of a family under Article 1763, which governs injuries caused by the willful acts or negligence of strangers: the carrier is liable only if its employees, through such diligence, could have prevented or stopped the act. On these facts, with no warning and nothing the crew could have done, that condition is not shown.",
+        "legalBasis": "In Bacarro v. Castaño, the Court rejected the claim that \"the diligence required pursuant to Article 1763 of the Civil Code is only that of a good father of a family\" because \"there was a contract of carriage ... in which case the Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence.\"",
+        "application": "(a) The driver's own conduct contributed. (b) A stranger's sudden act.",
+        "conclusion": "(a) Extraordinary diligence; (b) good father of a family under Article 1763. **Bar trap:** Article 1763 helps the carrier only when the injury comes from a stranger's act, not its own driver's."
+      },
+      "keyPoints": [
+        "Contract of carriage: extraordinary diligence",
+        "Presumption against carrier and driver",
+        "Driver's contribution defeats the stranger defense",
+        "Art. 1763: diligence of a good father of a family",
+        "Liability if employees could have prevented the stranger's act"
+      ],
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on extraordinary diligence versus acts of strangers",
+        "excerpt": "The second assigned error is centered on the alleged failure on the part of the jeepney driver to exercise extraordinary diligence, human care, foresight and utmost diligence of a very cautious person, when the diligence required pursuant to Article 1763 of the Civil Code is only that of a good father of a family. Petitioners contend that the proximate cause of the accident was the negligence of the driver of the truck. However, the fact is, there was a contract of carriage between the private respondent and the herein petitioners in which case the Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence on the part of petitioner Montefalcon."
+      }
+    },
+    {
+      "id": "q-1724",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "Under the old rule, carriers of passengers were required to exercise ordinary diligence. Explain, as stated in Bacarro v. Castaño, what the Civil Code now requires of common carriers toward passengers and why, and what presumption arises when a passenger is injured.",
+      "suggestedAnswer": {
+        "answer": "Under the Civil Code, instead of mere ordinary diligence, a common carrier is required to carry passengers safely as far as human care and foresight can provide, using the utmost diligence of very cautious persons (Art. 1755), and to observe extraordinary diligence for the safety of passengers according to all the circumstances (Art. 1733). The reason is that the hazards of modern transportation demand extraordinary diligence and a common carrier is vested with public interest. Once a passenger in the course of travel is injured, or does not reach his destination safely, the carrier and its driver are presumed to be at fault.",
+        "legalBasis": "In Bacarro v. Castaño, \"the hazards of modern transportation demand extraordinary diligence. A common carrier is vested with public interest. Under the new Civil Code, instead of being required to exercise mere ordinary diligence a common carrier is exhorted to carry the passengers safely as far as human care and foresight can provide 'using the utmost diligence of very cautious persons.'\"",
+        "application": "The standard and the presumption applied to the injured jeepney passenger.",
+        "conclusion": "Extraordinary diligence; presumption of fault. **Bar trap:** the presumption covers both the carrier and its driver."
+      },
+      "keyPoints": [
+        "Extraordinary, not ordinary, diligence",
+        "As far as human care and foresight can provide",
+        "Utmost diligence of very cautious persons",
+        "Hazards of modern transportation; public interest",
+        "Carrier and driver presumed at fault"
+      ],
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on the hazards of modern transportation",
+        "excerpt": "Indeed, the hazards of modern transportation demand extraordinary diligence. A common carrier is vested with public interest. Under the new Civil Code, instead of being required to exercise mere ordinary diligence a common carrier is exhorted to carry the passengers safely as far as human care and foresight can provide \"using the utmost diligence of very cautious persons.\" (Article 1755). Once a passenger in the course of travel is injured, or does not reach his destination safely, the carrier and driver are presumed to be at fault."
+      }
+    },
+    {
+      "id": "q-1725",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "In Bacarro v. Castaño, the Court said the accident would have been avoided if the jeepney driver had",
+      "choices": {
+        "A": "sped up to reach the bridge first.",
+        "B": "honked at the truck.",
+        "C": "stopped to let passengers off.",
+        "D": "slackened his speed while the truck was overtaking, instead of running side by side with it."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** \"[H]ad Montefalcon slackened the speed of the jeep at the time the truck was overtaking it, instead of running side by side with the cargo truck, there would have been no contact and accident.\" **A, B and C are wrong.** **Bar trap:** the two vehicles could not cross the narrow bridge at the same time.",
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on what the driver should have done",
+        "excerpt": "Thus, had Montefalcon slackened the speed of the jeep at the time the truck was overtaking it, instead of running side by side with the cargo truck, there would have been no contact and accident."
+      }
+    },
+    {
+      "id": "q-1726",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "In Bacarro v. Castaño, which provisions of the Civil Code did the Court hold correctly applied because there was a contract of carriage between the passenger and the carrier?",
+      "choices": {
+        "A": "Article 1763 only.",
+        "B": "Articles 1733, 1755 and 1766, requiring extraordinary diligence.",
+        "C": "Article 2180 only.",
+        "D": "Articles 1734 and 1739 only."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"[T]he Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence.\" **A is wrong:** the carrier's reliance on Article 1763 was rejected. **C and D are wrong.** **Bar trap:** the contract of carriage sets the standard.",
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on the provisions applied",
+        "excerpt": "However, the fact is, there was a contract of carriage between the private respondent and the herein petitioners in which case the Court of Appeals correctly applied Articles 1733, 1755 and 1766 of the Civil Code which require the exercise of extraordinary diligence on the part of petitioner Montefalcon."
+      }
+    },
+    {
+      "id": "q-1727",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Acts of Strangers and Other Passengers",
+      "prompt": "In Bacarro v. Castaño, why was the sideswiping of the jeepney by the cargo truck not a fortuitous event?",
+      "choices": {
+        "A": "Because it could have been avoided given the narrowness of the bridge, and the jeepney driver contributed to the mishap.",
+        "B": "Because the truck was owned by a corporation.",
+        "C": "Because it happened in the afternoon.",
+        "D": "Because the passenger was not seated."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The sideswiping \"was something which could have been avoided considering the narrowness of the Sumasap Bridge ... Montefalcon contributed to the occurrence of the mishap.\" **B, C and D are wrong.** **Bar trap:** an avoidable event with the carrier's participation is never caso fortuito.",
+      "caseIds": [
+        "case-0185"
+      ],
+      "source": {
+        "caseTitle": "Bacarro v. Castaño",
+        "grNumber": "G.R. No. L-34597",
+        "url": "https://lawphil.net/judjuris/juri1982/nov1982/gr_l-34597_1982.html",
+        "part": "Decision, on the fortuitous event defense",
+        "excerpt": "But, We repeat that the alleged fortuitous event in this case - the sideswiping of the jeepney by the cargo truck, was something which could have been avoided considering the narrowness of the Sumasap Bridge which was not wide enough to admit two vehicles. As found by the Court of Appeals, Montefalcon contributed to the occurrence of the mishap."
       }
     }
   ]
