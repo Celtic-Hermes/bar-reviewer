@@ -781,6 +781,21 @@
       "ruling": "The petition was **dismissed**. He was actually and physically residing in the city, owned a house there with his family, paid his community tax and registered as a voter there, with no bad faith found, so he was **not a stranger or newcomer**. A highly urbanized city is not completely isolated from the province. The Court did **not** decide whether he could have stayed governor. The second-placer question was academic.",
       "keyDoctrine": "Residence qualification keeps out strangers and lets candidates and voters know each other; actual, physical and personal presence in the locality, in the facts proved, satisfied it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2000/aug2000/gr_137329_2000.html"
+    },
+    {
+      "id": "case-0246",
+      "status": "draft",
+      "name": "Coquilla v. Commission on Elections",
+      "grNumber": "G.R. No. 151914",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "facts": "Teodulo Coquilla, born in Oras, Eastern Samar, joined the US Navy in 1965, became a US citizen and stayed in the United States even after retiring. From 1998 he visited the Philippines, some visits as a balikbayan, and got a community tax certificate. He was repatriated under R.A. No. 8171 and took his oath on November 10, 2000, then registered as a voter and filed a certificate of candidacy for mayor stating two years' residence. The incumbent asked to cancel it. Coquilla won in May 2001 and was proclaimed before the Commission on Elections ordered the certificate cancelled.",
+      "issue": "Did the Commission keep jurisdiction after proclamation, did Coquilla meet the one-year residence requirement, and could his certificate of candidacy be cancelled for his residence statement?",
+      "ruling": "The petition was **dismissed**. The motion for reconsideration was not pro forma, and the Commission kept jurisdiction after proclamation. Coquilla lost his domicile in Oras by becoming a US citizen and waived his status as alien and non-resident only on **November 10, 2000**, so he **lacked one year's residence**. Voter registration did not bar the challenge, liberal construction could not replace a qualification, and the summary proceeding gave him due process. His false residence statement was a **material misrepresentation** justifying cancellation of his certificate.",
+      "keyDoctrine": "Residence means domicile. Naturalization abroad abandons it, and a former Filipino who returned only as a visitor re-establishes residence from the time the alien and non-resident status is waived, as by repatriation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html"
     }
   ],
   "questions": [
@@ -11374,6 +11389,207 @@
         "url": "https://lawphil.net/judjuris/juri2000/aug2000/gr_137329_2000.html",
         "part": "Corollary issue (second placer)",
         "excerpt": "With the resolution of the first issue in the positive, it is obvious that the second one posited by petitioners has become academic and need not be ruled upon."
+      }
+    },
+    {
+      "id": "q-2148",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "What does **residence** mean as a qualification of a local elective official, and what happens to a Filipino's domicile of origin when the Filipino is **naturalized abroad**? Explain.",
+      "suggestedAnswer": {
+        "answer": "Residence means **domicile** or legal residence. Naturalization in a foreign country results in **abandonment** of the Philippine domicile, and the person loses citizenship and, with it, residence.",
+        "legalBasis": "**Coquilla v. COMELEC:** residence is not mere dwelling; it is the place of one's **permanent home**, where one intends to return and remain. The domicile of origin continues until abandoned for a domicile of choice. A green card already amounts to abandonment (**Caasi**); with more reason does naturalization. Until reacquiring citizenship, the former Filipino was an alien with no right to reside here except as immigration law allowed.",
+        "application": "A person who became a US citizen lost the domicile in his hometown and did not get it back simply by visiting.",
+        "conclusion": "The domicile of origin is lost on foreign naturalization.\n\n**Bar trap:** assuming that being born and raised in a town keeps one a resident for life."
+      },
+      "keyPoints": [
+        "Residence = domicile",
+        "Foreign naturalization abandons domicile",
+        "Alien had no right to reside except under immigration law"
+      ],
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part II (residence means domicile; foreign naturalization)",
+        "excerpt": "The term \"residence\" is to be understood not in its common acceptation as referring to \"dwelling\" or \"habitation,\" but rather to \"domicile\" or legal residence, that is, \"the place where a party actually or constructively has his permanent home, where he, no matter where he may be found at any given time, eventually intends to return and remain (animus manendi).\" … In the case at bar, petitioner lost his domicile of origin in Oras by becoming a U.S. citizen after enlisting in the U.S. Navy in 1965. From then on and until November 10, 2000, when he reacquired Philippine citizenship, petitioner was an alien without any right to reside in the Philippines save as our immigration laws may have allowed him to stay as a visitor or as a resident alien."
+      }
+    },
+    {
+      "id": "q-2149",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A candidate for mayor who had been repatriated argues that **Frivaldo** lets him count residence before he regained citizenship. Why did the Court reject this reliance?",
+      "suggestedAnswer": {
+        "answer": "Because **Frivaldo did not rule on residence**. It dealt with **citizenship**.",
+        "legalBasis": "**Coquilla v. COMELEC:** in Frivaldo the issue was whether an official who took the oath of repatriation on the day the term began met the **citizenship** requirement; citizenship may be possessed even on the day of assumption. Residence is different, since Section 39(a) requires residence for **at least one year immediately preceding the election**. **Bengzon III** held only that repatriation restores natural-born status.",
+        "application": "The timing rule on citizenship cannot be carried over to residence, which the law ties to election day.",
+        "conclusion": "Neither case helps.\n\n**Bar trap:** using a citizenship ruling to move the residence reckoning date."
+      },
+      "keyPoints": [
+        "Frivaldo: citizenship only",
+        "Residence is one year before election",
+        "Bengzon III: natural-born status only"
+      ],
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part II (Frivaldo and Bengzon distinguished)",
+        "excerpt": "Petitioner invokes the ruling in Frivaldo v. Commission on Elections in support of his contention that the residency requirement in §39(a) of the Local Government Code includes the residency of one who is not a citizen of the Philippines. Residency, however, was not an issue in that case and this Court did not make any ruling on the issue now at bar. The question in Frivaldo was whether petitioner, who took his oath of repatriation on the same day that his term as governor of Sorsogon began on June 30, 1995, complied with the citizenship requirement under §39(a). It was held that he had, because citizenship may be possessed even on the day the candidate assumes office. But in the case of residency, as already noted, §39(a) of the Local Government Code requires that the candidate must have been a resident of the municipality \"for at least one (1) year immediately preceding the day of the election.\" Nor can petitioner invoke this Court’s ruling in Bengzon III v. House of Representatives Electoral Tribunal. What the Court held in that case was that, upon repatriation, a former natural-born Filipino is deemed to have recovered his original status as a natural-born citizen."
+      }
+    },
+    {
+      "id": "q-2150",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Ben, born in a town, became a foreign citizen years ago. Eighteen months before the election he began visiting the town as a visa-free **balikbayan**, got a community tax certificate and told everyone he would run for mayor. He took his oath of repatriation only **six months** before election day. Has Ben met the **one-year** residence requirement? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** On these facts, as in Coquilla, he waived his status as alien and non-resident only when he took his oath, **six months** before the election.",
+        "legalBasis": "**Coquilla v. COMELEC:** an alien waives non-residence by acquiring resident status (for example an immigrant visa) or by acquiring Philippine citizenship, including **repatriation**. A balikbayan enters as a **visa-free visitor** for a limited period. A community tax certificate and stated plans to run did not re-establish residence.",
+        "application": "Ben had no resident status before his oath, so only the time from then counts.",
+        "conclusion": "He is short of one year.\n\n**Bar trap:** counting visits as a balikbayan or announced intentions as residence. Had he obtained an **immigrant (resident) status** earlier, the analysis could differ."
+      },
+      "keyPoints": [
+        "Balikbayan is a visitor",
+        "Resident visa or repatriation waives non-residence",
+        "Tax certificate and plans not enough"
+      ],
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part II (balikbayan visits before repatriation)",
+        "excerpt": "Second, it is not true, as petitioner contends, that he reestablished residence in this country in 1998 when he came back to prepare for the mayoralty elections of Oras by securing a Community Tax Certificate in that year and by \"constantly declaring\" to his townmates of his intention to seek repatriation and run for mayor in the May 14, 2001 elections. The status of being an alien and a non-resident can be waived either separately, when one acquires the status of a resident alien before acquiring Philippine citizenship, or at the same time when one acquires Philippine citizenship. As an alien, an individual may obtain an immigrant visa under §13 of the Philippine Immigration Act of 1948 and an Immigrant Certificate of Residence (ICR) and thus waive his status as a non-resident. On the other hand, he may acquire Philippine citizenship by naturalization under C.A. No. 473, as amended, or, if he is a former Philippine national, he may reacquire Philippine citizenship by repatriation or by an act of Congress, in which case he waives not only his status as an alien but also his status as a non-resident alien."
+      }
+    },
+    {
+      "id": "q-2151",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Before the election, a rival filed a petition to cancel Ana's certificate of candidacy. The Commission on Elections had not decided it by election day. Ana got the most votes and was **proclaimed** and sworn in. Ana says the Commission has **lost authority** to act. Is she correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The Commission may **continue** with the petition and decide it.",
+        "legalBasis": "**Coquilla v. COMELEC**, applying **R.A. No. 6646**, Sections 6 and 7: candidates without a final judgment of disqualification before the election may be voted for and proclaimed (unless the Commission suspends the proclamation because the grounds are strong), but proceedings begun before the election for disqualification or to cancel a certificate of candidacy **should continue** after the election and proclamation.",
+        "application": "The petition was filed before the election, so proclamation did not end the Commission's power.",
+        "conclusion": "The Commission still has jurisdiction.\n\n**Bar trap:** equating proclamation and oath with loss of jurisdiction. In earlier cases, decisions made after proclamation were reviewed **on the merits**."
+      },
+      "keyPoints": [
+        "R.A. 6646 Secs. 6 and 7",
+        "Proceedings continue after proclamation",
+        "Suspension of proclamation only if evidence strong"
+      ],
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part I-B (jurisdiction after proclamation)",
+        "excerpt": "The rule then is that candidates who are disqualified by final judgment before the election shall not be voted for and the votes cast for them shall not be counted. But those against whom no final judgment of disqualification had been rendered may be voted for and proclaimed, unless, on motion of the complainant, the COMELEC suspends their proclamation because the grounds for their disqualification or cancellation of their certificates of candidacy are strong. Meanwhile, the proceedings for disqualification of candidates or for the cancellation or denial of certificates of candidacy, which have been begun before the elections, should continue even after such elections and proclamation of the winners."
+      }
+    },
+    {
+      "id": "q-2152",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A candidate argues that because the Election Registration Board approved his **registration as a voter** in the town, his residence there can no longer be questioned. What did Coquilla hold?",
+      "choices": {
+        "A": "Registration is conclusive, since a voter must already have resided in the town",
+        "B": "Registration does not bar a later case questioning the candidate's residence",
+        "C": "Registration binds the Commission unless it was cancelled before election day",
+        "D": "Registration proves residence only for candidates who were born in the town"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Although a voter must meet a residence period, registration **does not bar** a later case questioning a candidate's lack of residency (**Nuval v. Guray**). A, C and D give registration an effect the Court refused.\n\n**Bar trap:** treating the voter's list as proof that cannot be challenged.",
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part II (effect of voter registration)",
+        "excerpt": "Third, petitioner nonetheless says that his registration as a voter of Butnga, Oras, Eastern Samar in January 2001 is conclusive of his residency as a candidate because §117 of the Omnibus Election Code requires that a voter must have resided in the Philippines for at least one year and in the city or municipality wherein he proposes to vote for at least six months immediately preceding the election. As held in Nuval v. Guray, however, registration as a voter does not bar the filing of a subsequent case questioning a candidate’s lack of residency."
+      }
+    },
+    {
+      "id": "q-2153",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A candidate stated in his certificate of candidacy that he had been a resident for **two years**, which was false and left him short of the one-year requirement. What is the consequence under Coquilla?",
+      "choices": {
+        "A": "None, since residence is not among the facts a certificate must truthfully state",
+        "B": "The certificate may be cancelled for a false material representation on eligibility",
+        "C": "Only a criminal case lies, and the certificate stays valid until a conviction",
+        "D": "The votes count, and only a quo warranto may be filed after the candidate sits"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A false statement on a **qualification** for the office is a misrepresentation of a **material fact** that justifies cancelling the certificate of candidacy under Section 78. The Court contrasted **Salcedo II**, where using a husband's surname despite a void marriage was not material. A, C and D are not what it held.\n\n**Bar trap:** thinking every inaccuracy in the certificate is material, or that this one is not.",
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part III (false statement of residence in the certificate)",
+        "excerpt": "On the other hand, we held in Salcedo II v. COMELEC that a candidate who used her husband’s family name even though their marriage was void was not guilty of misrepresentation concerning a material fact. In the case at bar, what is involved is a false statement concerning a candidate’s qualification for an office for which he filed the certificate of candidacy. This is a misrepresentation of a material fact justifying the cancellation of petitioner’s certificate of candidacy. The cancellation of petitioner’s certificate of candidacy in this case is thus fully justified."
+      }
+    },
+    {
+      "id": "q-2154",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A motion for reconsideration before the Commission en banc only **repeated** the arguments already raised, but it specified the alleged errors and argued them. Was it **pro forma**, so as not to suspend the period to go to the Supreme Court?",
+      "choices": {
+        "A": "Yes, because it raised no new matter that could change the Division's ruling",
+        "B": "No, since repeating issues already passed upon does not alone make it pro forma",
+        "C": "Yes, because every motion that restates a verified answer is treated as pro forma",
+        "D": "No, but only because the Commission failed to hold a hearing on the petition"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Mere **reiteration** of issues already passed upon does not make a motion pro forma, since convincing the body that it erred requires discussing them. The Court listed defects that do (for example a second motion, or failing to specify the errors). A and C are the Commission's view, which was rejected; D invents a ground.\n\n**Bar trap:** equating a rehash with a pro forma motion.",
+      "caseIds": [
+        "case-0246"
+      ],
+      "source": {
+        "caseTitle": "Coquilla v. Commission on Elections",
+        "grNumber": "G.R. No. 151914",
+        "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
+        "part": "Part I-A (motion for reconsideration not pro forma)",
+        "excerpt": "The motion for reconsideration was not pro forma and its filing did suspend the period for filing the petition for certiorari in this case. The mere reiteration in a motion for reconsideration of the issues raised by the parties and passed upon by the court does not make a motion pro forma; otherwise, the movant’s remedy would not be a reconsideration of the decision but a new trial or some other remedy."
       }
     }
   ]
