@@ -1111,6 +1111,21 @@
       "ruling": "Labao's petition was **granted**; the second placer's was **dismissed** as moot. The case was a **disqualification** petition, not a pre-proclamation controversy. Between the charge and election day, the evidence did **not** show **intent to evade**: missing him at the hospital was not enough, there was no proof of hiding or search efforts, and his later conduct pointed the other way.",
       "keyDoctrine": "A fugitive from justice must be shown to have fled to avoid prosecution or punishment; a missed arrest, without substantial proof of intent to evade, is not enough.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html"
+    },
+    {
+      "id": "case-0268",
+      "status": "draft",
+      "name": "Abella v. Commission on Elections",
+      "grNumber": "G.R. No. 100710",
+      "year": 1991,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "facts": "In the 1988 elections for governor of Leyte, Adelina Larrazabal filed as substitute the day before the election for her husband, who had been disqualified for lack of residence. A voter sought to cancel her certificate. She got the most votes and was later proclaimed. After remand, the Commission on Elections found her neither a resident nor a registered voter of Kananga, Leyte, but of Ormoc City, whose charter barred its voters from voting in provincial elections, and disqualified her. The second placer, Benjamin Abella, sought to be proclaimed. The cases (G.R. Nos. 100710 and 100739) were decided together.",
+      "issue": "Was Larrazabal qualified to run for governor of Leyte, and could the second placer take the office?",
+      "ruling": "Both petitions were **dismissed** and the Commission affirmed. Larrazabal **lacked residence and registration** in the town; as a voter of Ormoc City, whose charter bars voting in provincial elections, she could neither **vote for nor run for** governor. The second placer **could not** assume the office. The constitutional question about a Commissioner's term was not needed. The case applied the 1987 Constitution and the laws then in force (the Ormoc charter and B.P. Blg. 337).",
+      "keyDoctrine": "A component city whose charter bars its voters from voting for provincial officials was treated as independent of the province, so its voters could not run for provincial office; the second placer does not take the place of a disqualified winner.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html"
     }
   ],
   "questions": [
@@ -16126,6 +16141,207 @@
         "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
         "part": "Result",
         "excerpt": "WHEREFORE, premises considered, the petition filed by Leodegario A. Labao, Jr. in G.R. No. 212615 is GRANTED. Consequently, the petition filed by Sharon Grace Martinez-Martelino in G.R. No. 212989 is DISMISSED for being moot and academic."
+      }
+    },
+    {
+      "id": "q-2302",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "A component city's charter says its qualified voters \"**shall not be qualified and entitled to vote** in the election\" of the provincial governor. May a registered voter of that city **run** for governor, as **Abella** read such a charter? Explain. (Note: decided under the 1987 Constitution and the city charter then in force.)",
+      "suggestedAnswer": {
+        "answer": "**No.** The charter was read to impose **two prohibitions**: against **voting** for and against **running** for provincial elective offices.",
+        "legalBasis": "**Abella v. COMELEC:** under Article X, Section 12 of the Constitution, component cities whose charters bar voting for provincial officials are treated like highly urbanized cities, **independent of the province**, which carries the prohibition on their registered voters to **vote and be voted for** provincial offices. The word **\"and\"** joins two prohibitions.",
+        "application": "The registered voter of such a city is covered.",
+        "conclusion": "She may not run.\n\n**Bar trap:** reading \"independent\" as only about administrative supervision. The Court rejected that."
+      },
+      "keyPoints": [
+        "Treated as independent of the province",
+        "'And' joins two prohibitions",
+        "No voting and no being voted for"
+      ],
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "Component city whose charter bars voting for provincial officials",
+        "excerpt": "Section 12, Article X of the Constitution is explicit in that aside from highly-urbanized cities, component cities whose charters prohibit their voters from voting for provincial elective officials are independent of the province. In the same provision, it provides for other component cities within a province whose charters do not provide a similar prohibition. Necessarily, component cities like Ormoc City whose charters prohibit their voters from voting for provincial elective officials are treated like highly urbanized cities which are outside the supervisory power of the province to which they are geographically attached. This independence from the province carries with it the prohibition or mandate directed to their registered voters not to vote and be voted for the provincial elective offices. … Moreover, Section 89 of Republic Act 179, independent of the constitutional provision, prohibits registered voters of Ormoc City from voting and being voted for elective offices in the province of Leyte. We agree with the COMELEC en banc that \"the phrase 'shall not be qualified and entitled to vote in the election of the provincial governor and the members of the provincial board of the Province of Leyte' connotes two prohibitions — one, from running for and the second, from voting for any provincial elective official."
+      }
+    },
+    {
+      "id": "q-2303",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "A candidate for governor says her residence stayed in a town of the province although she had lived for years with her husband in a city and only **visited** the town from time to time, where she had property. How did **Abella** treat residence for running for office?",
+      "suggestedAnswer": {
+        "answer": "Residence means **legal residence or domicile**, **not** any place where one has property and **visits from time to time**. Occasional visits do not show an intention to keep residence there.",
+        "legalBasis": "**Abella v. COMELEC:** there was no evidence she left temporarily for a calling, profession or business (the **Faypon** situation); she had established residence in the city with her husband and considered herself a resident there. The Family Code rule that spouses live together in one residence was properly relied on **absent contrary evidence**.",
+        "application": "Filipinos often visit former homes even after moving.",
+        "conclusion": "The town was not her residence.\n\n**Bar trap:** relying on **Faypon** without checking whether the move was temporary, for work or study."
+      },
+      "keyPoints": [
+        "Residence = domicile",
+        "Visits and property not enough",
+        "Faypon needs a temporary departure"
+      ],
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "Domicile and occasional visits",
+        "excerpt": "For the purpose of running for public office, the residence requirement should be read as legal residence or domicile, not any place where a party may have properties and may visit from time to time. … In the instant case, there is no evidence to prove that the petitioner temporarily left her residence in Kananga, Leyte in 1975 to pursue any calling, profession or business. What is clear is that she established her residence in Ormoc City with her husband and considers herself a resident therein. The intention of animus revertendi not to abandon her residence in Kananga, Leyte therefor, is nor present. The fact that she occasionally visits Kananga, Leyte through the years does not signify an intention to continue her residence therein. It is common among us Filipinos to often visit places where we formerly resided specially so when we have left friends and relatives therein although for intents and purposes we have already transferred our residence to other places."
+      }
+    },
+    {
+      "id": "q-2304",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "Ana got the most votes for governor, and a petition filed **before her proclamation** to deny due course to her certificate was later granted. Ben, second, says that because it was a **Section 78** case, not quo warranto, her votes are stray and he is governor. As decided in **Abella**, is Ben right? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Abella held the **nature of the proceeding** did not matter; the second placer **could not assume** the position.",
+        "legalBasis": "**Abella v. COMELEC:** the election proceeded with her as a bona fide candidate and voters chose her in good faith, so Ben **lost** and was repudiated by the electorate (**Frivaldo**; **Labo**; **Geronimo**). (**Mangudadatu** (2025, in this app) reaffirmed that the second placer is not proclaimed and that succession fills such vacancies.)",
+        "application": "Ben did not receive the voters' choice.",
+        "conclusion": "He cannot be governor on that basis.\n\n**Bar trap:** treating votes as automatically stray because the case was one to cancel the certificate. Compare how later cases (now abandoned) treated void certificates."
+      },
+      "keyPoints": [
+        "Nature of proceeding immaterial",
+        "Second placer repudiated",
+        "Consistent with Mangudadatu (2025)"
+      ],
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "Second placer after disqualification",
+        "excerpt": "While it is true that SPC No. 88-546 was originally a petition to deny due course to the certificate of candidacy of Larrazabal and was filed before Larrazabal could be proclaimed the fact remains that the local elections of February 1, 1988 in the province of Leyte proceeded with Larrazabal considered as a bona-fide candidate. The voters of the province voted for her in the sincere belief that she was a qualified candidate for the position of governor. Her votes were counted and she obtained the highest number of votes. The net effect is that the petitioner lost in the election. He was repudiated by the electorate. In the Frivaldo and Labo cases, this is precisely the reason why the candidates who obtained the second highest number of votes were not allowed to assume the positions vacated by Frivaldo the governorship of Sorsogon, and Labo, the position of mayor in Baguio City. The nature of the proceedings therefore, is not that compelling. What matters is that in the event a candidate for an elected position who is voted for and who obtains the highest number of votes is disqualified for not possessing the eligibility requirements at the time of the election as provided by law, the candidate who obtains the second highest number of votes for the same position can not assume the vacated position."
+      }
+    },
+    {
+      "id": "q-2305",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "Ben says he lives in a town because he **leases** a house there. The lease contract itself **names the city** as his residence, and he presented a residence certificate issued in the city. How should the lease be weighed, following Abella's approach?",
+      "suggestedAnswer": {
+        "answer": "The lease does **not** help him; the document itself **points to the city** as his legal residence.",
+        "legalBasis": "**Abella v. COMELEC:** the contract of lease described the lessees as residents of the city and the husband presented a residence certificate issued there; testimony of family members reinforced it.",
+        "application": "A lease of a second house does not by itself move domicile.",
+        "conclusion": "The evidence shows residence in the city.\n\n**Bar trap:** assuming any leased or owned house in a place proves residence there. Read what the documents say."
+      },
+      "keyPoints": [
+        "Lease described him as city resident",
+        "Certificate issued in the city",
+        "Domicile not just property"
+      ],
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "Residence of origin and lease documents",
+        "excerpt": "The gist of the testimonies is that they leased properties in Mahawan, Leyte and that they are seen in the house on the land leased. But the contract of lease with option to purchase itself indicates as to where the legal residence of the Jarrazabal is. The pertinent portion states: SPS EMETERIO V. LARRAZABAL AND ADELINA Y. LARRAZABAL, both of legal age, Filipino, and residents of Ormoc City, Philippines, hereinafter referred to as the LESSEES. The acknowledgment also indicates that Emeterio V. Larrazabal presented his Residence Certificate No. 155774914 issued in Ormoc City. The testimony of Adolfo Larrazabal reenforces this conclusion. It admits, as of the second or third week of November, that the residence of Emeterio Larrazabal was Ormoc City and that Inday Larrazabal was going to transfer her registration so she may be able to vote for him."
+      }
+    },
+    {
+      "id": "q-2306",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "A party argued that a Comelec division decision was void because a Commissioner's term had **expired** before he signed it. What did the Court say about deciding **constitutional** questions?",
+      "choices": {
+        "A": "It must always decide a constitutional question once raised",
+        "B": "It avoids deciding it unless absolutely necessary to the case",
+        "C": "It may decide it only if both parties jointly ask for it",
+        "D": "It must send it to the Commission for the first ruling"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court does **not** decide constitutional questions unless **absolutely necessary**; if the case can be decided on another ground, it is. A, C and D are not what it said.\n\n**Bar trap:** assuming every constitutional claim raised must be resolved.",
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "Constitutional question on a commissioner's term",
+        "excerpt": "This Court does not decide questions of a constitutional nature unless absolutely necessary to a decision of the case. If there exists some other ground based on statute or general law or other grounds of construction, we decide the case on a non-constitutional determination."
+      }
+    },
+    {
+      "id": "q-2307",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "Assuming the Commissioner's term had expired, why did the Court also say the division decision would still be valid?",
+      "choices": {
+        "A": "Because the Commission en banc could ratify any void act later",
+        "B": "Because his continuance had color of validity under the de facto doctrine",
+        "C": "Because no one may question a Commissioner's term after his vote",
+        "D": "Because the President may extend any term of office at will"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** His continuance until the date fixed in his appointment had a **color of validity**, so his official acts then were valid as those of a **de facto** officer. A, C and D are not the ground.\n\n**Bar trap:** treating every act of an officer with a disputed term as void.",
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "De facto doctrine",
+        "excerpt": "Moreover, under the peculiar circumstances of this case, the decision of the second division of COMELEC would still be valid under the de facto doctrine. … Commissioner Flores was appointed for a three-year term from February 15, 1988 to February 15, 1991. In these three years he exercised his duties and functions as Commissioner. Granting in the absence of a statute expressly stating when the terms of the COMELEC Chairman and members commence and expire, that his term expired on February 2, 1991 to enable a faithful compliance with the constitutional provision that the terms of office in the COMELEC are on a staggered basis commencing and ending at fixed intervals, his continuance in office until February 15, 1991 has a color of validity. Therefore, all his official acts from February 3, 1991 to February 15, 1991, are considered valid."
+      }
+    },
+    {
+      "id": "q-2308",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Manner of Elections",
+      "prompt": "In the earlier ruling quoted in Abella, why was it **improper** for the Commission to refer the residence question to its Law Department for a **criminal** investigation instead of deciding it?",
+      "choices": {
+        "A": "Because the Law Department lacks power to investigate anything",
+        "B": "Because a direct, speedier process was available and public interest was vital",
+        "C": "Because residence may only be decided by the regular trial courts",
+        "D": "Because election offenses can be filed only after the next election"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** With the residence issue squarely raised, the Commission should have used the **more direct and speedy** process, considering the **vital public interest** and the need to settle it early. A, C and D are not the reason.\n\n**Bar trap:** diverting a qualification question into a roundabout criminal case.",
+      "caseIds": [
+        "case-0268"
+      ],
+      "source": {
+        "caseTitle": "Abella v. Commission on Elections",
+        "grNumber": "G.R. No. 100710",
+        "url": "https://lawphil.net/judjuris/juri1991/sep1991/gr_100710_1991.html",
+        "part": "How disqualification was to be heard",
+        "excerpt": "The Court holds that the dismissal was improper. The issue of residence having been squarely raised before it, it should not have been shunted aside to the Law Department for a roundabout investigation of the private respondent's qualification through the filing of a criminal prosecution, if found to be warranted, with resultant disqualification of the accused in case of conviction. The COMELEC should have opted for a more direct and speedy process available under the law, considering the vital public interest involved and the necessity of resolving the question of the earliest possible time for the benefit of the inhabitants of Leyte."
       }
     }
   ]
