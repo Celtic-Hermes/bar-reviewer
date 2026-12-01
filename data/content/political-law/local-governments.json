@@ -826,6 +826,21 @@
       "ruling": "The petition was **dismissed**. He had bodily presence in Lutayan but not intent to remain and to abandon the town where he was still mayor; counted from his resignation he had only **five months and 22 days**, and the misrepresentation was **deliberate**. Torayno and Mitra were distinguished. The Court **abandoned the second placer rule**: a permanent vacancy is filled by **succession** under Section 44 of the Local Government Code, so the **vice-governor** became governor. The votes on the two issues were 7–6 (cancellation) and 8–5 (succession), with two Justices taking no part.",
       "keyDoctrine": "No law lets the second placer be proclaimed; vacancies from a local official's disqualification are filled by succession, whatever the proceeding. An incumbent cannot show intent to abandon the place where he or she continues to serve as mayor while claiming residence in another province.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2025/apr2025/gr_260219_2025.html"
+    },
+    {
+      "id": "case-0249",
+      "status": "draft",
+      "name": "Hanrieder v. De Rivera",
+      "grNumber": "A.M. No. P-05-2026",
+      "year": 2007,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Celia de Rivera, a court interpreter, issued 15 checks in 1997 to Virginia Hanrieder that bounced. She was convicted of fourteen counts of violating B.P. 22 and held civilly liable on the fifteen checks, but did not pay, and Hanrieder could collect only the cash bond. Hanrieder filed an administrative complaint. The Office of the Court Administrator recommended a 30-day suspension and did not treat the conviction as involving moral turpitude. (This is an administrative case on a court employee, listed under disqualification for crimes involving moral turpitude.)",
+      "issue": "What are the administrative consequences of the employee's willful failure to pay just debts and her final conviction for B.P. 22?",
+      "ruling": "She was **reprimanded** for willful failure to pay just debts and ordered to pay within 90 days, and **dismissed** for conviction of a crime involving **moral turpitude**, without prejudice to reentering the service if she proves herself fit. The Court said it is not a collection agency but may order employees to do what is proper.",
+      "keyDoctrine": "A final conviction for B.P. 22 was treated as a crime involving moral turpitude; it is considered apart from the failure to pay the debt. The ruling concerns a civil service employee, not an elective candidate.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html"
     }
   ],
   "questions": [
@@ -12022,6 +12037,207 @@
         "url": "https://lawphil.net/judjuris/juri2025/apr2025/gr_260219_2025.html",
         "part": "Voter registration as proof of domicile",
         "excerpt": "Here, even if the Court considers Pax Ali's transfer of his voter's registration from DAS, Maguindanao to Sultan Kudarat as proof of his intention to change his domicile, Pax Ali would still not be able to comply with the one-year residency requirement. Counting from May 17, 2021 or the date of Pax Ali's transfer of his voter's registration, Pax Ali would be a resident of Sultan Kudarat for 11 months and 21 days before the day of the elections. In Pundaodaya v. Commission on Elections, the Court opined that a person's registration as a voter in one district is not proof that he or she is not domiciled in another district."
+      }
+    },
+    {
+      "id": "q-2169",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "How did the Court treat a conviction for violating **B.P. 22** (bouncing checks) when the offender was a court employee, and what penalty followed? Explain. (Note: this is an administrative case on a civil service employee, listed under the topic of crimes involving **moral turpitude**.)",
+      "suggestedAnswer": {
+        "answer": "The Court treated it as a **crime involving moral turpitude**. Conviction for such a crime is a ground for discipline, and the **first offense** is punished by **dismissal**; she could later reenter government service if she proved herself fit.",
+        "legalBasis": "**Hanrieder v. De Rivera:** the Administrative Code of 1987 makes conviction for a crime involving moral turpitude a disciplinary ground; the Uniform Rules on Administrative Cases in the Civil Service make it a **grave offense**. The Court had earlier characterized B.P. 22 violation as involving moral turpitude (**Re: Fortus**).",
+        "application": "The employee had been convicted by final judgment of many counts.",
+        "conclusion": "Dismissal followed.\n\n**Bar trap:** accepting that the conviction did not involve moral turpitude because the act was not done in her professional capacity. The Court did not accept that, though this case says **nothing** about elective candidates."
+      },
+      "keyPoints": [
+        "B.P. 22 conviction: moral turpitude",
+        "Grave offense: dismissal for first offense",
+        "May reenter if fit"
+      ],
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "Second charge (moral turpitude)",
+        "excerpt": "Finally, anent the second charge, the Administrative Code of 1987 provides that conviction for a crime involving moral turpitude is a ground for disciplinary action. The Uniform Rules on Administrative Cases in the Civil Service states that conviction for a crime involving moral turpitude is a grave offense and upon the first offense, the penalty of dismissal must be meted out. In the case of Re: Conviction of Imelda B. Fortus, Clerk III, RTC Br. 40, Calapan City for the Crime of Violation of B.P. 22, the Court characterized the violation of B.P. 22 as a crime involving moral turpitude. … It is clear therefore that respondent should be dismissed from service for having been convicted by final judgment of B.P. 22 violations. As in the previously cited case, however, respondent may reenter the government service if she can prove that she is fit to serve once again."
+      }
+    },
+    {
+      "id": "q-2170",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Under the civil service rules applied in Hanrieder, what are **just debts**, and what is the penalty for a **first offense** of willful failure to pay them?",
+      "suggestedAnswer": {
+        "answer": "**Just debts** are (1) claims **adjudicated by a court**, or (2) claims whose **existence and justness the debtor admits**. Willful failure to pay is a **light offense**: **reprimand** for the first offense, suspension of 1 to 30 days for the second, and dismissal for the third.",
+        "legalBasis": "**Hanrieder v. De Rivera:** applying the Revised Administrative Code of 1987 and the Uniform Rules on Administrative Cases in the Civil Service. Financial difficulty did not excuse the **moral and legal duty** to pay.",
+        "application": "The debt was admitted and had been adjudicated.",
+        "conclusion": "Reprimand was the penalty for a first offense.\n\n**Bar trap:** imposing a suspension for a first offense because the debtor failed to follow a payment arrangement. The rules prescribe reprimand."
+      },
+      "keyPoints": [
+        "Two kinds of just debts",
+        "First offense: reprimand",
+        "Financial hardship does not excuse the duty"
+      ],
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "First charge (willful failure to pay just debts)",
+        "excerpt": "The Uniform Rules on Administrative Cases in the Civil Service defines \"just debts\" as those (1) claims adjudicated by a court of law, or (2) claims the existence and justness of which are admitted by the debtor. Under the same Rule, willful failure to pay just debts is classified as a light offense with the corresponding penalty of reprimand for the first offense, suspension for one (1) to thirty (30) days for the second offense, and dismissal for the third offense. … While the Court is sympathetic to respondent’s financial condition, she has a moral and legal duty to pay her obligations when due despite her financial difficulties."
+      }
+    },
+    {
+      "id": "q-2171",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana, a government employee, issued several checks that bounced to pay a private debt, and was convicted of **B.P. 22** by final judgment. Her superiors treat everything as only a **failure to pay just debts**, so they propose a light penalty. Is that correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The bouncing-check conviction must be considered **separately** from the failure to pay.",
+        "legalBasis": "**Hanrieder v. De Rivera:** the issuance of bouncing checks might seem only part of a general failure to pay, but since issuing one is **in itself a criminal offense**, it must be appreciated separately. Conviction for a crime involving moral turpitude carries its own penalty.",
+        "application": "Ana faces both the debt charge and the conviction charge.",
+        "conclusion": "The light penalty for debts alone is not enough.\n\n**Bar trap:** folding the crime into the debt because both arise from the same money."
+      },
+      "keyPoints": [
+        "Bouncing check is itself a crime",
+        "Considered separately from unpaid debt",
+        "Moral turpitude conviction has own penalty"
+      ],
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "Two charges considered separately",
+        "excerpt": "It appears that the OCA failed to take into account respondent’s having been adjudged guilty of several counts of B.P. 22 violation when it recommended that she be merely suspended. It might seem that the issuance of the bouncing checks is but a component of respondent’s general failure to pay her just debts to complainant. But since issuing a bouncing check for whatever purpose is in itself a criminal offense, such act should be considered and appreciated separately from the failure to pay just debts."
+      }
+    },
+    {
+      "id": "q-2172",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben's creditor files an administrative complaint against Ben, a court employee, and asks the Court to **collect the money** for her. May the Court do this, and what may it order about the debt? Explain.",
+      "suggestedAnswer": {
+        "answer": "The Court is **not a collection agency**, so it cannot grant a plea to intercede in collecting. It may, however, **order the employee to pay** within a reasonable time, to correct improper conduct.",
+        "legalBasis": "**Hanrieder v. De Rivera:** the Court is duty bound to correct improper conduct among court employees by ordering them to do what is proper. Disobeying the order could be the basis of another charge, such as a **second offense** of willful failure to pay.",
+        "application": "An order to pay corrects Ben's conduct; it is not the Court acting as the creditor's collector.",
+        "conclusion": "Only the corrective order is proper.\n\n**Bar trap:** concluding the Court may say nothing at all about payment. It did order payment."
+      },
+      "keyPoints": [
+        "Court is not a collection agency",
+        "May order payment to correct conduct",
+        "Violation may lead to another charge"
+      ],
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "Request to collect the debt",
+        "excerpt": "Apropos complainant’s request for the Court’s intercession to collect the amount owed her, it should be stressed that the Court is not a collection agency. Thus, the Court cannot grant her plea. The Court, however, is duty bound to correct whatever it perceives as an improper conduct among court employees by ordering them to do what is proper in the premises. In the instant case, the Court directs respondent to pay her indebtedness to complainant, within a reasonable time from the receipt of this Resolution. A violation of this order could be the basis of another administrative charge for a second offense of \"willful failure to pay just debts\" punishable by suspension of one (1) to thirty (30) days, among other serious charges arising from a willful violation of a lawful order of this Court."
+      }
+    },
+    {
+      "id": "q-2173",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The Office of the Court Administrator recommended only a **30-day suspension**, treating the conviction as not involving moral turpitude. What did the Court do with the recommendation?",
+      "choices": {
+        "A": "It adopted it in full because the debt amounts were relatively small",
+        "B": "It found it not in accord with law and jurisprudence and imposed more",
+        "C": "It sent the case back because the complainant filed no manifestation",
+        "D": "It dismissed the complaint because the fine had already been imposed"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court found the recommendation **not in accord with law and jurisprudence** because it failed to consider the B.P. 22 convictions: reprimand for the debt and **dismissal** for the conviction followed. A, C and D are not what it did.\n\n**Bar trap:** thinking small check amounts reduce the effect of the convictions.",
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "OCA recommendation",
+        "excerpt": "The Court finds the OCA’s recommendation not in accord with law and jurisprudence. It appears that the OCA failed to take into account respondent’s having been adjudged guilty of several counts of B.P. 22 violation when it recommended that she be merely suspended."
+      }
+    },
+    {
+      "id": "q-2174",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The checks involved were each of a small amount. What did the Court say about weighing them?",
+      "choices": {
+        "A": "Small amounts removed the moral turpitude from the violations",
+        "B": "The many violations could not be ignored despite the small amounts",
+        "C": "Only the largest check counted for administrative liability",
+        "D": "The violations merged into one because they had the same payee"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court stressed that she violated B.P. 22 at least **14 times**; though each amount was small, the **sheer number** could not be ignored, especially given the moral turpitude dimension. A, C and D are not in the decision.\n\n**Bar trap:** judging seriousness by the amount alone.",
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "Number of violations",
+        "excerpt": "Indeed, it is worthy of note that respondent violated B.P. 22 not once or twice, but at least 14 times. The individual amount for each check may have been relatively small, ranging from ₱833.00 to ₱4,400.00, yet the sheer number of instances that respondent violated B.P. 22 cannot simply be ignored, especially considering the moral turpitude dimension of her acts."
+      }
+    },
+    {
+      "id": "q-2175",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The employee said her take-home pay was too small to meet her obligation and that her failure was not in bad faith. How did the Court treat her financial difficulties?",
+      "choices": {
+        "A": "They excused her, because willfulness requires that she have extra income",
+        "B": "They did not remove her duty to pay, so disciplinary action was warranted",
+        "C": "They reduced the penalty for the conviction from dismissal to suspension",
+        "D": "They moved the matter out of the Court's administrative jurisdiction"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court was **sympathetic** but held she had a **moral and legal duty** to pay despite difficulties, so discipline was warranted. A, C and D give the hardship an effect the Court did not.\n\n**Bar trap:** treating sympathy as a legal excuse.",
+      "caseIds": [
+        "case-0249"
+      ],
+      "source": {
+        "caseTitle": "Hanrieder v. De Rivera",
+        "grNumber": "A.M. No. P-05-2026",
+        "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
+        "part": "Defense of hardship",
+        "excerpt": "In the case at bar, respondent does not deny her indebtedness and the same had been adjudicated by a court of law. Thus, her liability under the law is undisputed. While the Court is sympathetic to respondent’s financial condition, she has a moral and legal duty to pay her obligations when due despite her financial difficulties. Her failure to do so warrants disciplinary action."
       }
     }
   ]
