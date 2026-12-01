@@ -1411,6 +1411,21 @@
       "ruling": "The petition was **granted**. The 30-day period is **directory**, and the Commission's reasons were void; it was ordered to hold **special barangay elections**. Under Section 5 of R.A. No. 9164, the incumbents could **hold over** until successors were elected and qualified. The resolution was void except for its referral of the election officer for investigation.",
       "keyDoctrine": "Incumbent barangay officials may hold over until successors qualify where the law so provides, and the period for special elections cannot be used to defeat the right of suffrage.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html"
+    },
+    {
+      "id": "case-0288",
+      "status": "draft",
+      "name": "Victoria v. Commission on Elections",
+      "grNumber": "G.R. No. 109005",
+      "year": 1994,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "facts": "After the 1992 elections in Albay, the governor was suspended and the vice-governor assumed his functions, leaving the vice-governorship to the highest ranking board member. Juan Victoria and James Calisin disputed the ranking. Victoria wanted ranking to factor in voter turnout; the Commission on Elections ranked by votes relative to registered voters and put Calisin first.",
+      "issue": "How should sanggunian members be ranked for succession, and should voter turnout be considered?",
+      "ruling": "The petition was **dismissed**; there was no grave abuse of discretion. The law was **clear** and applied as written, without reading in a turnout factor. One sentence of the Decision refers to registered voters \"who actually voted\", but the statute it quotes speaks of registered voters and the turnout-based claim was rejected.",
+      "keyDoctrine": "For succession, ranking in the sanggunian follows the statutory proportion of votes to registered voters in the district; courts apply a clear statute as written.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html"
     }
   ],
   "questions": [
@@ -20446,6 +20461,207 @@
         "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
         "part": "Result on the officials",
         "excerpt": "Petitioners have the right to remain in office as barangay chairmen in a hold-over capacity until their successors shall have been elected and qualified. The Commission on Elections is ordered to conduct special Barangay elections in Barangays Occidental Linuk, Pindolonan Moriatao Sarip, Talub, New Lumbacaingud, all in Tamparan, Lanao del Sur within thirty (30) days from finality of this decision."
+      }
+    },
+    {
+      "id": "q-2442",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "How is **ranking** in the sangguniang panlalawigan determined for purposes of **succession** under Section 44 of the Local Government Code, as quoted in Victoria?",
+      "suggestedAnswer": {
+        "answer": "By the **proportion of votes** each winning candidate obtained to the **total number of registered voters** in each district in the **immediately preceding local election**.",
+        "legalBasis": "**Victoria v. COMELEC**, quoting Section 44.",
+        "application": "The measure is each member's share of the district's registered voters.",
+        "conclusion": "The statute supplies the formula.\n\n**Note on the text:** one sentence of the Decision speaks of \"registered voters **who actually voted**\", but the statute it quotes uses the **total number of registered voters**, and the petition asking to factor in **turnout** was **dismissed**. Answer from the statute and the result.\n\n**Bar trap:** ranking by raw vote totals."
+      },
+      "keyPoints": [
+        "Votes over registered voters",
+        "Per district",
+        "Immediately preceding local election"
+      ],
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Ranking for succession",
+        "excerpt": "\"For purposes of succession as provided in this Chapter, ranking in the Sanggunian shall be determined on the basis of the proportion of votes obtained by each winning candidate to the total number of registered voters in each district in the immediately preceding local election."
+      }
+    },
+    {
+      "id": "q-2443",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A board member argued that ranking should also factor in the **number of voters who actually voted** in each district, because turnout varies. Why was this rejected?",
+      "suggestedAnswer": {
+        "answer": "Because the law's meaning was **clear**; courts apply it and do not **speculate** on legislative intent beyond its words. Any change belongs to the **legislature**.",
+        "legalBasis": "**Victoria v. COMELEC:** the **plain-meaning rule** (verba legis) applies to clear and unambiguous statutes; the Court found **no grave abuse** in the Commission's ranking and **dismissed** the petition.",
+        "application": "The argument asked for a formula the statute did not give.",
+        "conclusion": "The petition failed.\n\n**Note on the text:** one sentence of the Decision speaks of \"registered voters **who actually voted**\", but the statute it quotes uses the **total number of registered voters**, and the petition asking to factor in **turnout** was **dismissed**. Answer from the statute and the result.\n\n**Bar trap:** reading a fairness formula into a clear statute."
+      },
+      "keyPoints": [
+        "Plain meaning rule",
+        "No speculation on intent",
+        "Change is for Congress"
+      ],
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Turnout formula rejected",
+        "excerpt": "In such a case, the Court has no recourse but to merely apply the law. The courts may not speculate as to the probable intent of the legislature apart from the words … Petitioner's contention is therefore untenable considering the clear mandate of the law, which leaves no room for other interpretation but it must very well be addressed to the legislative branch and not to this Court which has no power to change the law."
+      }
+    },
+    {
+      "id": "q-2444",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A governor is suspended and the vice-governor takes over the governor's functions, leaving the vice-governor's post vacant. Ana and Ben are board members disputing who is **highest ranking**. Ana got **more votes** in total, but Ben got a **higher share** of his district's **registered** voters. Who ranks higher under the statute applied in Victoria?",
+      "suggestedAnswer": {
+        "answer": "**Ben**, because ranking looks at the **share of registered voters**, not raw votes.",
+        "legalBasis": "**Victoria v. COMELEC:** the Commission ranked members by votes obtained **in relation to registered voters** in the district, and the Court upheld it.",
+        "application": "Ben's proportion is larger.",
+        "conclusion": "Ben is first in rank.\n\n**Bar trap:** choosing the member with the larger total vote.\n\n**Note on the text:** one sentence of the Decision speaks of \"registered voters **who actually voted**\", but the statute it quotes uses the **total number of registered voters**, and the petition asking to factor in **turnout** was **dismissed**. Answer from the statute and the result."
+      },
+      "keyPoints": [
+        "Proportion, not raw votes",
+        "Share of registered voters",
+        "COMELEC ranking upheld"
+      ],
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Succession to a vacant vice-governorship",
+        "excerpt": "The COMELEC based its certification on the number of votes obtained by the Sanggunian members in relation to the number of registered voters in the district."
+      }
+    },
+    {
+      "id": "q-2445",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "If a **permanent vacancy** occurs in **both** the governor's and vice-governor's offices (or in one of the four offices listed, as the rule provides), who succeeds, and what if that member is **permanently unable**?",
+      "suggestedAnswer": {
+        "answer": "The **highest ranking** sanggunian member, or, in case of **permanent inability**, the **second highest ranking**; later vacancies are filled automatically by others by rank.",
+        "legalBasis": "**Victoria v. COMELEC**, quoting Section 44(a): if the governor or mayor's office is permanently vacant, the vice-governor or vice-mayor succeeds first.",
+        "application": "The ranking therefore decides the next in line.",
+        "conclusion": "Succession follows rank.\n\n**Bar trap:** skipping the vice-governor or vice-mayor, who comes first for the governor or mayor's post."
+      },
+      "keyPoints": [
+        "Vice first for governor/mayor",
+        "Highest then second ranking",
+        "Others fill subsequent vacancies"
+      ],
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Permanent vacancy rule",
+        "excerpt": "\"Sec. 44. Permanent Vacancies in the Office of the Governor, Vice-Governor, Mayor, and Vice-Mayor. — (a) If a permanent vacancy occurs in the office of the governor or mayor, the vice-governor or vice-mayor concerned shall become governor or mayor. If a permanent vacancy occurs in the offices of the governor, vice-governor, mayor, or vice-mayor, the highest ranking Sanggunian member or, in case of his permanent inability, the second highest ranking Sanggunian member, shall become the governor, vice-governor, mayor or vice-mayor, as the case may be. Subsequent vacancies in the said office shall be filled automatically by the other Sanggunian members according to their ranking as defined herein."
+      }
+    },
+    {
+      "id": "q-2446",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Whom did the Commission certify as **first** in the order of ranking, whose certification the Court left standing?",
+      "choices": {
+        "A": "The board member with the most total votes in the second district",
+        "B": "The first district member with the highest share of registered voters",
+        "C": "The vice-governor who had assumed the powers of the governor",
+        "D": "The member from the third district with the fewest registered voters"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Commission certified **Calisin** of the first district as first, based on votes **relative to registered voters**; the petition against it was dismissed. A, C and D were not certified first.\n\n**Bar trap:** picking the member with the most raw votes (the petitioner).",
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Who was ranked first",
+        "excerpt": "In answer to private respondent's petition for his declaration as senior Sanggunian member for the Province of Albay, the COMELEC issued a resolution dated January 22, 1993, certifying him as first in the order of ranking with petitioner herein as second ranking member."
+      }
+    },
+    {
+      "id": "q-2447",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "As quoted in Victoria, what does the **plain-meaning rule** require when a statute is clear and free from ambiguity?",
+      "choices": {
+        "A": "Courts may adjust it to reach what they consider a fairer result",
+        "B": "It is given its literal meaning and applied without interpretation",
+        "C": "Courts look to foreign law before applying any of its words",
+        "D": "It is applied only after the legislature explains what it meant"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A clear statute is given its **literal meaning** and applied **without attempted interpretation**. A, C and D contradict it.\n\n**Bar trap:** interpreting what needs no interpretation.",
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Plain-meaning rule",
+        "excerpt": "Under the principles of statutory construction, if a statue is clear, plain and free from ambiguity, it must be given it literal meaning and applied without attempted interpretation."
+      }
+    },
+    {
+      "id": "q-2448",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Why was the post of **vice-governor** vacant, leading to the ranking dispute?",
+      "choices": {
+        "A": "The vice-governor resigned after losing a recall election",
+        "B": "The governor's suspension made the vice-governor assume the governor's powers",
+        "C": "The vice-governor was removed by the Commission on Elections",
+        "D": "The vice-governor ran for mayor of a city within the province"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** With the governor **suspended**, the vice-governor **assumed the governor's powers and functions**, leaving his post to be occupied by the highest ranking member. A, C and D are not the facts.\n\n**Bar trap:** assuming a permanent vacancy arose from removal.",
+      "caseIds": [
+        "case-0288"
+      ],
+      "source": {
+        "caseTitle": "Victoria v. Commission on Elections",
+        "grNumber": "G.R. No. 109005",
+        "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
+        "part": "Why the vice-governor's post was vacant",
+        "excerpt": "Due to the suspension of Governor Romeo Salalima of the Province of Albay, Vice-Governor Danilo Azana automatically assumed the powers and functions of the governor, leaving vacant his post as vice-governor."
       }
     }
   ]
