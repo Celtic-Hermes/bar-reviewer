@@ -511,6 +511,21 @@
       "ruling": "**No. Petition denied.**\n\nVicarious liability under **Art. 2180** needs an **employer-employee** relationship, which the **four-fold test** placed with the **municipality**; assigning the driver to the mayor did not change it. Giving directions does not make a passenger the employer, and a subordinate's negligence is **not imputed** to a superior employee unless the superior **cooperated, directed or encouraged** the act. The mayor was a **mere passenger**. Only the **driver, the employer and the registered owner** were liable; the municipality was immune as engaged in governmental functions.",
       "keyDoctrine": "A **public official** is **not vicariously liable** for a subordinate driver's negligence merely as a superior or passenger; liability under Art. 2180 needs an **employer** relationship (exception: the official cooperated, directed or encouraged the act).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html"
+    },
+    {
+      "id": "case-0228",
+      "status": "draft",
+      "name": "Mendoza v. De Leon",
+      "grNumber": "G.R. No. L-9596",
+      "year": 1916,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "facts": "**Marcos Mendoza** was awarded an **exclusive ferry lease** by the Municipality of **Villasis, Pangasinan**, under a statute for leasing municipal ferries to the highest bidder. After a little over a year of operation, the **municipal councilors** awarded the same ferry to another person and had him forcibly ejected. They claimed the ferry he ran was not the one leased, although the vice-president had placed him in possession of it. He sued the councilors **personally**.",
+      "issue": "Are the councilors personally liable for revoking the ferry lease?",
+      "ruling": "**Yes. Affirmed.**\n\n(1) A municipality has **governmental** functions, where it is not liable unless a statute says so, and **corporate** ones, where it answers like a private corporation, including under respondeat superior.\n\n(2) **Leasing a ferry** is corporate and creates a binding contract; the lessee had a vested right.\n\n(3) Councilors managing patrimonial property are like **corporate directors**: **no liability for honest mistakes**. But here there was **no justifiable reason** and no honest action for the town's interest, so they were **jointly and severally** liable.",
+      "keyDoctrine": "A municipality is liable for **proprietary** acts like a private corporation; councilors handling them are **not liable for honest errors**, but **are** personally liable when they act **without justification** and not honestly in the town's interest.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html"
     }
   ],
   "questions": [
@@ -7447,6 +7462,210 @@
         "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
         "part": "Disposition",
         "excerpt": "WHEREFORE, the petition is DENIED and the appealed Decision AFFIRMED."
+      }
+    },
+    {
+      "id": "q-2022",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Give examples of a municipality's **governmental** functions and of its **corporate or business** functions, and state how its liability for torts differs between them.",
+      "suggestedAnswer": {
+        "answer": "**Governmental:** regulations against fire and disease, preserving the peace, municipal prisons, primary schools and post offices. **Corporate:** waterworks, slaughterhouses, markets, stables, bathing places, wharves, **ferries** and fisheries. In **governmental** functions it is **not liable** unless a **statute** expressly makes it so; in **corporate** functions it answers in contract and tort like a **private corporation**, including under **respondeat superior**.",
+        "legalBasis": "**Mendoza v. De Leon.** The State's immunity in strictly governmental acts is shared by the municipality as its agent.",
+        "application": "Delegating a governmental duty to a town does not change its character, while in managing patrimonial property the town stands like a private corporation.",
+        "conclusion": "Classify the function before deciding liability.\n\n**Bar trap:** assuming delegation to a town turns a governmental affair into a business one."
+      },
+      "keyPoints": [
+        "Governmental: peace, health, schools, prisons",
+        "Corporate: markets, ferries, fisheries, waterworks",
+        "No liability in governmental unless statute",
+        "Liable like private corporation in proprietary"
+      ],
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (dual functions of a municipality)",
+        "excerpt": "Municipalities of the Philippine Islands organized under the Municipal Code have both governmental and corporate or business functions. Of the first class are the adoption of regulation against fire and disease, preservation of the public peace, maintenance of municipal prisons, establishment of primary schools and post-offices, etc. Of the latter class are the establishment of municipal waterworks for the use of the inhabitants, the construction and maintenance of municipal slaughterhouses, markets, stables, bathing establishments, wharves, ferries, and fisheries. … So it may be said that in so far as its governmental functions are concerned, a municipality is not liable at all, unless expressly made so by statute; nor are its officers, so long as they perform their duties honestly and in good faith. … From what has already been said, it should be clear that a municipality is not exempt from liability for the negligent performance of its corporate or proprietary or business functions. In the administration of its patrimonial property, it is to be regarded as a private corporation or individual so far as its liability to third persons on contract or in tort is concerned. Its contracts, validly entered into, may be enforced and damages may be collected from it for the torts of its officers or agents within the scope of their employment in precisely the same manner and to the same extent as those of private corporations or individuals. As to such matters the principles of respondeat superior applies."
+      }
+    },
+    {
+      "id": "q-2023",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A municipality awards an exclusive ferry lease to the highest bidder for a fixed period under a statute. A year later it rescinds without justification and gives the same ferry to another person. Is leasing the ferry a governmental or a corporate function? What are the first lessee's rights against the municipality?",
+      "suggestedAnswer": {
+        "answer": "**Corporate.** A validly made lease is a **contract** the municipality must respect; the lessee has a **vested right** to exclusive operation for the lease term, and damages against the municipality for rescission would be proper.",
+        "legalBasis": "**Mendoza v. De Leon:** in administering patrimonial property, a municipality is regarded as a private corporation or individual.",
+        "application": "The public-service character of a ferry does not make leasing it governmental.",
+        "conclusion": "The municipality would be liable for rescinding.\n\n**Bar trap:** treating the grant of a ferry privilege as a revocable exercise of governmental power."
+      },
+      "keyPoints": [
+        "Ferry lease is corporate",
+        "Contract must be respected",
+        "Vested exclusive right",
+        "Damages proper"
+      ],
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (ferry lease)",
+        "excerpt": "Here is it clear that the leasing of a municipal ferry to the highest bidder for a specified period of time is not a governmental but a corporate function. Such a lease, when validly entered into, constitutes a contract with the lessee which the municipality is bound to respect. … It seems clear, therefore, that under the provisions of Municipal Code and Act No. 1634, above referred to, the plaintiff had a vested right to the exclusive operation of the ferry in question for the period of his lease. Were the municipality a party to this action, it would be patent that a judgment for damages against it for the rescission of the contract would be proper."
+      }
+    },
+    {
+      "id": "q-2024",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Municipal councilors, believing in honest error that a lessee broke a fishery lease, forcibly evict the lessee instead of going to court. In another town, councilors revoke a ferry lease with **no justifiable reason**, with a claim no reasonable person could believe.\n\nAre the councilors in each case **personally** liable? Explain the standard.",
+      "suggestedAnswer": {
+        "answer": "In the first, **no**; in the second, **yes**, **jointly and severally**.",
+        "legalBasis": "**Mendoza v. De Leon:** in handling patrimonial property, councilors are like **directors** of a private corporation: **not liable for honest mistakes of judgment**. They may be liable when their action is so contrary to the corporation's interest that it clearly was not honestly meant to serve it.",
+        "application": "The first act was an error of judgment about rights. The second had no justification and exposed the town to damages; it could not be honest action for the town.",
+        "conclusion": "Liability turns on honesty and a justifiable basis.\n\n**Bar trap:** holding councilors personally liable for every mistake, or never."
+      },
+      "keyPoints": [
+        "Directors' standard",
+        "Honest mistake: no personal liability",
+        "No justification, not honest: liable",
+        "Joint and several"
+      ],
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (personal liability of councilors)",
+        "excerpt": "Nevertheless, we do not think the councilors could have been held personally liable for their error in resorting to forcible eviction of the lessee. Theirs was an error of judgment, and honest mistake on their part as to the rights of the municipality in the premises. We think the rule of personal liability should be with municipal councilors in such matters as it is with the directors or managers of an ordinary private corporation. … In the case at bar, there is not a scintilla of evidence that there was any justifiable reason for forcibly evicting the plaintiff from the ferry which he had leased. … Hence, we cannot say that in rescinding the contract with the plaintiff, thereby making the municipality liable to an action for damages for no valid reason at all, the defendant councilors were honestly acting for the interests of the municipality. We are, therefore, of the opinion that the defendants are liable jointly and severally for the damages sustained by the plaintiff from the rescission of his contract of lease of the ferry privilege in question."
+      }
+    },
+    {
+      "id": "q-2025",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Some municipal agencies have both governmental and corporate characters. Give an example from the Court and explain why it matters.",
+      "suggestedAnswer": {
+        "answer": "Examples: a **municipal water system** used both for **fire protection** (governmental) and to **supply water for profit** (corporate); a **light plant** for **street lighting** (governmental) and for selling light to residents (corporate).",
+        "legalBasis": "**Mendoza v. De Leon.** The function involved decides whether the municipality is liable for the officer's act.",
+        "application": "The same facility may carry different liability depending on which function the injury arose from. The Court said such difficulties did not arise in the ferry case.",
+        "conclusion": "Identify the function actually exercised.\n\n**Bar trap:** labelling a whole agency as one kind for all purposes."
+      },
+      "keyPoints": [
+        "Water system: fire vs supply",
+        "Light plant: streets vs sales",
+        "Function decides liability"
+      ],
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (mixed functions)",
+        "excerpt": "It often happens that the same agent or agency has both a governmental and a corporate character. Such, for instance, are a municipal water system designed both for protection against fire (a governmental function) and to supply water to the inhabitants for profit (a corporate function) (Omaha Water Co. vs. Omaha, 12 L.R.A., N. S., 736l 77 C.C.A., 267; 147 Fed., 1; Judson vs. Borough of Winsted, 80 Conn., 3841 15 L. R. A., N. S., 91); a municipal light plant both for lighting the streets (a governmental function) and for furnishing light to the inhabitants at a profit (a corporate function) (Fisher vs. NewBern, 140 N. C., 506; 111 Am. St. Rep., 857); an agent who is at the same time a police officer and a caretaker of a municipal toll bridge"
+      }
+    },
+    {
+      "id": "q-2026",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Leasing a municipal ferry to the highest bidder for a specified period is",
+      "choices": {
+        "A": "a governmental function that may be revoked at will",
+        "B": "a legislative function protected by immunity",
+        "C": "a corporate function that creates a binding contract",
+        "D": "a police power act that cannot create any rights"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court called it clearly a corporate, not governmental, function, creating a contract the municipality is bound to respect. **A**, **B** and **D** would deny the lessee's vested right.\n\n**Bar trap:** public use of the ferry does not make the lease governmental.",
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (nature of ferry leasing)",
+        "excerpt": "Here is it clear that the leasing of a municipal ferry to the highest bidder for a specified period of time is not a governmental but a corporate function. Such a lease, when validly entered into, constitutes a contract with the lessee which the municipality is bound to respect."
+      }
+    },
+    {
+      "id": "q-2027",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "In which functions does the principle of **respondeat superior** apply to a municipality?",
+      "choices": {
+        "A": "In all its functions, without distinction",
+        "B": "In its corporate or proprietary functions",
+        "C": "Only when a mayor commits the tort personally",
+        "D": "Only in the maintenance of municipal prisons"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It applies to torts within the scope of employment in corporate or patrimonial matters. **A** ignores governmental immunity. **C** and **D** misstate it.\n\n**Bar trap:** while acting governmentally, the rule has no application.",
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (respondeat superior)",
+        "excerpt": "In the administration of its patrimonial property, it is to be regarded as a private corporation or individual so far as its liability to third persons on contract or in tort is concerned. Its contracts, validly entered into, may be enforced and damages may be collected from it for the torts of its officers or agents within the scope of their employment in precisely the same manner and to the same extent as those of private corporations or individuals. As to such matters the principles of respondeat superior applies."
+      }
+    },
+    {
+      "id": "q-2028",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "What did the Court decide about the councilors who revoked the ferry lease?",
+      "choices": {
+        "A": "They were jointly and severally liable for the lessee's damages",
+        "B": "They were not liable because they acted as legislators",
+        "C": "Only the municipality could be held liable for the damages",
+        "D": "They were liable only if the municipality had been sued too"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The judgment holding them jointly and severally liable was affirmed. **B, C** and **D** are not what the Court did: it affirmed their personal liability although the municipality was not a party.\n\n**Bar trap:** the usual action is against the municipality, but not the only one.",
+      "caseIds": [
+        "case-0228"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Leon",
+        "grNumber": "G.R. No. L-9596",
+        "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
+        "part": "Opinion (disposition)",
+        "excerpt": "We are, therefore, of the opinion that the defendants are liable jointly and severally for the damages sustained by the plaintiff from the rescission of his contract of lease of the ferry privilege in question."
       }
     }
   ]
