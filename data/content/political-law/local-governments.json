@@ -571,6 +571,21 @@
       "ruling": "**Yes. The motions were partly granted and the 2013 Decision was set aside.**\n\n(1) An **indispensable party's** absence makes the court's later actions void, but non-joinder is **not** a ground for dismissal; the remedy is to **implead**.\n\n(2) The municipality was indispensable: it was a **contracting party** to the loans and **owned the plaza**.\n\n(3) The issue goes to **jurisdiction** and may be raised **at any stage**.\n\nThe case was **sent back** to the trial court, which was to order Cacayuran to implead all indispensable parties and decide the case on the merits with dispatch. The municipality's intervention became moot. This ruling did **not** decide whether the loans were valid.",
       "keyDoctrine": "Without an **indispensable party**, the court's actions are **void**; the remedy is to **implead**, not dismiss, and the defect may be raised **at any stage**. This ruling **set aside** the 2013 Decision without deciding the loans' validity.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/apr2015/gr_191667_2015.html"
+    },
+    {
+      "id": "case-0232",
+      "status": "draft",
+      "name": "Province of Cebu v. Intermediate Appellate Court",
+      "grNumber": "G.R. No. L-72841",
+      "year": 1987,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "facts": "While the Governor of Cebu was away, the Vice-Governor and board members **donated 210 provincial lots** to the City of Cebu. Governor Espina denounced the donation and hired a private lawyer, **Atty. Pablo Garcia**, to sue for its annulment, without board authority. A later board let the lawyer continue and the Provincial Attorney joined the province in the suit, which ended in a **compromise** returning most lots. Garcia claimed attorney's fees. The province said the hiring was unauthorized. The trial court awarded P30,000 on quantum meruit; the appellate court raised it to 5% of the lots' value.",
+      "issue": "Must the province pay a private lawyer hired without board authority, and how much?",
+      "ruling": "**Yes, reasonably; the trial court's P30,000 award was reinstated.**\n\n(1) Normally only government lawyers represent a province, but here the governor was suing the **board itself**, which could not be expected to authorize it, and the fiscal had appeared for the board members. **Equity** required an exception.\n\n(2) The province's acquiescence amounted to **ratification**; under **implied municipal liability** it must pay the reasonable value of benefits accepted, and it was **estopped** from pleading ultra vires while keeping them.\n\n(3) A percentage of the property was out of the question; the fee was fixed on **quantum meruit**.",
+      "keyDoctrine": "A local government may be liable on an **implied contract** for the **reasonable value of benefits accepted**; it cannot plead ultra vires and keep them. A private counsel may be paid in the **exceptional** case where those who must authorize counsel are the defendants.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html"
     }
   ],
   "questions": [
@@ -8326,6 +8341,211 @@
         "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_191667_2015.html",
         "part": "Ruling (result)",
         "excerpt": "WHEREFORE, the subject motions are PARTLY GRANTED. The Decision dated April 17, 2013 of the Court, which upheld the Decision dated March 26, 2010 of the Court of Appeals in CA-G.R. CV. No. 89732 affirming with modification the Decision dated April 10, 2007 of the Regional Trial Court of Agoo, La Union, Branch 31 in Civil Case No. A-2473 is hereby SET ASIDE. Accordingly, the instant case is REMANDED to the court a quo, which is hereby DIRECTED to order respondent Eduardo M. Cacayuran to implead all indispensable parties and thereafter, PROCEED with the resolution of the case on the merits WITH DISPATCH."
+      }
+    },
+    {
+      "id": "q-2050",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "State the general rule on who may represent a province or municipality in court and its reasons. When did the Court depart from it so that a **private lawyer** hired by a governor could be paid? Explain.",
+      "suggestedAnswer": {
+        "answer": "Only the **provincial fiscal and the municipal attorney** may represent them; a private lawyer only when the fiscal is **disqualified**. The Court departed from the rule in an **exceptional situation**: the governor sued the **provincial board members themselves**, who under the law were the ones to authorize counsel.",
+        "legalBasis": "**Province of Cebu v. IAC:** the rule spares the local government the expense of private lawyers and assumes government lawyers will protect it and can be held accountable. But a strict application would deny redress: it was **impossible** for the board to authorize a suit against itself, and the board had made the fiscal appear **for its members**, effectively disqualifying the fiscal.",
+        "application": "Equity required an exception, since the law obliges no one to do the impossible.",
+        "conclusion": "The private lawyer could be compensated.\n\n**Bar trap:** applying the ban mechanically where the officials who must give authority are the ones being sued. The exception rests on that situation."
+      },
+      "keyPoints": [
+        "General rule: government lawyers",
+        "Reasons: expense and accountability",
+        "Intramural suit: board authorization impossible",
+        "Fiscal effectively disqualified",
+        "Equity"
+      ],
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (government lawyers; the exception)",
+        "excerpt": "The above provision, complemented by Section 3 of the Local Autonomy Law, is clear in providing that only the provincial fiscal and the municipal attorney can represent a province or municipality in its lawsuits. The provision is mandatory. The municipality's authority to employ a private lawyer is expressly limited only to situations where the provincial fiscal is disqualified to represent it … A situation obtains, therefore, where the Provincial Governor, in behalf of the Province of Cebu, seeks redress against the very members of the body, that is, the Provincial Board, which, under the law, is to provide it with legal assistance. A strict application of the provisions of the Revise Administrative Code on the matter would deprive the plaintiffs in the court below of redress for a valid grievance. The provincial board authorization required by law to secure the services of special counsel becomes an impossibility. … The Board more effectively disqualified the Provincial Fiscal from representing the Province of Cebu when it directed the Fiscal to appear for its members"
+      }
+    },
+    {
+      "id": "q-2051",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Explain the **doctrine of implied municipal liability**: when does it apply, on what does the duty to pay rest, and how is the **amount** measured?",
+      "suggestedAnswer": {
+        "answer": "A municipality may be bound on an **implied contract** to pay the **reasonable value of benefits** it accepted or appropriated, in matters it has the **general power to contract** about. The duty does not arise from the unlawful contract but from considerations **outside** it, some principle of equity. The measure is the **benefit received**, not the contract price, although a fair and reasonable stated price may be taken as the measure.",
+        "legalBasis": "**Province of Cebu v. IAC** (quoting American Jurisprudence on municipal corporations).",
+        "application": "Recovery is in equity for value actually received, not enforcement of the invalid agreement.",
+        "conclusion": "Pay the reasonable value of the benefit.\n\n**Bar trap:** enforcing the stipulated price automatically. The measure is the benefit."
+      },
+      "keyPoints": [
+        "Implied contract for benefits accepted",
+        "Within general contracting power",
+        "Obligation from outside the invalid contract",
+        "Measure: benefit received"
+      ],
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (implied municipal liability)",
+        "excerpt": "We apply a rule in the law of municipal corporations: \"that a municipality may become obligated upon an implied contract to pay the reasonable value of the benefits accepted or appropriated by it as to which it has the general power to contract. The doctrine of implied municipal liability has been said to apply to all cases where money or other property of a party is received under such circumstances that the general law, independent of express contract implies an obligation upon the municipality to do justice with respect to the same.\" (38 Am Jur. Sec. 515, p. 193): The obligation of a municipal corporation upon the doctrine of an implied contract does not connote an enforceable obligation. Some specific principle or situation of which equity takes cognizance must be the foundation of the claim. The principle of liability rests upon the theory that the obligation implied by law to pay does not originate in the unlawful contract, but arises from considerations outside it. The measure of recovery is the benefit received by the municipal corporation. The amount of the loan, the value of the property or services, or the compensation specified in the contract, is not the measure. If the price named in the invalid contract is shown to be entirely fair and reasonable not only in view of the labor done, but also in reference to the benefits conferred, it may be taken as the true measure of recovery."
+      }
+    },
+    {
+      "id": "q-2052",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "A governor, without board authority, hires a lawyer to recover provincial property. A later provincial board lets the lawyer continue and joins the suit, and the province benefits. It then refuses to pay, saying the hiring was unauthorized and ultra vires.\n\nCan it refuse? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Province of Cebu v. IAC:** a client who knows that a lawyer is representing it and takes **no prompt step to repudiate** the authority is bound; such acquiescence is **tantamount to ratification**. A municipality also cannot plead **ultra vires** and **keep the benefits**; having treated the arrangement as valid to gain, it is **estopped** to deny it to escape paying.",
+        "application": "The later board's conduct led the lawyer to believe the services were still wanted, and the province enjoyed their fruits.",
+        "conclusion": "The province must pay reasonable compensation.\n\n**Bar trap:** looking only at the missing original authority and ignoring later conduct."
+      },
+      "keyPoints": [
+        "Failure to repudiate: ratification",
+        "Cannot plead ultra vires and keep benefits",
+        "Estoppel"
+      ],
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (estoppel and ratification)",
+        "excerpt": "Even where an attorney is employed by an unauthorized person to represent a client, the latter will be bound where it has knowledge of the fact that it is being represented by an attorney in a particular litigation and takes no prompt measure to repudiate the assumed authority. Such acquiescence in the employment of an attorney as occurred in this case is tantamount to ratification (Tan Lua v. O' Brien, 55 Phil. 53). The act of the successor provincial board and provincial officials in allowing respondent Atty. Pablo P. Garcia to continue as counsel and in joining him in the suit led the counsel to believe his services were still necessary. … The petitioner can not set up the plea that the contract was ultra vires and still retain benefits thereunder. Having regarded the contract as valid for purposes of reaping some benefits, the petitioner is estopped to question its validity for the purposes of denying answerability."
+      }
+    },
+    {
+      "id": "q-2053",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "A private lawyer who is entitled to be paid by a province claims **30%** of recovered lots worth a very large sum. The case ended in a **compromise** in which the lawyer did not take part, with no trial on the merits.\n\nHow should the fee be fixed? Explain with the Court's ruling.",
+      "suggestedAnswer": {
+        "answer": "On **quantum meruit**, at a **reasonable** amount, not a percentage of the property's value.",
+        "legalBasis": "**Province of Cebu v. IAC:** 30% or even 5% of properties of that value was **out of the question**; the case was decided on a compromise without the lawyer and without a hearing on the merits. The Court reinstated the trial court's award of **P30,000** plus actual expenses.",
+        "application": "The fee must reflect the work done, not the size of the property saved.",
+        "conclusion": "Reasonable fee on quantum meruit.\n\n**Bar trap:** computing the fee from the value of the property involved."
+      },
+      "keyPoints": [
+        "Quantum meruit",
+        "Not a percentage of property value",
+        "Compromise without the lawyer",
+        "Trial court's P30,000 reinstated"
+      ],
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (reasonable fee)",
+        "excerpt": "We have carefully reviewed the records of this case and conclude that 30% or even 5% of properties already worth (P120,000,000.00) in 1979 as compensation for the private respondent's services is simply out of the question. The case handled by Atty. Garcia was decided on the basis of a compromise agreement where he no longer participated. The decision was rendered after pre-trial and without any hearing on the merits. The factual findings and applicable law in this petition are accurately discussed in the exhaustive and well-written Order of then Trial Judge, now Court of Appeals Justice Alfredo Marigomen We agree with his determination of reasonable fees for the private lawyer on the basis of quantum meruit. The trial court fixed the compensation at P30,000.00 and ordered reimbursement of actual expenses in the amount of P289.43."
+      }
+    },
+    {
+      "id": "q-2054",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Under the doctrine of implied municipal liability, what is the measure of recovery against the municipality?",
+      "choices": {
+        "A": "The full price stated in the unauthorized contract",
+        "B": "The benefit received by the municipal corporation",
+        "C": "The amount the claimant expected to earn from it",
+        "D": "The market value of all property the claim concerns"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The measure is the benefit received. **A** is not the measure, although a fair stated price may serve as evidence of it. **C** and **D** are not the rule.\n\n**Bar trap:** the contract price is not automatically the measure.",
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (measure of recovery)",
+        "excerpt": "The measure of recovery is the benefit received by the municipal corporation. The amount of the loan, the value of the property or services, or the compensation specified in the contract, is not the measure."
+      }
+    },
+    {
+      "id": "q-2055",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Where does the obligation implied by law to pay come from?",
+      "choices": {
+        "A": "From the unlawful contract, which equity treats as valid",
+        "B": "From a resolution that the board must later pass",
+        "C": "From considerations outside the unlawful contract",
+        "D": "From the officer's personal promise to the claimant"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It does not originate in the unlawful contract but in considerations outside it. **A** is the opposite. **B** and **D** are not the source.\n\n**Bar trap:** implied liability is not enforcement of a void deal.",
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (basis of the obligation)",
+        "excerpt": "The principle of liability rests upon the theory that the obligation implied by law to pay does not originate in the unlawful contract, but arises from considerations outside it."
+      }
+    },
+    {
+      "id": "q-2056",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "How did the Court rule on the lawyer's compensation?",
+      "choices": {
+        "A": "It denied any fee because the board never authorized the hiring",
+        "B": "It upheld 5% of the market value of the lots in question",
+        "C": "It granted 30% of the value of the properties recovered",
+        "D": "It reinstated the trial court's fee of P30,000 plus expenses"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The appellate decision was set aside and the trial court's order reinstated. **A** ignores the exception. **B** was the appellate award, set aside. **C** was the lawyer's claim.\n\n**Bar trap:** entitlement to a fee and its amount are separate questions.",
+      "caseIds": [
+        "case-0232"
+      ],
+      "source": {
+        "caseTitle": "Province of Cebu v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. L-72841",
+        "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
+        "part": "Opinion (disposition)",
+        "excerpt": "WHEREFORE, the questioned October 18, 1985 decision of the Intermediate Appellate Court is set aside. The Order of the Trial Court dated May 30, 1979 is REINSTATED."
       }
     }
   ]
