@@ -436,6 +436,21 @@
       "ruling": "**Yes. Affirmed.**\n\n(1) The charter provision is a **general** rule on officers' negligence; **Article 2189** is the **particular** rule on **defective streets** and public works, so it governs.\n\n(2) Article 2189 requires only **control or supervision**, not ownership. The national highway claim was raised too late, the city had in effect admitted control, and the charter gave it authority over streets that later highway laws did not remove.\n\n(3) The findings of control and negligence were **factual** and not reviewed.",
       "keyDoctrine": "Under **Article 2189**, a local government is liable for injuries from **defective public works under its control or supervision**, **even if it does not own them**; this specific rule prevails over a charter's general exemption for officers' negligence.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html"
+    },
+    {
+      "id": "case-0223",
+      "status": "draft",
+      "name": "Jimenez v. City of Manila",
+      "grNumber": "G.R. No. L-71049",
+      "year": 1987,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "facts": "On a rainy morning in 1974, **Bernardino Jimenez** bought bagoong at the flooded **Sta. Ana Public Market** and stepped into an **uncovered drain** hidden by dirty water; a rusty nail pierced his leg, and he was hospitalized. The market was run under a **management contract** with **Asiatic Integrated Corporation**. The trial court dismissed his suit; the appellate court held Asiatic alone liable. Jimenez asked the Supreme Court to hold the **City of Manila** liable too. The city relied on the contract and its charter's exemption.",
+      "issue": "Is the City of Manila jointly and solidarily liable for the injury in its public market managed by a private operator?",
+      "ruling": "**Yes. Decision modified.**\n\n(1) Under **Teotico**, **Article 2189** governs over the charter's general exemption, and it needs only **control or supervision**.\n\n(2) The city **kept control**: the contract said so, its mayor admitted it, its market master was to check safety, and its treasurer supervised markets.\n\n(3) The customer was not negligent for going during a storm; ordinary precautions could have covered the long-open drain. The city was also a **tort-feasor** under **Article 2176**.\n\nThe city and Asiatic, as joint tort-feasors, were **solidarily liable** (Art. 2194).",
+      "keyDoctrine": "A city that **retains control or supervision** of a public market, even under a management contract, is liable for injuries from its defects (**Art. 2189**) and, with the operator, **solidarily** as a joint tort-feasor.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html"
     }
   ],
   "questions": [
@@ -6353,6 +6368,210 @@
         "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
         "part": "Opinion (nature of the control question)",
         "excerpt": "Then, again, the determination of whether or not P. Burgos Avenue is under the control or supervision of the City of Manila and whether the latter is guilty of negligence, in connection with the maintenance of said road, which were decided by the Court of Appeals in the affirmative, is one of fact, and the findings of said Court thereon are not subject to our review."
+      }
+    },
+    {
+      "id": "q-1987",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A city hires a corporation to manage, maintain and develop its public markets, **subject to the city's control and supervision**; the contract says the corporation answers for third persons' damages attributable to it. The city also keeps its own market master. A shopper is injured by a defect in the market.\n\nMay the city escape liability under Article 2189 of the Civil Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The city **retained control and supervision**, so it remains liable.",
+        "legalBasis": "**Article 2189, Civil Code;** **Jimenez v. City of Manila:** liability attaches when the local government has **control or supervision**, even without ownership. The management contract kept control with the city, the mayor admitted it, the city's **market master** was to check public safety, and the Local Tax Code gave the treasurer direct supervision over public markets.",
+        "application": "The contract with the operator, including its responsibility clause, did not remove the city's retained control.",
+        "conclusion": "The city is liable.\n\n**Bar trap:** treating a management contract as a transfer of public liability."
+      },
+      "keyPoints": [
+        "Art. 2189: control or supervision",
+        "Contract retained city control",
+        "Market master and treasurer's supervision",
+        "Contract does not free the city"
+      ],
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (management contract and control)",
+        "excerpt": "In the case at bar, there is no question that the Sta. Ana Public Market, despite the Management and Operating Contract between respondent City and Asiatic Integrated Corporation remained under the control of the former. … In fact, the City of Manila employed a market master for the Sta. Ana Public Market whose primary duty is to take direct supervision and control of that particular market, more specifically, to check the safety of the place for the public."
+      }
+    },
+    {
+      "id": "q-1988",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "On a rainy morning a shopper goes to a flooded public market, steps into an **uncovered drain** hidden by dirty water and is pierced by a rusty nail. The city says the shopper was negligent for going to market during a storm.\n\nIs the defense valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Jimenez v. City of Manila:** a customer has the right to **assume** the owner will keep the premises safe; going to market on that assumption is **not negligence**. As a defense against quasi-delict liability, one must have exercised the **diligence of a good father of a family** (Art. 1173). The shopper had the right to assume there were no openings in passageways, or that they were covered.",
+        "application": "Ordinary precautions in good weather, such as covering openings or putting drains under stalls, could have reduced the danger in storms.",
+        "conclusion": "The shopper was not at fault; the city's negligence was the proximate cause.\n\n**Bar trap:** blaming the victim for being in a public place in bad weather."
+      },
+      "keyPoints": [
+        "Customer may assume premises are safe",
+        "No negligence in going to market",
+        "City failed ordinary precautions",
+        "City's negligence the proximate cause"
+      ],
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (contributory negligence defense)",
+        "excerpt": "The contention of respondent City of Manila that petitioner should not have ventured to go to Sta. Ana Public Market during a stormy weather is indeed untenable. As observed by respondent Court of Appeals, it is an error for the trial court to attribute the negligence to herein petitioner. More specifically stated, the findings of appellate court are as follows: ... The trial court even chastised the plaintiff for going to market on a rainy day just to buy bagoong. A customer in a store has the right to assume that the owner will comply with his duty to keep the premises safe for customers. If he ventures to the store on the basis of such assumption and is injured because the owner did not comply with his duty, no negligence can be imputed to the customer. … Petitioner had the right to assume that there were no openings in the middle of the passageways and if any, that they were adequately covered. Had the opening been covered, petitioner could not have fallen into it. Thus the negligence of the City of Manila is the proximate cause of the injury suffered, the City is therefore liable for the injury suffered by the petitioner."
+      }
+    },
+    {
+      "id": "q-1989",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "On what **two** provisions of the Civil Code did the Court hold the city liable for the injury in the public market, and what is the nature of its liability with the market operator? Explain.",
+      "suggestedAnswer": {
+        "answer": "The city was liable under **Article 2189** (it retained control and supervision of the market) and as a **tort-feasor under Article 2176** (quasi-delict). With the operator, as **joint tort-feasors**, it was **solidarily** liable under **Article 2194**.",
+        "legalBasis": "**Jimenez v. City of Manila.**",
+        "application": "The drain had been uncovered long before the injury and stayed uncovered months afterward; no one banned the vendors' removal of grills during floods or posted warnings.",
+        "conclusion": "Both are solidarily liable.\n\n**Bar trap:** splitting the damages between the city and the operator. Solidary liability lets the injured claim the whole from either."
+      },
+      "keyPoints": [
+        "Art. 2189 control and supervision",
+        "Art. 2176 quasi-delict",
+        "Art. 2194 solidary joint tort-feasors"
+      ],
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (double basis and solidary liability)",
+        "excerpt": "To recapitulate, it appears evident that the City of Manila is likewise liable for damages under Article 2189 of the Civil Code, respondent City having retained control and supervision over the Sta. Ana Public Market and as tort-feasor under Article 2176 of the Civil Code on quasi-delicts … Respondent City of Manila and Asiatic Integrated Corporation being joint tort-feasors are solidarily liable under Article 2194 of the Civil Code."
+      }
+    },
+    {
+      "id": "q-1990",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A town argues that keeping its public market safe during storms and floods is nearly impossible, so it cannot be liable for an injury caused by an uncovered drain hidden by floodwater. The drain had been open long before the accident and stayed open months after.\n\nHow should the argument be answered?",
+      "suggestedAnswer": {
+        "answer": "It **fails**.",
+        "legalBasis": "**Jimenez v. City of Manila:** the city must use **reasonable care** to keep the public market reasonably safe. Even if this is very difficult in storms, **ordinary precautions in good weather** could have reduced the dangers, such as placing drains under stalls and, above all, covering the openings and warning passersby.",
+        "application": "The long-uncovered drain shows the failure happened well before any storm.",
+        "conclusion": "The city is liable.\n\n**Bar trap:** judging the duty only at the moment of the flood."
+      },
+      "keyPoints": [
+        "Duty of reasonable care",
+        "Precautions possible in good weather",
+        "Openings long uncovered",
+        "No warnings"
+      ],
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (precautions despite floods)",
+        "excerpt": "There is no argument that it is the duty of the City of Manila to exercise reasonable care to keep the public market reasonably safe for people frequenting the place for their marketing needs. While it may be conceded that the fulfillment of such duties is extremely difficult during storms and floods, it must however, be admitted that ordinary precautions could have been taken during good weather to minimize the dangers to life and limb under those difficult circumstances. For instance, the drainage hole could have been placed under the stalls instead of on the passage ways. Even more important is the fact, that the City should have seen to it that the openings were covered. Sadly, the evidence indicates that long before petitioner fell into the opening, it was already uncovered, and five (5) months after the incident happened, the opening was still uncovered. (Rollo, pp. 57; 59). Moreover, while there are findings that during floods the vendors remove the iron grills to hasten the flow of water (Decision, AC-G.R. CV No. 0 1387; Rollo, p. 17), there is no showing that such practice has ever been prohibited, much less penalized by the City of Manila. Neither was it shown that any sign had been placed thereabouts to warn passersby of the impending danger."
+      }
+    },
+    {
+      "id": "q-1991",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "How did the Court dispose of the city's reliance on the Revised Charter's exemption from liability for officers' negligence?",
+      "choices": {
+        "A": "It upheld the exemption because the charter is a special law",
+        "B": "It said the exemption applies only to injuries on private roads",
+        "C": "It followed Teotico: Article 2189 governs defective public works",
+        "D": "It found that the charter had been repealed by the Local Tax Code"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The issue was settled in Teotico: Article 2189 specifically governs defective public works. **A** was rejected. **B** and **D** are not in the decision.\n\n**Bar trap:** the specific provision on defective works beats the general exemption.",
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (basis for city charter argument)",
+        "excerpt": "This issue has been laid to rest in the case of City of Manila v. Teotico (22 SCRA 269-272 ) where the Supreme Court squarely ruled that Republic Act No. 409 establishes a general rule regulating the liability of the City of Manila for \"damages or injury to persons or property arising from the failure of city officers\" to enforce the provisions of said Act, \"or any other law or ordinance or from negligence\" of the City \"Mayor, Municipal Board, or other officers while enforcing or attempting to enforce said provisions.\" Upon the other hand, Article 2189 of the Civil Code of the Philippines which provides that: Provinces, cities and municipalities shall be liable for damages for the death of, or injuries suffered by any person by reason of defective conditions of roads, streets, bridges, public buildings and other public works under their control or supervision. constitutes a particular prescription making \"provinces, cities and municipalities ... liable for damages for the death of, or injury suffered by any person by reason\" — specifically — \"of the defective condition of roads, streets, bridges, public buildings, and other public works under their control or supervision.\" In other words, Art. 1, sec. 4, R.A. No. 409 refers to liability arising from negligence, in general, regardless of the object, thereof, while Article 2189 of the Civil Code governs liability due to \"defective streets, public buildings and other public works\" in particular and is therefore decisive on this specific case."
+      }
+    },
+    {
+      "id": "q-1992",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "According to the testimony the Court cited, who had the primary duty of checking that the Sta. Ana market was safe for the public?",
+      "choices": {
+        "A": "The market operator's own security staff",
+        "B": "The city's market master",
+        "C": "The barangay captain of Sta. Ana",
+        "D": "The vendors who rented the stalls"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The city's market master had direct supervision and the duty to check public safety, showing the city's retained control. **A, C** and **D** are not what the testimony showed.\n\n**Bar trap:** the operator contract did not remove the city's own market officer.",
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (market master)",
+        "excerpt": "Court As far as you know there is or is there any specific employee assigned with the task of seeing to it that the Sta. Ana Market is safe for the public? Mr. Ymson Actually, as I stated, Your Honor, that the Sta. Ana has its own market master. The primary duty of that market master is to make the direct supervision and control of that particular market, the check or verifying whether the place is safe for public safety is vested in the market master."
+      }
+    },
+    {
+      "id": "q-1993",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "How did the Court modify the decision of the appellate court?",
+      "choices": {
+        "A": "It made the city and the operator solidarily liable",
+        "B": "It absolved the operator and held only the city liable",
+        "C": "It removed the award of moral damages entirely",
+        "D": "It ordered the case remanded to determine control"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The decision was modified to make the City and the operator solidarily liable for the awards. **B, C** and **D** are not what happened.\n\n**Bar trap:** modification added the city; it did not free the operator.",
+      "caseIds": [
+        "case-0223"
+      ],
+      "source": {
+        "caseTitle": "Jimenez v. City of Manila",
+        "grNumber": "G.R. No. L-71049",
+        "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
+        "part": "Opinion (disposition)",
+        "excerpt": "PREMISES CONSIDERED, the decision of the Court of Appeals is hereby MODIFIED, making the City of Manila and the Asiatic Integrated Corporation solidarily liable to pay the plaintiff P221.90 actual medical expenses, P900.00 for the amount paid for the operation and management of the school bus, P20,000.00 as moral damages due to pain, sufferings and sleepless nights and P10,000.00 as attorney's fees."
       }
     }
   ]
