@@ -1321,6 +1321,21 @@
       "ruling": "The petition was **granted**. Interruption requires **involuntary loss of title** to office; **preventive suspension** only temporarily bars the exercise of functions, creates no vacancy and is not voluntary renunciation either. Treating it as an interruption would invite circumvention. Asilo was **disqualified** from a fourth term.",
       "keyDoctrine": "Preventive suspension does not interrupt a term for the three-term limit; only an involuntary loss of title to office, however short, does.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/dec2009/gr_184836_2009.html"
+    },
+    {
+      "id": "case-0282",
+      "status": "draft",
+      "name": "Mendoza v. Familara",
+      "grNumber": "G.R. No. 191017",
+      "year": 2011,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Constancio Mendoza was elected barangay captain of Balatasan, Oriental Mindoro in 1994, 1997 and 2002. He ran again in 2007. A petition sought to disqualify him under the barangay three-term limit of R.A. No. 9164. He won and was proclaimed; a rival also filed quo warranto. The Commission on Elections disqualified him and annulled his proclamation; he challenged this and the limit's reckoning from 1994.",
+      "issue": "Should the petition be decided despite the 2010 barangay elections, and was counting the barangay three-term limit from 1994 constitutional?",
+      "ruling": "The petition was **dismissed**. It was **moot** after the 2010 barangay elections, and no exception applied; in any event it lacked merit, because **COMELEC v. Cruz** had already upheld counting the limit from 1994 with **no retroactive** effect.",
+      "keyDoctrine": "A case about a term that has expired is generally moot unless an exception applies; the barangay three-term limit counted from 1994 is constitutional (as settled in COMELEC v. Cruz).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html"
     }
   ],
   "questions": [
@@ -19150,6 +19165,207 @@
         "url": "https://lawphil.net/judjuris/juri2009/dec2009/gr_184836_2009.html",
         "part": "Result",
         "excerpt": "WHEREFORE, premises considered, we GRANT the petition and accordingly NULLIFY the assailed COMELEC rulings. The private respondent Wilfredo F. Asilo is declared DISQUALIFIED to run, and perforce to serve, as Councilor of Lucena City for a prohibited fourth term."
+      }
+    },
+    {
+      "id": "q-2400",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A barangay captain challenged his disqualification, but the **next barangay elections** were held while the case was pending, and the contested term had **expired**. How should the case be treated? Explain, including the **exceptions** to the rule.",
+      "suggestedAnswer": {
+        "answer": "It is **moot and academic** and generally dismissed. Courts may still decide moot cases if: (1) there is a **grave violation** of the Constitution; (2) **exceptional character** and **paramount public interest**; (3) the constitutional issue needs **controlling principles** to guide bench, bar and public; or (4) the case is **capable of repetition yet evading review**.",
+        "legalBasis": "**Mendoza v. Familara:** a moot case is one that no longer presents a justiciable controversy because of **supervening events**; no practical value or effect would come from a ruling. None of the exceptions applied.",
+        "application": "The term had ended with the later elections.",
+        "conclusion": "The petition was moot.\n\n**Bar trap:** reciting the exceptions without showing that one applies."
+      },
+      "keyPoints": [
+        "Supervening event: new elections",
+        "Four exceptions",
+        "None applied here"
+      ],
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Mootness",
+        "excerpt": "A moot and academic case is one that ceases to present a justiciable controversy by virtue of supervening events, so that a declaration thereon would be of no practical value. As a rule, courts decline jurisdiction over such case, or dismiss it on ground of mootness. Certainly, the rule is not set in stone and permits exceptions. Thus, we may choose to decide cases otherwise moot and academic if: first, there is a grave violation of the Constitution; second, the exceptional character of the situation and the paramount public interest involved; third, the constitutional issue raised requires formulation of controlling principles to guide the bench, the bar and the public; or fourth, the case is capable of repetition yet evasive of review. None of the foregoing exceptions calling for this Court to exercise jurisdiction obtains in this instance."
+      }
+    },
+    {
+      "id": "q-2401",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did the Court answer the argument that counting the barangay **three-term limit** from the **1994** elections was **unconstitutionally retroactive**?",
+      "suggestedAnswer": {
+        "answer": "It had already been settled in **COMELEC v. Cruz**: there was **no retroactive** application, since a limit had existed **all along** in earlier laws and the Local Government Code.",
+        "legalBasis": "**Mendoza v. Familara**, quoting Cruz: the proviso merely integrated past statutory changes, and Section 43(b) covers **all** local elective officials, including barangay officials.",
+        "application": "The 2002 proviso did not create a new limit.",
+        "conclusion": "The challenge fails.\n\n**Bar trap:** arguing retroactivity from the date of R.A. No. 9164 alone."
+      },
+      "keyPoints": [
+        "Cruz settled it",
+        "Limit existed all along",
+        "43(b) covers barangay officials"
+      ],
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Counting the barangay term limit from 1994",
+        "excerpt": "Our first point of disagreement with the respondents and with the RTC is on their position that a retroactive application of the term limitation was made under RA No. 9164. Our own reading shows that no retroactive application was made because the three-term limit has been there all along as early as the second barangay law (RA No. 6679) after the 1987 Constitution took effect; it was continued under the [Local Government Code] and can still be found in the current law."
+      }
+    },
+    {
+      "id": "q-2402",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana files a petition to disqualify a candidate for punong barangay on **ineligibility** before the winner is **proclaimed**. The winner is then proclaimed. Under the rules discussed in this case, may the petition **continue**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Disqualification cases on **ineligibility** filed before proclamation **continue** even after it.",
+        "legalBasis": "**Mendoza v. Familara:** the Commission quoted its rule that such cases continue although the candidate has been proclaimed, and **Sunga** and **Lonzanida** on continuing the case so delay is not rewarded.",
+        "application": "Ana filed before proclamation.",
+        "conclusion": "The case goes on.\n\n**Bar trap:** assuming the proclamation ends a timely disqualification case."
+      },
+      "keyPoints": [
+        "Filed before proclamation",
+        "Continues after proclamation",
+        "Delay should not be rewarded"
+      ],
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Disqualification after proclamation",
+        "excerpt": "All disqualification cases filed on the ground of ineligibility shall continue although the candidate has already been proclaimed. … This court has held that the clear legislative intent is that the COMELEC should continue the trial and hearing of the disqualification case to its conclusion, i.e., until judgment is rendered. The outright dismissal of the petition for disqualification filed before the election but which remained unresolved after the proclamation of the candidate sought to be disqualified will unduly reward the said candidate and may encourage him to employ delaying tactics to impede the resolution of the petition until after he has been proclaimed."
+      }
+    },
+    {
+      "id": "q-2403",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben is a **registered voter** but **not** a candidate. He asks to disqualify a punong barangay candidate on the ground of **ineligibility** before proclamation. Under the Commission rule quoted in this case, does Ben have standing? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Under the quoted rule, **any registered voter** or any candidate for the same office may file a petition for disqualification on ineligibility before proclamation.",
+        "legalBasis": "**Mendoza v. Familara:** the Commission's First Division relied on Section 11 of COMELEC Resolution No. 8297, which governed that barangay election; the petitioner needed only to be a registered voter.",
+        "application": "Being a candidate is not required.",
+        "conclusion": "Ben may file under that rule.\n\n**Bar trap:** requiring candidacy, a requirement of a different petition (to cancel a certificate) in the same resolution."
+      },
+      "keyPoints": [
+        "Any registered voter or candidate",
+        "Before proclamation",
+        "Different from cancellation petition"
+      ],
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Who may file",
+        "excerpt": "Sec. 11. Petition for Disqualification. – A verified petition to disqualify a candidate on the ground of ineligibility or under Section 68 of the Omnibus Election Code may be filed at anytime before proclamation of the winning candidate by any registered voter or any candidate for the same office."
+      }
+    },
+    {
+      "id": "q-2404",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "The petitioner called his filing a \"petition for review on certiorari\" but alleged **grave abuse of discretion**. How did the Court treat it?",
+      "choices": {
+        "A": "Dismissed outright because the label controlled the remedy used",
+        "B": "As a Rule 64 with Rule 65 petition, based on what it alleged",
+        "C": "As an appeal by writ of error from the trial court's decision",
+        "D": "As a motion for reconsideration of the earlier quo warranto"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Because the totality of the allegations sought to annul the en banc resolution for **grave abuse**, it was treated as a **Rule 64 in relation to Rule 65** petition. A, C and D are wrong.\n\n**Bar trap:** letting the caption control over the allegations.",
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Kind of petition",
+        "excerpt": "For clarity and to obviate confusion, we treat the instant petition as one filed under Rule 64 in relation to Rule 65 of the Rules of Court since the totality of the allegations contained therein seek to annul and set aside the Resolution of the COMELEC en banc because it is tainted with grave abuse of discretion amounting to lack or excess of jurisdiction."
+      }
+    },
+    {
+      "id": "q-2405",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Did the pendency of the rival's **quo warranto** appeal require dismissing the disqualification case, as the Commission en banc saw it?",
+      "choices": {
+        "A": "Yes, because only one case about a candidate may proceed at a time",
+        "B": "No, because the Commission had to continue the disqualification case",
+        "C": "Yes, because quo warranto is the only remedy after any proclamation",
+        "D": "No, but only because the quo warranto had already been dismissed"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Commission held it must **continue** the disqualification case to its conclusion **despite** the pending quo warranto appeal. A, C and D misstate it.\n\n**Bar trap:** assuming the later quo warranto displaces a pre-proclamation case.",
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Pending quo warranto",
+        "excerpt": "Considering that [the COMELEC] is tasked with the duty to continue with the trial and hearing of the disqualification case of Mendoza to its conclusion despite the pendency of EAC (Brgy) No. 101-2008, then there is no cogent reason to disturb the Resolution of the First Division dated September 18, 2008."
+      }
+    },
+    {
+      "id": "q-2406",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "In which elections had the petitioner been elected barangay captain before running again in **2007**?",
+      "choices": {
+        "A": "1994, 1997 and 2002",
+        "B": "1997, 2001 and 2004",
+        "C": "1988, 1994 and 1997",
+        "D": "2001, 2004 and 2007"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** He had been elected on **May 9, 1994, May 12, 1997 and July 15, 2002**. B, C and D are not the dates.\n\n**Bar trap:** using regular local election years for barangay terms.",
+      "caseIds": [
+        "case-0282"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. Familara",
+        "grNumber": "G.R. No. 191017",
+        "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
+        "part": "Facts of the three terms",
+        "excerpt": "Prior thereto, Mendoza had been elected as Barangay Captain of Barangay Balatasan for three (3) consecutive terms, on 9 May 1994, 12 May 1997 and 15 July 2002."
       }
     }
   ]
