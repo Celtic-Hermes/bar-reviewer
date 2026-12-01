@@ -1021,6 +1021,21 @@
       "ruling": "The petition was **dismissed**. Though moot, the issues were discussed. The en banc acted in its **administrative** capacity on a disqualification settled by final conviction, with no due process violation; the final denial of voter registration was also a ground. Section 40(a) did **not** remove the **perpetual absolute disqualification**: the Revised Penal Code's specific provisions prevail, and commutation did not expressly remit it. (A separate opinion is noted and not included.)",
       "keyDoctrine": "Where a disqualification is conclusive from a final conviction, the Commission may cancel the certificate on its own. The two-year rule of Section 40(a) does not end a perpetual absolute disqualification imposed by the Revised Penal Code.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html"
+    },
+    {
+      "id": "case-0262",
+      "status": "draft",
+      "name": "Perez v. Commission on Elections",
+      "grNumber": "G.R. No. 133944",
+      "year": 1999,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Marcita Mamba Perez petitioned to disqualify Rodolfo Aguinaldo as candidate for Representative of Cagayan's Third District in 1998 for lack of one year's residence, citing earlier certificates of candidacy for governor and voter records naming Gattaran, outside the district. He said he moved to Tuguegarao in 1990 and presented leases, civil records and letters. The Commission's First Division dismissed the petition; he was elected and proclaimed; her motion for reconsideration filed after his oath was denied.",
+      "issue": "Did the Court have jurisdiction over the Representative's eligibility, and was he a resident of the district for the required period?",
+      "ruling": "The petition was **dismissed**. After his proclamation and assumption, the **House Electoral Tribunal** had exclusive jurisdiction. In any event, substantial evidence showed residence in Tuguegarao since 1990; registration and earlier certificate statements elsewhere did not defeat it, and the purpose of the law was met. Some Justices concurred only in the result (one only on jurisdiction). The ruling on jurisdiction concerns a House member.",
+      "keyDoctrine": "For a proclaimed and sworn Representative, eligibility goes to the House Electoral Tribunal. Residence is decided by fact, not by statements in certificates or voter registration alone.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html"
     }
   ],
   "questions": [
@@ -14830,6 +14845,207 @@
         "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
         "part": "Effects of absolute disqualification",
         "excerpt": "ART. 30. Effects of the penalties of perpetual or temporary absolute disqualification. - The penalties of perpetual or temporary absolute disqualification for public office shall produce the following effects: 1. The deprivation of the public offices and employments which the offender may have held, even if conferred by popular election. 2. The deprivation of the right to vote in any election for any popular office or to be elected to such office. 3. The disqualification for the offices or public employments and for the exercise of any of the rights mentioned. In case of temporary disqualification, such disqualification as is comprised in paragraphs 2 and 3 of this Article shall last during the term of the sentence. 4. The loss of all rights to retirement pay or other pension for any office formerly held."
+      }
+    },
+    {
+      "id": "q-2260",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A petition to disqualify a candidate for **Representative** was decided by a Comelec Division before the elections. The winner was **proclaimed** and took his **oath** before a motion for reconsideration was filed. Could the Commission and the Supreme Court still decide his eligibility? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The proclamation barred further consideration by the Commission, and once he was a **member of the House**, the **House of Representatives Electoral Tribunal** had **exclusive** jurisdiction over his ineligibility.",
+        "legalBasis": "**Perez v. COMELEC:** Art. VI, §17 of the Constitution makes the Electoral Tribunal the **sole** judge; the Court quoted **Lazatin** on the exclusive character of the jurisdiction. The Court said Section 6 of R.A. No. 6646 allows continuing disqualification proceedings after the elections **if the respondent has not been proclaimed**.",
+        "application": "He had been proclaimed and sworn before the motion.",
+        "conclusion": "No jurisdiction remained there.\n\n**Note:** this is about a **Representative**. For **local** officials, other cases in this app (such as Coquilla and Mercado) let pending cases continue after proclamation, and **Mangudadatu** (2025) described the loss of jurisdiction as the exception for congressional and senatorial candidates.\n\n**Bar trap:** applying the Representative rule to local officials without checking."
+      },
+      "keyPoints": [
+        "Proclamation barred further action",
+        "HRET exclusive for a House member",
+        "R.A. 6646 §6 read for the not-yet-proclaimed"
+      ],
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Jurisdiction after proclamation of a Representative",
+        "excerpt": "As already stated, the petition for disqualification against private respondent was decided by the First Division of the COMELEC on May 10, 1998. The following day, May 11, 1998, the elections were held. Notwithstanding the fact that private respondent had already been proclaimed on May 16, 1998 and had taken his oath of office on May 17, 1998, petitioner still filed a motion for reconsideration on May 22, 1998, which the COMELEC en banc denied on June 11, 1998. Clearly, this could not be done. Sec. 6 of R.A. No. 6646 authorizes the continuation of proceedings for disqualification even after the elections if the respondent has not been proclaimed. The COMELEC en banc had no jurisdiction to entertain the motion because the proclamation of private respondent barred further consideration of petitioner's action. In the same vein, considering that at the time of the filing of this petition on June 16, 1998, private respondent was already a member of the House of Representatives, this Court has no jurisdiction over the same. Pursuant to Art. VI, §17 of the Constitution, the House of Representatives Electoral Tribunal has the exclusive original jurisdiction over the petition for the declaration of private respondent's ineligibility."
+      }
+    },
+    {
+      "id": "q-2261",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "In Perez, which **two remedies** should the challenger have used, and why could neither be used anymore?",
+      "suggestedAnswer": {
+        "answer": "(1) Before proclamation, **move the Commission to suspend the proclamation** and, if denied, go to the Supreme Court by **certiorari** with a restraining order; or (2) file **quo warranto** in the **House Electoral Tribunal within ten days after proclamation**. By the time of the petition, neither could be used.",
+        "legalBasis": "**Perez v. COMELEC:** the challenger instead filed a motion for reconsideration after the proclamation and oath.",
+        "application": "The right moment for both had passed.",
+        "conclusion": "The remedies were lost.\n\n**Bar trap:** thinking a late motion for reconsideration keeps the case alive after proclamation of a Representative."
+      },
+      "keyPoints": [
+        "Move to suspend proclamation",
+        "Quo warranto in HRET within 10 days",
+        "Both time-bound"
+      ],
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Remedies open to the challenger",
+        "excerpt": "Petitioner's remedies should have been (1) to reiterate her prayer in the petition for disqualification, and move for the issuance of an order by the COMELEC suspending the proclamation of private respondent pending the hearing of the said petition and, in the event the motion was denied before the proclamation of private respondent, file a petition for certiorari in this Court with a prayer for a restraining order to enjoin the proclamation of private respondent; or (2) to file a petition for quo warranto in the House of Representatives Electoral Tribunal within ten (10) days after the proclamation of private respondent as Representative-elect on May 16, 1998. Obviously, neither of these remedies can be availed of now."
+      }
+    },
+    {
+      "id": "q-2262",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben, a former **provincial governor**, runs for **Representative** of a district. In his earlier certificates for governor he named a town **outside** that district as residence, though for years he had actually lived with his family in a home he rented **inside** the district, as leases, civil registry papers and letters show. A rival says the old statements **fix** his residence outside. How should this be weighed under Perez?",
+      "suggestedAnswer": {
+        "answer": "The old statements are **not decisive**; what controls is the **fact** of residence, which the evidence shows was in the district.",
+        "legalBasis": "**Perez v. COMELEC**, quoting **Romualdez-Marcos:** it is the **fact of residence**, not a statement in a certificate, that is decisive; the statement matters mainly when there is a **deliberate attempt to mislead**. For governor, the law required residence only **in the province**, not in a particular town or district.",
+        "application": "Documents of actual living in the district are substantial evidence.",
+        "conclusion": "His residence qualification may be upheld on this proof.\n\n**Bar trap:** treating a certificate's address as an irreversible admission."
+      },
+      "keyPoints": [
+        "Fact of residence is decisive",
+        "Governor needs province residence only",
+        "Statement matters if deliberately misleading"
+      ],
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Statement of residence in earlier certificates (application)",
+        "excerpt": "Nor is it of much importance that in his certificates of candidacy for provincial governor in the elections of 1988, 1992, and 1995, private respondent stated that he was a resident of Gattaran. Under the law, what is required for the election of governor is residency in the province, not in any district or municipality, one year before the election. Moreover, as this Court said in Romualdez-Marcos v. COMELEC: It is the fact of residence, not a statement in a certificate of candidacy, which ought to be decisive in determining whether or not an individual has satisfied the constitution's residency qualification requirement. The said statement becomes material only when there is or appears to be a deliberate attempt to mislead, misinform, or hide a fact which would otherwise render a candidate ineligible."
+      }
+    },
+    {
+      "id": "q-2263",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana's rival offers only **weak** proof that she lacks residence, while Ana, who governed the whole province for years, now represents a district within it and is plainly familiar with its needs. What principle from **Gallego v. Vera**, as applied in Perez, guides the decision?",
+      "suggestedAnswer": {
+        "answer": "When the evidence of lack of residence is **weak or inconclusive** and the **purpose** of the law would not be thwarted, the **will of the electorate** should be respected.",
+        "legalBasis": "**Perez v. COMELEC:** the purpose of the residency requirement is to ensure the elected official is **familiar with the needs and problems** of the constituency.",
+        "application": "Ana's long service in the province serves that purpose.",
+        "conclusion": "The doubt is resolved for her right to the office.\n\n**Bar trap:** using the principle to excuse a **clearly proven** lack of residence. It applies when the proof is weak or inconclusive."
+      },
+      "keyPoints": [
+        "Weak or inconclusive evidence",
+        "Purpose not thwarted",
+        "Respect the electorate's will"
+      ],
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Doubt and the will of the electorate",
+        "excerpt": "As always, the polestar of adjudication in cases of this nature is Gallego v. Vera, in which this Court held: \"[W]hen the evidence on the alleged lack of residence qualification is weak or inconclusive and it clearly appears, as in the instant case, that the purpose of the law would not be thwarted by upholding the right to the office, the will of the electorate should be respected.\" In this case, considering the purpose of the residency requirement, i.e., to ensure that the person elected is familiar with the needs and problems of his constituency, there can be no doubt that private respondent is qualified, having been governor of the entire province of Cagayan for ten years immediately before his election as Representative of that province's Third District."
+      }
+    },
+    {
+      "id": "q-2264",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What did Perez say about proof that a candidate was **registered as a voter** in another district?",
+      "choices": {
+        "A": "It conclusively shows the candidate is domiciled in that other district",
+        "B": "It is not proof that the candidate is not domiciled elsewhere",
+        "C": "It disqualifies the candidate from any office in either district",
+        "D": "It requires the candidate to file a new certificate of residence"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Registration in one district is **not proof** of not being domiciled in another (**Faypon**). A, C and D give registration an effect the Court refused.\n\n**Bar trap:** treating the voter list as the residence test.",
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Voter registration in another district",
+        "excerpt": "The contention is without merit. The fact that a person is registered as a voter in one district is not proof that he is not domiciled in another district. Thus, in Faypon v. Quirino, this Court held that the registration of a voter in a place other than his residence of origin is not sufficient to consider him to have abandoned or lost his residence."
+      }
+    },
+    {
+      "id": "q-2265",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "For election law, what did Perez, quoting **Aquino**, say the Constitution means by **residence**?",
+      "choices": {
+        "A": "The place where one pays taxes during the year before elections",
+        "B": "Domicile, the permanent home where one intends to return and remain",
+        "C": "Any house the candidate owns, whether or not the candidate lives there",
+        "D": "The place where the candidate's certificate of birth was registered"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It refers to **domicile**: where a party actually or constructively has a permanent home and **intends to return and remain**. The purpose is to exclude **strangers or newcomers**. A, C and D are not the test.\n\n**Bar trap:** equating residence with ownership of a house.",
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Meaning of residence in the Constitution",
+        "excerpt": "[T]he place \"where a party actually or constructively has his permanent home,\" where he, no matter where he may be found at any given time, eventually intends to return and remain, i.e., his domicile, is that to which the Constitution refers when it speaks of residence for the purposes of election law."
+      }
+    },
+    {
+      "id": "q-2266",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Which kind of proof did the Commission rely on, and the Court accept as **substantial evidence**, for the change of residence to the provincial capital?",
+      "choices": {
+        "A": "A single sworn statement from the candidate himself, without other papers",
+        "B": "A lessor's affidavit, a lease, family civil records and letters",
+        "C": "A voter list from the town that the candidate had earlier left",
+        "D": "An official finding by the House that he had moved before 1998"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The proof included the **lessor's affidavit**, a **lease contract**, a **marriage certificate**, a child's **birth certificate** and **letters** to the family. A, C and D are not what supported the finding.\n\n**Bar trap:** looking only at official records and ignoring documents of daily living.",
+      "caseIds": [
+        "case-0262"
+      ],
+      "source": {
+        "caseTitle": "Perez v. Commission on Elections",
+        "grNumber": "G.R. No. 133944",
+        "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
+        "part": "Evidence of change of residence",
+        "excerpt": "In the case at bar, the COMELEC found that private respondent changed his residence from Gattaran to Tuguegarao, the capital of Cagayan, in July 1990 on the basis of the following: (1) the affidavit of Engineer Alfredo Ablaza, the owner of the residential apartment at 13-E Magallanes St., Tuguegarao, Cagayan, where private respondent had lived in 1990; (2) the contract of lease between private respondent, as lessee, and Tomas T. Decena, as lessor, of a residential apartment at Kamias St., Tanza, Tuguegarao, Cagayan, for the period July 1, 1995 to June 30, 1996; (3) the marriage certificate, dated January 18, 1998, between private respondent and Lerma Dumaguit; (4) the certificate of live birth of private respondent's second daughter; and (5) various letters addressed to private respondent and his family, which all show that private respondent was a resident of Tuguegarao, Cagayan for at least one (1) year immediately preceding the elections on May 11, 1998."
       }
     }
   ]
