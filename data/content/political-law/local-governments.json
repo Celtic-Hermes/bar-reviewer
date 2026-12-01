@@ -841,6 +841,21 @@
       "ruling": "She was **reprimanded** for willful failure to pay just debts and ordered to pay within 90 days, and **dismissed** for conviction of a crime involving **moral turpitude**, without prejudice to reentering the service if she proves herself fit. The Court said it is not a collection agency but may order employees to do what is proper.",
       "keyDoctrine": "A final conviction for B.P. 22 was treated as a crime involving moral turpitude; it is considered apart from the failure to pay the debt. The ruling concerns a civil service employee, not an elective candidate.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html"
+    },
+    {
+      "id": "case-0250",
+      "status": "draft",
+      "name": "Teves v. Commission on Elections",
+      "grNumber": "G.R. No. 180363",
+      "year": 2009,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Edgar Teves, a former mayor of Valencia, Negros Oriental, had been convicted under Section 3(h) of R.A. No. 3019 for having a prohibited interest in a cockpit and fined P10,000, which he paid in 2005. When he ran for Congress in 2007, he was petitioned for disqualification on the ground that the crime involved moral turpitude. The Commission on Elections disqualified him; after he lost the election, the en banc treated his motion as moot.",
+      "issue": "Did the crime of which Teves was convicted involve moral turpitude, and was the issue moot after he lost?",
+      "ruling": "The petition was **granted**. The issue was **not moot**, since the five-year disqualification would still run into the 2010 elections. The crime did **not involve moral turpitude**: he did not use his office, did not hide his interest (the transfer of management came before the ban), the interest became unlawful only under the 1991 Local Government Code, and the lighter fine reflected lack of awareness.",
+      "keyDoctrine": "Not every crime involves moral turpitude. Whether it does is ultimately a question of fact depending on all the circumstances of the violation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html"
     }
   ],
   "questions": [
@@ -12238,6 +12253,207 @@
         "url": "https://lawphil.net/judjuris/juri2007/aug2007/am_p-05-2026_2007.html",
         "part": "Defense of hardship",
         "excerpt": "In the case at bar, respondent does not deny her indebtedness and the same had been adjudicated by a court of law. Thus, her liability under the law is undisputed. While the Court is sympathetic to respondent’s financial condition, she has a moral and legal duty to pay her obligations when due despite her financial difficulties. Her failure to do so warrants disciplinary action."
+      }
+    },
+    {
+      "id": "q-2176",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What is **moral turpitude**, and does classifying a crime as **malum in se** or **malum prohibitum** by itself settle whether it involves moral turpitude? Explain.",
+      "suggestedAnswer": {
+        "answer": "Moral turpitude is everything done **contrary to justice, modesty or good morals**, an act of **baseness, vileness or depravity**. The mala in se / mala prohibita classification is a **general guide**, not decisive: it is ultimately a **question of fact** that often depends on **all the circumstances**.",
+        "legalBasis": "**Teves v. COMELEC**, quoting **Dela Torre:** crimes mala in se generally involve moral turpitude and mala prohibita do not, but there are crimes in each group that go the other way. As to what involves it, the **Supreme Court** determines.",
+        "application": "A court must look at the circumstances of the violation, not only the label.",
+        "conclusion": "The label alone is not enough.\n\n**Bar trap:** stopping at \"mala prohibita, so no moral turpitude\" (or the reverse)."
+      },
+      "keyPoints": [
+        "Definition: contrary to justice, modesty, good morals",
+        "Mala in se rule is only a guide",
+        "Ultimately a question of fact; all circumstances"
+      ],
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Moral turpitude (definition and test)",
+        "excerpt": "Moral turpitude has been defined as everything which is done contrary to justice, modesty, or good morals; an act of baseness, vileness or depravity in the private and social duties which a man owes his fellowmen, or to society in general. … This guideline nonetheless proved short of providing a clear-cut solution, for in \"International Rice Research Institute v. NLRC, the Court admitted that it cannot always be ascertained whether moral turpitude does or does not exist by merely classifying a crime as malum in se or as malum prohibitum. There are crimes which are mala in se and yet but rarely involve moral turpitude and there are crimes which involve moral turpitude and are mala prohibita only. In the final analysis, whether or not a crime involves moral turpitude is ultimately a question of fact and frequently depends on all the circumstances surrounding the violation of the statute."
+      }
+    },
+    {
+      "id": "q-2177",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What are the **two modes** of violating **Section 3(h)** of R.A. No. 3019, and under which was the mayor in Teves convicted?",
+      "suggestedAnswer": {
+        "answer": "(1) The officer **intervenes or takes part in an official capacity** in connection with a financial interest; or (2) the officer **has an interest prohibited** by the Constitution or by law. He was convicted under the **second** mode, for a prohibited interest in a **cockpit**.",
+        "legalBasis": "**Teves v. COMELEC:** the interest in a cockpit is prohibited to local officials by Section 89(2) of the Local Government Code of 1991.",
+        "application": "The offense was possession of a prohibited interest, not use of his office.",
+        "conclusion": "Second mode.\n\n**Bar trap:** assuming he used his office to benefit the cockpit. As mayor under the 1991 Code, he could not even take part in the license."
+      },
+      "keyPoints": [
+        "Mode 1: intervening officially",
+        "Mode 2: prohibited interest",
+        "Teves: second mode (cockpit)"
+      ],
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Section 3(h), R.A. No. 3019",
+        "excerpt": "Thus, there are two modes by which a public officer who has a direct or indirect financial or pecuniary interest in any business, contract, or transaction may violate Section 3(h) of R.A. 3019. The first mode is when the public officer intervenes or takes part in his official capacity in connection with his financial or pecuniary interest in any business, contract, or transaction. The second mode is when he is prohibited from having such an interest by the Constitution or by law. … In Teves v. Sandiganbayan, petitioner was convicted under the second mode for having pecuniary or financial interest in a cockpit which is prohibited under Sec. 89(2) of the Local Government Code of 1991."
+      }
+    },
+    {
+      "id": "q-2178",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana, a local official, owned a business for years when owning it was **not yet forbidden**. A new code made such ownership by local officials illegal, and shortly after it took effect she was found to still have an interest. She never used her office for it, and the court gave only a **fine** because she was likely **not yet aware** of the new ban. Following Teves, does the conviction necessarily involve **moral turpitude**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** On facts like these, as in Teves, it does **not** involve moral turpitude.",
+        "legalBasis": "**Teves v. COMELEC:** conviction for having a prohibited interest does **not automatically** involve moral turpitude; moral turpitude does not include acts **not immoral in themselves** whose illegality lies in being **positively prohibited**. The new ban, lack of use of official power, and the **lighter fine**, a sign the violation came from lack of awareness, showed no intent contrary to justice or good morals.",
+        "application": "Ana's act was not shown to be inherently immoral.",
+        "conclusion": "Her conviction, on these facts, does not involve moral turpitude.\n\n**Bar trap:** saying any anti-graft conviction involves moral turpitude. The **circumstances** decide."
+      },
+      "keyPoints": [
+        "Prohibited-interest conviction not automatic",
+        "No use of official power",
+        "Fine reflected lack of awareness"
+      ],
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Circumstances (no moral turpitude)",
+        "excerpt": "However, conviction under the second mode does not automatically mean that the same involved moral turpitude. A determination of all surrounding circumstances of the violation of the statute must be considered. Besides, moral turpitude does not include such acts as are not of themselves immoral but whose illegality lies in their being positively prohibited, as in the instant case. … The downgrading of the indeterminate penalty of imprisonment of nine years and twenty-one days as minimum to twelve years as maximum to a lighter penalty of a fine of P10,000.00 is a recognition that petitioner’s violation was not intentionally done contrary to justice, modesty, or good morals but due to his lack of awareness or ignorance of the prohibition."
+      }
+    },
+    {
+      "id": "q-2179",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben's disqualification was being reviewed when he **lost** the election. The election body declared his motion for reconsideration **moot**. The disqualification, if upheld, would still bar him in the **next** election. Was the issue moot? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** It remained a **justiciable** issue that should be resolved.",
+        "legalBasis": "**Teves v. COMELEC:** losing the race did not effectively moot whether he was disqualified for a crime involving moral turpitude. The Court computed the five-year disqualification from the date the sentence was served (here, when the **fine was paid**), which would still cover the next election.",
+        "application": "Ben's future eligibility depends on the answer.",
+        "conclusion": "The issue must be decided.\n\n**Bar trap:** assuming a loss at the polls always ends a disqualification case."
+      },
+      "keyPoints": [
+        "Loss does not moot the issue",
+        "Future eligibility still at stake",
+        "Five years counted from service of sentence"
+      ],
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Mootness after losing the election",
+        "excerpt": "The fact that petitioner lost in the congressional race in the May 14, 2007 elections did not effectively moot the issue of whether he was disqualified from running for public office on the ground that the crime he was convicted of involved moral turpitude. It is still a justiciable issue which the COMELEC should have resolved instead of merely declaring that the disqualification case has become moot in view of petitioner’s defeat. Further, there is no basis in the COMELEC’s findings that petitioner is eligible to run again in the 2010 elections because his disqualification shall be deemed removed after the expiration of a period of five years from service of the sentence. Assuming that the elections would be held on May 14, 2010, the records show that it was only on May 24, 2005 when petitioner paid the fine of P10,000.00 he was sentenced to pay in Teves v. Sandignbayan. Such being the reckoning point, thus, the five-year disqualification period will end only on May 25, 2010. Therefore he would still be ineligible to run for public office during the May 14, 2010 elections."
+      }
+    },
+    {
+      "id": "q-2180",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Under Section 12 of the Omnibus Election Code as quoted in Teves, when is a disqualification for a conviction involving moral turpitude **deemed removed**, apart from plenary pardon or amnesty?",
+      "choices": {
+        "A": "Two years after the judgment of conviction becomes final and executory",
+        "B": "Five years after service of the sentence, unless again disqualified",
+        "C": "Ten years after the candidate has paid the civil liability in full",
+        "D": "As soon as the sentence is served, even if it was only a fine"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The disqualification is deemed removed **after five years from service of sentence**, unless within that period the person again becomes disqualified; plenary pardon or amnesty is a separate exception. A, C and D change the period or its start.\n\n**Bar trap:** counting from the date of conviction instead of **service of sentence**.",
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Section 12 of the Omnibus Election Code",
+        "excerpt": "Sec. 12. Disqualifications. - Any person who has been declared by competent authority insane or incompetent, or has been sentenced by final judgment for subversion, insurrection, rebellion, or for any offense for which he has been sentenced to a penalty of more than eighteen months, or for a crime involving moral turpitude, shall be disqualified to be a candidate and to hold any office, unless he has been given plenary pardon or granted amnesty. The disqualifications to be a candidate herein provided shall be deemed removed upon the declaration by competent authority that said insanity or incompetence had been removed or after the expiration of a period of five years from his service of sentence, unless within the same period he again becomes disqualified."
+      }
+    },
+    {
+      "id": "q-2181",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "It was argued that owning a cockpit harms public morals, so the violation involves moral turpitude. How did the Court respond on the **morality of gambling**?",
+      "choices": {
+        "A": "Gambling is illegal in itself, so any cockpit interest is immoral",
+        "B": "Its morality is not a justiciable issue and is left to Congress",
+        "C": "It is immoral only when the owner is a public official in office",
+        "D": "Courts may declare it immoral when a lawful license is lacking"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Quoting **Magtajas**, the Court said gambling is not illegal per se and its **morality is not justiciable**; Congress decides how to treat it, and it permits cockfighting. A, C and D have the Court judging what it said belongs to the political departments.\n\n**Bar trap:** turning a policy view about gambling into a finding of moral turpitude.",
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Gambling and morality",
+        "excerpt": "Suffice it to state that cockfighting, or sabong in the local parlance, has a long and storied tradition in our culture and was prevalent even during the Spanish occupation. While it is a form of gambling, the morality thereof or the wisdom in legalizing it is not a justiciable issue. In Magtajas v. Pryce Properties Corporation, Inc., it was held that: The morality of gambling is not a justiciable issue. Gambling is not illegal per se. While it is generally considered inimical to the interests of the people, there is nothing in the Constitution categorically proscribing or penalizing gambling or, for that matter, even mentioning it at all. It is left to Congress to deal with the activity as it sees fit."
+      }
+    },
+    {
+      "id": "q-2182",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The Commission found that the mayor took part in the cockpit license in his official capacity and hid his interest. Why was that finding rejected?",
+      "choices": {
+        "A": "The mayor could not take part, since the council, which he did not sit in, issued such licenses",
+        "B": "The mayor admitted the finding but said the acts happened before he was elected",
+        "C": "The finding was correct but could not count because the sentence was only a fine",
+        "D": "The mayor's wife had sold the cockpit to a stranger before the new Code began"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Under the 1991 Code, the **sangguniang bayan** had the licensing authority and the mayor was not a member, so he could not have intervened. The transfer of management to his wife happened **before** the ban took effect, so no intentional hiding was shown. B, C and D are not the reasons.\n\n**Bar trap:** inferring misuse of office from ownership alone.",
+      "caseIds": [
+        "case-0250"
+      ],
+      "source": {
+        "caseTitle": "Teves v. Commission on Elections",
+        "grNumber": "G.R. No. 180363",
+        "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
+        "part": "Whether he used his office",
+        "excerpt": "The Sandiganbayan found that the charge against Mayor Teves for causing the issuance of the business permit or license to operate the Valencia Cockpit and Recreation Center is \"not well-founded.\" This it based, and rightly so, on the additional finding that only the Sangguniang Bayan could have issued a permit to operate the Valencia Cockpit in the year 1992. Indeed, under Section 447(3) of the LGC of 1991, which took effect on 1 January 1992, it is the Sangguniang Bayan that has the authority to issue a license for the establishment, operation, and maintenance of cockpits. Unlike in the old LGC, Batas Pambansa Blg. 337, wherein the municipal mayor was the presiding officer of the Sangguniang Bayan, under the LGC of 1991, the mayor is not so anymore and is not even a member of the Sangguniang Bayan. Hence, Mayor Teves could not have intervened or taken part in his official capacity in the issuance of a cockpit license during the material time, as alleged in the information, because he was not a member of the Sangguniang Bayan."
       }
     }
   ]
