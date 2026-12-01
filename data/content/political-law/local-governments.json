@@ -1201,6 +1201,21 @@
       "ruling": "The petition was **granted**. The 1995-1998 term did not count: he was **not duly elected** (the proclamation was void) and did **not fully serve** it (he was removed involuntarily), so he was not disqualified. The Commission did keep **jurisdiction** over the pre-election petition. Delay in the protest, not shown to be his doing, did not bar him.",
       "keyDoctrine": "Only terms to which an official was duly elected and fully served count; an involuntary removal for any length of time interrupts service.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html"
+    },
+    {
+      "id": "case-0274",
+      "status": "draft",
+      "name": "Adormeo v. Commission on Elections",
+      "grNumber": "G.R. No. 147927",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Ramon Talaga Jr. was elected mayor of Lucena in 1992 and 1995, lost in 1998, and won a 2000 recall election, serving the rest of the term. When he ran in 2001, a rival sought to disqualify him for having served three consecutive terms. The Commission's First Division disqualified him; the en banc reversed; he was proclaimed.",
+      "issue": "Had Talaga served three consecutive terms, so as to be disqualified in 2001?",
+      "ruling": "The petition was **dismissed**. His 1998 **defeat** broke the continuity of his service; the recall term did not make three **consecutive** terms, the comment on Representatives did not apply, and the recall victory was no voluntary renunciation.",
+      "keyDoctrine": "The three-term limit needs three consecutive terms, elected and fully served; a lost election interrupts consecutiveness even if the official later returns by recall.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html"
     }
   ],
   "questions": [
@@ -17422,6 +17437,207 @@
         "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
         "part": "The earlier elected terms",
         "excerpt": "It is not disputed that the petitioner was previously elected and served two consecutive terms as mayor of San Antonio Zambales prior to the May 1995 mayoral elections."
+      }
+    },
+    {
+      "id": "q-2344",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A mayor served two full terms, **lost** the third election, and then won a **recall** election, serving the rest of the winner's term. Had he served **three consecutive** terms? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** His **defeat** disrupted the continuity: for nearly two years he was a **private citizen**.",
+        "legalBasis": "**Adormeo v. COMELEC:** following **Borja** and **Lonzanida**, the limit needs election to and full service of three **consecutive** terms.",
+        "application": "His service after the recall was not consecutive with his earlier terms.",
+        "conclusion": "He was not disqualified.\n\n**Bar trap:** counting total years in office instead of **consecutive** terms."
+      },
+      "keyPoints": [
+        "Two conditions must concur",
+        "Defeat disrupted continuity",
+        "Private citizen in between"
+      ],
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Defeat interrupts consecutiveness",
+        "excerpt": "Accordingly, COMELEC’s ruling that private respondent was not elected for three (3) consecutive terms should be upheld. For nearly two years he was a private citizen. The continuity of his mayorship was disrupted by his defeat in the 1998 elections."
+      }
+    },
+    {
+      "id": "q-2345",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A challenger relies on a commissioner's comment that serving a Representative's **unexpired** term counts as one term, to count a mayor's **recall** term. Why was this rejected?",
+      "suggestedAnswer": {
+        "answer": "Because the comment applies **only to members of the House of Representatives**; unlike local officials, **Congress has no recall election**.",
+        "legalBasis": "**Adormeo v. COMELEC:** the Commission's point was upheld; a recall victory is also **not** voluntary renunciation.",
+        "application": "Local recall is a different mechanism.",
+        "conclusion": "The comment does not control.\n\n**Bar trap:** carrying a rule on congressional vacancies over to local recall."
+      },
+      "keyPoints": [
+        "Bernas comment: House only",
+        "No recall for Congress",
+        "Recall win not voluntary renunciation"
+      ],
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Recall victory and the House comparison",
+        "excerpt": "As pointed out by the COMELEC en banc, Fr. Bernas’ comment is pertinent only to members of the House of Representatives. Unlike local government officials, there is no recall election provided for members of Congress. … Neither can respondent’s victory in the recall election be deemed a violation of Section 8, Article X of the Constitution as \"voluntary renunciation\" for clearly it is not."
+      }
+    },
+    {
+      "id": "q-2346",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana was elected mayor in two straight elections, **lost** the third, and was later elected again at the **next regular election**. May she run for a **fourth** time overall? Explain, using Adormeo's reasoning on interruption.",
+      "suggestedAnswer": {
+        "answer": "On the term-limit count, **yes**: her **loss** broke the chain, so her later term is **not consecutive** with the first two.",
+        "legalBasis": "**Adormeo v. COMELEC:** a defeat interrupts the continuity of service; the limit applies only to **three consecutive** terms, elected and fully served.",
+        "application": "After the gap, her new term starts a fresh count.",
+        "conclusion": "She has not served three consecutive terms.\n\n**Bar trap:** adding up all of her terms regardless of the break."
+      },
+      "keyPoints": [
+        "Defeat interrupts",
+        "Fresh count after a gap",
+        "Only consecutive terms count"
+      ],
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Application (loss then comeback)",
+        "excerpt": "To recapitulate, the term limit for elective local officials must be taken to refer to the right to be elected as well as the right to serve in the same elective position. Consequently, it is not enough that an individual has served three consecutive terms in an elective local office, he must also have been elected to the same position for the same number of times before the disqualification can apply. … For nearly two years he was a private citizen. The continuity of his mayorship was disrupted by his defeat in the 1998 elections."
+      }
+    },
+    {
+      "id": "q-2347",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben was elected mayor, was **suspended** for part of his first term, and was re-elected **twice**. Quoting Borja's example, what did Adormeo repeat about whether he could run again? (A later case in this app treats **preventive** suspension differently.)",
+      "suggestedAnswer": {
+        "answer": "On the example, he **could** run again, having served **only two full terms** successively.",
+        "legalBasis": "**Adormeo v. COMELEC** quoted **Borja's Case No. 2** (two suspensions totaling one year).",
+        "application": "The suspended term was not fully served in the example.",
+        "conclusion": "That was the quoted answer.\n\n**Bar trap:** **Aldovino** (2009, in this app) later held **preventive** suspension does **not** interrupt service; check the kind of suspension."
+      },
+      "keyPoints": [
+        "Borja Case No. 2 quoted",
+        "Two full terms only in example",
+        "Preventive suspension later treated differently"
+      ],
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Elected and fully served (application)",
+        "excerpt": "Case No. 2. Suppose B is elected mayor and, during his first term, he is twice suspended for misconduct for a total of 1 year. If he is twice reelected after that, can he run for one more term in the next election? Yes, because he has served only two full terms successively."
+      }
+    },
+    {
+      "id": "q-2348",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did the Supreme Court resolve the petition against the mayor who had won the recall?",
+      "choices": {
+        "A": "It dismissed it and affirmed that he was qualified to run",
+        "B": "It granted it and annulled his proclamation as mayor",
+        "C": "It granted it and ordered the petitioner proclaimed mayor",
+        "D": "It remanded it for the Commission to hold new hearings"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition was **dismissed** and the en banc resolution declaring him qualified **affirmed**. B, C and D did not happen.\n\n**Bar trap:** assuming the First Division's disqualification stood.",
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Outcome",
+        "excerpt": "WHEREFORE, the instant petition is hereby DISMISSED. The resolution of public respondent Commission on Elections dated May 9, 2001, in Comelec SPA No. 01-055 is AFFIRMED."
+      }
+    },
+    {
+      "id": "q-2349",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What was the challenger's theory about the **unexpired term** served after a recall?",
+      "choices": {
+        "A": "It counted as one full term for the three-term limit",
+        "B": "It did not count because recall is not an election",
+        "C": "It counted only if the official served over two years",
+        "D": "It counted only for the next recall and not for elections"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** He argued the recall period counted as a **full term**; the Court rejected this because the defeat had broken consecutiveness. B, C and D were not his theory.\n\n**Bar trap:** stopping at the recall term and ignoring the lost election.",
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Challenger's theory",
+        "excerpt": "Petitioner contends that private respondent was disqualified to run for city mayor by reason of the three-term rule because the unexpired portion of the term of office he served after winning a recall election, covering the period May 12, 2000 to June 30, 2001 is considered a full term."
+      }
+    },
+    {
+      "id": "q-2350",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Was winning the recall election treated as **voluntary renunciation** that would not interrupt service?",
+      "choices": {
+        "A": "Yes, because the recall was started by the official himself",
+        "B": "No, it clearly was not a voluntary renunciation of office",
+        "C": "Yes, because he left private life to become mayor again",
+        "D": "No, because the recall election itself was later voided"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court said the recall victory could **not** be deemed a violation as **voluntary renunciation**, for clearly it was not. A, C and D invent facts.\n\n**Bar trap:** stretching voluntary renunciation to any change in office.",
+      "caseIds": [
+        "case-0274"
+      ],
+      "source": {
+        "caseTitle": "Adormeo v. Commission on Elections",
+        "grNumber": "G.R. No. 147927",
+        "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
+        "part": "Recall victory and renunciation",
+        "excerpt": "Neither can respondent’s victory in the recall election be deemed a violation of Section 8, Article X of the Constitution as \"voluntary renunciation\" for clearly it is not."
       }
     }
   ]
