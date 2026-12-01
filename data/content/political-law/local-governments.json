@@ -1171,6 +1171,21 @@
       "ruling": "The petition was **granted** and the proviso **upheld**. Congress has plenary power over barangay terms and term limits; a limit already existed (including under Section 43(b) of the Local Government Code), so there was **no retroactive** application; there is **no vested right** to office; there was no equal protection or title violation.",
       "keyDoctrine": "The constitutional three-term limit does not by itself cover barangay officials, but Congress may impose it; Section 43(b) covered all local elective officials, and no one has a vested right to an elective office.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/nov2009/gr_186616_2009.html"
+    },
+    {
+      "id": "case-0272",
+      "status": "draft",
+      "name": "Borja v. Commission on Elections",
+      "grNumber": "G.R. No. 133495",
+      "year": 1998,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Jose Capco, elected vice mayor of Pateros in 1988, became mayor by operation of law in 1989 when the mayor died. He was elected mayor in 1992 and 1995. In 1998 a rival sought to disqualify him as running for a fourth consecutive term. The Commission's Second Division disqualified him, but the en banc reversed; he won and was proclaimed.",
+      "issue": "Does service as mayor by succession count as one term for the three-term limit?",
+      "ruling": "The petition was **dismissed**: Capco was **eligible**. The three-term limit counts terms to which an official was **elected** to the position **and** fully served; succession by operation of law is not counted. The Court illustrated with three situations (succession then resignation; suspension within an elected term; and succession followed by two elections).",
+      "keyDoctrine": "The local three-term limit applies only when the official has been elected three consecutive times to the same position and has fully served three consecutive terms.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html"
     }
   ],
   "questions": [
@@ -16990,6 +17005,207 @@
         "url": "https://lawphil.net/judjuris/juri2009/nov2009/gr_186616_2009.html",
         "part": "Test for nullifying a law",
         "excerpt": "To justify its nullification, the breach of the Constitution must be clear and unequivocal, not a doubtful or equivocal one, as every law enjoys a strong presumption of constitutionality."
+      }
+    },
+    {
+      "id": "q-2330",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A **vice mayor** becomes mayor by **operation of law** when the mayor dies, and serves the rest of that term. Does it count as one term as **mayor** for the **three-term limit**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The limit covers terms to which the official was **elected** to that position; service by **automatic succession** is not counted.",
+        "legalBasis": "**Borja v. COMELEC:** the text speaks of **elective** officials and the term \"for which he was elected\". The framers cared both about the **concentration of power** and the people's **freedom to choose**. Unlike Article VII, Section 4 for a Vice President who succeeds, Article X, Section 8 has **no** rule counting succession.",
+        "application": "The successor did not win that office at the polls.",
+        "conclusion": "The succession term does not count.\n\n**Bar trap:** borrowing the Vice President rule. The Court said the two differ."
+      },
+      "keyPoints": [
+        "Elected terms only",
+        "Two policies: limit power and free choice",
+        "No succession rule for local officials"
+      ],
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Main issue (succession and the three-term limit)",
+        "excerpt": "To recapitulate, the term limit for elective local officials must be taken to refer to the right to be elected as well as the right to serve in the same elective position. Consequently, it is not enough that an individual has served three consecutive terms in an elective local office, he must also have been elected to the same position for the same number of times before the disqualification can apply."
+      }
+    },
+    {
+      "id": "q-2331",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What **two conditions** must **concur** before the three-term limit bars a local official from running again for the same position?",
+      "suggestedAnswer": {
+        "answer": "(1) The official has been **elected** three **consecutive** times to the same position; **and** (2) has **fully served** three **consecutive** terms.",
+        "legalBasis": "**Borja v. COMELEC:** the limit refers to the right to be **elected** as well as to **serve** in the same position; missing either condition, the official may run.",
+        "application": "Having only one of them is not enough.",
+        "conclusion": "Both must be present.\n\n**Bar trap:** counting years in office alone, or elections alone."
+      },
+      "keyPoints": [
+        "Three consecutive elections",
+        "Three consecutive full terms served",
+        "Both must concur"
+      ],
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Two conditions of the limit",
+        "excerpt": "In both cases, the mayor is entitled to run for reelection because the two conditions for the application of the disqualification provisions have not concurred, namely, that the local official concerned has been elected three consecutive times and that he has fully served three consecutive terms. In the first case, even if the local official is considered to have served three full terms notwithstanding his resignation before the end of the first term, the fact remains that he has not been elected three times. In the second case, the local official has been elected three consecutive times, but he has not fully served three consecutive terms."
+      }
+    },
+    {
+      "id": "q-2332",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana, a **vice mayor**, became mayor when the mayor died, then **resigned** six months before the next election. She was then elected mayor **twice**. May she run for mayor again? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** She has been **elected** mayor only **twice**.",
+        "legalBasis": "**Borja v. COMELEC** (the Court's Case No. 1): she only **completed the deceased's** term, so she did not serve a term **for which she was elected**; the rule that voluntary renunciation does not interrupt service applies only to such a term. Even if she were treated as having served three full terms, she has **not been elected** three times.",
+        "application": "The two conditions do not concur.",
+        "conclusion": "She may run.\n\n**Bar trap:** applying the voluntary-renunciation rule to a successor's inherited term."
+      },
+      "keyPoints": [
+        "Succession term not hers by election",
+        "Renunciation rule not applicable to it",
+        "Elected only twice"
+      ],
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Successor who then resigns",
+        "excerpt": "Case No. 1. Suppose A is a vice-mayor who becomes mayor by reason of the death of the incumbent. Six months before the next election, he resigns and is twice elected thereafter. Can he run again for mayor in the next election? Yes, because although he has already first served as mayor by succession and subsequently resigned from office before the full term expired, he has not actually served three full terms in all for the purpose of applying the term limit. Under Art. X, §8, voluntary renunciation of the office is not considered as an interruption in the continuity of his service for the full term only if the term is one \"for which he was elected.\" Since A is only completing the service of the term for which the deceased and not he was elected, A cannot be considered to have completed one term. His resignation constitutes an interruption of the full term."
+      }
+    },
+    {
+      "id": "q-2333",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben was elected mayor **three times in a row**, but during his **first** term he was **suspended** for misconduct for a total of one year. Following Borja's own example, may he run again? Explain. (A later case in this app treats **preventive** suspension differently; see the note.)",
+      "suggestedAnswer": {
+        "answer": "On **Borja's** example (\"twice suspended for misconduct for a total of 1 year\"), **yes**, because he fully served only two terms.",
+        "legalBasis": "**Borja v. COMELEC** (Case No. 2): he was elected three consecutive times but had **not fully served** three consecutive terms.",
+        "application": "One condition was missing in the example.",
+        "conclusion": "That was the example's answer.\n\n**Bar trap:** **Aldovino v. COMELEC** (2009, in this app) later held that **preventive** suspension does **not** interrupt a term. Read the kind of suspension carefully."
+      },
+      "keyPoints": [
+        "Elected three times",
+        "Not fully served three terms in the example",
+        "Preventive suspension treated differently later"
+      ],
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Suspension within an elected term",
+        "excerpt": "Case No. 2. Suppose B is elected mayor and, during his first term, he is twice suspended for misconduct for a total of 1 year. If he is twice reelected after that, can he run for one more term in the next election? Yes, because he has served only two full terms successively."
+      }
+    },
+    {
+      "id": "q-2334",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Besides preventing the **monopoly of political power**, what other policy did Borja find in the three-term provision?",
+      "choices": {
+        "A": "Enhancing the people's freedom to choose who will govern them",
+        "B": "Reducing the cost of holding elections in small municipalities",
+        "C": "Ensuring that vice mayors are always promoted to mayor",
+        "D": "Allowing officials to serve any number of terms by succession"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The framers were as concerned with preserving the **freedom of choice** as with preventing monopolies; they rejected a **perpetual** ban. B, C and D are not stated.\n\n**Bar trap:** reading the limit as only anti-dynasty.",
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Policies behind the limit",
+        "excerpt": "First, to prevent the establishment of political dynasties is not the only policy embodied in the constitutional provision in question. The other policy is that of enhancing the freedom of choice of the people."
+      }
+    },
+    {
+      "id": "q-2335",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Why is a **Representative** who is **elected** to serve an **unexpired** term treated differently from a vice mayor who succeeds as mayor?",
+      "choices": {
+        "A": "The Representative is elected to the vacancy, so it is a term for which elected",
+        "B": "The Representative serves a longer term than a mayor ever could serve",
+        "C": "A Representative's term is not covered by any constitutional limit at all",
+        "D": "A Representative succeeds to the vacancy only by operation of the law"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** A Representative is **elected** to fill the vacancy, so the unexpired term is one **for which he was elected** and counts; the vice mayor succeeds **by operation of law**. B, C and D are wrong.\n\n**Bar trap:** assuming any unexpired term counts for anyone.",
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Representative who fills a vacancy",
+        "excerpt": "There is a difference, however, between the case of a vice-mayor and that of a member of the House of Representatives who succeeds another who dies, resigns, becomes incapacitated, or is removed from office. The vice-mayor succeeds to the mayorship by operation of law. On the other hand, the Representative is elected to fill the vacancy. In a real sense, therefore, such Representative serves a term for which he was elected. As the purpose of the constitutional provision is to limit the right to be elected and to serve in Congress, his service of the unexpired term is rightly counted as his first term."
+      }
+    },
+    {
+      "id": "q-2336",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What was a reason the Court gave for treating a **vice mayor** unlike a **Vice President** who succeeds?",
+      "choices": {
+        "A": "The vice mayor has distinct powers, and succession is only one of them",
+        "B": "The vice mayor is appointed by the mayor and serves at the mayor's will",
+        "C": "The vice mayor is elected mainly to take over the mayor's office",
+        "D": "The vice mayor can never legally succeed to the office of the mayor"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The vice mayor presides over the sanggunian and has **distinct powers**; succeeding is only one, and assuming the mayorship is more **chance than design**. The Vice President is elected primarily to succeed. B, C and D are wrong.\n\n**Bar trap:** equating the two successors.",
+      "caseIds": [
+        "case-0272"
+      ],
+      "source": {
+        "caseTitle": "Borja v. Commission on Elections",
+        "grNumber": "G.R. No. 133495",
+        "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
+        "part": "Why the vice mayor differs from the Vice President",
+        "excerpt": "This is not so in the case of the vice-mayor. Under the Local Government Code, he is the presiding officer of the sanggunian and he appoints all officials and employees of such local assembly. He has distinct powers and functions, succession to mayorship in the event of vacancy therein being only one of them. It cannot be said of him, as much as of the Vice-President in the event of a vacancy in the Presidency, that, in running for vice-mayor, he also seeks the mayorship. His assumption of the mayorship in the event of vacancy is more a matter of chance than of design. Hence, his service in that office should not be counted in the application of any term limit."
       }
     }
   ]
