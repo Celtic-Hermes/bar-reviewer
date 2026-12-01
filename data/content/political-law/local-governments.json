@@ -706,6 +706,21 @@
       "ruling": "**Yes. Affirmed.**\n\n(1) The case was an ordinary money claim, within the four-year period, with no laches, and did not need the municipality as a party.\n\n(2) The legality of the dismissal was already settled.\n\n(3) A dismissal **without investigation and justifiable cause** injured Nemenzo's rights; the mayor could **not hide behind official capacity** to shift the cost to the town.",
       "keyDoctrine": "A mayor who dismisses an eligible employee **without investigation or cause** is **personally liable** for the lost salary and cannot pass it to the municipality.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1968/sep1968/gr_l-20977_1968.html"
+    },
+    {
+      "id": "case-0241",
+      "status": "draft",
+      "name": "Gallego v. Verra",
+      "grNumber": "G.R. No. L-48641",
+      "year": 1941,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "facts": "**Pedro Gallego**, a native of **Abuyog, Leyte**, lost a race for mayor there and then worked at a government plantation in **Malaybalay, Bukidnon** (1938-1940). He **registered and voted** in Bukidnon and got a residence certificate there. His family stayed in Abuyog, where he had property, and he visited them; he did not take them to Bukidnon or accept offered housing or land. In 1940 he was elected mayor of Abuyog by nearly 800 votes. The lower courts voided his election for lack of residence.",
+      "issue": "Had Gallego lost his residence in Abuyog so that he lacked the one-year residence requirement?",
+      "ruling": "**No. The judgment was reversed.**\n\n(1) **Residence** means **domicile**: presence plus intention; a domicile of choice needs presence, intent to remain and intent to abandon the old one.\n\n(2) Gallego's stay was **temporary**, for work, with no intent to stay indefinitely; he **never lost** his domicile of origin.\n\n(3) The residence rule aims to exclude strangers; with weak contrary evidence and that purpose not defeated, the **will of the voters** should be respected.",
+      "keyDoctrine": "**Residence** in election law means **domicile**; registering and voting elsewhere while working temporarily does **not** by itself lose the domicile of origin, and doubtful cases respect the **will of the electorate**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html"
     }
   ],
   "questions": [
@@ -10285,6 +10300,212 @@
         "url": "https://lawphil.net/judjuris/juri1968/sep1968/gr_l-20977_1968.html",
         "part": "Opinion (earlier quo warranto)",
         "excerpt": "Referring to the petition for quo warranto which was instituted in this Court by appellee, and later dismissed & \"without prejudice to action if any, in the Court of First Instance,\" appellant says that appellee's failure to file such action constitutes a bar to the present one. Such action would be to contest the title to the office, and if it was not refiled in the Court of First Instance it was because there was no longer any need for it, since appellee had already been reinstated at the time his petition was dismissed by us."
+      }
+    },
+    {
+      "id": "q-2113",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "In election law, what does \"**residence**\" mean, and what must concur to acquire a **domicile of choice**? Explain.",
+      "suggestedAnswer": {
+        "answer": "\"Residence\" is synonymous with **domicile**: an intention to reside in a fixed place **plus personal presence** there, with conduct showing that intention. A domicile of choice needs (1) **bodily presence** in the new place, (2) an **intention to remain** there, and (3) an **intention to abandon** the old domicile.",
+        "legalBasis": "**Gallego v. Verra:** there must be both **animus manendi** and **animus non revertendi**, for an indefinite time; the change must be voluntary and the residence actual, with acts consistent with the purpose.",
+        "application": "Without intent to stay and to leave the old home for good, presence elsewhere changes nothing.",
+        "conclusion": "All three must concur.\n\n**Bar trap:** equating physical presence or a job elsewhere with a change of domicile."
+      },
+      "keyPoints": [
+        "Residence means domicile",
+        "Bodily presence",
+        "Animus manendi",
+        "Animus non revertendi",
+        "Voluntary and actual"
+      ],
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (residence and domicile)",
+        "excerpt": "The term \"residence\" as used in the election law is synonymous with \"domicile\" which imports not only intention to reside in a fixed place but also personal presence in that place, coupled with conduct indicative of such intention (Nuval vs. Guray, 52 Phil., 645). In order to acquire a domicile by choice, there must concur (1) residence or bodily presence in the new locality, (2) an intention to remain there, and (3) an intention to abandon the old domicile. In other words, there must be an animus non revertendi and an animus manendi. The purpose to remain in or at the domicile of choice must be for an indefinite period of time. The acts of the person must conform with his purpose. The change of residence must be voluntary; the residence at the place chosen for the domicile must be actual; and to the fact of residence there must be added the animus manendi."
+      }
+    },
+    {
+      "id": "q-2114",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A man defeated for mayor of his hometown takes a government job in another province for about two years. He **registers and votes** there and gets a residence certificate there. His family stays in the hometown, where he owns and buys land, and he visits them. He declines free housing and land offered at work. He then wins as mayor of the hometown.\n\nDid he lose his residence there? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** He kept his **domicile of origin**.",
+        "legalBasis": "**Gallego v. Verra:** the facts weighed heavily against loss, since he did not reside in the other place **intending to remain indefinitely and not return**. Registration there is at most **prima facie** evidence of residence, not conclusive (as in Larena v. Teves).",
+        "application": "His departure was temporary, to find work after his defeat; his family, property and visits show he meant to return.",
+        "conclusion": "His election stands.\n\n**Bar trap:** treating a voter registration and a vote elsewhere as conclusive proof of a new domicile."
+      },
+      "keyPoints": [
+        "Temporary departure for work",
+        "Family and property at home",
+        "Registration only prima facie",
+        "No intent to abandon"
+      ],
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (registering and voting elsewhere)",
+        "excerpt": "In the light of these principles, we are persuaded that the facts of this case weigh heavily against the theory that the petitioner had lost his residence or domicile in Abuyog. We believe he did not reside in Malaybalay with the intention of remaining there indefinitely and of not returning to Abuyog. He is a native of Abuyog. Notwithstanding his periodic absences from there previous to 1937, when he was employed as teacher in Samar, Agusan, and other municipalities of Leyte, he always returned there. In the year 1937 he resigned as a school teacher and presented his candidacy for the office of mayor of said municipality. His departure therefrom after his defeat in that election was temporary and only for purpose of looking for employment to make up for the financial drawback he had suffered as a result of his defeat at the polls. After he had found employment in Malaybalay, he did take his wife and children thereto. He bought the offer of a free house by the government. He bought a piece of land in Abuyog and did not avail himself of the offer of the Government of ten hectares of land within the chichona reservation in Malaybalay, where he worked as a nurseryman. During the short period of about two years he stayed in Malaybalay as a government employee, he visited his home town and his family no less than three times notwithstanding the great distance between the two places."
+      }
+    },
+    {
+      "id": "q-2115",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "What is the **purpose** of a residence qualification for local elective office, and how did the Court weigh the **will of the electorate** when the evidence of non-residence was weak?",
+      "suggestedAnswer": {
+        "answer": "The purpose is to exclude a **stranger or newcomer**, unacquainted with and not identified with the community. When the evidence of lack of residence is **weak or inconclusive** and the law's purpose would **not be thwarted** by upholding the right to office, the **will of the electorate** should be respected.",
+        "legalBasis": "**Gallego v. Verra:** the winner was a native who had run before, was away about two years without losing contact, did not intend to stay away, and won by nearly **800 votes** in a third-class town.",
+        "application": "Ousting him would serve no purpose of the law and defeat the voters.",
+        "conclusion": "Respect the electorate's choice in such a case.\n\n**Bar trap:** saying a large winning margin alone cures a lack of qualification. The Court relied on it only with weak evidence and no harm to the law's purpose."
+      },
+      "keyPoints": [
+        "Exclude strangers and newcomers",
+        "Weak or inconclusive evidence",
+        "Purpose not thwarted",
+        "Will of electorate respected"
+      ],
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (purpose of the residence rule; will of the electorate)",
+        "excerpt": "We might add that the manifest intent of the law in fixing a residence qualification is to exclude a stranger or newcomer, unacquainted with the conditions and needs of a community and not identified with the latter, from an elective office to serve that community; and when the evidence on the alleged lack of residence qualification is weak or inconclusive and it clearly appears, as in the instant case, that the purpose of the law would not be thwarted by upholding the right to the office, the will of the electorate should be respected. Petitioner is a native of Abuyog, had run for the same office of municipal mayor of said town in the election preceding the one in question, had only been absent therefrom for about two years without losing contact with his townspeople and without intention of remaining and residing indefinitely in the place of his employment; and he was elected with an overwhelming majority of nearly 800 votes in a third-class municipality. These considerations we cannot disregard without doing violence to the will of the people of said town."
+      }
+    },
+    {
+      "id": "q-2116",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Ben moves with his wife and children to another province, sells his hometown property, accepts a homestead offered there, and tells friends he will never return. Two years later he runs for mayor of his old hometown.\n\nApplying the Court's elements for a domicile of choice, did Ben likely change his domicile? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, on these facts the elements point to a **new domicile**.",
+        "legalBasis": "**Gallego v. Verra** requires bodily presence, intention to remain and intention to abandon the old domicile, with acts conforming to the purpose.",
+        "application": "Unlike the case, where the family stayed home, land was bought at home and offers of housing were declined, Ben moved his family, gave up property at home, accepted land and declared he would not return.",
+        "conclusion": "He likely lost the old domicile unless he reacquired it in time.\n\n**Bar trap:** assuming a person can never lose a domicile of origin. It can be lost when all the elements concur."
+      },
+      "keyPoints": [
+        "Presence",
+        "Intent to remain",
+        "Intent to abandon",
+        "Conduct consistent with intent"
+      ],
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (applying the test)",
+        "excerpt": "In order to acquire a domicile by choice, there must concur (1) residence or bodily presence in the new locality, (2) an intention to remain there, and (3) an intention to abandon the old domicile. In other words, there must be an animus non revertendi and an animus manendi. The purpose to remain in or at the domicile of choice must be for an indefinite period of time. The acts of the person must conform with his purpose."
+      }
+    },
+    {
+      "id": "q-2117",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "As used in the election law, \"residence\" is synonymous with",
+      "choices": {
+        "A": "citizenship",
+        "B": "domicile",
+        "C": "voter registration",
+        "D": "actual daily presence only"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It is synonymous with domicile, which imports intention plus presence. **A** is a different qualification. **C** is only prima facie evidence. **D** omits intention.\n\n**Bar trap:** presence alone is not residence in this sense.",
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (meaning of residence)",
+        "excerpt": "The term \"residence\" as used in the election law is synonymous with \"domicile\""
+      }
+    },
+    {
+      "id": "q-2118",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Which is **not** one of the three things that must concur to acquire a domicile by choice?",
+      "choices": {
+        "A": "Bodily presence in the new locality",
+        "B": "Intention to remain in the new place",
+        "C": "Ownership of a house in the new place",
+        "D": "Intention to abandon the old domicile"
+      },
+      "correct": "C",
+      "explanation": "**C is correct** because it is not an element. **A, B** and **D** are the three elements.\n\n**Bar trap:** property may be evidence of intent, but it is not required.",
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (elements)",
+        "excerpt": "In order to acquire a domicile by choice, there must concur (1) residence or bodily presence in the new locality, (2) an intention to remain there, and (3) an intention to abandon the old domicile."
+      }
+    },
+    {
+      "id": "q-2119",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "How did the Court rule on the mayor's election?",
+      "choices": {
+        "A": "It was void because he had voted in another province",
+        "B": "It was void for lack of one year's residence",
+        "C": "It was valid only because he had reacquired domicile",
+        "D": "It was upheld, since he never lost his hometown domicile"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The judgment ousting him was reversed. The Court found no need to decide whether he had reacquired residence. **A** and **B** were the lower courts' view.\n\n**Bar trap:** reacquisition was not decided.",
+      "caseIds": [
+        "case-0241"
+      ],
+      "source": {
+        "caseTitle": "Gallego v. Verra",
+        "grNumber": "G.R. No. L-48641",
+        "url": "https://lawphil.net/judjuris/juri1941/nov1941/gr_48641_1941.html",
+        "part": "Opinion (outcome)",
+        "excerpt": "But we do not deem it necessary to pass upon said contention in view of the conclusion we have reached that the petitioner did not lose his domicile of origin."
       }
     }
   ]
