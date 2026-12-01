@@ -751,6 +751,21 @@
       "ruling": "**No. Affirmed.**\n\n(1) Leaving to study, work or do business does **not** abandon the residence of origin; domicile depends on **intention**, and whoever alleges loss must prove it by **preponderance**.\n\n(2) **Registering to vote elsewhere** is not enough; the intent to return remains unless positively disproved.\n\n(3) The rule applies to **provincial** as well as municipal officials; the earlier case relied on involved an **admission** of abandonment.\n\n(An irregular designation of the appellate division did not affect its jurisdiction.)",
       "keyDoctrine": "Work and **voter registration elsewhere** do not by themselves lose one's **domicile of origin**; abandonment needs **positive proof**, and the rule covers provincial officials too.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1954/dec1954/gr_l-7068_1954.html"
+    },
+    {
+      "id": "case-0244",
+      "status": "draft",
+      "name": "Frivaldo v. Commission on Elections",
+      "grNumber": "G.R. No. 120295",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "facts": "Juan Frivaldo, who had become a US citizen and had twice been ruled disqualified as a non-Filipino, ran again for governor of Sorsogon in 1995 and got the most votes over Raul Lee. The Commission on Elections had ruled him disqualified for lack of citizenship. He had applied for repatriation under P.D. No. 725 on August 17, 1994, and took his oath of allegiance at 2:00 p.m. on June 30, 1995, the day the term began; Lee was proclaimed that evening. The Commission later annulled Lee's proclamation and ordered Frivaldo proclaimed. The cases (G.R. Nos. 120295 and 123755) were decided together.",
+      "issue": "When must an elective official possess Filipino citizenship; was Frivaldo's repatriation valid and when did it take effect; and could Lee, the second placer, be proclaimed?",
+      "ruling": "Both petitions were **dismissed**. Citizenship is needed at the latest **at proclamation and at the start of the term**. P.D. No. 725 was still in force, the repatriation was valid and, in Frivaldo's unique situation, **retroacted to the date of his application**, which also validated his voter registration. Lack of citizenship is **not a continuing disqualification**; the Commission could annul Lee's proclamation, and Lee, as **second placer**, could not be proclaimed. The ruling was decided in 1996 under the laws then in force; one Justice dissented, some concurred only in the result, and two took no part.",
+      "keyDoctrine": "The citizenship qualification of an elective local official is reckoned at the latest at proclamation and the start of the term, because its purpose is that no alien shall govern. A defeated candidate does not win just because the one with the most votes is ineligible.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html"
     }
   ],
   "questions": [
@@ -10942,6 +10957,207 @@
         "url": "https://lawphil.net/judjuris/juri1954/dec1954/gr_l-7068_1954.html",
         "part": "Outcome",
         "excerpt": "Upon the authority of cases decided by this Court, we are of the opinion and so hold that on the evidence found by the Court of Appeals, the respondent has not lost his residence of origin."
+      }
+    },
+    {
+      "id": "q-2134",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Must a candidate for governor already be a **Filipino citizen** when he files his certificate of candidacy or on election day? Explain, with the reason the Court gave.",
+      "suggestedAnswer": {
+        "answer": "**No.** Under the Local Government Code as applied in Frivaldo, it is enough that the elective official is a citizen **at the latest when proclaimed and at the start of the term**.",
+        "legalBasis": "**Frivaldo v. COMELEC:** Section 39 sets no date for citizenship, unlike residence and age. The purpose of the requirement is that **no alien shall govern**, and an official begins to govern only upon **proclamation** and when the term begins. Section 39(a) speaks of qualifications of elective officials.",
+        "application": "A person who reacquires citizenship on the day the term begins, before proclamation, is no longer an alien when he starts to govern.",
+        "conclusion": "Citizenship is indispensable, but the reckoning point is proclamation and the start of the term.\n\n**Bar trap:** treating citizenship like residence or age, which the law ties to election day. The Court also treated being a **registered voter** as a separate item."
+      },
+      "keyPoints": [
+        "Law gives no date for citizenship",
+        "Purpose: no alien shall govern",
+        "Reckoned at proclamation and start of term"
+      ],
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "First issue (when citizenship must exist)",
+        "excerpt": "From the above, it will be noted that the law does not specify any particular date or time when the candidate must possess citizenship, unlike that for residence (which must consist of at least one year's residency immediately preceding the day of election) and age (at least twenty three years of age on election day). … Philippine citizenship is an indispensable requirement for holding an elective public office, and the purpose of the citizenship qualification is none other than to ensure that no alien, i.e., no person owing allegiance to another nation, shall govern our people and our country or a unit of territory thereof. Now, an official begins to govern or to discharge his functions only upon his proclamation and on the day the law mandates his term of office to begin."
+      }
+    },
+    {
+      "id": "q-2135",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "The candidate who got the most votes for governor turns out to be ineligible. May the candidate with the **second highest** votes be proclaimed instead? Explain the general rule and the exception discussed.",
+      "suggestedAnswer": {
+        "answer": "**As a rule, no.** The second placer is not the people's choice. The exception discussed applies only if the voters, **fully aware in fact and in law** of the disqualification, so that it was **notorious**, still voted for the ineligible candidate.",
+        "legalBasis": "**Frivaldo v. COMELEC**, quoting **Labo v. COMELEC:** the ineligibility of the candidate with the most votes does **not** entitle the next in rank to be declared elected; a minority or defeated candidate cannot be deemed elected.",
+        "application": "There was no sufficient evidence that Sorsogon's voters knew and deliberately wasted their ballots, and the earlier cancellation was not final on election day.",
+        "conclusion": "Lee could not be proclaimed.\n\n**Bar trap:** applying the notoriety exception just because the winner's problem was publicly argued. Awareness must be shown."
+      },
+      "keyPoints": [
+        "Second placer is not elected",
+        "Exception: voters aware in fact and in law (notoriety)",
+        "Exception not proved here"
+      ],
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "Fourth issue (second placer)",
+        "excerpt": "The rule, therefore, is: the ineligibility of a candidate receiving majority votes does not entitle the eligible candidate receiving the next highest number of votes to be declared elected. A minority or defeated candidate cannot be deemed elected to the office."
+      }
+    },
+    {
+      "id": "q-2136",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Ana won the race for **mayor**. She had lost her Filipino citizenship years before, and her application to be repatriated was granted when she took her **oath of allegiance** on the morning her term was to begin, hours **before** she was proclaimed. Her losing rival says she is disqualified because she was not a citizen **on election day**. Applying Frivaldo, is the rival correct?",
+      "suggestedAnswer": {
+        "answer": "**No**, on the citizenship ground. Under Frivaldo, citizenship is needed **at the latest** when she is proclaimed and when her term starts.",
+        "legalBasis": "**Frivaldo v. COMELEC:** the Local Government Code fixes no date for the citizenship qualification. Its purpose, that no alien shall govern, is met if the official is a citizen when she **begins to govern**. The other qualifications, such as residence and age, keep their own reckoning points.",
+        "application": "Ana was a citizen before proclamation and from the start of the term. (The case also gave retroactive effect to that repatriation, a point tied to P.D. No. 725 and its own facts.)",
+        "conclusion": "Her citizenship does not disqualify her.\n\n**Bar trap:** reading the ruling to excuse every qualification until proclamation. It decided **citizenship**."
+      },
+      "keyPoints": [
+        "Citizenship reckoned at proclamation and start of term",
+        "Purpose of the requirement is met",
+        "Other qualifications keep their own dates"
+      ],
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "First issue (citizenship at start of term)",
+        "excerpt": "Since Frivaldo re-assumed his citizenship on June 30, 1995 -- the very day the term of office of governor (and other elective officials) began -- he was therefore already qualified to be proclaimed, to hold such office and to discharge the functions and responsibilities thereof as of said date. In short, at that time, he was already qualified to govern his native Sorsogon."
+      }
+    },
+    {
+      "id": "q-2137",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Ben is a **registered voter** of the province where he is running for governor, but he has **never actually voted** there. His rival argues that he lacks the voter qualification. Is the rival correct? Reason briefly.",
+      "suggestedAnswer": {
+        "answer": "**No.** What the law requires is **registration** in the area, not actual voting.",
+        "legalBasis": "**Frivaldo v. COMELEC:** the Local Government Code requires an elective official to be a **registered voter**; it does not require him to vote. The purpose is to ensure that the prospective official is registered **in the area he seeks to govern** and not anywhere else.",
+        "application": "Ben is registered in the province he seeks to govern.",
+        "conclusion": "The challenge fails on this ground.\n\n**Bar trap:** confusing voting with registration, or accepting registration in some other place. The registration must be in the area to be governed."
+      },
+      "keyPoints": [
+        "Registration, not voting, is the core",
+        "Must be in the area he seeks to govern",
+        "Voter requirement is separate from citizenship"
+      ],
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "First issue (registered voter requirement)",
+        "excerpt": "It should be emphasized that the Local Government Code requires an elective official to be a registered voter. It does not require him to vote actually. Hence, registration -- not the actual voting -- is the core of this \"qualification\". In other words, the law's purpose in this second requirement is to ensure that the prospective official is actually registered in the area he seeks to govern -- and not anywhere else."
+      }
+    },
+    {
+      "id": "q-2138",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "The Court had earlier ruled that a candidate was not a Filipino, which disqualified him for the 1988 and 1992 elections. How did Frivaldo treat those rulings for the **1995** election?",
+      "choices": {
+        "A": "They did not bar him for good, since citizenship may later be reacquired or lost",
+        "B": "They barred him for good from running for any elective office in the country",
+        "C": "They were void because they were issued before he applied for repatriation",
+        "D": "They bound the voters of the province but not the Commission on Elections"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The earlier rulings stayed final for 1988 and 1992, but a decision on citizenship does not govern a person's **future** status with finality; it is generally not res judicata. B was the argument rejected, C and D have no basis in the decision.\n\n**Bar trap:** treating a citizenship ruling as a lifetime disqualification.",
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "Second issue (citizenship rulings and later elections)",
+        "excerpt": "Indeed, decisions declaring the acquisition or denial of citizenship cannot govern a person's future status with finality. This is because a person may subsequently reacquire, or for that matter lose, his citizenship under any of the modes recognized by law for the purpose."
+      }
+    },
+    {
+      "id": "q-2139",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Six days after his rival was proclaimed, a candidate asked the Commission on Elections to **annul the proclamation**. Under Frivaldo, may the Commission take the case?",
+      "choices": {
+        "A": "No, since only an election protest in the regular courts is left after proclamation",
+        "B": "Yes, it may hear such a petition, which here was filed within ten days of proclamation",
+        "C": "No, since every challenge had to be filed within five days of the proclamation",
+        "D": "Yes, but only if the proclaimed candidate had not yet taken his oath of office"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court recognized the Commission's authority to hear petitions to **annul proclamations**; the petition, filed six days after proclamation, was within the ten-day period in the ruling it quoted. A and C repeat the rejected argument; D adds a condition the Court did not set.\n\n**Bar trap:** assuming proclamation ends the Commission's power.",
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "Third issue (annulment of proclamation)",
+        "excerpt": "suffice it to say that this Court has invariably recognized the Commission's authority to hear and decide petitions for annulment of proclamations -- of which SPC No. 95-317 obviously is one. … The Court however cautioned that such power to annul a proclamation must \"be done within ten (10) days following the proclamation.\" Inasmuch as Frivaldo's petition was filed only six (6) days after Lee's proclamation, there is no question that the Comelec correctly acquired jurisdiction over the same."
+      }
+    },
+    {
+      "id": "q-2140",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A petition to cancel a certificate of candidacy was decided by the Commission **after** the period in Section 78 of the Omnibus Election Code (not later than fifteen days before the election). What did Frivaldo hold about that period?",
+      "choices": {
+        "A": "It is mandatory, so a decision made after it is void and must be set aside",
+        "B": "It is mandatory, but the delay is cured if the candidate then loses the race",
+        "C": "It is directory, as the Commission may try disqualification cases after elections",
+        "D": "It is directory only when the Supreme Court has not issued a restraining order"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court called Section 78 **merely directory** on the period to decide, because Section 6 of R.A. No. 6646 lets the Commission try and decide disqualification petitions even **after** the elections. The Court distinguished the separate period to **file** a petition. A, B and D are not what it held.\n\n**Bar trap:** mixing up the period to file with the period to decide.",
+      "caseIds": [
+        "case-0244"
+      ],
+      "source": {
+        "caseTitle": "Frivaldo v. Commission on Elections",
+        "grNumber": "G.R. No. 120295",
+        "url": "https://lawphil.net/judjuris/juri1996/jun1996/gr_120295_1996.html",
+        "part": "Fifth issue (period to decide)",
+        "excerpt": "At any rate, it is obvious that Section 78 is merely directory as Section 6 of R.A. No. 6646 authorizes the Commission to try and decide petitions for disqualifications even after the elections, thus:"
       }
     }
   ]
