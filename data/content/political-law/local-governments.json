@@ -496,6 +496,21 @@
       "ruling": "**Petition granted; the town was absolved.**\n\n(1) **Suability** depends on consent, **liability** on law and facts. Municipalities are suable by charter but generally **not liable** for torts in **governmental** functions.\n\n(2) The driver was presumed to be doing official duty; **road maintenance** is **governmental**.\n\n(3) Not resolving non-suability was not grave abuse, but holding the town liable **exceeded jurisdiction**.\n\n(The ruling applied the law as it stood for a 1965 accident.)",
       "keyDoctrine": "A municipality, though **suable**, is **not liable** for torts of employees performing **governmental** functions; the **governmental-proprietary** test decides liability.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html"
+    },
+    {
+      "id": "case-0227",
+      "status": "draft",
+      "name": "Sps. Jayme v. Apostol",
+      "grNumber": "G.R. No. 163609",
+      "year": 2008,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "facts": "In 1989 **Mayor Miguel** of Koronadal was being driven to the airport by **Fidel Lozano**, a **municipal driver** assigned to him, in a pick-up registered to another person. The pick-up hit **Marvin Jayme**, a minor crossing the national highway in Polomolok; he died six days later. His parents sued. The trial court held the driver, the registered owner and the **mayor** liable and found the **municipality** immune. The Court of Appeals absolved the mayor.",
+      "issue": "May the mayor be held solidarily liable for the negligence of the driver assigned to him?",
+      "ruling": "**No. Petition denied.**\n\nVicarious liability under **Art. 2180** needs an **employer-employee** relationship, which the **four-fold test** placed with the **municipality**; assigning the driver to the mayor did not change it. Giving directions does not make a passenger the employer, and a subordinate's negligence is **not imputed** to a superior employee unless the superior **cooperated, directed or encouraged** the act. The mayor was a **mere passenger**. Only the **driver, the employer and the registered owner** were liable; the municipality was immune as engaged in governmental functions.",
+      "keyDoctrine": "A **public official** is **not vicariously liable** for a subordinate driver's negligence merely as a superior or passenger; liability under Art. 2180 needs an **employer** relationship (exception: the official cooperated, directed or encouraged the act).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html"
     }
   ],
   "questions": [
@@ -7227,6 +7242,211 @@
         "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
         "part": "Opinion (agency of the State)",
         "excerpt": "Municipal corporations, for example, like provinces and cities, are agencies of the State when they are engaged in governmental functions and therefore should enjoy the sovereign immunity from suit. Nevertheless, they are subject to suit even in the performance of such functions because their charter provided that they can sue and be sued."
+      }
+    },
+    {
+      "id": "q-2015",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "What is **vicarious liability** under Article 2180 of the Civil Code, and what must be established to hold an **employer** liable for an employee's act?",
+      "suggestedAnswer": {
+        "answer": "Liability not only for one's own quasi-delict but for those of persons one is responsible for. For an employer: (1) the employee was **chosen** by the employer personally or through another; (2) the service is rendered under **orders** the employer may give at all times; and (3) the illicit act was **on the occasion or by reason of** the entrusted functions. The employment relationship must be **proved** by preponderance of evidence; it cannot be assumed.",
+        "legalBasis": "**Art. 2180; Sps. Jayme v. Apostol.** The existence of employment is tested by the **four-fold test**: selection, payment of wages, **control** of the method of work, and power of suspension or dismissal.",
+        "application": "The plaintiff carries the burden; the defendant need only deny.",
+        "conclusion": "Prove the relationship and the connection to the functions.\n\n**Bar trap:** assuming employment from the fact that one person was giving orders to another."
+      },
+      "keyPoints": [
+        "Art. 2180",
+        "Three requisites",
+        "Must be proved, not assumed",
+        "Four-fold test"
+      ],
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "Vicarious liability requisites",
+        "excerpt": "Article 2180 of the Civil Code provides that a person is not only liable for one's own quasi-delictual acts, but also for those persons for whom one is responsible for. This liability is popularly known as vicarious or imputed liability. To sustain claims against employers for the acts of their employees, the following requisites must be established: (1) That the employee was chosen by the employer personally or through another; (2) That the service to be rendered in accordance with orders which the employer has the authority to give at all times; and (3) That the illicit act of the employee was on the occasion or by reason of the functions entrusted to him. … Furthermore, the employer-employee relationship cannot be assumed. It is incumbent upon the plaintiff to prove the relationship by preponderant evidence. … To determine the existence of an employment relationship, We rely on the four-fold test. This involves: (1) the employer's power of selection; (2) payment of wages or other remuneration; (3) the employer's right to control the method of doing the work; and (4) the employer's right of suspension or dismissal."
+      }
+    },
+    {
+      "id": "q-2016",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A town driver, assigned to the mayor, is driving the mayor to the airport in a borrowed pick-up when it hits and kills a child. The town is the driver's employer. The parents sue the **mayor** as the driver's superior with control over him.\n\nIs the mayor vicariously liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Sps. Jayme v. Apostol:** the **town** remains the employer even though the driver was assigned to the mayor, since control over a loaned employee subsists. Giving directions does not make a passenger the employer or give the control that makes one an employer. Negligence of a subordinate is **not imputed to a superior** employee, only to the master; a public official is not vicariously liable for subordinates unless the official **cooperated** in, **directed** or **encouraged** the act. The driver's duty cannot be delegated, and a passenger's failure to warn does not make the passenger liable.",
+        "application": "The mayor was neither employer nor registered owner, only a passenger.",
+        "conclusion": "The mayor is not liable.\n\n**Bar trap:** holding the highest official in the vehicle liable simply for being the superior."
+      },
+      "keyPoints": [
+        "Town remains employer",
+        "Loaned employee",
+        "No imputation to superior fellow employee",
+        "Exception: cooperate, direct or encourage",
+        "Passenger not liable"
+      ],
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "The mayor in the pick-up",
+        "excerpt": "Applying the foregoing test, the CA correctly held that it was the Municipality of Koronadal which was the lawful employer of Lozano at the time of the accident. It is uncontested that Lozano was employed as a driver by the municipality. That he was subsequently assigned to Mayor Miguel during the time of the accident is of no moment. This Court has, on several occasions, held that an employer-employee relationship still exists even if the employee was loaned by the employer to another person or entity because control over the employee subsists. In the case under review, the Municipality of Koronadal remains to be Lozano's employer notwithstanding Lozano's assignment to Mayor Miguel. … In Swanson v. McQuown, a case involving a military officer who happened to be riding in a car driven by a subordinate later involved in an accident, the Colorado Supreme Court adhered to the general rule that a public official is not liable for the wrongful acts of his subordinates on a vicarious basis since the relationship is not a true master-servant situation. The court went on to rule that the only exception is when they cooperate in the act complained of, or direct or encourage it. … In the case at bar, Mayor Miguel was neither Lozano's employer nor the vehicle's registered owner. There existed no causal relationship between him and Lozano or the vehicle used that will make him accountable for Marvin's death. Mayor Miguel was a mere passenger at the time of the accident."
+      }
+    },
+    {
+      "id": "q-2017",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "In a death caused by the negligent operation of a vehicle, who are liable to third persons according to this case? Why can the registered owner be liable even if someone else actually owns the vehicle?",
+      "suggestedAnswer": {
+        "answer": "Only the **negligent driver**, the driver's **employer** and the **registered owner**.",
+        "legalBasis": "**Sps. Jayme v. Apostol:** the **operator of record** continues to be the operator as to the public and third persons and is **directly and primarily** responsible; the registered owner is jointly and severally liable with the driver.",
+        "application": "As to the public, registration fixes who answers, regardless of private arrangements about actual ownership.",
+        "conclusion": "Driver, employer and registered owner.\n\n**Bar trap:** adding anyone who happened to be in the vehicle."
+      },
+      "keyPoints": [
+        "Driver, employer, registered owner",
+        "Registered owner solidarily with driver",
+        "Operator of record directly and primarily responsible"
+      ],
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "Who answers to the victim",
+        "excerpt": "Settled is the rule that the registered owner of a vehicle is jointly and severally liable with the driver for damages incurred by passengers and third persons as a consequence of injuries or death sustained in the operation of said vehicles. Regardless of who the actual owner of the vehicle is, the operator of record continues to be the operator of the vehicle as regards the public and third persons, and as such is directly and primarily responsible for the consequences incident (sic) to its operation … The law on the matter is clear: only the negligent driver, the driver's employer, and the registered owner of the vehicle are liable for the death of a third person resulting from the negligent operation of the vehicle."
+      }
+    },
+    {
+      "id": "q-2018",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "The negligent driver in this case was the municipality's employee. Why could the parents not recover from the municipality, as the Supreme Court explained, citing an earlier case?",
+      "suggestedAnswer": {
+        "answer": "The municipality was an **agency of the State engaged in governmental functions** and so **immune**; municipal corporations, though suable by charter, are generally **not liable** for torts committed in governmental functions, only in **proprietary** ones or in exceptions recognized by law.",
+        "legalBasis": "**Sps. Jayme v. Apostol,** quoting **Municipality of San Fernando v. Firme.** (This applied the law to a 1989 accident; check how later law, including Section 24 of the 1991 Local Government Code, may apply to other facts.)",
+        "application": "The suit's permission only lets the claimant try to prove the municipality was not acting governmentally or that an exception applies.",
+        "conclusion": "No recovery from the town on this basis.\n\n**Bar trap:** finding the town liable because its employment of the driver was proved. Employment is not enough if the function was governmental."
+      },
+      "keyPoints": [
+        "Governmental function immunity",
+        "Suable but not liable",
+        "Liable only in proprietary or exceptions",
+        "San Fernando v. Firme"
+      ],
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "The municipality's immunity",
+        "excerpt": "As correctly held by the trial court, the true and lawful employer of Lozano is the Municipality of Koronadal. Unfortunately for Spouses Jayme, the municipality may not be sued because it is an agency of the State engaged in governmental functions and, hence, immune from suit. This immunity is illustrated in Municipality of San Fernando, La Union v. Firme, where this Court held: It has already been remarked that municipal corporations are suable because their charters grant them the competence to sue and be sued. Nevertheless, they are generally not liable for torts committed by them in the discharge of governmental functions and can only be held answerable only if it can be shown that they were acting in proprietary capacity. In permitting such entities to be sued, the State merely gives the claimant the right to show that the defendant was not acting in governmental capacity when the injury was committed or that the case comes under the exceptions recognized by law. Failing this, the claimant cannot recover."
+      }
+    },
+    {
+      "id": "q-2019",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Which is **not** part of the four-fold test of employment?",
+      "choices": {
+        "A": "The power to select the employee",
+        "B": "The payment of wages or remuneration",
+        "C": "The right to control the method of work",
+        "D": "The employee's ownership of the vehicle used"
+      },
+      "correct": "D",
+      "explanation": "**D is correct** because it is not part of the test. The test covers selection, wages, control of the method of work and the power to suspend or dismiss. **A, B** and **C** are parts of it.\n\n**Bar trap:** ownership of equipment is not an element of this test.",
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "Four-fold test",
+        "excerpt": "To determine the existence of an employment relationship, We rely on the four-fold test. This involves: (1) the employer's power of selection; (2) payment of wages or other remuneration; (3) the employer's right to control the method of doing the work; and (4) the employer's right of suspension or dismissal."
+      }
+    },
+    {
+      "id": "q-2020",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "When an employee is lent by the employer to another person or office, who remains the employer, as a rule in this case?",
+      "choices": {
+        "A": "The borrower, who gives the day-to-day instructions",
+        "B": "The original employer, because its control subsists",
+        "C": "Both equally, as joint employers in every case",
+        "D": "Neither, until the borrower pays the wages"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The relationship still exists with the original employer because control subsists. **A** confuses instructions with employment. **C** and **D** are not the rule.\n\n**Bar trap:** who gives directions is not decisive.",
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "Loaned employee",
+        "excerpt": "That he was subsequently assigned to Mayor Miguel during the time of the accident is of no moment. This Court has, on several occasions, held that an employer-employee relationship still exists even if the employee was loaned by the employer to another person or entity because control over the employee subsists."
+      }
+    },
+    {
+      "id": "q-2021",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "How did the Court rule on the parents' petition to hold the mayor liable?",
+      "choices": {
+        "A": "Denied it, affirming the dismissal of the complaint against him",
+        "B": "Granted it, holding him solidarily liable with the driver",
+        "C": "Granted it, but only for moral damages",
+        "D": "Remanded it to prove the mayor's control"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition was denied and the appellate decision affirmed. **B, C** and **D** are not what happened.\n\n**Bar trap:** sympathy cannot extend liability beyond the law.",
+      "caseIds": [
+        "case-0227"
+      ],
+      "source": {
+        "caseTitle": "Sps. Jayme v. Apostol",
+        "grNumber": "G.R. No. 163609",
+        "url": "https://lawphil.net/judjuris/juri2008/nov2008/gr_163609_2008.html",
+        "part": "Disposition",
+        "excerpt": "WHEREFORE, the petition is DENIED and the appealed Decision AFFIRMED."
       }
     }
   ]
