@@ -1096,6 +1096,21 @@
       "ruling": "The petition was **dismissed**. The voter's petition was a **timely petition for disqualification**; intervention was proper. Having reacquired citizenship without the **sworn renunciation**, Chua was a **dual citizen** disqualified, her certificate void. The Court held the **next highest eligible** candidate, Bacani, entitled to the seat, not succession. **Later change:** Mangudadatu v. COMELEC (2025) abandoned proclaiming the next in rank in favor of succession.",
       "keyDoctrine": "A reacquired citizen seeking office must make a personal and sworn renunciation of foreign citizenship, separate from the oath of allegiance. Chua's holding on who takes the seat was later abandoned in Mangudadatu (2025).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/apr2016/gr_216607_2016.html"
+    },
+    {
+      "id": "case-0267",
+      "status": "draft",
+      "name": "Labao v. Commission on Elections",
+      "grNumber": "G.R. No. 212615",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Leodegario Labao Jr. was charged with murdering the vice mayor of Mambusao, Capiz; an arrest warrant issued on April 10, 2013. Police failed to arrest him at a hospital on April 14. A petition sought to disqualify him as a fugitive from justice. He won the May 2013 election for mayor and was proclaimed; he later assumed office and joined proceedings, and the charge was eventually dismissed. The Commission on Elections disqualified him and applied succession; the second placer, Sharon Martinez-Martelino, sought to be proclaimed. The two cases (G.R. Nos. 212615 and 212989) were decided together.",
+      "issue": "Was the disqualification case a pre-proclamation controversy, and was Labao a fugitive from justice disqualified from running?",
+      "ruling": "Labao's petition was **granted**; the second placer's was **dismissed** as moot. The case was a **disqualification** petition, not a pre-proclamation controversy. Between the charge and election day, the evidence did **not** show **intent to evade**: missing him at the hospital was not enough, there was no proof of hiding or search efforts, and his later conduct pointed the other way.",
+      "keyDoctrine": "A fugitive from justice must be shown to have fled to avoid prosecution or punishment; a missed arrest, without substantial proof of intent to evade, is not enough.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html"
     }
   ],
   "questions": [
@@ -15910,6 +15925,207 @@
         "url": "https://lawphil.net/judjuris/juri2016/apr2016/gr_216607_2016.html",
         "part": "Loss and reacquisition of citizenship",
         "excerpt": "Petitioner was born to Filipino parents in 1967, which makes her a natural-born Filipino under the 1935 Constitution. Ten years later, on December 7, 1977, petitioner became a naturalized American. Hence, she lost her Filipino citizenship pursuant to Section 1 of Commonwealth Act No. 63. It was on September 21, 2011 when petitioner took an Oath of Allegiance to the Republic of the Philippines, thus reacquiring her Filipino citizenship."
+      }
+    },
+    {
+      "id": "q-2295",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "After being proclaimed mayor, a candidate argued that a pending **disqualification** case was a **pre-proclamation controversy** that should be dismissed. Why was this wrong? Explain.",
+      "suggestedAnswer": {
+        "answer": "The case was a **petition for disqualification** under Section 40, which has **nothing to do** with the matters that make up a pre-proclamation controversy.",
+        "legalBasis": "**Labao v. COMELEC:** a pre-proclamation controversy concerns the **proceedings of the board of canvassers** or the preparation, transmission, receipt, custody and appreciation of **election returns** (Sections 241 and 233 to 236, Omnibus Election Code); the issues in Section 243 are **restrictive and exclusive** (**Suhuri**).",
+        "application": "A claim that a candidate is a fugitive concerns none of those.",
+        "conclusion": "Proclamation did not make the disqualification case a pre-proclamation one.\n\n**Bar trap:** dismissing every pending case after proclamation as pre-proclamation."
+      },
+      "keyPoints": [
+        "Pre-proclamation: canvass and returns only",
+        "Section 243 list exclusive",
+        "Disqualification is different"
+      ],
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Disqualification is not a pre-proclamation controversy",
+        "excerpt": "From the foregoing provisions of the OEC, it is quite clear that the petition for disqualification filed by Ludovico docketed as SPA Case No, 13-294 (DC) in no way qualifies as a pre-proclamation controversy, having absolutely nothing to do with any matter or ground pertaining to or affecting the proceedings of the board of canvassers or any matter raised under Sections 233, 234, 235 and 236 in relation to the preparation, transmission, receipt, custody and appreciation of the election returns. … In Suhuri v. Commission on Elections,this Court held that the above \"enumeration is restrictive and exclusive."
+      }
+    },
+    {
+      "id": "q-2296",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A mayoral candidate was charged with murder weeks before election day, and a court dismissed the charge **a year after** the elections. For the **fugitive from justice** disqualification, what period matters and what must be proved? Explain.",
+      "suggestedAnswer": {
+        "answer": "What matters is whether he was a fugitive **from the filing of the charge until election day**, and **intent to evade** must be proved by **substantial** evidence.",
+        "legalBasis": "**Labao v. COMELEC**, following **Rodriguez:** the term includes those who, after being charged, **flee to avoid prosecution**; intent to evade is the compelling factor. The later **dismissal** did not by itself decide the case.",
+        "application": "The question is about his conduct in the candidacy period.",
+        "conclusion": "The later dismissal is not the test.\n\n**Bar trap:** relying on the dismissal a year later, or on the mere pendency of the charge."
+      },
+      "keyPoints": [
+        "Reckon from the charge to election day",
+        "Intent to evade required",
+        "Later dismissal not decisive"
+      ],
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Relevant period and intent to evade",
+        "excerpt": "Labao, Jr. relies much on the fact that, on May 21, 2014, one year after the conduct of the elections, the RTC had already dismissed the murder charge against him. But what matters in the resolution of the present cases is whether or not during the period starting from the time the Information for murder filed on April 10, 2013 until the day of the election, on May 13, 2013, Labao, Jr. can be considered a fugitive from justice, and, hence, disqualified to run for the position of Mayor ofMambusao, Capiz. Based on settled jurisprudence, the term \"'fugitive from justice' includes not only those who flee after conviction to avoid punishment but likewise those who, after being charged, flee to avoid prosecution."
+      }
+    },
+    {
+      "id": "q-2297",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Police tried to arrest **Ana**, a mayoral candidate charged with a crime, at a hospital where she was a patient, but she had **left before they could serve** the warrant. There is no proof of any police search afterwards or that she hid or left town; she later **took her oath, served as mayor**, and **took part in the cases** against her. On these facts, is the intent to evade shown? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No**, on these facts, as in Labao, the evidence is **not sufficient**.",
+        "legalBasis": "**Labao v. COMELEC:** being missed when a warrant was served was not substantial evidence by itself; there was no proof the person **tried to hide** or left to avoid arrest, nor of **efforts to locate**, while assuming office and joining the proceedings pointed the other way. A **special power of attorney** to a spouse was not shown to be for evading arrest.",
+        "application": "Ana's later presence and participation fit the same pattern.",
+        "conclusion": "She is not shown to be a fugitive from justice.\n\n**Bar trap:** inferring evasion from a single missed arrest."
+      },
+      "keyPoints": [
+        "Missed arrest not enough",
+        "No proof of hiding or search efforts",
+        "Participation and assumption count"
+      ],
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Evidence of evasion (application)",
+        "excerpt": "Such intent in these cases has not been established by the evidence on record. The COMELEC anchored its finding that Labao, Jr. was a fugitive from justice from the fact that he was missed at the hospital when the warrant for his arrest was being served. No other substantial evidence was presented to prove that Labao, Jr, tried to hide from the authorities or that he left Mambusao, Capiz to avoid being arrested and prosecuted. On the part of Labao, Jr., he was able to show his presence in Mambusao, and his desire to participate in the proceedings before the DOJ and the RTC, by citing the following circumstances: 1. He took his Oath of Office as Municipal Mayor of Mambusao, Capiz, per the Panunumpa sa Katungkulan dated 25 June 2013. 2. He assumed office as Municipal Mayor of Mambusao, Capiz per the DILG Certification dated 30 June 2013. 3. He served as Municipal Mayor and received his salary for the period from 1-3 July 2013, per certification by the Administrative Officer of the Request and Disbursement Voucher dated 3 October 2013. 4. He filed a Petition for Review before the DOJ which he verified on April 10, 2013, which led to the issuance of the \"Baraan Resolution\" dated 15 July 2013, resulting in the directive to exclude him in the criminal Information for Murder. 5. He participated in the proceedings before the RTC, Mambusao, Capiz which led to the issuance of the Orders dated 4 November 2013 and 21 May 2014, for the lifting/suspension of the Warrant of Arrest against him and finally, the dismissal of the Murder charge against him. (Citations omitted) Moreover, there was no proof to show the efforts exerted by the police to locate Labao, Jr. and that despite such efforts, the warrant of arrest against him could not be served. Although Labao, Jr. had executed a Special Power of Attorney (SPA) in favor of his wife authorizing her \"to appear in all stages of the proceedings, if required, and if necessary, to testify and/or submit appropriate documentary evidence,\" again, it was not shown that the SPA was executed solely for the purpose of evading arrest."
+      }
+    },
+    {
+      "id": "q-2298",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben placed second and sought to be proclaimed after the winner was disqualified by the Commission, but the Supreme Court **reversed** the disqualification. What happens to Ben's claim? Explain.",
+      "suggestedAnswer": {
+        "answer": "It **fails**. With the winner **not disqualified**, the issues in the second placer's petition **need not be discussed**; it is dismissed.",
+        "legalBasis": "**Labao v. COMELEC:** Sharon's petition, claiming the office by invoking **Maquiling**, was dismissed as moot once the winner's petition was granted. (Mangudadatu (2025, in this app) later abandoned proclaiming the second placer.)",
+        "application": "There is no vacancy to fill.",
+        "conclusion": "Ben gets nothing from the disqualification that no longer stands.\n\n**Bar trap:** deciding who takes over without first checking whether the winner is really disqualified."
+      },
+      "keyPoints": [
+        "First decide the disqualification",
+        "No vacancy if winner qualified",
+        "Second placer claim moot"
+      ],
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Intervention and succession (second case)",
+        "excerpt": "In view of the findings of fact and law arrived at in G.R. No. 212615, it is no longer necessary to discuss the issues raised in the petition of Sharon who is seeking to succeed Labao, Jr. as Mayor of Mambusao, Capiz. Hence, the same is dismissed."
+      }
+    },
+    {
+      "id": "q-2299",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "On what ground did the rival seek to disqualify the mayoral candidate in Labao?",
+      "choices": {
+        "A": "That he was a fugitive from justice under Section 40(e)",
+        "B": "That he held dual citizenship under Section 40(d)",
+        "C": "That he had been removed from office for misconduct",
+        "D": "That he was a permanent resident of a foreign country"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition invoked **Section 40(e)**, fugitives from justice, based on a pending murder charge and an unserved arrest warrant. B, C and D are other grounds not raised.\n\n**Bar trap:** confusing the different Section 40 grounds.",
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Ground asserted",
+        "excerpt": "In a Petition for Disqualification dated May 8, 2013 filed before the COMELEC, Ludovico L. Martelino, Jr. (Ludovico) sought the disqualification of Labao, Jr. as candidate for Mayor of the Municipality of Mambusao, Capiz in the May 13, 2013 elections, on the ground that Labao, Jr. was a fugitive from justice. Ludovico essentially averred that there was an outstanding warrant for Labao, Jr.'s arrest in connection with the filing of an Information for Murder against him and four other persons; and that he had eluded arrest, thus, was at large."
+      }
+    },
+    {
+      "id": "q-2300",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What consideration did the Court add when it noted the **weak** evidence of intent to evade?",
+      "choices": {
+        "A": "The weak proof hardly justified disenfranchising the winner's voters",
+        "B": "The number of voters cured any lack of evidence about his flight",
+        "C": "The voters' choice erased the murder charge against the candidate",
+        "D": "The voters were deemed aware of the charge and waived their votes"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The **dearth of evidence** of intent hardly justified the would-be **disenfranchisement** of the voters who chose him. B, C and D go beyond what it said.\n\n**Bar trap:** reading this as a rule that votes cure disqualifications.",
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Voters and doubt",
+        "excerpt": "Moreover, the dearth of evidence pointing to such intent hardly justifies the would-be disenfranchisement of 12, 11 7 innocent voters of Mambusao, Capiz who voted for Labao, Jr."
+      }
+    },
+    {
+      "id": "q-2301",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What was the final result of the two consolidated petitions in Labao?",
+      "choices": {
+        "A": "The winner's petition was granted and the second placer's was dismissed",
+        "B": "The winner's petition was dismissed and the second placer proclaimed",
+        "C": "Both petitions were granted and a new election was ordered at once",
+        "D": "Both petitions were dismissed and the vice mayor was made the mayor"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** G.R. No. 212615 (the winner) was **granted**, and G.R. No. 212989 (the second placer) was **dismissed** as moot. B, C and D did not happen.\n\n**Bar trap:** mixing up which petition was whose.",
+      "caseIds": [
+        "case-0267"
+      ],
+      "source": {
+        "caseTitle": "Labao v. Commission on Elections",
+        "grNumber": "G.R. No. 212615",
+        "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_212615_2016.html",
+        "part": "Result",
+        "excerpt": "WHEREFORE, premises considered, the petition filed by Leodegario A. Labao, Jr. in G.R. No. 212615 is GRANTED. Consequently, the petition filed by Sharon Grace Martinez-Martelino in G.R. No. 212989 is DISMISSED for being moot and academic."
       }
     }
   ]
