@@ -421,6 +421,21 @@
       "ruling": "**Conviction affirmed.**\n\n(1) A local chief executive may resort to **negotiated purchase** only after **two consecutive failed biddings** with no qualified supplier, with the sanggunian's approval; the COA resolutions had to be read with the Local Government Code.\n\n(2) Skipping bidding and sanggunian authority was **gross and inexcusable negligence**.\n\n(3) Overpricing caused **undue injury** and gave the seller **unwarranted benefits**.\n\nShe was sentenced to six years and one month to ten years and one day, perpetual disqualification, and return of P250,000.",
       "keyDoctrine": "**Negotiated purchase** by a local government is allowed only after **two failed biddings** and with **sanggunian approval**; ignoring this can be **gross inexcusable negligence** under **Sec. 3(e)**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html"
+    },
+    {
+      "id": "case-0222",
+      "status": "draft",
+      "name": "City of Manila v. Teotico",
+      "grNumber": "G.R. No. L-23052",
+      "year": 1968,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "facts": "In January 1958, **Genaro Teotico** stepped off a curb on **P. Burgos Avenue**, Manila, to board a jeepney and fell into an **uncovered and unlighted manhole**. He was injured, lost work and spent on treatment. The city said it covered catch basins promptly when thefts were reported and had received no report for those days. The trial court dismissed the complaint; the Court of Appeals held the **City of Manila** liable for damages.",
+      "issue": "Is the city liable under Article 2189 of the Civil Code despite its charter's exemption from liability for officers' negligence, and even if the road is a national highway?",
+      "ruling": "**Yes. Affirmed.**\n\n(1) The charter provision is a **general** rule on officers' negligence; **Article 2189** is the **particular** rule on **defective streets** and public works, so it governs.\n\n(2) Article 2189 requires only **control or supervision**, not ownership. The national highway claim was raised too late, the city had in effect admitted control, and the charter gave it authority over streets that later highway laws did not remove.\n\n(3) The findings of control and negligence were **factual** and not reviewed.",
+      "keyDoctrine": "Under **Article 2189**, a local government is liable for injuries from **defective public works under its control or supervision**, **even if it does not own them**; this specific rule prevails over a charter's general exemption for officers' negligence.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html"
     }
   ],
   "questions": [
@@ -6134,6 +6149,210 @@
         "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
         "part": "Indeterminate sentence",
         "excerpt": "Under the Indeterminate Sentence Law, if the offense is punished by special law, as in the present case, an indeterminate penalty shall be imposed on the accused, the maximum term of which shall not exceed the maximum fixed by the law, and the minimum not less than the minimum prescribed therein."
+      }
+    },
+    {
+      "id": "q-1980",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A city charter says the city is **not liable** for damages from the negligence of city officers in enforcing laws. **Article 2189** of the Civil Code makes provinces, cities and municipalities liable for injuries from **defective streets** and other public works under their control or supervision. A pedestrian is hurt because of a defective street in that city. Which governs? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Article 2189** governs.",
+        "legalBasis": "**City of Manila v. Teotico:** though the charter is special as to **territory**, on **subject matter** its provision is a **general** rule on liability for officers' negligence, whatever its object, while Article 2189 is a **particular** rule on liability for **defective streets** and public works.",
+        "application": "An action based on the defective condition of a road is decided by the specific provision on defective roads.",
+        "conclusion": "The city may be liable.\n\n**Bar trap:** assuming that a city charter always beats the Civil Code because it is a \"special law.\" Compare the subject matter."
+      },
+      "keyPoints": [
+        "Charter: general rule on officers' negligence",
+        "Art. 2189: particular rule on defective works",
+        "Particular rule on subject matter prevails"
+      ],
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (Article 2189 versus the city charter)",
+        "excerpt": "It is true that, insofar as its territorial application is concerned, Republic Act No. 409 is a special law and the Civil Code a general legislation; but, as regards the subject-matter of the provisions above quoted, Section 4 of Republic Act 409 establishes a general rule regulating the liability of the City of Manila for: \"damages or injury to persons or property arising from the failure of\" city officers \"to enforce the provisions of\" said Act \"or any other law or ordinance, or from negligence\" of the city \"Mayor, Municipal Board, or other officers while enforcing or attempting to enforce said provisions.\" Upon the other hand, Article 2189 of the Civil Code constitutes a particular prescription making \"provinces, cities and municipalities . . . liable for damages for the death of, or injury suffered by any person by reason\" — specifically — \"of the defective condition of roads, streets, bridges, public buildings, and other-public works under their control or supervision.\" In other words, said section 4 refers to liability arising from negligence, in general, regardless of the object thereof, whereas Article 2189 governs liability due to \"defective streets,\" in particular. Since the present action is based upon the alleged defective condition of a road, said Article 2189 is decisive thereon."
+      }
+    },
+    {
+      "id": "q-1981",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "What relationship between a local government and a defective road is needed for liability under Article 2189? Must the local government **own** the road? Explain, including a road claimed to be a **national highway**.",
+      "suggestedAnswer": {
+        "answer": "**Control or supervision** is enough; **ownership is not required**. That a road is a national highway does not necessarily remove a city's control or supervision.",
+        "legalBasis": "**City of Manila v. Teotico:** the city charter gave the municipal board power over streets, their use, openings, drains and public places; the highway funds law and executive order, which govern appropriation and aid, did not withdraw or restrict it.",
+        "application": "The question is who controls or supervises, which is a question of fact.",
+        "conclusion": "A city with control or supervision may be liable even for a national road.\n\n**Bar trap:** defending by title: \"the road belongs to the national government.\""
+      },
+      "keyPoints": [
+        "Control or supervision",
+        "No ownership needed",
+        "National highway not necessarily outside city control",
+        "A factual question"
+      ],
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (control or supervision)",
+        "excerpt": "At any rate, under Article 2189 of the Civil Code, it is not necessary for the liability therein established to attach that the defective roads or streets belong to the province, city or municipality from which responsibility is exacted. What said article requires is that the province, city or municipality have either \"control or supervision\" over said street or road. Even if P. Burgos Avenue were, therefore, a national highway, this circumstance would not necessarily detract from its \"control or supervision\" by the City of Manila, under Republic Act 409."
+      }
+    },
+    {
+      "id": "q-1982",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "At night, Ana steps off a curb to board a jeepney at a loading zone in a city and falls into an **uncovered, unlighted manhole** on a street the city supervises. She loses work and spends on treatment. The city says it replaces covers when thefts are reported and that its charter exempts it from liability for officers' negligence.\n\nOn what basis may the city be held liable, following the Court's approach?",
+      "suggestedAnswer": {
+        "answer": "Under **Article 2189** of the Civil Code, for injuries from the **defective condition of a street** under its control or supervision.",
+        "legalBasis": "**City of Manila v. Teotico:** the charter's exemption, a general rule on officers' negligence, yields to Article 2189 on defective streets. In that case the city was held liable for damages to a man who fell into an uncovered, unlighted manhole, with the findings of control and negligence upheld as factual.",
+        "application": "The injury arose from a defect in a street under the city's supervision. The theft of covers and the repair policy do not remove the claim from Article 2189; whether the city had control and was negligent turns on the facts found.",
+        "conclusion": "Ana may recover from the city if control or supervision is shown.\n\n**Bar trap:** applying the charter exemption to a defective-street claim."
+      },
+      "keyPoints": [
+        "Art. 2189 applies",
+        "Charter exemption does not control",
+        "Control or supervision",
+        "Negligence/factual findings"
+      ],
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (manhole hypothetical)",
+        "excerpt": "It is true that, insofar as its territorial application is concerned, Republic Act No. 409 is a special law and the Civil Code a general legislation; but, as regards the subject-matter of the provisions above quoted, Section 4 of Republic Act 409 establishes a general rule regulating the liability of the City of Manila for: \"damages or injury to persons or property arising from the failure of\" city officers \"to enforce the provisions of\" said Act \"or any other law or ordinance, or from negligence\" of the city \"Mayor, Municipal Board, or other officers while enforcing or attempting to enforce said provisions.\" Upon the other hand, Article 2189 of the Civil Code constitutes a particular prescription making \"provinces, cities and municipalities . . . liable for damages for the death of, or injury suffered by any person by reason\" — specifically — \"of the defective condition of roads, streets, bridges, public buildings, and other-public works under their control or supervision.\" In other words, said section 4 refers to liability arising from negligence, in general, regardless of the object thereof, whereas Article 2189 governs liability due to \"defective streets,\" in particular. Since the present action is based upon the alleged defective condition of a road, said Article 2189 is decisive thereon. … Then, again, the determination of whether or not P. Burgos Avenue is under the control or supervision of the City of Manila and whether the latter is guilty of negligence, in connection with the maintenance of said road, which were decided by the Court of Appeals in the affirmative, is one of fact, and the findings of said Court thereon are not subject to our review."
+      }
+    },
+    {
+      "id": "q-1983",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "After losing in the Court of Appeals, a city alleges **for the first time**, in its motion for reconsideration, that the road where the injury occurred is a national highway. Its answer had effectively admitted that the road was under its control and supervision.\n\nMay it raise this now? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**City of Manila v. Teotico:** it is a **question of fact** not put in issue in the trial court; it cannot be raised for the first time on appeal, much less in a motion for reconsideration of the appellate decision. The city's answer had **in effect admitted** control and supervision.",
+        "application": "The factual claim came too late and contradicted the earlier pleading.",
+        "conclusion": "The city cannot raise it.\n\n**Bar trap:** treating a new factual defense as a mere legal argument."
+      },
+      "keyPoints": [
+        "Question of fact",
+        "Not raised in trial court",
+        "Too late on reconsideration",
+        "Answer in effect admitted control"
+      ],
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (belated claim on appeal)",
+        "excerpt": "As regards the first issue, we note that it is based upon an allegation of fact not made in the answer of the City. Moreover, Teotico alleged in his complaint, as well as in his amended complaint, that his injuries were due to the defective condition of a street which is \"under the supervision and control\" of the City. In its answer to the amended complaint, the City, in turn, alleged that \"the streets aforementioned were and have been constantly kept in good condition and regularly inspected and the storm drains and manholes thereof covered by the defendant City and the officers concerned\" who \"have been ever vigilant and zealous in the performance of their respective functions and duties as imposed upon them by law.\" Thus, the City had, in effect, admitted that P. Burgos Avenue was and is under its control and supervision. … Moreover, the assertion to the effect that said Avenue is a national highway was made, for the first time, in its motion for reconsideration of the decision of the Court of Appeals. Such assertion raised, therefore, a question of fact, which had not been put in issue in the trial court, and cannot be set up, for the first time, on appeal, much less after the rendition of the decision of the appellate court, in a motion for the reconsideration thereof."
+      }
+    },
+    {
+      "id": "q-1984",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "Why did Article 2189 prevail over the Manila Charter provision?",
+      "choices": {
+        "A": "The Civil Code was enacted after every city charter",
+        "B": "As to subject matter, it specifically governs liability for defective streets",
+        "C": "Special charters never apply to claims for damages",
+        "D": "The city had waived the charter provision in its answer"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** On subject matter, Article 2189 is the particular rule on defective roads and works. **A** is not the reason given. **C** overstates. **D** is not the case.\n\n**Bar trap:** \"special\" can refer to territory or to subject; here subject matter decided.",
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (why Art. 2189 prevailed)",
+        "excerpt": "Upon the other hand, Article 2189 of the Civil Code constitutes a particular prescription making \"provinces, cities and municipalities . . . liable for damages for the death of, or injury suffered by any person by reason\" — specifically — \"of the defective condition of roads, streets, bridges, public buildings, and other-public works under their control or supervision.\" In other words, said section 4 refers to liability arising from negligence, in general, regardless of the object thereof, whereas Article 2189 governs liability due to \"defective streets,\" in particular. Since the present action is based upon the alleged defective condition of a road, said Article 2189 is decisive thereon."
+      }
+    },
+    {
+      "id": "q-1985",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "For Article 2189 liability to attach, the defective road",
+      "choices": {
+        "A": "need not belong to the local unit if it has control or supervision over it",
+        "B": "must belong to the local unit and be built with its own funds",
+        "C": "must be a barangay road under the exclusive title of the unit",
+        "D": "must be one that the national government has expressly disowned"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The article requires control **or** supervision, not ownership. **B, C** and **D** add requirements the article does not have.\n\n**Bar trap:** ownership defenses do not answer control or supervision.",
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (ownership)",
+        "excerpt": "At any rate, under Article 2189 of the Civil Code, it is not necessary for the liability therein established to attach that the defective roads or streets belong to the province, city or municipality from which responsibility is exacted. What said article requires is that the province, city or municipality have either \"control or supervision\" over said street or road."
+      }
+    },
+    {
+      "id": "q-1986",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "How did the Court treat the Court of Appeals' finding that the city had control or supervision and was negligent?",
+      "choices": {
+        "A": "As a question of law that it decided again for itself",
+        "B": "As immaterial because the road was a national highway",
+        "C": "As a finding of fact not subject to its review",
+        "D": "As a presumption the city could rebut on appeal"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The determination was one of fact, not subject to review. **A, B** and **D** are wrong.\n\n**Bar trap:** the Supreme Court did not reweigh the evidence.",
+      "caseIds": [
+        "case-0222"
+      ],
+      "source": {
+        "caseTitle": "City of Manila v. Teotico",
+        "grNumber": "G.R. No. L-23052",
+        "url": "https://lawphil.net/judjuris/juri1968/jan1968/gr_l-23052_1968.html",
+        "part": "Opinion (nature of the control question)",
+        "excerpt": "Then, again, the determination of whether or not P. Burgos Avenue is under the control or supervision of the City of Manila and whether the latter is guilty of negligence, in connection with the maintenance of said road, which were decided by the Court of Appeals in the affirmative, is one of fact, and the findings of said Court thereon are not subject to our review."
       }
     }
   ]
