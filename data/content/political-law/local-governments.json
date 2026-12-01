@@ -796,6 +796,21 @@
       "ruling": "The petition was **dismissed**. The motion for reconsideration was not pro forma, and the Commission kept jurisdiction after proclamation. Coquilla lost his domicile in Oras by becoming a US citizen and waived his status as alien and non-resident only on **November 10, 2000**, so he **lacked one year's residence**. Voter registration did not bar the challenge, liberal construction could not replace a qualification, and the summary proceeding gave him due process. His false residence statement was a **material misrepresentation** justifying cancellation of his certificate.",
       "keyDoctrine": "Residence means domicile. Naturalization abroad abandons it, and a former Filipino who returned only as a visitor re-establishes residence from the time the alien and non-resident status is waived, as by repatriation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html"
+    },
+    {
+      "id": "case-0247",
+      "status": "draft",
+      "name": "Mitra v. Commission on Elections",
+      "grNumber": "G.R. No. 191938",
+      "year": 2010,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "facts": "Abraham Mitra had represented Palawan's Second District, as a resident of Puerto Princesa City, for three terms. After the city became highly urbanized, its voters could no longer vote for provincial officials. To run for governor, he said he had moved to Aborlan starting in 2008: he started businesses there, leased a residential part of a feedmill, bought a lot and began building a house, and in March 2009 moved his voter registration. The Commission on Elections cancelled his certificate of candidacy for misrepresenting his residence, relying largely on photos of the feedmill room. He was allowed to be voted for, won and was proclaimed.",
+      "issue": "Did the Commission gravely abuse its discretion in cancelling Mitra's certificate of candidacy for misrepresenting his residence in Aborlan?",
+      "ruling": "The petition was **granted** and the Commission's resolutions were **annulled**. It used **subjective, non-legal standards** (the look of the room) and misread the evidence. Mitra's **incremental transfer** to Aborlan was shown, and he made **no deliberate material misrepresentation**. The Court noted that a mandate cannot cure a material misrepresentation, and saw no need to rely on the mandate. A motion for reconsideration was later **denied with finality** (Resolution of October 19, 2010).",
+      "keyDoctrine": "Cancellation under Section 78 needs a deliberate material misrepresentation. A new domicile needs presence, intent to remain and intent to abandon the old one, shown by the facts and judged by legal, not subjective, standards.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html"
     }
   ],
   "questions": [
@@ -11590,6 +11605,207 @@
         "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_151914_2002.html",
         "part": "Part I-A (motion for reconsideration not pro forma)",
         "excerpt": "The motion for reconsideration was not pro forma and its filing did suspend the period for filing the petition for certiorari in this case. The mere reiteration in a motion for reconsideration of the issues raised by the parties and passed upon by the court does not make a motion pro forma; otherwise, the movant’s remedy would not be a reconsideration of the decision but a new trial or some other remedy."
+      }
+    },
+    {
+      "id": "q-2155",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "What must be shown before a certificate of candidacy may be **cancelled** under **Section 78** of the Omnibus Election Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "A **false representation of a material fact** that is a **deliberate attempt** to mislead, misinform or hide a fact that would make the candidate ineligible.",
+        "legalBasis": "**Mitra v. COMELEC:** the material facts are those on the candidate's **qualifications**, such as citizenship, residence and status as a registered voter in the unit. The falsity must be made with **intent to deceive** the electorate; an innocuous mistake, or a case where intent to deceive is patently absent or no deception results, is not enough.",
+        "application": "An error in the certificate is not automatically a deliberate falsehood.",
+        "conclusion": "Both materiality and deliberate deception are needed.\n\n**Bar trap:** assuming any wrong entry supports cancellation. The Commission erred by assuming an error was necessarily deliberate."
+      },
+      "keyPoints": [
+        "Material fact on qualifications",
+        "Deliberate intent to deceive",
+        "Innocent mistake not enough"
+      ],
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "COC denial/cancellation proceedings (Section 78)",
+        "excerpt": "The false representation that these provisions mention must necessarily pertain to a material fact. The critical material facts are those that refer to a candidate’s qualifications for elective office, such as his or her citizenship and residence. The candidate’s status as a registered voter in the political unit where he or she is a candidate similarly falls under this classification as it is a requirement that, by law (the Local Government Code), must be reflected in the COC. … The false representation under Section 78 must likewise be a \"deliberate attempt to mislead, misinform, or hide a fact that would otherwise render a candidate ineligible.\" Given the purpose of the requirement, it must be made with the intention to deceive the electorate as to the would-be candidate’s qualifications for public office. Thus, the misrepresentation that Section 78 addresses cannot be the result of a mere innocuous mistake, and cannot exist in a situation where the intent to deceive is patently absent, or where no deception on the electorate results."
+      }
+    },
+    {
+      "id": "q-2156",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A candidate seeks to show that he **changed his domicile** before the election. What are the requisites of a domicile of choice, and for how long must the new residence last under the Local Government Code?",
+      "suggestedAnswer": {
+        "answer": "**Three:** (1) residence or **bodily presence** in the new locality; (2) an **intention to remain** there; and (3) an **intention to abandon** the old domicile. The new residence must be at least **one year** immediately before election day.",
+        "legalBasis": "**Mitra v. COMELEC:** the Local Government Code does not abhor an intended transfer made to meet the residence requirement; Section 39 recognizes a change of domicile, only requiring one year at the new place. As a continuing qualification, the official must remain a resident for the whole term.",
+        "application": "The transfer may be prompted by plans to run, if it is real.",
+        "conclusion": "All three requisites and the one-year period must be met.\n\n**Bar trap:** treating a transfer made in order to run as automatically invalid."
+      },
+      "keyPoints": [
+        "Bodily presence",
+        "Intent to remain",
+        "Intent to abandon the old domicile; one year"
+      ],
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Domicile of choice",
+        "excerpt": "From the start, Mitra never hid his intention to transfer his residence from Puerto Princesa City to Aborlan to comply with the residence requirement of a candidate for an elective provincial office. Republic Act No. 7160, otherwise known as the Local Government Code, does not abhor this intended transfer of residence, as its Section 39 merely requires an elective local official to be a resident of the local government unit where he intends to run for at least one (1) year immediately preceding the day of the election. In other words, the law itself recognizes implicitly that there can be a change of domicile or residence, but imposes only the condition that residence at the new place should at least be for a year. Of course, as a continuing requirement or qualification, the elected official must remain a resident there for the rest of his term. Mitra’s domicile of origin is undisputedly Puerto Princesa City. For him to qualify as Governor – in light of the relatively recent change of status of Puerto Princesa City from a component city to a highly urbanized city whose residents can no longer vote for provincial officials – he had to abandon his domicile of origin and acquire a new one within the local government unit where he intended to run; this would be his domicile of choice. To acquire a domicile of choice, jurisprudence, which the COMELEC correctly invoked, requires the following: (1) residence or bodily presence in a new locality; (2) an intention to remain there; and (3) an intention to abandon the old domicile."
+      }
+    },
+    {
+      "id": "q-2157",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Ana leases a bare room above a warehouse in a town and moves in while her house there is being built; she shows business interests in the town and her registration was moved there. The election body cancels her candidacy mainly because photos show the room is **cold and has no family pictures or personal touches**. Was this a proper basis? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The lack of decoration is **immaterial**.",
+        "legalBasis": "**Mitra v. COMELEC:** judging a residence from photographs by interior design and furnishings applies very **personal and subjective** standards, when the law has its own standards. Where a dwelling is one where a person **permanently intends to return and remain**, the person's capacity or inclination to decorate it does not matter. Using such wrong considerations was grave abuse of discretion in that case.",
+        "application": "The question is her presence and intention, shown by her acts, not the look of the room.",
+        "conclusion": "The reason given is improper.\n\n**Bar trap:** equating a modest or temporary dwelling with a false one. The other **evidence of transfer** still has to be weighed."
+      },
+      "keyPoints": [
+        "Interior design is not a legal standard",
+        "Test: intent to return and remain",
+        "Weigh the whole transfer evidence"
+      ],
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Subjective standards on a dwelling",
+        "excerpt": "Such assessment, in our view, based on the interior design and furnishings of a dwelling as shown by and examined only through photographs, is far from reasonable; the COMELEC thereby determined the fitness of a dwelling as a person’s residence based solely on very personal and subjective assessment standards when the law is replete with standards that can be used. Where a dwelling qualifies as a residence – i.e., the dwelling where a person permanently intends to return to and to remain – his or her capacity or inclination to decorate the place, or the lack of it, is immaterial."
+      }
+    },
+    {
+      "id": "q-2158",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Over a year or so, Ben moved step by step into a new town: he started a farm business, leased a place where he stayed, bought a lot for a permanent home, moved his voter registration, and began building a house that is **not yet finished**. A rival says there is no transfer until Ben lives in the finished house. Is the rival correct?",
+      "suggestedAnswer": {
+        "answer": "**No.** A transfer may be made **incrementally**; the unfinished house does not by itself defeat it.",
+        "legalBasis": "**Mitra v. COMELEC:** the sworn statements showed a transfer accomplished **not in one single move** but through an incremental process, in place although the intended permanent home was not yet completed. These moves, seen together with the candidate's circumstances, did not offend reason.",
+        "application": "Ben's steps show presence and intent to settle, read as a whole and not in isolation.",
+        "conclusion": "The unfinished house alone does not defeat his claim; the whole evidence is weighed.\n\n**Bar trap:** looking at one dwelling or one document in isolation. The case turned on the **totality** of its evidence."
+      },
+      "keyPoints": [
+        "Incremental transfer is possible",
+        "Completed house not required",
+        "Consider all moves together"
+      ],
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Incremental transfer of residence",
+        "excerpt": "A sworn statement that has no counterpart in the respondents’ evidence in so far as it provides details (particularly when read with the statement of Ricardo Temple) is Carme Caspe’s statement on how Mitra’s transfer of residence took place. Read together, these statements attest that the transfer of residence was accomplished, not in one single move but, through an incremental process that started in early 2008 and was in place by March 2009, although the house Mitra intended to be his permanent home was not yet then completed."
+      }
+    },
+    {
+      "id": "q-2159",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "A deed of sale **made by the seller** described several buyers, including the candidate, as residents of the old city. How did Mitra treat that statement as proof of the candidate's residence?",
+      "choices": {
+        "A": "It was conclusive because it was a notarized contract signed by the buyers",
+        "B": "It could not be given full weight, being the seller's own general description",
+        "C": "It was disregarded because all contracts of sale are not evidence of residence",
+        "D": "It was decisive, since the candidate did not object to it before the election"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The sale was **unilateral**, executed by the seller, whose belief could not bind the candidate, and it loosely described several buyers, some still living in the old city. A, C and D overstate or invent the rule.\n\n**Bar trap:** treating a passing description in another person's document as an admission.",
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Evidence of residence (stray documents)",
+        "excerpt": "We cannot give full evidentiary weight to the contract of sale as evidence relating to Mitra’s residence for two reasons. First, it is a unilateral contract executed by the seller (Rexter Temple); thus, his statement and belief as to Mitra’s personal circumstances cannot be taken as conclusive against the latter. Second, the sale involved several vendees, including Mitra’s brother (Ramon B. Mitra) and one Peter Winston T. Gonzales; his co-vendees still live in Puerto Princesa City; hence, they were all loosely and collectively described to have their residence in Puerto Princesa City."
+      }
+    },
+    {
+      "id": "q-2160",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "Some residents swore they **never saw** the candidate in the town; others, including the **punong barangay** of the place where he says he lives, swore he lives there. How did Mitra weigh them?",
+      "choices": {
+        "A": "It counted the affidavits and ruled for the side with the greater number",
+        "B": "It gave the home barangay captain more weight than officials of other places",
+        "C": "It rejected every affidavit because they were not given in a formal hearing",
+        "D": "It gave full weight to the claims that he had never been seen in the town"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Substantial evidence is not a matter of number; what the statements say matters. The home barangay's captain **ought to know** who lives there, and claims that the candidate had never been seen in the town were hardly credible. A, C and D are not what it did.\n\n**Bar trap:** deciding a residence dispute by counting affidavits.",
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Weighing sworn statements",
+        "excerpt": "The number of witnesses and their conflicting claims for and against Mitra’s residency appear to have sidetracked the COMELEC. Substantial evidence, however, is not a simple question of number; reason demands that the focus be on what these differing statements say. For example, the sworn statements that Mitra has never been seen in Aborlan border on the unbelievable and loudly speak of their inherent weakness as evidence. … In this regard, the sworn statement of the Punong Barangay of Isaub, Aborlan should carry a lot more weight than the statements of punong barangay officials elsewhere since it is the business of a punong barangay to know who the residents are in his own barangay."
+      }
+    },
+    {
+      "id": "q-2161",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Qualifications of Elective Officials",
+      "prompt": "According to the clarification Mitra quoted, may the winner's **popular mandate** cure a **material misrepresentation** in the certificate of candidacy?",
+      "choices": {
+        "A": "Yes, because all pre-election rules become directory after the people vote",
+        "B": "Yes, if the winning margin is large enough to show that voters knew the truth",
+        "C": "No, because the rule treating them as directory does not reach such defects",
+        "D": "No, but only for candidates who run for national rather than local office"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court warned that defects **beyond form** involving **material misrepresentations** cannot get the benefit of treating mandatory requirements as directory after the election. Mitra won on the ground that he committed **no** such misrepresentation, so the Court did not need to rely on the mandate. A and B are the blanket reading it warned against.\n\n**Bar trap:** citing popular will to excuse a material false statement.",
+      "caseIds": [
+        "case-0247"
+      ],
+      "source": {
+        "caseTitle": "Mitra v. Commission on Elections",
+        "grNumber": "G.R. No. 191938",
+        "url": "https://lawphil.net/judjuris/juri2010/jul2010/gr_191938_2010.html",
+        "part": "Popular mandate and certificate defects",
+        "excerpt": "We distinguish our ruling in this case from others that we have made in the past by the clarification that COC defects beyond matters of form and that involve material misrepresentations cannot avail of the benefit of our ruling that COC mandatory requirements before elections are considered merely directory after the people shall have spoken. A mandatory and material election law requirement involves more than the will of the people in any given locality. Where a material COC misrepresentation under oath is made, thereby violating both our election and criminal laws, we are faced as well with an assault on the will of the people of the Philippines as expressed in our laws. In a choice between provisions on material qualifications of elected officials, on the one hand, and the will of the electorate in any given locality, on the other, we believe and so hold that we cannot choose the electorate will."
       }
     }
   ]
