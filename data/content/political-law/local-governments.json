@@ -586,6 +586,21 @@
       "ruling": "**Yes, reasonably; the trial court's P30,000 award was reinstated.**\n\n(1) Normally only government lawyers represent a province, but here the governor was suing the **board itself**, which could not be expected to authorize it, and the fiscal had appeared for the board members. **Equity** required an exception.\n\n(2) The province's acquiescence amounted to **ratification**; under **implied municipal liability** it must pay the reasonable value of benefits accepted, and it was **estopped** from pleading ultra vires while keeping them.\n\n(3) A percentage of the property was out of the question; the fee was fixed on **quantum meruit**.",
       "keyDoctrine": "A local government may be liable on an **implied contract** for the **reasonable value of benefits accepted**; it cannot plead ultra vires and keep them. A private counsel may be paid in the **exceptional** case where those who must authorize counsel are the defendants.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html"
+    },
+    {
+      "id": "case-0233",
+      "status": "draft",
+      "name": "San Diego v. Municipality of Naujan",
+      "grNumber": "G.R. No. L-9920",
+      "year": 1960,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "facts": "After public bidding, **Naujan, Oriental Mindoro** leased fishery rights in the Butas River and Naujan Lake to **Bartolome San Diego** for 1948-1952. The council later **cut the rent by 20%** and, near the end of its own term, **extended the lease five years** without bidding, with provincial board approval. San Diego posted a bond and restocked. On January 2, 1952 the **new council** revoked the extension. San Diego sued, and the trial court upheld the lease and extension.",
+      "issue": "Is the new council's revocation of the lease extension valid?",
+      "ruling": "**Yes; the judgment was reversed.**\n\n(1) Public bidding applies to amendments that change a **vital and essential** part of a contract. The **extension** and the **rent reduction**, made without bidding, were **void**.\n\n(2) Revoking a void extension did **not impair** contracts.\n\n(3) The town was **not estopped**, and **pari delicto** did not stand in the way, because public policy required relief.\n\nSan Diego had to pay the unapproved reduction and reasonable compensation for keeping the fisheries. An April 18, 1960 resolution corrected dates and amounts: P18,410 for the reduction, plus P2,191.60 a month from January 1953 to December 1957 unless already paid.",
+      "keyDoctrine": "Amendments to a bid contract that change **essential terms** need **new public bidding**; **estoppel** and **pari delicto** cannot save changes made without it, and revoking them is **no impairment**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html"
     }
   ],
   "questions": [
@@ -8546,6 +8561,209 @@
         "url": "https://lawphil.net/judjuris/juri1987/jan1987/gr_l-72841_1987.html",
         "part": "Opinion (disposition)",
         "excerpt": "WHEREFORE, the questioned October 18, 1985 decision of the Intermediate Appellate Court is set aside. The Order of the Trial Court dated May 30, 1979 is REINSTATED."
+      }
+    },
+    {
+      "id": "q-2057",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "A municipal lease of fishery rights was awarded to the highest bidder as the law requires. The council later **extends its term** and **reduces the rent** without new bidding. Are the extension and reduction valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Both are **void**.",
+        "legalBasis": "**San Diego v. Municipality of Naujan:** statutes requiring public bidding apply to **amendments** that alter the contract in a **vital and essential** particular. The **period** of a lease is such a particular, and reducing the rent is a **substantial alteration** that makes a distinct contract. Bidding invites competition and guards against favoritism, fraud and corruption.",
+        "application": "If the parties could change a bid contract at will, bidding would be meaningless.",
+        "conclusion": "The changes needed new bidding.\n\n**Bar trap:** thinking bidding is satisfied forever once the original award was bid."
+      },
+      "keyPoints": [
+        "Bidding for vital amendments",
+        "Lease period is essential",
+        "Rent reduction substantial",
+        "Purpose of bidding"
+      ],
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (bidding applies to vital amendments)",
+        "excerpt": "The requirement of competitive bidding is for the purpose of inviting competition and to guard against favoritism, fraud and corruption in the letting of fishery privileges … Furthermore, it has been ruled that statutes requiring public bidding apply to amendments of any contract already executed in compliance with the law where such amendments alter the original contract in some vital and essential particular (See Morse vs. Boston, 148 N.E. 813253 Mass. 247.) Inasmuch as the period in a lease is a vital and essential particular to the contract, we believe that the extension of the lease period in this case, which was granted without the essential requisite of public bidding, is not in accordance with law. And it follows the Resolution 222, series of 1951, and the contract authorized thereby, extending the original five-year lease to another five years are null and void as contrary to law and public policy. … In consonance with the principles enunciated above, Resolution 59, series of 1947, reducing the rentals by 20% of the original price, which was also passed without public bidding, should likewise be held void, since a reduction of the rental to be paid by the lessee is a substantial alternation in the contract, making it a distinct and different lease contract which requires the prescribed formality of public bidding."
+      }
+    },
+    {
+      "id": "q-2058",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "A contractor argues that the town is **estopped** from attacking a lease extension it made without the required bidding, since the town accepted it and the contractor spent heavily on it. May estoppel validate the extension? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**San Diego v. Naujan:** estoppel **cannot** validate a contract a municipal corporation has no power to make, or may make **only under prescribed conditions or in a prescribed manner**, even if it took the benefits and the other party performed or spent large sums. Otherwise the municipality would do **indirectly** what it cannot do directly.",
+        "application": "Competitive bidding is such a prescribed condition, and contracts requiring it affect the public interest.",
+        "conclusion": "The town may assail the extension.\n\n**Bar trap:** applying estoppel because the other party relied and spent money."
+      },
+      "keyPoints": [
+        "No estoppel to validate",
+        "Prescribed conditions or mode",
+        "Cannot do indirectly",
+        "Public interest"
+      ],
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (estoppel)",
+        "excerpt": "The lower court, in holding that the defendant-appellant municipality has been estopped from assailing the validity of the contract into which it entered on December 23, 1951, seems to have overlooked the general rule that — . . . the doctrine of estoppel cannot be applied as against a municipal corporation to validate a contract which it has no power to make or which it is authorized to make only under prescribed conditions, within prescribed limitations, or in a prescribed mode or manner, although the corporation has accepted the benefits thereof and the other party has fully performed his part of the agreement, or has expended large sums in preparation for performance. A reason frequently assigned for this rule is that to apply the doctrine of estoppel against a municipality in such case would be to enable it to do indirectly what it cannot do directly. … As pointed out above, \"public biddings are held for the best protection of the public and to give the public the best possible advantages by means of open competition between the bidders.\" Thus, contracts requiring public bidding affect public interest, and to change them without complying with that requirement would indeed be against public policy."
+      }
+    },
+    {
+      "id": "q-2059",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "A new council adopts a resolution revoking the old council's approval of a lease extension made without bidding. The lessee says the revocation **impairs the obligation of contracts**. Is the lessee right? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**San Diego v. Naujan:** the constitutional ban on impairment refers only to contracts **legally executed**. The extension contract was **void and inexistent**, so legally no contract was abrogated.",
+        "application": "A resolution that sets aside a void arrangement takes away no legal obligation.",
+        "conclusion": "The revocation is valid.\n\n**Bar trap:** invoking the impairment clause before asking whether there was a valid contract. Compare a validly awarded lease, which a later council may not set aside."
+      },
+      "keyPoints": [
+        "Impairment protects only legal contracts",
+        "Extension void and inexistent",
+        "Revocation valid"
+      ],
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (impairment clause)",
+        "excerpt": "We agree with the defendant-appellant in that the question Resolution 3 is not an impairment of the obligation of contract, because the constitutional provision on impairment refers only to contract legally executed. While, apparently, Resolution 3 tended to abrogate the contract extending the lease, legally speaking, there was no contract abrogated because, as we have said, the extension contract is void and inexistent."
+      }
+    },
+    {
+      "id": "q-2060",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Both a town and a lessee took part in changing a bid contract without bidding. The lessee argues that since both are **in pari delicto**, the court should leave them where they are. Will this bar the town's relief? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**San Diego v. Naujan:** even where parties are in pari delicto, a court may grant relief to one **where public policy requires intervention**, though a party equally at fault benefits; the guilty party relieved is merely the **instrument by which the public is served**.",
+        "application": "The public's right to competitive bidding outweighs the parties' shared fault.",
+        "conclusion": "Relief may be granted.\n\n**Bar trap:** applying pari delicto mechanically against a claim that protects the public."
+      },
+      "keyPoints": [
+        "Exception to pari delicto",
+        "Public policy requires intervention",
+        "Relieved party serves the public"
+      ],
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (pari delicto and public policy)",
+        "excerpt": "There is, therefore, nothing to plaintiff-appellee's contention that the parties in this case being in pari delicto should be left in the situation where they are found, for \"although the parties are in pari delicto, yet the court may interfere and grant relief at the suit of one of them, where public policy requires its intervention, even though the result may be that a benefit will be derived by a plaintiff who is in equal guilt with defendant. But here the guilt of the parties is not considered as equal to the higher right of the public, and the guilty party to whom the relief is granted is simply the instrument by which the public is served.\""
+      }
+    },
+    {
+      "id": "q-2061",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Which is a purpose of requiring competitive bidding, as the Court stated?",
+      "choices": {
+        "A": "To make sure the incumbent lessee is preferred",
+        "B": "To guard against favoritism, fraud and corruption",
+        "C": "To let the council change the terms at any time",
+        "D": "To exempt the contract from provincial approval"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Bidding invites competition and guards against favoritism, fraud and corruption. **A** and **C** defeat that purpose. **D** is unrelated.\n\n**Bar trap:** an incumbent gets no preference in an extension.",
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (purpose of bidding)",
+        "excerpt": "The requirement of competitive bidding is for the purpose of inviting competition and to guard against favoritism, fraud and corruption in the letting of fishery privileges"
+      }
+    },
+    {
+      "id": "q-2062",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "Which did the Court treat as a vital and essential particular of the lease, so that changing it required new bidding?",
+      "choices": {
+        "A": "The names of the council members who approved it",
+        "B": "The wording of the contract's title and caption",
+        "C": "The period of the lease",
+        "D": "The date the surety bond was filed"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The period of a lease is vital and essential, so extending it required bidding. **A, B** and **D** are not terms the Court treated that way.\n\n**Bar trap:** an extension is not a mere formality.",
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion (essential particulars)",
+        "excerpt": "Inasmuch as the period in a lease is a vital and essential particular to the contract"
+      }
+    },
+    {
+      "id": "q-2063",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Contracts",
+      "prompt": "How did the Court rule on the new council's resolution revoking the lease extension?",
+      "choices": {
+        "A": "It was valid, and the judgment for the lessee was reversed",
+        "B": "It was void for impairing the obligation of contracts",
+        "C": "It was void because the provincial board had approved the extension",
+        "D": "It was valid only as to the reduction of the rent"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court held the new council acted aright and reversed the judgment for the lessee. **B** was the trial court's view. **C** is wrong: provincial approval did not cure the lack of bidding. **D** misreads the ruling. (A later resolution only corrected dates and amounts.)\n\n**Bar trap:** approval by a higher body does not replace bidding.",
+      "caseIds": [
+        "case-0233"
+      ],
+      "source": {
+        "caseTitle": "San Diego v. Municipality of Naujan",
+        "grNumber": "G.R. No. L-9920",
+        "url": "https://lawphil.net/judjuris/juri1960/feb1960/gr_l-9920_1960.html",
+        "part": "Opinion and resolution (outcome)",
+        "excerpt": "In view of the foregoing, we hold that the municipal council of Naujan acted aright in adopting Resolution 3, series of 1952, now in question."
       }
     }
   ]
