@@ -1186,6 +1186,21 @@
       "ruling": "The petition was **dismissed**: Capco was **eligible**. The three-term limit counts terms to which an official was **elected** to the position **and** fully served; succession by operation of law is not counted. The Court illustrated with three situations (succession then resignation; suspension within an elected term; and succession followed by two elections).",
       "keyDoctrine": "The local three-term limit applies only when the official has been elected three consecutive times to the same position and has fully served three consecutive terms.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html"
+    },
+    {
+      "id": "case-0273",
+      "status": "draft",
+      "name": "Lonzanida v. Commission on Elections",
+      "grNumber": "G.R. No. 135150",
+      "year": 1999,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Romeo Lonzanida served two terms as mayor of San Antonio, Zambales before 1995, then was proclaimed winner in 1995. A protest led to a finding that he had lost; he vacated in March 1998 under a writ of execution. In 1998 he ran again and was proclaimed. The Commission on Elections disqualified him for having served three consecutive terms.",
+      "issue": "Did Lonzanida's 1995-1998 service count as a full term for the three-term limit, and did the Commission keep jurisdiction after his 1998 proclamation?",
+      "ruling": "The petition was **granted**. The 1995-1998 term did not count: he was **not duly elected** (the proclamation was void) and did **not fully serve** it (he was removed involuntarily), so he was not disqualified. The Commission did keep **jurisdiction** over the pre-election petition. Delay in the protest, not shown to be his doing, did not bar him.",
+      "keyDoctrine": "Only terms to which an official was duly elected and fully served count; an involuntary removal for any length of time interrupts service.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html"
     }
   ],
   "questions": [
@@ -17206,6 +17221,207 @@
         "url": "https://lawphil.net/judjuris/juri1998/sep1998/gr_133495_1998.html",
         "part": "Why the vice mayor differs from the Vice President",
         "excerpt": "This is not so in the case of the vice-mayor. Under the Local Government Code, he is the presiding officer of the sanggunian and he appoints all officials and employees of such local assembly. He has distinct powers and functions, succession to mayorship in the event of vacancy therein being only one of them. It cannot be said of him, as much as of the Vice-President in the event of a vacancy in the Presidency, that, in running for vice-mayor, he also seeks the mayorship. His assumption of the mayorship in the event of vacancy is more a matter of chance than of design. Hence, his service in that office should not be counted in the application of any term limit."
+      }
+    },
+    {
+      "id": "q-2337",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A mayor, after two terms, was **proclaimed** winner of a third election and served for most of the term, but an election protest later showed he had **lost**. Does that service count as a term for the **three-term limit**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** He was **not duly elected**; he served only as a **presumptive winner** under a proclamation later declared **void**.",
+        "legalBasis": "**Lonzanida v. COMELEC:** the limit needs both election to three consecutive terms and full service of them (**Borja**). A proclamation later declared void is **no proclamation at all**; a proclaimed candidate assumes office subject to the outcome of the protest.",
+        "application": "The first requisite, election, is missing.",
+        "conclusion": "The term does not count.\n\n**Bar trap:** counting time in office alone, without asking whether the official was **elected**."
+      },
+      "keyPoints": [
+        "Both requisites needed",
+        "Void proclamation is no proclamation",
+        "Presumptive winner only"
+      ],
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "Void proclamation and the three-term limit",
+        "excerpt": "The two requisites for the application of the three term rule are absent. First, the petitioner cannot be considered as having been duly elected to the post in the May 1995 elections, and second, the petitioner did not fully serve the 1995-1998 mayoral term by reason of involuntary relinquishment of office. After a re-appreciation and revision of the contested ballots the COMELEC itself declared by final judgment that petitioner Lonzanida lost in the May 1995 mayoral elections and his previous proclamation as winner was declared null and void. His assumption of office as mayor cannot be deemed to have been by reason of a valid election but by reason of a void proclamation. It has been repeatedly held by this court that a proclamation subsequently declared void is no proclamation at alland while a proclaimed candidate may assume office on the strength of the proclamation of the Board of Canvassers he is only a presumptive winner who assumes office subject to the final outcome of the election protest. Petitioner Lonzanida did not serve a term as mayor of San Antonio, Zambales from May 1995 to March 1998 because he was not duly elected to the post; he merely assumed office as presumptive winner, which presumption was later overturned by the COMELEC when it decided with finality that Lonzanida lost in the May 1995 mayoral elections."
+      }
+    },
+    {
+      "id": "q-2338",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Distinguish the effect of **voluntary renunciation** from that of **involuntary severance** on the continuity of a local official's service, as Lonzanida explained.",
+      "suggestedAnswer": {
+        "answer": "A **voluntary** renunciation does **not** cancel the renounced term from the count; an **involuntary** severance for any length of time short of the full term **interrupts** the continuity of service.",
+        "legalBasis": "**Lonzanida v. COMELEC:** the framers wanted to stop circumvention by resigning while respecting the people's choice to give the elected official full service.",
+        "application": "Vacating under a writ of execution was not voluntary.",
+        "conclusion": "His service was interrupted.\n\n**Bar trap:** saying he served most of the term, so it counts. The **greater part** is not the test."
+      },
+      "keyPoints": [
+        "Voluntary: no interruption",
+        "Involuntary: interruption",
+        "Majority of term not the test"
+      ],
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "Voluntary renunciation and involuntary severance",
+        "excerpt": "Second, the petitioner cannot be deemed to have served the May 1995 to 1998 term because he was ordered to vacate his post before the expiration of the term. The respondents' contention that the petitioner should be deemed to have served one full term from May 1995-1998 because he served the greater portion of that term has no legal basis to support it; it disregards the second requisite for the application of the disqualification, i.e., that he has fully served three consecutive terms. The second sentence of the constitutional provision under scrutiny states, \"Voluntary renunciation of office for any length of time shall not be considered as an interruption in the continuity of service for the full term for which he was elected. \"The clear intent of the framers of the constitution to bar any attempt to circumvent the three-term limit by a voluntary renunciation of office and at the same time respect the people's choice and grant their elected official full service of a term is evident in this provision. Voluntary renunciation of a term does not cancel the renounced term in the computation of the three term limit; conversely, involuntary severance from office for any length of time short of the full term provided by law amounts to an interruption of continuity of service."
+      }
+    },
+    {
+      "id": "q-2339",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A petition to disqualify a mayoralty candidate was filed **before** the elections but decided **after** he was proclaimed. Did the Commission keep jurisdiction? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Proclamation and assumption of office do **not** divest the Commission of authority to continue and decide it.",
+        "legalBasis": "**Lonzanida v. COMELEC**, following **Sunga:** Section 6 of R.A. No. 6646 says the Commission **shall continue** the case; dismissing it would reward delaying tactics.",
+        "application": "The petition was filed in April before the May election.",
+        "conclusion": "The Commission could decide.\n\n**Bar trap:** insisting that only quo warranto lies once the candidate is proclaimed."
+      },
+      "keyPoints": [
+        "Filed before election",
+        "Shall continue under R.A. 6646",
+        "Dismissal would reward delay"
+      ],
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "COMELEC jurisdiction after proclamation",
+        "excerpt": "The petitioner's contention that the COMELEC ceased to have jurisdiction over the petition for disqualification after he was proclaimed winner is without merit. The instant petition for disqualification was filed on April 21, 1998 or before the May 1998 elections and was resolved on May 21, 1998 or after the petitioner's proclamation. It was held in the case of Sunga vs. COMELEC and Trinidad that the proclamation nor the assumption of office of a candidate against whom a petition for disqualification is pending before the COMELEC does not divest the COMELEC of jurisdiction to continue hearing the case and to resolve it on the merits."
+      }
+    },
+    {
+      "id": "q-2340",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana's election protest over a mayoral seat took **three years** to decide, which let her opponent Ben stay in office although he was later found not elected. There is **no proof** Ben caused the delay. Ana says the delay alone should bar Ben from running again. Is Ana right under Lonzanida's reasoning?",
+      "suggestedAnswer": {
+        "answer": "**No.** A delay **not shown** to have been intentionally sought by him to prolong his stay cannot bar his right to run.",
+        "legalBasis": "**Lonzanida v. COMELEC:** there was no allegation or proof of political maneuvering, and the protestant had remedies to seek early resolution or execution.",
+        "application": "Ben's incumbency from the delay does not make it his term.",
+        "conclusion": "Ben is not barred for that reason.\n\n**Bar trap:** punishing an official for delay without proof that it was caused to stay in office."
+      },
+      "keyPoints": [
+        "No proof of maneuvering",
+        "Protestant had remedies",
+        "Delay not a bar"
+      ],
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "Delay in an election protest",
+        "excerpt": "The respondents harp on the delay in resolving the election protest between petitioner and his then opponent Alvez which took roughly about three years and resultantly extended the petitioners incumbency in an office to which he was not lawfully elected. We note that such delay cannot be imputed to the petitioner. There is no specific allegation nor proof that the delay was due to any political maneuvering on his part to prolong his stay in office. Moreover, protestant Alvez, was not without legal recourse to move for the early resolution of the election protest while it was pending before the regional trial court or to file a motion for the execution of the regional trial court's decision declaring the position of mayor vacant and ordering the vice-mayor to assume office while the appeal was pending with the COMELEC. Such delay which is not here shown to have intentionally sought by the petitioner to prolong his stay in office cannot serve as basis to bar his right to be elected and to serve his chosen local government post in the succeeding mayoral election."
+      }
+    },
+    {
+      "id": "q-2341",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did the framers finally treat an official who has served **three consecutive terms** in a local post?",
+      "choices": {
+        "A": "Barred for life from ever seeking the same local office again",
+        "B": "Barred from the same post at once, but may run again after a gap",
+        "C": "Allowed to run at once if elected by at least a two-thirds vote",
+        "D": "Barred from every elective office for the next nine years"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The official is barred from the **same post** after three consecutive terms; after a **hiatus of at least one term**, he may run again. A, C and D are not what they agreed.\n\n**Bar trap:** treating the limit as a lifetime ban.",
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "Framers' final choice on the bar",
+        "excerpt": "As finally voted upon, it was agreed that an elective local government official should be barred from running for the same post after three consecutive terms. After a hiatus of at least one term, he may again run for the same office."
+      }
+    },
+    {
+      "id": "q-2342",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What did Lonzanida say about the effect of **proclamation** on a candidate's disqualification?",
+      "choices": {
+        "A": "A proclamation condones the disqualification once and for all time",
+        "B": "A proclamation does not mean the disqualification is condoned",
+        "C": "A proclamation moves the case to the regular courts without more",
+        "D": "A proclamation ends any duty of the Commission to investigate"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Being proclaimed does **not** signify the disqualification is **condoned** or may no longer be investigated. A, C and D are the opposite or wrong.\n\n**Bar trap:** treating proclamation as curing everything.",
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "Purpose of a disqualification proceeding",
+        "excerpt": "It must be emphasized that the purpose of a disqualification proceeding is to prevent the candidate from running or, if elected. From serving, or to prosecute him for violation of the election laws. Obviously, the fact that a candidate has been proclaimed elected does not signify that his disqualification is deemed condoned and may no longer be the subject of a separate investigation"
+      }
+    },
+    {
+      "id": "q-2343",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Before the contested 1995 election, how many consecutive terms had the petitioner been **duly elected** to and served as mayor?",
+      "choices": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three",
+        "D": "None"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** He had been elected and served **two** consecutive terms before May 1995; the 1995 term did not count because he was not duly elected and did not serve it in full.\n\n**Bar trap:** counting the 1995 service as a third term.",
+      "caseIds": [
+        "case-0273"
+      ],
+      "source": {
+        "caseTitle": "Lonzanida v. Commission on Elections",
+        "grNumber": "G.R. No. 135150",
+        "url": "https://lawphil.net/judjuris/juri1999/jul1999/gr_135150_1999.html",
+        "part": "The earlier elected terms",
+        "excerpt": "It is not disputed that the petitioner was previously elected and served two consecutive terms as mayor of San Antonio Zambales prior to the May 1995 mayoral elections."
       }
     }
   ]
