@@ -391,6 +391,21 @@
       "ruling": "**Petition granted; the findings were reversed.**\n\nThe line item, read with the annexes made part of the ordinance, was **specific**: it identified the purpose and cost of consultancy for the mayor's office. Under **Quisumbing** and **Verceles**, no separate authority was needed. Because the mayor acted within the law, he committed **neither grave nor simple misconduct**. The Court also warned against using the law for political vengeance.",
       "keyDoctrine": "A **specific line item** in the appropriation ordinance, including its incorporated schedules, is the chief executive's **authority to contract** for it; acting on it is **not misconduct**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2018/oct2018/gr_232532_2018.html"
+    },
+    {
+      "id": "case-0220",
+      "status": "draft",
+      "name": "Sison v. People",
+      "grNumber": "G.R. Nos. 170339 and 170398-403",
+      "year": 2010,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "facts": "**Sison** was mayor of **Calintaan, Occidental Mindoro**, a fourth-class town (1992-1995). A state audit found purchases without public bidding of a Toyota Land Cruiser, cement, a generator, construction materials, tires and a computer, with irregular documents. He admitted there was no bidding and said he used **personal canvass** because dealers were in Manila. The **Sandiganbayan** convicted him of seven counts of violating **Sec. 3(e) of R.A. No. 3019**.",
+      "issue": "Was the mayor guilty of violating Section 3(e) for purchases made without bidding and without complying with the rules on personal canvass?",
+      "ruling": "**Conviction affirmed.**\n\n(1) **Public bidding** is the rule. The **personal canvass** requirements were not met: no three-member canvass of three suppliers, no award by the **Committee on Awards**, a prohibited **dual capacity**, and spending beyond the P20,000 monthly limit.\n\n(2) The mayor was **grossly negligent**: he pre-signed canvass sheets and followed an illegal practice of predecessors.\n\n(3) Even without proof of injury to the government, he gave suppliers **unwarranted benefit**, which suffices under the second mode.\n\nThe penalty for each count was upheld. (This applied the Local Government Code's procurement rules as then in force; check current procurement law.)",
+      "keyDoctrine": "Public bidding is the rule; exceptions like **personal canvass** have **mandatory** safeguards. Under **Sec. 3(e)**, giving **unwarranted benefit** is enough, even **without damage** to the government.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html"
     }
   ],
   "questions": [
@@ -5694,6 +5709,211 @@
         "url": "https://lawphil.net/judjuris/juri2018/oct2018/gr_232532_2018.html",
         "part": "Disposition",
         "excerpt": "WHEREFORE, premises considered, the petition for review on certiorari is GRANTED. The Decision and Resolution of the Court of Appeals, dated September 5, 2016 and June 30, 2017, respectively, in CA G.R. SP No. 145277 and the Consolidated Resolution of the Office of the Ombudsman in OMB-L-A-15-0054 and OMB-L-A-15-0055 are hereby REVERSED and SET ASIDE."
+      }
+    },
+    {
+      "id": "q-1966",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "Under the Local Government Code provisions applied in the case, what is the **general rule** on how local government units acquire supplies, and what are the **exceptions** to it?",
+      "suggestedAnswer": {
+        "answer": "**Competitive (public) bidding** is the rule. No bidding is required for: (1) **personal canvass** of responsible merchants; (2) **emergency purchase**; (3) **negotiated purchase**; (4) **direct purchase** from manufacturers or exclusive distributors; and (5) **purchase from other government entities**.",
+        "legalBasis": "**R.A. No. 7160**, as applied in **Sison v. People** (purchases made in the early 1990s). Later procurement laws should be checked for current transactions.",
+        "application": "Since the exceptions depart from bidding, each comes with its own limits that must be followed strictly.",
+        "conclusion": "Bidding first; exceptions only as the law allows.\n\n**Bar trap:** treating any exception as freely available whenever bidding seems inconvenient, such as when dealers are all in another city."
+      },
+      "keyPoints": [
+        "Competitive bidding is the rule",
+        "Personal canvass",
+        "Emergency, negotiated, direct purchase",
+        "Purchase from government entities"
+      ],
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Modes of acquisition",
+        "excerpt": "RA 7160 explicitly provides that, as a rule, \"acquisitions of supplies by local government units shall be through competitive bidding.\" By way of exception, no bidding is required in the following instances: (1) personal canvass of responsible merchants; (2) emergency purchase; (3) negotiated purchase; (4) direct purchase from manufacturers or exclusive distributors and (5) purchase from other government entities."
+      }
+    },
+    {
+      "id": "q-1967",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A fourth-class town's mayor buys a vehicle by personal canvass that the mayor does alone. No committee on awards decides the award. In that committee the mayor, who is also the requisitioning head of office, signs both as chairman and as member.\n\nIdentify the violations.",
+      "suggestedAnswer": {
+        "answer": "Several: the canvass was not done by the **three-person committee** over **at least three responsible suppliers** in the locality; the **Committee on Awards** did not decide; and the mayor sat in a **dual capacity**, which is prohibited. A **Sanggunian member** should have sat instead. Purchases beyond the monthly ceiling for the municipality's class would also violate the law.",
+        "legalBasis": "**Sections 364 and 367, R.A. No. 7160;** **Sison v. People:** the law's repeated \"shall\" shows its provisions are **mandatory**. The ban on dual capacity checks conflicts of interest. In the case the ceiling for a fourth-class municipality was P20,000 a month.",
+        "application": "A one-person canvass and a self-deciding official defeat the collegial safeguards.",
+        "conclusion": "The purchase was unlawful.\n\n**Bar trap:** treating a signed abstract of canvass as proof that the legal process was followed."
+      },
+      "keyPoints": [
+        "Canvass by three-person committee, three suppliers",
+        "Committee on Awards decides",
+        "No dual capacity; sanggunian member sits",
+        "Monthly ceiling"
+      ],
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Personal canvass and the Committee on Awards",
+        "excerpt": "Sec. 367. Procurement through Personal Canvass.—Upon approval by the Committee on Awards, procurement of supplies may be affected after personal canvass of at least three (3) responsible suppliers in the locality by a committee of three (3) composed of the local general services officer or the municipal or barangay treasurer, as the case may be, the local accountant, and the head of office or department for whose use the supplies are being procured. The award shall be decided by the Committee on Awards. … To reiterate, RA 7160 requires that where the head of the office or department requesting the requisition sits in a dual capacity, the participation of a Sanggunian member (elected from among the members of the Sanggunian) is necessary. Petitioner clearly disregarded this requirement because, in all the purchases made, he signed in a dual capacity—as chairman and member (representing the head of office for whose use the supplies were being procured). That is strictly prohibited. None of the regular members of the Committee on Awards may sit in a dual capacity. Where any of the regular members is the requisitioning party, a special member from the Sanggunian is required. The prohibition is meant to check or prevent conflict of interest as well as to protect the use of the procurement process and the public funds for irregular or unlawful purchases."
+      }
+    },
+    {
+      "id": "q-1968",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A mayor repeatedly buys supplies without bidding and without following the canvass rules, from suppliers the mayor chose. The prosecution cannot prove that the government paid too much. May the mayor still be convicted under Section 3(e) of R.A. No. 3019? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, under the **second mode**: giving **unwarranted benefits, advantage or preference**.",
+        "legalBasis": "**Sison v. People:** Section 3(e) has two modes, **undue injury** or **unwarranted benefit**, either of which suffices, and an accused may be charged with either or both. Under the **second mode, damage is not required**. \"Unwarranted\" means unjustified or without adequate reason.",
+        "application": "Suppliers got contracts without a fair system to find the best price and profited without showing their prices were most beneficial to the government.",
+        "conclusion": "Conviction may stand if the other elements, including manifest partiality, evident bad faith or **gross inexcusable negligence**, are proved.\n\n**Bar trap:** insisting on proof of loss to the government."
+      },
+      "keyPoints": [
+        "Two modes, disjunctive",
+        "Second mode: no damage required",
+        "Unwarranted benefit from ignoring procurement rules",
+        "Other elements still required"
+      ],
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Section 3(e) second mode",
+        "excerpt": "The fourth element is likewise present. While it is true that the prosecution was not able to prove any undue injury to the government as a result of the purchases, it should be noted that there are two ways by which Section 3(e) of RA 3019 may be violated—the first, by causing undue injury to any party, including the government, or the second, by giving any private party any unwarranted benefit, advantage or preference. Although neither mode constitutes a distinct offense, an accused may be charged under either mode or both. The use of the disjunctive \"or\" connotes that the two modes need not be present at the same time. In other words, the presence of one would suffice for conviction. … In order to be found guilty under the second mode, it suffices that the accused has given unjustified favor or benefit to another, in the exercise of his official, administrative or judicial functions. Petitioner did just that. The fact that he repeatedly failed to follow the requirements of RA 7160 on personal canvass proves that unwarranted benefit, advantage or preference was given to the winning suppliers. These suppliers were awarded the procurement contract without the benefit of a fair system in determining the best possible price for the government."
+      }
+    },
+    {
+      "id": "q-1969",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A new mayor pre-signs blank canvass sheets, and defends ignoring the canvass rules because predecessors did the same and because no dealer would bid anyway. Do these defenses help? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The conduct shows **gross negligence**.",
+        "legalBasis": "**Sison v. People:** gross negligence is the want of even slight care, willfully and with conscious indifference to consequences. Pre-signing canvass sheets and following a **tradition of illegality** showed utter disregard. **Dura lex sed lex**; the requirements ensure **transparency**, especially without public bidding.",
+        "application": "As local chief executive, the mayor should have been first to follow the law.",
+        "conclusion": "The defenses fail.\n\n**Bar trap:** accepting local custom or convenience as an excuse for skipping mandatory procurement steps."
+      },
+      "keyPoints": [
+        "Gross negligence: want of even slight care",
+        "Pre-signed forms",
+        "Practice of predecessors no defense",
+        "Dura lex sed lex; transparency"
+      ],
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Gross negligence and following predecessors",
+        "excerpt": "In the instant case, petitioner was grossly negligent in all the purchases that were made under his watch. Petitioner’s admission that the canvass sheets sent out by de Jesus to the suppliers already contained his signatures because he pre-signed these forms only proved his utter disregard of the consequences of his actions. Petitioner also admitted that he knew the provisions of RA 7160 on personal canvass but he did not follow the law because he was merely following the practice of his predecessors. This was an admission of a mindless disregard for the law in a tradition of illegality. This is totally unacceptable, considering that as municipal mayor, petitioner ought to implement the law to the letter. As local chief executive, he should have been the first to follow the law and see to it that it was followed by his constituency. Sadly, however, he was the first to break it. … Petitioner should have complied with the requirements laid down by RA 7160 on personal canvass, no matter how strict they may have been. Dura lex sed lex. The law is difficult but it is the law. These requirements are not empty words but were specifically crafted to ensure transparency in the acquisition of government supplies, especially since no public bidding is involved in personal canvass. Truly, the requirement that the canvass and awarding of supplies be made by a collegial body assures the general public that despotic, irregular or unlawful transactions do not occur."
+      }
+    },
+    {
+      "id": "q-1970",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "Which is **not** an element of Section 3(e) of R.A. No. 3019 as the Court listed them?",
+      "choices": {
+        "A": "The offender is a public officer",
+        "B": "The act was done in the discharge of official functions",
+        "C": "There was manifest partiality, evident bad faith or gross inexcusable negligence",
+        "D": "The officer personally profited from the transaction"
+      },
+      "correct": "D",
+      "explanation": "**D is correct** because it is not an element. The elements are: a public officer; an act in official functions; manifest partiality, evident bad faith or gross inexcusable negligence; and undue injury **or** unwarranted benefit, advantage or preference. **A, B** and **C** are elements.\n\n**Bar trap:** personal gain need not be shown.",
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Elements of Section 3(e)",
+        "excerpt": "To be found guilty under said provision, the following elements must concur: (1) the offender is a public officer; (2) the act was done in the discharge of the public officer’s official, administrative or judicial functions; (3) the act was done through manifest partiality, evident bad faith, or gross inexcusable negligence; and (4) the public officer caused any undue injury to any party, including the Government, or gave any unwarranted benefits, advantage or preference."
+      }
+    },
+    {
+      "id": "q-1971",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "When the head of the requisitioning office is also a regular member of the Committee on Awards, who must sit?",
+      "choices": {
+        "A": "The same officer, signing twice",
+        "B": "The state auditor assigned to the town",
+        "C": "A Sanggunian member elected from among its members",
+        "D": "The highest-ranking national official in town"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** No regular member may sit in a dual capacity; a special member from the Sanggunian is required. **A** is prohibited. **B** is not the rule. **D** is wrong: no national official may sit.\n\n**Bar trap:** a double signature is not two members.",
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Dual capacity",
+        "excerpt": "To reiterate, RA 7160 requires that where the head of the office or department requesting the requisition sits in a dual capacity, the participation of a Sanggunian member (elected from among the members of the Sanggunian) is necessary. Petitioner clearly disregarded this requirement because, in all the purchases made, he signed in a dual capacity—as chairman and member (representing the head of office for whose use the supplies were being procured). That is strictly prohibited. None of the regular members of the Committee on Awards may sit in a dual capacity. Where any of the regular members is the requisitioning party, a special member from the Sanggunian is required."
+      }
+    },
+    {
+      "id": "q-1972",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "Which penalty did the Court uphold for each count of Section 3(e)?",
+      "choices": {
+        "A": "Fine only, with restitution of the amounts spent",
+        "B": "Imprisonment of 6 years and 1 month to 10 years, with perpetual disqualification",
+        "C": "Suspension from office for six months without pay",
+        "D": "Imprisonment of one to five years, with temporary disqualification"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The law punishes it with imprisonment of not less than 6 years and 1 month nor more than 15 years and perpetual disqualification; the Sandiganbayan's penalty was upheld. **A, C** and **D** do not match.\n\n**Bar trap:** the penalty is imposed per count.",
+      "caseIds": [
+        "case-0220"
+      ],
+      "source": {
+        "caseTitle": "Sison v. People",
+        "grNumber": "G.R. Nos. 170339 and 170398-403",
+        "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
+        "part": "Penalty",
+        "excerpt": "Any person guilty of violating Section 3 (e) of RA 3019 is punishable with imprisonment for not less than six years and one month nor more than fifteen years and perpetual disqualification from public office. Thus, the penalty imposed by the Sandiganbayan which is an imprisonment term ranging from six years and one month as minimum to ten years as maximum and perpetual disqualification from holding public office for each count of the offense, is in accord with law."
       }
     }
   ]
