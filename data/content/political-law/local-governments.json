@@ -526,6 +526,21 @@
       "ruling": "**Yes. Affirmed.**\n\n(1) A municipality has **governmental** functions, where it is not liable unless a statute says so, and **corporate** ones, where it answers like a private corporation, including under respondeat superior.\n\n(2) **Leasing a ferry** is corporate and creates a binding contract; the lessee had a vested right.\n\n(3) Councilors managing patrimonial property are like **corporate directors**: **no liability for honest mistakes**. But here there was **no justifiable reason** and no honest action for the town's interest, so they were **jointly and severally** liable.",
       "keyDoctrine": "A municipality is liable for **proprietary** acts like a private corporation; councilors handling them are **not liable for honest errors**, but **are** personally liable when they act **without justification** and not honestly in the town's interest.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html"
+    },
+    {
+      "id": "case-0229",
+      "status": "draft",
+      "name": "Torio v. Fontanilla",
+      "grNumber": "G.R. Nos. L-29993 and L-30183",
+      "year": 1978,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "facts": "The Municipality of **Malasiqui, Pangasinan** resolved to manage its **1959 town fiesta** and created committees; the council appropriated P100 for two stages. A zarzuela donated by an association of townspeople working elsewhere was staged. Mostly bamboo, the stage **collapsed** after many people went up, and **Vicente Fontanilla**, a performer, was pinned and died. His heirs sued the town and its councilors. The trial court dismissed the case; the Court of Appeals held the town and councilors jointly and severally liable.",
+      "issue": "Is holding a town fiesta a governmental or a proprietary function, and are the municipality and its councilors liable for the death?",
+      "ruling": "**The town is liable; the councilors are not.**\n\n(1) Holding a fiesta, permitted but not required by law, is **proprietary**: it is for the community's special benefit; lack of profit is not conclusive.\n\n(2) The town answered under **respondeat superior** for negligence in the stage's safety; its committee chairman was its agent.\n\n(3) Councilors, like a corporation's **directors**, are not personally liable merely by office, without bad faith, gross negligence or participation; **Art. 27** covers only nonfeasance.\n\nAttorney's fees were upheld.",
+      "keyDoctrine": "A **town fiesta** is a **proprietary** function, so the municipality answers for its agents' negligence; **councilors** are not personally liable without **participation, bad faith or gross negligence**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html"
     }
   ],
   "questions": [
@@ -7666,6 +7681,209 @@
         "url": "https://lawphil.net/judjuris/juri1916/feb1916/gr_l-9596_1916.html",
         "part": "Opinion (disposition)",
         "excerpt": "We are, therefore, of the opinion that the defendants are liable jointly and severally for the damages sustained by the plaintiff from the rescission of his contract of lease of the ferry privilege in question."
+      }
+    },
+    {
+      "id": "q-2029",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A municipality, which a statute **allows** but does not require to hold a yearly fiesta, resolves to manage one for the townspeople's entertainment, **not for profit**. Is this a governmental or a proprietary function? Explain the test and why the lack of profit does not decide it.",
+      "suggestedAnswer": {
+        "answer": "**Proprietary** (private).",
+        "legalBasis": "**Torio v. Fontanilla:** there is no hard and fast rule; the circumstances of each case decide, but an undertaking, however beneficial, is governmental only if it is **governmental in essence**. The law only **authorizes**, without imposing a duty to hold, a fiesta, which is for the **special benefit of the community**, not the general welfare in pursuance of State policy. **Lack of profit is not conclusive**: parks earn nothing yet are private undertakings, unlike public schools and jails.",
+        "application": "No governmental or public policy of the State is involved in celebrating a town fiesta.",
+        "conclusion": "It is proprietary.\n\n**Bar trap:** answering \"governmental\" because the fiesta was free or commemorated a religious or historical event."
+      },
+      "keyPoints": [
+        "Governmental in essence test",
+        "Fiesta law is permissive",
+        "Special benefit of community",
+        "No profit not conclusive"
+      ],
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (town fiesta: nature of the function)",
+        "excerpt": "This provision simply gives authority to the municipality to accelebrate a yearly fiesta but it does not impose upon it a duty to observe one. Holding a fiesta even if the purpose is to commemorate a religious or historical event of the town is in essence an act for the special benefit of the community and not for the general welfare of the public performed in pursuance of a policy of the state. The mere fact that the celebration, as claimed was not to secure profit or gain but merely to provide entertainment to the town inhabitants is not a conclusive test. For instance, the maintenance of parks is not a source of income for the nonetheless it is private undertaking as distinguished from the maintenance of public schools, jails, and the like which are for public service. … As stated earlier, there can be no hard and fast rule for purposes of determining the true nature of an undertaking or function of a municipality; the surrounding circumstances of a particular case are to be considered and will be decisive. The basic element, however beneficial to the public the undertaking may be, is that it is governmental in essence, otherwise. the function becomes private or proprietary in character. Easily, no overnmental or public policy of the state is involved in the celebration of a town fiesta."
+      }
+    },
+    {
+      "id": "q-2030",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A town manages its fiesta and builds a stage mostly of bamboo with a very small budget. A performer in a donated show is killed when the stage collapses after many people climb on it. The town says the committee chairman, not the town, built it.\n\nIs the town liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, if the death is attributable to negligence of its officers or agents; on these facts, as in the case, the town is liable.",
+        "legalBasis": "**Torio v. Fontanilla:** the fiesta is proprietary, so the town answers under **respondeat superior** (Arts. 2176 and 2180). Negligence is the want of the care an ordinarily prudent person would use. Participants had the right to expect a stage strong enough for the performance with measures for their safety. The committee chairman was the town's **agent** acting within his tasks.",
+        "application": "The town could have prevented non-participants from crowding a stage not built for their weight. The chairman's building it does not free the town.",
+        "conclusion": "The town is liable.\n\n**Bar trap:** shifting liability to the person who built the stage when that person acted as the town's agent."
+      },
+      "keyPoints": [
+        "Proprietary: respondeat superior",
+        "Duty to participants",
+        "Failure to keep stage safe",
+        "Chairman as agent"
+      ],
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (the collapsed stage)",
+        "excerpt": "It follows that under the doctrine of respondent superior, petitioner-municipality is to be held liable for damages for the death of Vicente Fontanilia if that was at- tributable to the negligence of the municipality's officers, employees, or agents. … The court a quo itself attributed the collapse of the stage to the great number of onlookers who mounted the stage. The municipality and/or its agents had the necessary means within its command to prevent such an occurrence. Having filed to take the necessary steps to maintain the safety of the stage for the use of the participants in the stage presentation prepared in connection with the celebration of the town fiesta, particularly, in preventing non participants or spectators from mounting and accumulating on the stage which was not constructed to meet the additional weight- the defendant-appellees were negligent and are liable for the death of Vicente Fontanilla . … Lastly, petitioner or appellant Municipality cannot evade ability and/or liability under the c that it was Jose Macaraeg who constructed the stage. The municipality acting through its municipal council appointed Macaraeg as chairman of the sub-committee on entertainment and in charge of the construction of the \"zarzuela\" stage. Macaraeg acted merely as an agent of the Municipality. Under the doctrine of respondent superior mentioned earlier, petitioner is responsible or liable for the negligence of its agent acting within his assigned tasks."
+      }
+    },
+    {
+      "id": "q-2031",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "The councilors who enacted the resolution managing the fiesta and creating its committee are sued together with the town for a death caused by a defective stage. There is no showing that they took part in building it or personally let spectators climb on it.\n\nAre they personally liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Torio v. Fontanilla:** since the fiesta is proprietary, the town stands like a **private corporation** with the council as its **board of directors**. Directors and officers are not personally liable for the corporation's torts merely by their office, unless they show **bad faith or gross or wanton negligence**, or **personally participated** in the wrongful act.",
+        "application": "The records showed no direct participation by the councilors.",
+        "conclusion": "Only the municipality is liable.\n\n**Bar trap:** holding the councilors solidarily liable just because they voted to hold the fiesta."
+      },
+      "keyPoints": [
+        "Town as private corporation; council as board",
+        "No liability merely by office",
+        "Need bad faith, gross negligence or participation",
+        "No participation shown"
+      ],
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (councilors' liability)",
+        "excerpt": "The Court of Appeals in its decision now under review held that the celebration of a town fiesta by the Municipality of Malasiqui was not a governmental function. We upheld that ruling. The legal consequence thereof is that the Municipality stands on the same footing as an ordinary private corporation with the municipal council acting as its board of directors. It is an elementary principle that a corporation has a personality, separate and distinct from its officers, directors, or persons composing it and the latter are not as a rule co-responsible in an action for damages for tort or negligence culpa aquilla committed by the corporation's employees or agents unless there is a showing of bad faith or gross or wanton negligence on their part. … On these people We absolve Use municipal councilors from any liability for the death of Vicente Fontanilla. The records do not show that said petitioners directly participated in the defective construction of the \"zarzuela\" stage or that they personally permitted spectators to go up the platform."
+      }
+    },
+    {
+      "id": "q-2032",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "The appellate court held the councilors liable under **Article 27** of the Civil Code, which allows damages against a public servant who refuses or neglects without just cause to perform an official duty. The complaint is about **negligence in carrying out** the fiesta. Was Article 27 correctly applied? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Torio v. Fontanilla:** Article 27 covers **nonfeasance**, the non-performance of an official duty; it does **not** apply to **negligence or misfeasance** in carrying out an official duty.",
+        "application": "The alleged fault was in how the fiesta stage was handled, not in refusing to perform a duty.",
+        "conclusion": "Article 27 does not apply.\n\n**Bar trap:** using Article 27 as a catch-all against public officials."
+      },
+      "keyPoints": [
+        "Art. 27: nonfeasance",
+        "Not misfeasance or negligence"
+      ],
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (Article 27 and negligence)",
+        "excerpt": "We agree with petitioners that the Court of Appeals erred in applying Article 27 of the Civil Code against the for this particular article covers a case of nonfeasance or non-performance by a public officer of his official duty; it does not apply to a case of negligence or misfeasance in carrying out an official duty."
+      }
+    },
+    {
+      "id": "q-2033",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Which activity did the Court name as proprietary, following the earlier cases it cited?",
+      "choices": {
+        "A": "Maintaining municipal prisons",
+        "B": "Preserving the public peace",
+        "C": "Maintaining cemeteries",
+        "D": "Establishing public schools"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Cemeteries, with parks, golf courses and airports, were recognized as proprietary activities. **A, B** and **D** were classified as governmental.\n\n**Bar trap:** compare public schools and jails (governmental) with parks (private).",
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (classification of activities)",
+        "excerpt": "Maintenance of parks, golf courses, cemeteries and airports among others, are also recognized as municipal or city activities of a proprietary character."
+      }
+    },
+    {
+      "id": "q-2034",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "In the earlier case the Court relied on, a provincial truck driver ran over a person while working on road construction. Why was the province not liable?",
+      "choices": {
+        "A": "The driver was performing a governmental function",
+        "B": "The victim was guilty of contributory negligence",
+        "C": "The truck was owned by a private contractor",
+        "D": "The province had not been properly sued in court"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Construction and maintenance of roads is governmental, so the province owed no compensation. **B, C** and **D** are not the reason.\n\n**Bar trap:** tragedy does not change the nature of the function.",
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (road construction)",
+        "excerpt": "In Palafox, et al., v. Province of Ilocos Norte, et al., 1958, a truck driver employed by the provincial government of Ilocos Norte ran over Proceto Palafox in the course of his work at the construction of a road. The Supreme Court in affirming the trial court's dismissal of the complaint for damages held that the province could not be made liable because its employee was in the performance of a governmental function — the construction and maintenance of roads — and however tragic and deplorable it may be, the death of Palafox imposed on the province no duty to pay monetary consideration."
+      }
+    },
+    {
+      "id": "q-2035",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Why did the Court sustain the award of attorney's fees against the municipality?",
+      "choices": {
+        "A": "Attorney's fees are always given to whoever wins a damage suit",
+        "B": "The town promised help but failed, forcing the family to sue",
+        "C": "The councilors acted in bad faith in building the stage",
+        "D": "The town refused to answer the family's complaint in court"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The family tried to settle; the town made promises it did not keep, and the family had to sue. The award was a matter of discretion under Art. 2208(11). **A** is not the rule, **C** is contrary to the councilors' absolution, and **D** did not happen.\n\n**Bar trap:** attorney's fees need a ground; they are not automatic.",
+      "caseIds": [
+        "case-0229"
+      ],
+      "source": {
+        "caseTitle": "Torio v. Fontanilla",
+        "grNumber": "G.R. Nos. L-29993 and L-30183",
+        "url": "https://lawphil.net/judjuris/juri1978/oct1978/gr_29993_1978.html",
+        "part": "Opinion (attorney's fees)",
+        "excerpt": "In this case of Vicente Fontanilla, although respondent appellate court failed to state the grounds for awarding attorney's fees, the records show however that attempts were made by plaintiffs, now private respondents, to secure an extrajudicial compensation from the municipality: that the latter gave prorases and assurances of assistance but failed to comply; and it was only eight month after the incident that the bereaved family of Vicente Fontanilla was compelled to seek relief from the courts"
       }
     }
   ]
