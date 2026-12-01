@@ -931,6 +931,21 @@
       "ruling": "The petition was **dismissed**. Mercado could intervene, since there was no proclamation when he moved and no final judgment. \"Dual citizenship\" in the disqualification means **dual allegiance**; mere dual citizenship does not disqualify. Manzano's **certificate of candidacy**, with its sworn declarations, was an **election of Philippine citizenship** that repudiated his American citizenship as far as Philippine law is concerned.",
       "keyDoctrine": "The disqualification of those with dual citizenship refers to dual allegiance; a candidate who has dual citizenship from birth ends it, for Philippine purposes, by electing Philippine citizenship in the sworn certificate of candidacy (under the law then in force).",
       "sourceUrl": "https://lawphil.net/judjuris/juri1999/may1999/gr_135083_1999.html"
+    },
+    {
+      "id": "case-0256",
+      "status": "draft",
+      "name": "Maquiling v. Commission on Elections",
+      "grNumber": "G.R. No. 195649",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Rommel Arnado, a natural-born Filipino naturalized in the United States, reacquired Philippine citizenship under R.A. No. 9225 and renounced his American citizenship on April 3, 2009. Starting April 14, 2009 he used his US passport to travel, including before filing his certificate of candidacy for mayor of Kauswagan on November 30, 2009. A rival petitioned to disqualify him. He won and was proclaimed. The First Division disqualified him; the en banc reversed. Casan Maquiling, who got the second most votes, intervened.",
+      "issue": "Could Maquiling intervene, did Arnado's use of his US passport after renunciation affect his qualification, and who should take office if he was disqualified?",
+      "ruling": "The petition was **granted**. Intervention was proper. Using the US passport did **not** remove Arnado's Filipino citizenship but **recanted his oath of renunciation**, making him again a dual citizen **disqualified** under Section 40(d). His certificate was void and Maquiling, the qualified candidate with the most votes, was declared mayor; succession did not apply. A later July 2013 Resolution denied reconsideration with finality. **Later change:** **Mangudadatu v. COMELEC** (2025) abandoned proclaiming the second placer in favor of succession.",
+      "keyDoctrine": "A former Filipino naturalized abroad who renounces foreign citizenship to run must keep that renunciation; using the foreign passport recants it and disqualifies. Its second-placer holding was abandoned in Mangudadatu (2025).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html"
     }
   ],
   "questions": [
@@ -13534,6 +13549,207 @@
         "url": "https://lawphil.net/judjuris/juri1999/may1999/gr_135083_1999.html",
         "part": "Part III (betraying the election)",
         "excerpt": "His declarations will be taken upon the faith that he will fulfill his undertaking made under oath. Should he betray that trust, there are enough sanctions for declaring the loss of his Philippine citizenship through expatriation in appropriate proceedings."
+      }
+    },
+    {
+      "id": "q-2218",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A repatriated former Filipino renounced the foreign citizenship to run for mayor, then **used the foreign passport** to travel before filing the certificate of candidacy. What was the effect on **citizenship** and on **eligibility**? Explain.",
+      "suggestedAnswer": {
+        "answer": "It did **not** remove Filipino citizenship, but it **recanted** the **oath of renunciation** and returned the person to **dual citizen** status from that moment, which **disqualified** the person from running for local elective office.",
+        "legalBasis": "**Maquiling v. COMELEC:** using a foreign passport is not among the acts in C.A. No. 63 for losing Philippine citizenship, but it is a **positive and voluntary act** of representing oneself as a foreign national that **repudiates** the oath required by **R.A. No. 9225**, Section 5(2). The reversion was **not retroactive**; Section 40(d) of the Local Government Code then applied.",
+        "application": "Using the US passport eleven days after the renunciation was inconsistent with an absolute and perpetual renunciation.",
+        "conclusion": "The person was disqualified from candidacy.\n\n**Bar trap:** saying nothing changed because Filipino citizenship was kept. **Eligibility** was lost."
+      },
+      "keyPoints": [
+        "Filipino citizenship kept",
+        "Oath of renunciation recanted",
+        "Disqualified under Section 40(d)"
+      ],
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Use of a foreign passport after renunciation",
+        "excerpt": "We agree with the COMELEC En Banc that such act of using a foreign passport does not divest Arnado of his Filipino citizenship, which he acquired by repatriation. However, by representing himself as an American citizen, Arnado voluntarily and effectively reverted to his earlier status as a dual citizen. Such reversion was not retroactive; it took place the instant Arnado represented himself as an American citizen by using his US passport. … This act of using a foreign passport after renouncing one’s foreign citizenship is fatal to Arnado’s bid for public office, as it effectively imposed on him a disqualification to run for an elective local position."
+      }
+    },
+    {
+      "id": "q-2219",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "How did Maquiling distinguish **dual citizens by birth** from **dual citizens by naturalization** as to what they must do to run for office? Explain.",
+      "suggestedAnswer": {
+        "answer": "Dual citizens **by birth** need not take the oath of renunciation: **filing the certificate of candidacy** already carries an **implied renunciation**. Those who became dual by **naturalization** must take the **Oath of Allegiance** and **personally renounce** the foreign citizenship.",
+        "legalBasis": "**Maquiling v. COMELEC**, applying **R.A. No. 9225** and **Mercado v. Manzano**: citizens by naturalization acquired the foreign citizenship by a **positive act**.",
+        "application": "The respondent had applied for naturalization abroad, so the twin requirements applied.",
+        "conclusion": "Different requirements for each group.\n\n**Bar trap:** letting a person who was **naturalized abroad** rely on the certificate of candidacy alone."
+      },
+      "keyPoints": [
+        "By birth: CoC implies renunciation",
+        "By naturalization: oath plus personal renunciation",
+        "Positive act is the difference"
+      ],
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Dual citizens by birth and by naturalization",
+        "excerpt": "Arnado’s category of dual citizenship is that by which foreign citizenship is acquired through a positive act of applying for naturalization. This is distinct from those considered dual citizens by virtue of birth, who are not required by law to take the oath of renunciation as the mere filing of the certificate of candidacy already carries with it an implied renunciation of foreign citizenship. Dual citizens by naturalization, on the other hand, are required to take not only the Oath of Allegiance to the Republic of the Philippines but also to personally renounce foreign citizenship in order to qualify as a candidate for public office."
+      }
+    },
+    {
+      "id": "q-2220",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana, once naturalized abroad, took the oath of allegiance and **renounced** her foreign citizenship to run for councilor. A month later she **flew abroad and back on her foreign passport**, and only afterwards filed her certificate. She says her Philippine passport had not yet reached her. Under Maquiling, does her explanation save her eligibility? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Using the foreign passport was a positive act of representing herself as a foreign citizen that undid her **renunciation** for candidacy purposes.",
+        "legalBasis": "**Maquiling v. COMELEC:** the renunciation is **not a hollow oath**; it requires an **absolute and perpetual** renunciation and divestment of foreign civil and political rights. An explanation about not being told of the Philippine passport did not make the use any less an act violating the oath, and later using the Philippine passport did not erase it.",
+        "application": "Ana reverted to dual citizen status before filing her certificate.",
+        "conclusion": "She was disqualified from candidacy under the dual-citizen provision.\n\n**Bar trap:** treating a later switch to the Philippine passport as curing the earlier use."
+      },
+      "keyPoints": [
+        "Renunciation must be absolute and continuing",
+        "Excuse does not cure the use",
+        "Later Philippine passport does not undo it"
+      ],
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Use of a foreign passport (application)",
+        "excerpt": "The renunciation of foreign citizenship is not a hollow oath that can simply be professed at any time, only to be violated the next day. It requires an absolute and perpetual renunciation of the foreign citizenship and a full divestment of all civil and political rights granted by the foreign country which granted the citizenship. … Besides, Arnado’s subsequent use of his Philippine passport does not correct the fact that after he renounced his foreign citizenship and prior to filing his certificate of candidacy, he used his US passport. In the same way that the use of his foreign passport does not undo his Oath of Renunciation, his subsequent use of his Philippine passport does not undo his earlier use of his US passport."
+      }
+    },
+    {
+      "id": "q-2221",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben is later found to have been **disqualified** from even becoming a candidate for mayor, although he had been proclaimed. Following **Maquiling's** own reasoning, who would take office, and why? (Be aware of the later change below.)",
+      "suggestedAnswer": {
+        "answer": "**Maquiling** declared the **qualified candidate with the most votes** the winner, since a void certificate meant Ben was never a candidate and his votes should not be counted; **succession** did not apply.",
+        "legalBasis": "**Maquiling v. COMELEC:** ineligibility cannot be cured by the popular vote; the electorate's **awareness** of the disqualification was **not** required for the next qualified candidate to be proclaimed.",
+        "application": "On Maquiling's reasoning the next qualified candidate became winner.\n\n**Later change:** **Mangudadatu v. COMELEC** (2025, in this app) abandoned proclaiming the second placer, naming the line of cases that did so, and held that **succession** fills the vacancy from a local official's disqualification, whatever the proceeding.",
+        "conclusion": "The Maquiling answer is **no longer** the controlling rule on who takes office.\n\n**Bar trap:** answering today with Maquiling alone. Apply **succession** under the 2025 ruling."
+      },
+      "keyPoints": [
+        "Maquiling: qualified top vote-getter wins",
+        "Notoriety not required in Maquiling",
+        "Abandoned by Mangudadatu: succession now"
+      ],
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Who takes office (second placer)",
+        "excerpt": "There is no need to apply the rule cited in Labo v. COMELEC that when the voters are well aware within the realm of notoriety of a candidate’s disqualification and still cast their votes in favor said candidate, then the eligible candidate obtaining the next higher number of votes may be deemed elected. That rule is also a mere obiter that further complicated the rules affecting qualified candidates who placed second to ineligible ones. The electorate’s awareness of the candidate’s disqualification is not a prerequisite for the disqualification to attach to the candidate. The very existence of a disqualifying circumstance makes the candidate ineligible. Knowledge by the electorate of a candidate’s disqualification is not necessary before a qualified candidate who placed second to a disqualified one can be proclaimed as the winner. The second-placer in the vote count is actually the first-placer among the qualified candidates."
+      }
+    },
+    {
+      "id": "q-2222",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "When did Maquiling say a **rival candidate's intervention** in a disqualification case is proper, relying on Section 6 of R.A. No. 6646 and Mercado?",
+      "choices": {
+        "A": "Only before election day and before any votes have been counted",
+        "B": "Even after the election, if no final judgment has yet been rendered",
+        "C": "Only after the winner has been proclaimed and has assumed office",
+        "D": "Never, because only the original petitioner may take part in it"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Intervention may be allowed in disqualification proceedings **even after election** where there is **no final judgment**; Maquiling's elevation of the case also kept it from becoming final. A, C and D misstate it.\n\n**Bar trap:** treating election day as the cutoff for intervention.",
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Intervention",
+        "excerpt": "That petitioner had a right to intervene at that stage of the proceedings for the disqualification against private respondent is clear from Section 6 of R.A. No. 6646, otherwise known as the Electoral Reforms Law of 1987, which provides: Any candidate who has been declared by final judgment to be disqualified shall not be voted for, and the votes cast for him shall not be counted. If for any reason a candidate is not declared by final judgment before an election to be disqualified and he is voted for and receives the winning number of votes in such election, the Court or Commission shall continue with the trial and hearing of the action, inquiry, or protest and, upon motion of the complainant or any intervenor, may during the pendency thereof order the suspension of the proclamation of such candidate whenever the evidence of guilt is strong. Under this provision, intervention may be allowed in proceedings for disqualification even after election if there has yet been no final judgment rendered."
+      }
+    },
+    {
+      "id": "q-2223",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What did Maquiling hold about whether the **votes cast** for an ineligible candidate **cure** the ineligibility?",
+      "choices": {
+        "A": "A large winning margin cures it once the winner takes the oath",
+        "B": "The popular vote does not cure a candidate's ineligibility",
+        "C": "It is cured if the voters did not know of the disqualification",
+        "D": "It is cured unless a petition was decided before election day"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The ballot **cannot override** the legal qualifications and disqualifications; even the will of the electorate cannot cure the defect (**Frivaldo**). A, C and D give the vote a curing effect the Court rejected.\n\n**Bar trap:** equating election victory with eligibility.",
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Popular vote and ineligibility",
+        "excerpt": "The ballot cannot override the constitutional and statutory requirements for qualifications and disqualifications of candidates. When the law requires certain qualifications to be possessed or that certain disqualifications be not possessed by persons desiring to serve as elective public officials, those qualifications must be met before one even becomes a candidate. When a person who is not qualified is voted for and eventually garners the highest number of votes, even the will of the electorate expressed through the ballot cannot cure the defect in the qualifications of the candidate."
+      }
+    },
+    {
+      "id": "q-2224",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "How did Maquiling regard the often-quoted \"**wreath of victory**\" line in **Topacio v. Paredes**?",
+      "choices": {
+        "A": "As the controlling ratio that bars proclaiming any second placer",
+        "B": "As a mere obiter, from a passage comparing two kinds of cases",
+        "C": "As a statute that Congress later repealed by the Election Code",
+        "D": "As a ruling that applies only to elections held before 1912"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court said the phrase was **not the ratio decidendi** but **obiter**; the actual ruling was about a trial court's lack of jurisdiction. A, C and D are not what it said.\n\n**Bar trap:** quoting a famous line as a holding without checking what was decided. (Later, Mangudadatu restored the rule that the second placer is not proclaimed.)",
+      "caseIds": [
+        "case-0256"
+      ],
+      "source": {
+        "caseTitle": "Maquiling v. Commission on Elections",
+        "grNumber": "G.R. No. 195649",
+        "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
+        "part": "Topacio v. Paredes",
+        "excerpt": "This phrase is not even the ratio decidendi; it is a mere obiter dictum."
       }
     }
   ]
