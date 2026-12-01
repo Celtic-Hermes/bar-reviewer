@@ -106,6 +106,21 @@
       "ruling": "**No. The law is valid.**\n\n(1) The lots were held by the city in its **public and governmental capacity**, so Congress had absolute control over them. Classifying State property is a wide legislative discretion.\n\n(2) Following **Salas v. Jarencio**, land of a municipality, except what it acquired with its own funds in its private or corporate capacity, is **held in trust for the State**, even if titled in its name.\n\n(3) The law did not expropriate: it confirmed the land as State communal land and made it available for the occupants, in line with social justice and land for the landless.\n\nThe injunction against ejecting the occupants and demolishing their homes was made permanent, and the law could be implemented.",
       "keyDoctrine": "Municipal land, **except that acquired with the municipality's own funds in its private or corporate capacity**, is held **in trust for the State**; Congress may reclassify and dispose of it **without paying the municipality**, even if titled in its name.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1974/feb1974/gr_l_24661_1974.html"
+    },
+    {
+      "id": "case-0201",
+      "status": "draft",
+      "name": "Villanueva v. Castañeda",
+      "grNumber": "G.R. No. L-61311",
+      "year": 1987,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "facts": "In San Fernando, Pampanga, a 12-by-77-meter strip near the public market held a **talipapa** of vendors' stalls. In 1961 the municipal council authorized some members of a merchants' association to build stalls there. In 1964 it adopted a resolution declaring the area a **parking place and public plaza**, and in 1968 a court held it public land beyond the commerce of man. The vendors stayed, and many were given spaces for which they paid daily fees. In 1982, after a citizens' complaint and an investigation by the municipal attorney, which the vendors were notified of but ignored, the officer-in-charge of the mayor's office ordered the stalls demolished. The vendors sought prohibition, claiming they leased the spaces. The trial court denied it.",
+      "issue": "Did the vendors have a right to stay on the strength of leases with the municipality, and did the officer-in-charge validly order their stalls demolished?",
+      "ruling": "**No right to stay; the petition was dismissed.**\n\n(1) A **public plaza** is beyond the commerce of man and cannot be leased or made the object of any contract. The vendors had no right to occupy it.\n\n(2) The officer-in-charge had the duty to clear the area and restore its public use under the court decision and the council resolution. The prior investigation and notice respected due process, though the status of the plaza alone justified the order.\n\n(3) The stalls caused fire, sanitation, traffic and public-use problems that the municipality could address under **police power** delegated by the general welfare clause. Even a valid lease could have been ended, since the police power cannot be bargained away, and the impairment clause yields to it.",
+      "keyDoctrine": "A **public plaza is beyond the commerce of man** and cannot be leased. The **police power** cannot be contracted away, and every contract affecting the public interest carries an implied reservation of it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html"
     }
   ],
   "questions": [
@@ -1539,6 +1554,210 @@
         "url": "https://lawphil.net/judjuris/juri1974/feb1974/gr_l_24661_1974.html",
         "part": "Opinion (classification)",
         "excerpt": "It is established doctrine that the act of classifying State property calls for the exercise of wide discretionary legislative power which will not be interfered with by the courts."
+      }
+    },
+    {
+      "id": "q-1833",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "May a municipality lease part of its public plaza to private vendors for their stalls? Explain the rule and its reason.",
+      "suggestedAnswer": {
+        "answer": "**No.** A public plaza is **beyond the commerce of man** and cannot be the subject of a lease or any other contract. Such a lease is **null and void**.",
+        "legalBasis": "**Villanueva v. Castañeda**, applying **Municipality of Cavite v. Rojas**: property for public use, such as squares, streets and promenades, is outside the commerce of man, so a municipality that leases it for private use **exceeds its authority**, contracting over a thing it cannot dispose of. As the Court quoted from **Espiritu v. Municipal Council of Pozorrubio**, town plazas are properties of public dominion to be devoted to public use, and market stalls built on them are a **nuisance** subject to abatement according to law.",
+        "application": "Whatever the municipality agreed to, the vendors acquire no right to occupy the plaza on the strength of the lease.",
+        "conclusion": "The lease is void.\n\n**Bar trap:** treating the vendors' payment of daily fees as creating an enforceable lease. Payment cannot make the plaza leasable."
+      },
+      "keyPoints": [
+        "A plaza is beyond the commerce of man",
+        "Lease or contract over it is void",
+        "Municipality exceeds its authority",
+        "Stalls on it are a nuisance subject to abatement"
+      ],
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (public plaza beyond the commerce of man)",
+        "excerpt": "A public plaza is beyond the commerce of man and so cannot be the subject of lease or any other contractual undertaking. … In leasing a portion of said plaza or public place to the defendant for private use the plaintiff municipality exceeded its authority in the exercise of its powers by executing a contract over a thing of which it could not dispose, nor is it empowered so to do. … There is absolutely no question that the town plaza cannot be used for the construction of market stalls, specially of residences, and that such structures constitute a nuisance subject to abatement according to law. Town plazas are properties of public dominion, to be devoted to public use and to be made available to the public in general They are outside the common of man and cannot be disposed of or even leased by the municipality to private parties."
+      }
+    },
+    {
+      "id": "q-1834",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Assume that a municipality had validly leased a property to vendors. May it later end the arrangement by a measure adopted for the general welfare, despite the constitutional ban on impairing contracts? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The police power **cannot be surrendered or bargained away** by contract.",
+        "legalBasis": "**Villanueva v. Castañeda:** every contract affecting the public interest carries an **implied reservation of the police power**, which may be used at any time to change or even **abrogate** it to promote or protect the general welfare. The **impairment clause** is subject to and limited by the police power.",
+        "application": "The municipality's general welfare power, delegated to it, was validly used through its resolution restoring the area as a public plaza and parking place. Even a valid lease could thus have been terminated.",
+        "conclusion": "The measure may end the arrangement.\n\n**Bar trap:** answering that a contract is the law between the parties and the municipality is bound until it expires. Police power is read into it."
+      },
+      "keyPoints": [
+        "Police power cannot be bargained away",
+        "Implied reservation in contracts affecting public interest",
+        "May change or abrogate",
+        "Impairment clause yields to police power"
+      ],
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (police power and contracts)",
+        "excerpt": "The problems caused by the usurpation of the place by the petitioners are covered by the police power as delegated to the municipality under the general welfare clause. … Even assuming a valid lease of the property in dispute, the resolution could have effectively terminated the agreement for it is settled that the police power cannot be surrendered or bargained away through the medium of a contract. In fact, every contract affecting the public interest suffers a congenital infirmity in that it contains an implied reservation of the police power as a postulate of the existing legal order. This power can be activated at any time to change the provisions of the contract, or even abrogate it entirely, for the promotion or protection of the general welfare. Such an act will not militate against the impairment clause, which is subject to and limited by the paramount police power."
+      }
+    },
+    {
+      "id": "q-1835",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "The officer-in-charge of the mayor's office of Masagana orders the demolition of vendors' stalls built on the town plaza. A final court decision and a council resolution had declared the area a public plaza. Before ordering it, the officer had the municipal attorney investigate a complaint, and the vendors were notified of the hearing but did not attend. The vendors claim that the officer acted without authority and arbitrarily.\n\nRule on the vendors' claim.",
+      "suggestedAnswer": {
+        "answer": "The claim **fails**. The officer had both the **authority and the duty** to clear the plaza, and did not act arbitrarily.",
+        "legalBasis": "**Villanueva v. Castañeda:** as officer-in-charge of the mayor's office, the official had the duty to clear the area and restore it to its intended public use under the court's and the council's orders. Ordering an investigation first, with notice to the occupants, showed regard for **due process**. The Court added that even without it, the official was justified by the area's declared status as a public plaza.",
+        "application": "The officer was enforcing a judicial and a legislative declaration. The vendors were notified of the hearing and chose to ignore it.",
+        "conclusion": "The demolition order is valid.\n\n**Bar trap:** saying the official took the law into his or her own hands because no new case to eject the vendors was filed. The officer was carrying out the declared public status of the land."
+      },
+      "keyPoints": [
+        "Authority and duty to clear the plaza",
+        "Enforcement of court decision and council resolution",
+        "Investigation and notice show due process",
+        "Boycott of the hearing does not help the vendors"
+      ],
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (mayor's authority; due process)",
+        "excerpt": "It is the decision in Civil Case No. 2040 and the said resolution of the municipal council of San Fernando that respondent Macalino was seeking to enforce when he ordered the demolition of the stags constructed in the disputed area. As officer-in-charge of the office of the mayor, he had the duty to clear the area and restore it to its intended use as a parking place and public plaza of the municipality of San Fernando, conformably to the aforementioned orders from the court and the council. It is, therefore, not correct to say that he had acted without authority or taken the law into his hands in issuing his order. … Neither can it be said that he acted whimsically in exercising his authority for it has been established that he directed the demolition of the stalls only after, upon his instructions, the municipal attorney had conducted an investigation, to look into the complaint filed by the Association of Concerned Citizens and Consumers of San Fernando. There is evidence that the petitioners were notified of this hearing, which they chose to disregard. … The Court observes that even without such investigation and recommendation, the respondent mayor was justified in ordering the area cleared on the strength alone of its status as a public plaza as declared by the judicial and legislative authorities."
+      }
+    },
+    {
+      "id": "q-1836",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "For eleven years, vendors in Bayan ng Pag-asa paid the municipality daily fees for assigned spaces in the town plaza. A new mayor orders them out. They claim contracts of lease with the town and say the town cannot now deny the arrangement.\n\nDo the vendors have a right to remain? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** They had **no right to occupy** the plaza in the first place and cannot stay on the strength of the alleged leases.",
+        "legalBasis": "**Villanueva v. Castañeda:** since a public plaza is beyond the commerce of man, there can be no valid lease of it. A contract over such property is void, and the municipality exceeds its authority in making it. (In the case, stallholders also claimed leases and daily fees.)",
+        "application": "Neither the length of the occupation nor the fees paid can turn public plaza land into leasable property.",
+        "conclusion": "The vendors must vacate.\n\n**Bar trap:** debating whether the daily fees made a day-to-day lease or a longer one. The Court said that argument was needless, because no lease of a plaza can exist at all."
+      },
+      "keyPoints": [
+        "No valid lease of a plaza",
+        "Fees and long stay confer no right",
+        "Term of the alleged lease is immaterial"
+      ],
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (long occupation and paid fees)",
+        "excerpt": "The parties belabor this argument needlessly. A public plaza is beyond the commerce of man and so cannot be the subject of lease or any other contractual undertaking. … Applying this well-settled doctrine, we rule that the petitioners had no right in the first place to occupy the disputed premises and cannot insist in remaining there now on the strength of their alleged lease contracts."
+      }
+    },
+    {
+      "id": "q-1837",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Why was the municipality's alleged lease of part of the public plaza ineffective?",
+      "choices": {
+        "A": "It lacked the approval of the National Planning Commission",
+        "B": "The rent was collected daily instead of monthly",
+        "C": "A plaza is outside the commerce of man and cannot be leased",
+        "D": "The vendors failed to attend the municipal attorney's hearing"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Property for public use cannot be the object of any contract. **A** is not the ground; the Commission had reserved the area for a plaza. **B** was the municipality's side argument, which the Court called needless to discuss. **D** relates to due process, not to the lease's validity.\n\n**Bar trap:** stopping at the lease's terms when the thing itself cannot be leased.",
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (rationale)",
+        "excerpt": "A public plaza is beyond the commerce of man and so cannot be the subject of lease or any other contractual undertaking."
+      }
+    },
+    {
+      "id": "q-1838",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Through what power did the Court say the problems caused by the stalls in the plaza could be addressed by the municipality?",
+      "choices": {
+        "A": "The police power delegated to it under the general welfare clause",
+        "B": "The power of eminent domain delegated to it by law",
+        "C": "The power to levy fees on those who use public places",
+        "D": "The power to lease patrimonial property to private persons"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The problems (fire hazard, sanitation, obstruction of traffic and the public's use of the plaza) were covered by police power delegated under the general welfare clause. **B** would mean taking property and paying for it; nothing was taken from the vendors. **C** and **D** treat the plaza as something to earn from.\n\n**Bar trap:** clearing public property is not expropriating it.",
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (basis of police power)",
+        "excerpt": "The problems caused by the usurpation of the place by the petitioners are covered by the police power as delegated to the municipality under the general welfare clause."
+      }
+    },
+    {
+      "id": "q-1839",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "What did the Court say about the constitutional clause against impairment of contracts?",
+      "choices": {
+        "A": "It bars any change in a contract that a municipality has signed",
+        "B": "It yields only when the other party consents to the change",
+        "C": "It applies to national laws but not to municipal measures",
+        "D": "It is subject to and limited by the paramount police power"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** An act under the police power that changes or abrogates a contract does not offend the impairment clause, which is subject to and limited by that power. **A, B and C** give the clause a reach the Court denied.\n\n**Bar trap:** the clause is not absolute.",
+      "caseIds": [
+        "case-0201"
+      ],
+      "source": {
+        "caseTitle": "Villanueva v. Castañeda",
+        "grNumber": "G.R. No. L-61311",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
+        "part": "Ruling (impairment clause)",
+        "excerpt": "This power can be activated at any time to change the provisions of the contract, or even abrogate it entirely, for the promotion or protection of the general welfare. Such an act will not militate against the impairment clause, which is subject to and limited by the paramount police power."
       }
     }
   ]
