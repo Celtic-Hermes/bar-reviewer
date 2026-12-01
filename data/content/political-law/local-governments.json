@@ -991,6 +991,21 @@
       "ruling": "The petition was **granted**. Probation is **not service of sentence**, so the two-year period never began; the final discharge also **restored** his civil rights. The **Probation Law**, a special law, is an exception to the later Local Government Code. **Dela Torre** was distinguished, and its statement on probation called **obiter**. Whether arbitrary detention involves moral turpitude was not decided.",
       "keyDoctrine": "Those who did not serve their sentence because of probation are not disqualified by the two-years-after-serving-sentence rule; probation suspends execution and accessory penalties, and final discharge restores civil rights.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/aug2006/gr_168550_2006.html"
+    },
+    {
+      "id": "case-0260",
+      "status": "draft",
+      "name": "Talaga v. Commission on Elections",
+      "grNumber": "G.R. No. 196804",
+      "year": 2012,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Ramon Talaga, who had served three terms as mayor of Lucena City, filed to run again in 2010. Philip Castillo petitioned to disqualify him and to cancel his certificate of candidacy. Talaga admitted he was disqualified under the three-term limit as clarified in Aldovino. The Commission granted the petition; it became final. His wife Barbara Ruby then filed as his substitute, his name stayed on the ballot, and the votes were credited to her; she was proclaimed. The Commission en banc held the substitution invalid and ordered the vice mayor to succeed. The cases (G.R. Nos. 196804 and 197015) were consolidated.",
+      "issue": "Was Barbara Ruby's substitution valid, and who should assume the office after she was disqualified?",
+      "ruling": "The petitions were **dismissed**. The unqualified grant of the petition **cancelled** Ramon's certificate, which was also void from the start because of the **three-term limit**, so there was **no valid candidate to substitute**, and her own filing was out of time. The **vice mayor** succeeded under Section 44 of the Local Government Code; Castillo, the second placer, could not assume. **Note:** Mangudadatu (2025) later held that succession fills such vacancies.",
+      "keyDoctrine": "A valid certificate of candidacy is needed before there can be a substitute; a cancelled certificate gives no candidacy to substitute. The second placer did not take over, and the vice mayor succeeded.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html"
     }
   ],
   "questions": [
@@ -14398,6 +14413,207 @@
         "url": "https://lawphil.net/judjuris/juri2006/aug2006/gr_168550_2006.html",
         "part": "Accessory penalties in probation",
         "excerpt": "In Baclayon v. Mutia, the Court declared that an order placing defendant on probation is not a sentence but is rather, in effect, a suspension of the imposition of sentence. We held that the grant of probation to petitioner suspended the imposition of the principal penalty of imprisonment, as well as the accessory penalties of suspension from public office and from the right to follow a profession or calling, and that of perpetual special disqualification from the right of suffrage. … It appears then that during the period of probation, the probationer is not even disqualified from running for a public office because the accessory penalty of suspension from public office is put on hold for the duration of the probation."
+      }
+    },
+    {
+      "id": "q-2246",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What must exist before a candidate may be **substituted** under Section 77 of the Omnibus Election Code, and why does a **cancelled** certificate of candidacy not permit it?",
+      "suggestedAnswer": {
+        "answer": "There must be a **valid and seasonably filed certificate of candidacy** of an **official candidate** of a party who **dies, withdraws or is disqualified**. A cancelled certificate gives rise to **no candidacy**, so there is **nothing to substitute**.",
+        "legalBasis": "**Talaga v. COMELEC**, relying on **Miranda v. Abaya:** the concept of a substitute **presupposes the existence** of the person being substituted. A non-candidate has **no right to pass on** to a substitute. A withdrawal gives effect to substitution only if the substitute files a sworn certificate **before the election**.",
+        "application": "The original candidate's certificate was void, so his wife could not replace him.",
+        "conclusion": "A valid certificate is a sine qua non.\n\n**Bar trap:** looking only at whether the party nominated the substitute. The original must have been a **candidate**."
+      },
+      "keyPoints": [
+        "Valid, seasonable CoC of the original",
+        "Cancelled CoC: no candidacy",
+        "Nothing to pass on to a substitute"
+      ],
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Valid certificate of candidacy and substitution",
+        "excerpt": "Considering that a cancelled CoC does not give rise to a valid candidacy, there can be no valid substitution of the candidate under Section 77 of the Omnibus Election Code. It should be clear, too, that a candidate who does not file a valid CoC may not be validly substituted, because a person without a valid CoC is not considered a candidate in much the same way as any person who has not filed a CoC is not at all a candidate. … We stress that a non-candidate like Ramon had no right to pass on to his substitute."
+      }
+    },
+    {
+      "id": "q-2247",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Distinguish the effect of **disqualification under Section 68** from the effect of **cancellation under Section 78** of the Omnibus Election Code, including on **substitution**.",
+      "suggestedAnswer": {
+        "answer": "A person **disqualified under Section 68** is only **prohibited from continuing** as a candidate and **may be substituted**, having been a candidate until disqualified. A person whose certificate is **cancelled under Section 78** is **not considered a candidate at all** and **cannot be substituted**.",
+        "legalBasis": "**Talaga v. COMELEC**, with **Fermin** and **Miranda v. Abaya:** the two remedies rest on **different grounds** and lead to different results; they should not be confused.",
+        "application": "The difference decides whether a party can field a replacement.",
+        "conclusion": "Only the Section 68 case allows substitution.\n\n**Bar trap:** treating every disqualification as equal to cancellation."
+      },
+      "keyPoints": [
+        "68: prohibited to continue; substitutable",
+        "78: never a candidate; not substitutable",
+        "Different grounds and effects"
+      ],
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Section 68 and Section 78 remedies",
+        "excerpt": "It is underscored, however, that a Section 78 petition should not be interchanged or confused with a Section 68 petition. The remedies under the two sections are different, for they are based on different grounds, and can result in different eventualities. A person who is disqualified under Section 68 is prohibited to continue as a candidate, but a person whose CoC is cancelled or denied due course under Section 78 is not considered as a candidate at all because his status is that of a person who has not filed a CoC. Miranda v. Abaya has clarified that a candidate who is disqualified under Section 68 can be validly substituted pursuant to Section 77 because he remains a candidate until disqualified; but a person whose CoC has been denied due course or cancelled under Section 78 cannot be substituted because he is not considered a candidate."
+      }
+    },
+    {
+      "id": "q-2248",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana's husband, who had served **three consecutive terms** as mayor, filed to run again. A petition to cancel his certificate was granted **without qualification** and became final **before** election day. His party then had Ana file a certificate as his **substitute**; his name stayed on the ballot and the votes were counted for her. Was her substitution valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** She had **no valid candidate** to substitute.",
+        "legalBasis": "**Talaga v. COMELEC:** the three-term limit (Constitution, Article X, Section 8; Local Government Code, Section 43) made him absolutely ineligible, so his certificate was **void from the start**. The grant of the petition without qualification **cancelled** it even without an express finding of misrepresentation. Filed after the deadline, Ana's certificate also could not make her an **additional** candidate.",
+        "application": "A void certificate cannot be passed on.",
+        "conclusion": "The substitution fails.\n\n**Bar trap:** relying on the husband's apparent \"disqualification\" label. Look at the **nature of the petition** and what was **granted**."
+      },
+      "keyPoints": [
+        "Three-term limit: CoC void ab initio",
+        "Unqualified grant cancels CoC",
+        "No valid substitute; filing late"
+      ],
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Substitution of a three-term mayor",
+        "excerpt": "To accord with the constitutional and statutory proscriptions, Ramon was absolutely precluded from asserting an eligibility to run as Mayor of Lucena City for the fourth consecutive term. Resultantly, his CoC was invalid and ineffectual ab initio for containing the incurable defect consisting in his false declaration of his eligibility to run. … To begin with, there was no valid candidate for her to substitute due to Ramon’s ineligibility. Also, Ramon did not voluntarily withdraw his CoC before the elections in accordance with Section 73 of the Omnibus Election Code. Lastly, she was not an additional candidate for the position of Mayor of Lucena City because her filing of her CoC on May 4, 2010 was beyond the period fixed by law. Indeed, she was not, in law and in fact, a candidate."
+      }
+    },
+    {
+      "id": "q-2249",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben's party-mate, a candidate with a **valid certificate**, is disqualified under **Section 68** for a prohibited campaign act **before** election day. The party certifies Ben, who files a certificate of candidacy in time. On Talaga's statement of the law, may Ben **substitute**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, assuming the other Section 77 requirements are met (the same party's certification and timely filing).",
+        "legalBasis": "**Talaga v. COMELEC:** unlike a person whose certificate is cancelled under Section 78, a candidate disqualified under Section 68 **remains a candidate until disqualified** and **can be validly substituted** (**Miranda v. Abaya**). Section 77 requires the substitute to belong to and be certified by the same party and to file **not later than mid-day of election day**.",
+        "application": "Ben's predecessor had a real candidacy to pass on.",
+        "conclusion": "The substitution is allowed on these facts.\n\n**Bar trap:** applying the rule for cancelled certificates to a Section 68 disqualification."
+      },
+      "keyPoints": [
+        "Section 68 candidate substitutable",
+        "Same party certification",
+        "Timely filing under Section 77"
+      ],
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Section 68 near-miss (substitution)",
+        "excerpt": "If after the last day for the filing of certificates of candidacy, an official candidate of a registered or accredited political party dies, withdraws or is disqualified for any cause, only a person belonging to, and certified by, the same political party may file a certificate of candidacy to replace the candidate who died, withdrew or was disqualified. The substitute candidate nominated by the political party concerned may file his certificate of candidacy for the office affected in accordance with the preceding sections not later than mid-day of the day of the election. … Miranda v. Abaya has clarified that a candidate who is disqualified under Section 68 can be validly substituted pursuant to Section 77 because he remains a candidate until disqualified; but a person whose CoC has been denied due course or cancelled under Section 78 cannot be substituted because he is not considered a candidate."
+      }
+    },
+    {
+      "id": "q-2250",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A petition sought both **disqualification** and **cancellation** of a certificate. The Commission **granted the petition** without qualification, though it used the word \"disqualified\" and made no finding of misrepresentation. What was the effect?",
+      "choices": {
+        "A": "Only a disqualification, because misrepresentation was never found",
+        "B": "Both relief sought were granted, so the certificate was cancelled",
+        "C": "Neither relief, because the two cannot be joined in one petition",
+        "D": "Only a postponement until a finding of deliberate falsity is made"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Under **Miranda v. Abaya**, granting the petition **without qualification** cancelled the certificate in addition to disqualifying; the lack of an express finding was of little consequence there. A, C and D are not what it held.\n\n**Bar trap:** reading only the word used in the dispositive and ignoring that the whole petition was granted.",
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Effect of granting a petition without qualification",
+        "excerpt": "Miranda v. Abaya applies herein. Although Castillo’s petition in SPA No. 09-029 (DC) specifically sought both the disqualification of Ramon and the denial of due course to or cancellation of his CoC, the COMELEC categorically stated in the Resolution dated April 19, 2010 that it was granting the petition. Despite the COMELEC making no finding of material misrepresentation on the part of Ramon, its granting of Castillo’s petition without express qualifications manifested that the COMELEC had cancelled Ramon’s CoC based on his apparent ineligibility."
+      }
+    },
+    {
+      "id": "q-2251",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "After the substitute was disqualified, who took the mayor's office in Talaga? (Note: **Mangudadatu** (2025, in this app) later held that succession fills such vacancies.)",
+      "choices": {
+        "A": "The second placer, since the original candidate was disqualified early",
+        "B": "The vice mayor, by succession under the Local Government Code",
+        "C": "The original candidate, who recovered his right once she was removed",
+        "D": "No one, until a special election for the mayor's office was held"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A **permanent vacancy** resulted, filled by **succession** under Section 44; the second placer could not assume, and the notoriety exception did not apply because the electorate was **not aware** of her ineligibility. A, C and D are not what it held.\n\n**Bar trap:** proclaiming the runner-up because the husband's disqualification became final early. The substitute's candidacy changed the picture.",
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Who assumes after the substitute's disqualification",
+        "excerpt": "A permanent vacancy in the office of Mayor of Lucena City thus resulted, and such vacancy should be filled pursuant to the law on succession defined in Section 44 of the LGC, to wit:"
+      }
+    },
+    {
+      "id": "q-2252",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Which is a stated **purpose** of requiring certificates of candidacy and fixing the period to file them?",
+      "choices": {
+        "A": "To let voters know the candidates among whom they must choose",
+        "B": "To raise revenue through filing fees from all the candidates",
+        "C": "To give the party in power the first choice of candidates",
+        "D": "To allow candidates to change their parties after the vote"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The purposes are (a) to let voters **know the candidates** at least 60 days before the regular election, and (b) to **avoid confusion** and inconvenience in tabulating votes. B, C and D are not stated.\n\n**Bar trap:** assuming the deadline is a mere formality that can be waived.",
+      "caseIds": [
+        "case-0260"
+      ],
+      "source": {
+        "caseTitle": "Talaga v. Commission on Elections",
+        "grNumber": "G.R. No. 196804",
+        "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
+        "part": "Purposes of the CoC filing period",
+        "excerpt": "The evident purposes of the requirement for the filing of CoCs and in fixing the time limit for filing them are, namely: (a) to enable the voters to know, at least 60 days prior to the regular election, the candidates from among whom they are to make the choice; and (b) to avoid confusion and inconvenience in the tabulation of the votes cast."
       }
     }
   ]
