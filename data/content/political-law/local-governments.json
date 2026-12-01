@@ -211,6 +211,21 @@
       "ruling": "**Petition partly granted.**\n\n(1) **Dismissal was properly denied.** The statute of frauds governs proof, not validity, and does not apply to dismiss a case where **performance** is alleged; allegations are hypothetically admitted. Lack of bidding or council approval is a matter of evidence for trial.\n\n(2) **The attachment was ordered lifted.** The state and its subdivisions may be sued only with consent, which may be implied by a business contract or given by law, such as Section 22 of the Local Government Code. But **suability does not mean liability to execution**: public property cannot be garnished or seized without a corresponding appropriation, so an attachment was useless.\n\n(3) The municipal legal officer had adopted the private counsel's pleadings, including later ones, so the Court of Appeals erred on that point, though the motion raised nothing new.",
       "keyDoctrine": "Consent to be sued, even by **Section 22** of the Local Government Code, allows liability to be **determined**, not public property to be **attached or executed upon** without an **appropriation**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2010/mar2010/gr_168289_2010.html"
+    },
+    {
+      "id": "case-0208",
+      "status": "draft",
+      "name": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+      "grNumber": "G.R. No. 24950",
+      "year": 1926,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "facts": "The widow of Tan Toco won a judgment against the **Municipality of Iloilo** for the price of two strips of land taken to widen a street; the judgment was affirmed. For lack of funds the town did not pay. On execution the sheriff attached two **street-sprinkling trucks**, a **police patrol car**, **police stations**, and the structures and lots used as **public markets**. On the provincial fiscal's motion, the court dissolved the attachment, and the widow appealed.",
+      "issue": "Is the municipal property levied upon exempt from execution?",
+      "ruling": "**Yes. The order dissolving the attachment was affirmed.**\n\nMunicipal property **necessary for governmental purposes** cannot be attached and sold to satisfy a judgment, because of its public use. The same holds for public revenues. Property for public use is outside the commerce of man while the public uses it. Property held in a **proprietary** capacity for quasi-private purposes may be sold on execution, but temporary private use does not remove the exemption unless the public use is wholly abandoned. When a municipality has no property subject to execution, **mandamus** is the remedy.",
+      "keyDoctrine": "Municipal property devoted to **governmental or public use**, and public revenues, are **exempt from execution**; only quasi-private, proprietary property may be levied. The judgment creditor's remedy is **mandamus**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html"
     }
   ],
   "questions": [
@@ -3070,6 +3085,209 @@
         "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_168289_2010.html",
         "part": "Ruling (rationale)",
         "excerpt": "Disbursements of public funds must be covered by the corresponding appropriations as required by law. The functions and public services rendered by the State cannot be allowed to be paralyzed or disrupted by the diversion of public funds from their legitimate and specific objects."
+      }
+    },
+    {
+      "id": "q-1882",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Which municipal property may a judgment creditor seize and sell on execution, and which is exempt? State the reason for the exemption.",
+      "suggestedAnswer": {
+        "answer": "Property **necessary for governmental purposes** or held for **public uses** is **exempt**. Property the municipality owns in its **proprietary** capacity, not used or useful for a public purpose but for **quasi-private** purposes, may generally be sold on execution like a private person's.",
+        "legalBasis": "**Viuda de Tan Toco v. Municipal Council of Iloilo:** the supreme reason is the **public use** to which such property is devoted; government service needs it. Municipal corporations are created for public purposes, and without their property and revenues they could not perform their functions.",
+        "application": "The test is the **usage and purpose** for which the property is held, not simply who owns it.",
+        "conclusion": "Governmental property is safe from execution; quasi-private property is not.\n\n**Bar trap:** saying all municipal property is exempt. Proprietary property may be levied."
+      },
+      "keyPoints": [
+        "Governmental or public-use property exempt",
+        "Proprietary or quasi-private property may be levied",
+        "Test: usage and purpose",
+        "Reason: public service must go on"
+      ],
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (exemption of municipal property from execution)",
+        "excerpt": "But where a municipal corporation or country owns in its proprietary, as distinguished from its public or governmental capacity, property not useful or used for a public purpose but for quasi private purposes, the general rule is that such property may be seized and sold under execution against the corporation, precisely as similar property of individuals is seized and sold. … It is evident that the movable and immovable property of a municipality, necessary for governmental purpose, may not be attached and sold for the payment of a judgment against the municipality. The supreme reason for this rule is the character of the public use to which such kind of property is devoted."
+      }
+    },
+    {
+      "id": "q-1883",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "To satisfy a final judgment for the price of land taken for a street, a sheriff attaches a town's two trucks for sprinkling streets, a police patrol car, its police stations, and the buildings and lots it uses as public markets. The town has no funds to pay.\n\nIs the attachment valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The attachment should be **dissolved**.",
+        "legalBasis": "**Viuda de Tan Toco v. Municipal Council of Iloilo:** the movable and immovable property of a municipality **necessary for governmental purposes** may not be attached and sold to pay a judgment. Property held for public uses, including public markets, is exempt.",
+        "application": "All the items served government or public service. The town's lack of money and the validity of the debt do not remove the exemption.",
+        "conclusion": "The levy is void; in the case, the order dissolving it was affirmed.\n\n**Bar trap:** allowing execution because the debt is already final and unpaid."
+      },
+      "keyPoints": [
+        "Items are for governmental or public use",
+        "Exempt from attachment",
+        "Debt validity does not matter",
+        "Dissolve levy"
+      ],
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (applying the exemption)",
+        "excerpt": "On account of lack of funds the municipality of Iloilo was unable to pay the said judgment, wherefore plaintiff had a writ of execution issue against the property of the said municipality, by virtue of which the sheriff attached two auto trucks used for street sprinkling, one police patrol automobile, the police stations on Mabini street, and in Molo and Mandurriao and the concrete structures, with the corresponding lots, used as markets by Iloilo, Molo, and Mandurriao. … It is evident that the movable and immovable property of a municipality, necessary for governmental purpose, may not be attached and sold for the payment of a judgment against the municipality."
+      }
+    },
+    {
+      "id": "q-1884",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "A town's public wharf is temporarily leased to a private company that builds sheds on it and charges storage fees, while the public may still unload goods there on payment of a fee. A creditor levies on the wharf, arguing that its lease made it private property. Years later the town **wholly abandons** the public use.\n\n(a) Was the wharf subject to execution while leased? (b) What changes after abandonment? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) **No.** (b) After the public use is **wholly abandoned**, it **becomes** subject to execution.",
+        "legalBasis": "**Viuda de Tan Toco** adopted the rule that property held for public purposes is **not** subject to execution **merely because it is temporarily used for private purposes**, although if the public use is wholly abandoned it becomes subject to execution. It cited a United States case holding that a leased public wharf never ceased to be public property.",
+        "application": "The lease did not end the wharf's public character, since the public still used it. Total abandonment would.",
+        "conclusion": "Exempt while public use continues; leviable after total abandonment.\n\n**Bar trap:** treating revenue from a lease as proof that the property became patrimonial."
+      },
+      "keyPoints": [
+        "Temporary private use does not remove exemption",
+        "Wholly abandoned public use: subject to execution",
+        "Public wharf remained public although leased"
+      ],
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (temporary private use; abandonment)",
+        "excerpt": "But property held for public purposes is not subject to execution merely because it is temporarily used for private purposes, although if the public use is wholly abandoned it becomes subject to execution. … The United States Supreme Court on an appeal held that the wharf was public property, that it never ceased to be such in order to become private property of the city; wherefore the company could not levy execution upon the wharf in order to collect the amount of the judgment rendered in favor thereof."
+      }
+    },
+    {
+      "id": "q-1885",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "A creditor holds a final judgment against a municipality that owns no property subject to execution and says it lacks funds. What remedy did the Court indicate for collecting the judgment, and why can't the creditor simply seize the town's tax collections?",
+      "suggestedAnswer": {
+        "answer": "The Court indicated the remedy is **mandamus**. Taxes and public revenues **cannot be seized** under execution, whether in the treasury or in transit to it.",
+        "legalBasis": "**Viuda de Tan Toco** (quoting Dillon): revenue is the essential means by which a municipal corporation does its work; without it, the purpose of its creation would be defeated. The Court agreed that when a municipality has no property subject to execution, mandamus is the proper remedy.",
+        "application": "The creditor cannot reach public revenues directly, but may use mandamus to compel action to satisfy the judgment.",
+        "conclusion": "Seek mandamus, not a levy on revenues.\n\n**Bar trap:** garnishing the treasury because money, unlike a police station, seems to have no public use."
+      },
+      "keyPoints": [
+        "Public revenues and taxes exempt from execution",
+        "Even in transit",
+        "Remedy: mandamus when no leviable property"
+      ],
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (remedy of the judgment creditor)",
+        "excerpt": "Based upon considerations of this character, it is the settled doctrine of the law that only the public property but also the taxes and public revenues of such corporations cannot be seized under execution against them, either in the treasury or when in transit to it. Judgments rendered for taxes, and the proceeds of such judgments in the hands of officers of the law, are not subject to execution unless so declared by statute. The doctrine of the inviolability of the public revenues by the creditor is maintained, although the corporation is in debt, and has no means of payment but the taxes which it is authorized to collect. … Another error assigned by counsel for appellant is the holding of the court a quo that the proper remedy for collecting the judgment in favor of the plaintiff was by way or mandamus. While this question is not necessarily included in the one which is the subject of this appeal, yet we believe that the holding of the court, assigned as error by appellant's counsel, is true when, after a judgment is rendered against a municipality, it has no property subject to execution."
+      }
+    },
+    {
+      "id": "q-1886",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "What did the Court say about municipal property for public use while the public uses it?",
+      "choices": {
+        "A": "It may be sold by the council to pay judgment debts",
+        "B": "It may be acquired by private persons through long possession",
+        "C": "It is not within the commerce of man and is inalienable",
+        "D": "It becomes patrimonial once the town earns fees from it"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Like the State's public-use property, it is outside the commerce of man and inalienable while the public uses it. **A**, **B** and **D** treat it as ordinary property.\n\n**Bar trap:** the protection lasts \"so long as it is used by the public.\"",
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (nature of public-use property)",
+        "excerpt": "Notwithstanding this, we believe that the principle governing property of the public domain of the State is applicable to property for public use of the municipalities as said municipal is similar in character. The principle is that the property for public use of the State is not within the commerce of man and, consequently, is inalienable and not subject to prescription. Likewise, property for public of the municipality is not within the commerce of man so long as it is used by the public and, consequently, said property is also inalienable."
+      }
+    },
+    {
+      "id": "q-1887",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "In the earlier case the Court relied on, a creditor tried to attach a private concessionaire's right of usufruct in a public market. What was the rule?",
+      "choices": {
+        "A": "The creditor could recover only from the income the usufruct produced",
+        "B": "The right could be attached and sold like any ordinary property",
+        "C": "The market building itself could be sold at public auction",
+        "D": "The creditor had no way at all to collect from the concessionaire"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The franchise could not be attached and sold, since that could replace the contracted operator without the authorities' consent and disrupt a public service; the creditor could reach only the revenue. **B** and **C** would do exactly that. **D** goes too far.\n\n**Bar trap:** the creditor was not left with nothing.",
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (right of usufruct in a public market)",
+        "excerpt": "The privilege or franchise granted to a private person to enjoy the usufruct of a public market cannot lawfully be attached and sold, and a creditor of such person can recover his debt only out of the income or revenue obtained by the debtor from the enjoyment or usufruct of the said privilege,"
+      }
+    },
+    {
+      "id": "q-1888",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "According to the authority the Court adopted, whether property held as public property is **necessary** for the public use is what kind of question?",
+      "choices": {
+        "A": "A judicial question for the court issuing execution",
+        "B": "A question for the creditor to prove by evidence",
+        "C": "A question for the sheriff when making the levy",
+        "D": "A political rather than a judicial question"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** It is a political question, not a judicial one. **A, B** and **C** would let courts or creditors second-guess the government's need for its public property.\n\n**Bar trap:** the courts decide whether property is held for public use, but not whether the government really needs it.",
+      "caseIds": [
+        "case-0208"
+      ],
+      "source": {
+        "caseTitle": "Viuda de Tan Toco v. Municipal Council of Iloilo",
+        "grNumber": "G.R. No. 24950",
+        "url": "https://lawphil.net/judjuris/juri1926/mar1926/gr_24950_1926.html",
+        "part": "Opinion (who decides necessity)",
+        "excerpt": "Whether or not property held as public property is necessary for the public use is a political, rather than a judicial question."
       }
     }
   ]
