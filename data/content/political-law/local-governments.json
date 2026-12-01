@@ -946,6 +946,21 @@
       "ruling": "The petition was **granted**. Intervention was proper. Using the US passport did **not** remove Arnado's Filipino citizenship but **recanted his oath of renunciation**, making him again a dual citizen **disqualified** under Section 40(d). His certificate was void and Maquiling, the qualified candidate with the most votes, was declared mayor; succession did not apply. A later July 2013 Resolution denied reconsideration with finality. **Later change:** **Mangudadatu v. COMELEC** (2025) abandoned proclaiming the second placer in favor of succession.",
       "keyDoctrine": "A former Filipino naturalized abroad who renounces foreign citizenship to run must keep that renunciation; using the foreign passport recants it and disqualifies. Its second-placer holding was abandoned in Mangudadatu (2025).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html"
+    },
+    {
+      "id": "case-0257",
+      "status": "draft",
+      "name": "Cordora v. Commission on Elections",
+      "grNumber": "G.R. No. 176947",
+      "year": 2009,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Gustavo Tambunting, born to a Filipino mother and an American father, ran for councilor of Parañaque. Gaudencio Cordora accused him of an election offense for falsely stating in his 2001 and 2004 certificates of candidacy that he was a Filipino, a long-time resident and eligible, pointing to two trips where he declared himself American. The Commission on Elections dismissed the complaint for lack of probable cause.",
+      "issue": "Did the Commission gravely abuse its discretion in finding no probable cause that Tambunting willfully made false entries in his certificates of candidacy?",
+      "ruling": "The petition was **dismissed**. Tambunting was a **dual citizen from birth**, which did not disqualify him; the **twin requirements** of R.A. No. 9225 apply to natural-born Filipinos **later naturalized abroad**, not to him. His residency did not depend on citizenship, since he was not naturalized. The complainant failed to show willful false entries.",
+      "keyDoctrine": "A dual citizen from birth need only file the certificate of candidacy with its oath; the R.A. No. 9225 oath-and-renunciation requirements are for former Filipinos naturalized abroad.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html"
     }
   ],
   "questions": [
@@ -13750,6 +13765,207 @@
         "url": "https://lawphil.net/judjuris/juri2013/apr2013/gr_195649_2013.html",
         "part": "Topacio v. Paredes",
         "excerpt": "This phrase is not even the ratio decidendi; it is a mere obiter dictum."
+      }
+    },
+    {
+      "id": "q-2225",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What must a person who is a **dual citizen from birth** do to run for local office, and do the **twin requirements** of **R.A. No. 9225** apply to that person? Explain.",
+      "suggestedAnswer": {
+        "answer": "It is **enough** to **file the certificate of candidacy** and take the oath of allegiance in it, like any natural-born Filipino. The **twin requirements** (oath of allegiance and personal sworn renunciation) apply to **natural-born Filipinos who became naturalized abroad** and reacquired citizenship, **not** to dual citizens from birth.",
+        "legalBasis": "**Cordora v. COMELEC**, reiterating **Mercado v. Manzano** and **Valles**: dual citizenship is **involuntary**, while dual allegiance results from volition, such as active participation in naturalization. Mere dual citizenship does not disqualify.",
+        "application": "A person born to parents of two nationalities who never naturalized abroad is outside R.A. No. 9225's renunciation requirement.",
+        "conclusion": "The CoC oath suffices.\n\n**Bar trap:** demanding a separate sworn renunciation from every dual citizen."
+      },
+      "keyPoints": [
+        "By birth: CoC and oath suffice",
+        "Twin requirements for the naturalized",
+        "Mere dual citizenship no disqualification"
+      ],
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Requirements for dual citizens from birth",
+        "excerpt": "Our rulings in Manzano and Valles stated that dual citizenship is different from dual allegiance both by cause and, for those desiring to run for public office, by effect. Dual citizenship is involuntary and arises when, as a result of the concurrent application of the different laws of two or more states, a person is simultaneously considered a national by the said states. Thus, like any other natural-born Filipino, it is enough for a person with dual citizenship who seeks public office to file his certificate of candidacy and swear to the oath of allegiance contained therein. … In the present case, Tambunting, a natural-born Filipino, did not subsequently become a naturalized citizen of another country. Hence, the twin requirements in R.A. No. 9225 do not apply to him."
+      }
+    },
+    {
+      "id": "q-2226",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Why did the Court uphold the dismissal of the complaint that a councilor had committed an **election offense** by making false statements in the certificate of candidacy? Explain, defining **probable cause**.",
+      "suggestedAnswer": {
+        "answer": "Because the complainant failed to show **sufficient and convincing evidence** for **probable cause** that the entries were willfully false; the councilor sufficiently proved his innocence.",
+        "legalBasis": "**Cordora v. COMELEC:** probable cause is the facts and circumstances that would lead a **reasonably discreet and prudent** person to believe an offense was committed. Section 262 of the Omnibus Election Code makes violating Section 74 an election offense, but the petition sought **prosecution**, not disqualification.",
+        "application": "His claimed citizenship and residence were not shown to be willfully false.",
+        "conclusion": "No grave abuse of discretion.\n\n**Bar trap:** treating this as a disqualification or citizenship case. It concerned **prosecution** for false statements."
+      },
+      "keyPoints": [
+        "Probable cause definition",
+        "Insufficient evidence of willful falsity",
+        "Prosecution, not disqualification"
+      ],
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Election offense (probable cause)",
+        "excerpt": "There was no grave abuse of discretion in the COMELEC En Banc’s ruling that there is no sufficient and convincing evidence to support a finding of probable cause to hold Tambunting for trial for violation of Section 74 in relation to Section 262 of the Omnibus Election Code. Probable cause constitutes those facts and circumstances which would lead a reasonably discreet and prudent man to believe that an offense has been committed. … In view of the above, we hold that Cordora failed to establish that Tambunting indeed willfully made false entries in his certificates of candidacy. On the contrary, Tambunting sufficiently proved his innocence of the charge filed against him."
+      }
+    },
+    {
+      "id": "q-2227",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana was born here to a **Filipino mother** and a **foreign father** whose country treats her as its citizen. As a child, a petition by her father led that country to **confirm** her citizenship. On a few trips she declared herself a national of that country, but on many others a Filipino. She ran for councilor stating she is a Filipino. Is she a **naturalized** foreign citizen who needed to renounce under R.A. No. 9225? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** She is a **dual citizen from birth**, and the R.A. No. 9225 twin requirements do not apply.",
+        "legalBasis": "**Cordora v. COMELEC:** because of the circumstances of birth, naturalization was unnecessary; a petition for a relative only **confirms** citizenship acquired at birth. Declaring the foreign nationality on some trips did not change this, as the same records showed many trips declared as Filipino. Her dual citizenship did **not** disqualify her.",
+        "application": "The confirmation process was not a positive act of seeking new allegiance.",
+        "conclusion": "No renunciation under R.A. No. 9225 was needed.\n\n**Bar trap:** reading any foreign passport use or paper as naturalization. Compare **Maquiling**, where the person had been **naturalized** and then used the foreign passport after renouncing."
+      },
+      "keyPoints": [
+        "Confirmation is not naturalization",
+        "Dual citizen by birth",
+        "Twin requirements inapplicable"
+      ],
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Dual citizenship from birth (application)",
+        "excerpt": "We agree with Commissioner Sarmiento’s observation that Tambunting possesses dual citizenship. Because of the circumstances of his birth, it was no longer necessary for Tambunting to undergo the naturalization process to acquire American citizenship. The process involved in INS Form I-130 only served to confirm the American citizenship which Tambunting acquired at birth. The certification from the Bureau of Immigration which Cordora presented contained two trips where Tambunting claimed that he is an American. However, the same certification showed nine other trips where Tambunting claimed that he is Filipino. Clearly, Tambunting possessed dual citizenship prior to the filing of his certificate of candidacy before the 2001 elections. The fact that Tambunting had dual citizenship did not disqualify him from running for public office."
+      }
+    },
+    {
+      "id": "q-2228",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben, a dual citizen **from birth** who has lived in the Philippines his whole life, ran for councilor. A rival says Ben **lost residency** because he is also a foreign citizen. How did Cordora treat this reasoning?",
+      "suggestedAnswer": {
+        "answer": "It **failed**. Ben was **not naturalized** abroad, and residency for election purposes is a question of **residing in a fixed place** with the **intention to return** there permanently, **not dependent on citizenship** as such.",
+        "legalBasis": "**Cordora v. COMELEC:** the argument assumed naturalization as a foreign citizen, which had not happened.",
+        "application": "Ben's actual residence and intent decide residency.",
+        "conclusion": "The challenge fails.\n\n**Bar trap:** importing the **Coquilla** result. There the person became a citizen **by naturalization abroad** and lived there, which abandoned the domicile."
+      },
+      "keyPoints": [
+        "Residency: fact of residing plus intent",
+        "Not naturalized",
+        "Coquilla is different"
+      ],
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Residency separate from citizenship",
+        "excerpt": "Cordora concluded that Tambunting failed to meet the residency requirement because of Tambunting’s naturalization as an American. Cordora’s reasoning fails because Tambunting is not a naturalized American. Moreover, residency, for the purpose of election laws, includes the twin elements of the fact of residing in a fixed place and the intention to return there permanently, and is not dependent upon citizenship."
+      }
+    },
+    {
+      "id": "q-2229",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Under the provisions discussed in Cordora, what is the consequence of **violating Section 74** (contents of the certificate of candidacy)?",
+      "choices": {
+        "A": "It is only an administrative lapse corrected by amending the certificate",
+        "B": "It is an election offense under Section 262 of the Omnibus Election Code",
+        "C": "It automatically makes the person a non-Filipino for all purposes of law",
+        "D": "It forfeits the right to vote in the next two regular local elections"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Section 262 provides that violating Section 74, among others, is an **election offense**. A, C and D are not what the decision states.\n\n**Bar trap:** confusing the offense with a cancellation or citizenship ruling.",
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Section 74 of the Omnibus Election Code",
+        "excerpt": "Section 262 of the Omnibus Election Code, on the other hand, provides that violation of Section 74, among other sections in the Code, shall constitute an election offense."
+      }
+    },
+    {
+      "id": "q-2230",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What did the petitioner in Cordora actually seek to do?",
+      "choices": {
+        "A": "To have the councilor declared a non-Filipino and non-resident",
+        "B": "To have the councilor prosecuted for knowingly false statements",
+        "C": "To disqualify the councilor from the office he had already won",
+        "D": "To proclaim the petitioner as the duly elected city councilor"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court said the petition was **not** to disqualify nor to declare citizenship, but to **prosecute** for knowingly untruthful statements in the certificates of candidacy. A, C and D are what it was not.\n\n**Bar trap:** applying disqualification standards to a criminal complaint.",
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Nature of the petition",
+        "excerpt": "Cordora’s petition is not an action to disqualify Tambunting because of Tambunting’s failure to meet citizenship and residency requirements. Neither is the present petition an action to declare Tambunting a non-Filipino and a non-resident. The present petition seeks to prosecute Tambunting for knowingly making untruthful statements in his certificates of candidacy."
+      }
+    },
+    {
+      "id": "q-2231",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "According to **AASJS v. Datumanong** as stated in Cordora, what does the **oath of allegiance** under R.A. No. 9225 amount to for a Filipino naturalized abroad?",
+      "choices": {
+        "A": "An implicit renunciation of the foreign citizenship",
+        "B": "A loss of the right to retain Filipino citizenship",
+        "C": "A waiver of every civil right under Philippine law",
+        "D": "A promise to renounce only after winning an office"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The act of taking the oath is an **implicit renunciation** of the naturalized citizen's foreign citizenship; but candidates must also make a **personal and sworn renunciation** under Section 5. B, C and D are not what it says.\n\n**Bar trap:** stopping at the implicit renunciation when the person runs for office; the express renunciation is still required.",
+      "caseIds": [
+        "case-0257"
+      ],
+      "source": {
+        "caseTitle": "Cordora v. Commission on Elections",
+        "grNumber": "G.R. No. 176947",
+        "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
+        "part": "Oath of allegiance of the naturalized",
+        "excerpt": "The act of taking an oath of allegiance is an implicit renunciation of a naturalized citizen’s foreign citizenship."
       }
     }
   ]
