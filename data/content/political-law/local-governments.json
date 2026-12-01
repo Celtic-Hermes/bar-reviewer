@@ -481,6 +481,21 @@
       "ruling": "**Reversed.**\n\n(1) The collision was due **solely to the driver's negligence**, and the Court found Merritt's damages to be **P18,075**, including lost earnings for his full six months of incapacity.\n\n(2) The special law only **waived immunity** from suit; it did not concede liability or create a cause of action.\n\n(3) Under **Art. 1903, par. 5** of the old Civil Code, the State is liable only when it acts through a **special agent**; the ambulance driver was not one.\n\nWhether the government would pay was for the **Legislature**.",
       "keyDoctrine": "**Consent to be sued is not consent to be liable.** Under the rule applied, the **State** answered for torts only through a **special agent**, one given a definite commission foreign to ordinary official duties.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1916/mar1916/gr_l-11154_1916.html"
+    },
+    {
+      "id": "case-0226",
+      "status": "draft",
+      "name": "Municipality of San Fernando v. Firme",
+      "grNumber": "G.R. No. 52179",
+      "year": 1991,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "facts": "In 1965 a passenger jeepney, a private truck and a **dump truck of the Municipality of San Fernando, La Union** collided; **Laureano Baniña Sr.**, a jeepney passenger, died. His heirs sued the jeepney's owner and driver; the town and its driver were later added. The driver said he was going to get sand and gravel to repair municipal streets. The trial judge deferred but never resolved the town's non-suability defense and held the town and driver liable.",
+      "issue": "Is the municipality liable for the tort of its employee, and did the trial court act with grave abuse or in excess of jurisdiction?",
+      "ruling": "**Petition granted; the town was absolved.**\n\n(1) **Suability** depends on consent, **liability** on law and facts. Municipalities are suable by charter but generally **not liable** for torts in **governmental** functions.\n\n(2) The driver was presumed to be doing official duty; **road maintenance** is **governmental**.\n\n(3) Not resolving non-suability was not grave abuse, but holding the town liable **exceeded jurisdiction**.\n\n(The ruling applied the law as it stood for a 1965 accident.)",
+      "keyDoctrine": "A municipality, though **suable**, is **not liable** for torts of employees performing **governmental** functions; the **governmental-proprietary** test decides liability.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html"
     }
   ],
   "questions": [
@@ -7008,6 +7023,210 @@
         "url": "https://lawphil.net/judjuris/juri1916/mar1916/gr_l-11154_1916.html",
         "part": "Opinion (disposition)",
         "excerpt": "For the foregoing reasons, the judgment appealed from must be reversed, without costs in this instance. Whether the Government intends to make itself legally liable for the amount of damages above set forth, which the plaintiff has sustained by reason of the negligent acts of one of its employees, by legislative enactment and by appropriating sufficient funds therefor, we are not called upon to determine. This matter rests solely with the Legislature and not with the courts."
+      }
+    },
+    {
+      "id": "q-2008",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "What are the forms of the State's **consent to be sued**? Does consent to be sued mean that the State is **liable**? Explain.",
+      "suggestedAnswer": {
+        "answer": "Consent may be **express**, in a **general or special law**, or **implied**, as when the government enters **business contracts** or **files a complaint**, opening itself to a counterclaim. Consent does **not** mean liability: **suability** depends on consent; **liability** on the applicable law and the proven facts.",
+        "legalBasis": "**Constitution, Art. XVI, Sec. 3;** **Municipality of San Fernando v. Firme,** citing United States v. Guinto: waiving immunity only gives the plaintiff the **chance to prove** liability.",
+        "application": "A State may be suable but not liable; it cannot be held liable without first consenting to be sued.",
+        "conclusion": "Prove liability separately after consent.\n\n**Bar trap:** treating a statute that allows suit as proof that the defendant must pay."
+      },
+      "keyPoints": [
+        "Express: general or special law",
+        "Implied: business contract or filing a complaint",
+        "Suability is consent",
+        "Liability depends on law and facts"
+      ],
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (modes of consent; suability versus liability)",
+        "excerpt": "Express consent may be embodied in a general law or a special law. The standing consent of the State to be sued in case of money claims involving liability arising from contracts is found in Act No. 3083. A special law may be passed to enable a person to sue the government for an alleged quasi-delict, as in Merritt v. Government of the Philippine Islands (34 Phil 311). (see United States of America v. Guinto, G.R. No. 76607, February 26, 1990, 182 SCRA 644, 654.) Consent is implied when the government enters into business contracts, thereby descending to the level of the other contracting party, and also when the State files a complaint, thus opening itself to a counterclaim. … A distinction should first be made between suability and liability. \"Suability depends on the consent of the state to be sued, liability on the applicable law and the established facts. The circumstance that a state is suable does not necessarily mean that it is liable; on the other hand, it can never be held liable if it does not first consent to be sued. Liability is not conceded by the mere fact that the state has allowed itself to be sued. When the state does waive its sovereign immunity, it is only giving the plaintiff the chance to prove, if it can, that the defendant is liable.\""
+      }
+    },
+    {
+      "id": "q-2009",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "What test determines whether a municipality is liable for a tort of its employee? If municipal charters let municipalities sue and be sued, why is that not enough?",
+      "suggestedAnswer": {
+        "answer": "The test is whether the employee, acting for the municipality, was performing a **governmental** or a **proprietary** function. A municipality is **suable** under its charter but **generally not liable** for torts in **governmental** functions; it answers when acting in a **proprietary** capacity (or in exceptions recognized by law).",
+        "legalBasis": "**San Fernando v. Firme,** following **Torio v. Fontanilla** and the dual-capacity rule.",
+        "application": "Suability only gives the claimant the chance to show that the municipality was not acting governmentally, or that an exception applies.",
+        "conclusion": "Function decides liability.\n\n**Bar trap:** confusing the power to be sued with liability for governmental acts."
+      },
+      "keyPoints": [
+        "Governmental vs proprietary test",
+        "Suable by charter",
+        "Generally not liable for governmental torts",
+        "Exceptions recognized by law"
+      ],
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (test of municipal tort liability)",
+        "excerpt": "Anent the issue of whether or not the municipality is liable for the torts committed by its employee, the test of liability of the municipality depends on whether or not the driver, acting in behalf of the municipality, is performing governmental or proprietary functions. As emphasized in the case of Torio vs. Fontanilla (G. R. No. L-29993, October 23, 1978. 85 SCRA 599, 606), the distinction of powers becomes important for purposes of determining the liability of the municipality for the acts of its agents which result in an injury to third persons. … It has already been remarked that municipal corporations are suable because their charters grant them the competence to sue and be sued. Nevertheless, they are generally not liable for torts committed by them in the discharge of governmental functions and can be held answerable only if it can be shown that they were acting in a proprietary capacity. In permitting such entities to be sued, the State merely gives the claimant the right to show that the defendant was not acting in its governmental capacity when the injury was committed or that the case comes under the exceptions recognized by law. Failing this, the claimant cannot recover."
+      }
+    },
+    {
+      "id": "q-2010",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A municipal dump truck, driven by a regular town employee on the way to the river to get sand and gravel to repair the town's **municipal streets**, collides with a jeepney, killing a passenger. No evidence contradicts the driver's account. Under the doctrine applied in this ruling, is the town liable for the driver's tort?",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**San Fernando v. Firme:** absent contrary evidence, the **regularity of official duty** is presumed (Rule 131, Sec. 3(m)), so the driver was performing official tasks. **Road construction and maintenance** are **governmental** activities (Palafox v. Province of Ilocos Norte). A municipality is not liable for torts of an employee engaged in governmental functions.",
+        "application": "The trip served road repair, a governmental function.",
+        "conclusion": "The town was absolved. (This applied the law as it stood for a 1965 accident; check how later law, including Section 24 of the 1991 Local Government Code and Article 2189 for defective works, may apply to other facts.)\n\n**Bar trap:** finding the town liable just because its truck and employee were involved."
+      },
+      "keyPoints": [
+        "Presumption of regularity",
+        "Road maintenance is governmental",
+        "No municipal liability",
+        "Law applied as of 1965 accident"
+      ],
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (the dump truck)",
+        "excerpt": "In the case at bar, the driver of the dump truck of the municipality insists that \"he was on his way to the Naguilian river to get a load of sand and gravel for the repair of San Fernando's municipal streets.\" (Rollo, p. 29.) In the absence of any evidence to the contrary, the regularity of the performance of official duty is presumed pursuant to Section 3(m) of Rule 131 of the Revised Rules of Court. Hence, We rule that the driver of the dump truck was performing duties or tasks pertaining to his office. We already stressed in the case of Palafox, et. al. vs. Province of Ilocos Norte, the District Engineer, and the Provincial Treasurer (102 Phil 1186) that \"the construction or maintenance of roads in which the truck and the driver worked at the time of the accident are admittedly governmental activities.\" After a careful examination of existing laws and jurisprudence, We arrive at the conclusion that the municipality cannot be held liable for the torts committed by its regular employee, who was then engaged in the discharge of governmental functions. Hence, the death of the passenger –– tragic and deplorable though it may be –– imposed on the municipality no duty to pay monetary compensation."
+      }
+    },
+    {
+      "id": "q-2011",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "A trial court deferred ruling on a town's defense of non-suability, never resolved it, went to trial and held the town liable for its employee's quasi-delict committed in a governmental function. What did the Supreme Court hold about the trial judge's conduct?",
+      "suggestedAnswer": {
+        "answer": "Failing to resolve non-suability was **not grave abuse of discretion**, but the judge **exceeded his jurisdiction** in holding the municipality **liable**.",
+        "legalBasis": "**San Fernando v. Firme:** the charter made the town suable, but its employee was engaged in a **governmental** function.",
+        "application": "The error that mattered was imposing liability where the law gave none.",
+        "conclusion": "The decision was modified to absolve the town.\n\n**Bar trap:** assuming that the unresolved defense was the fatal error. The fatal one was the ruling on liability."
+      },
+      "keyPoints": [
+        "Not resolving non-suability: no grave abuse",
+        "Holding town liable: excess of jurisdiction",
+        "Town absolved"
+      ],
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (excess of jurisdiction)",
+        "excerpt": "The respondent judge did not commit grave abuse of discretion when in the exercise of its judgment it arbitrarily failed to resolve the vital issue of non-suability of the State in the guise of the municipality. However, said judge acted in excess of his jurisdiction when in his decision dated October 10, 1979 he held the municipality liable for the quasi-delict committed by its regular employee. … All premises considered, the Court is convinced that the respondent judge's dereliction in failing to resolve the issue of non-suability did not amount to grave abuse of discretion. But said judge exceeded his jurisdiction when it ruled on the issue of liability."
+      }
+    },
+    {
+      "id": "q-2012",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "Which of these is a form of **implied** consent to suit recognized in the case?",
+      "choices": {
+        "A": "Passing a special law naming the claimant",
+        "B": "The government's filing of a complaint",
+        "C": "A general law on money claims from contracts",
+        "D": "A municipal employee's negligent driving"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Filing a complaint opens the State to a counterclaim; entering business contracts is another form. **A** and **C** are **express** consent. **D** is not consent at all.\n\n**Bar trap:** distinguish express from implied.",
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (implied consent)",
+        "excerpt": "Consent is implied when the government enters into business contracts, thereby descending to the level of the other contracting party, and also when the State files a complaint, thus opening itself to a counterclaim."
+      }
+    },
+    {
+      "id": "q-2013",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "How did the Court classify the construction or maintenance of roads in which the truck and driver were engaged?",
+      "choices": {
+        "A": "A governmental activity",
+        "B": "A proprietary business for profit",
+        "C": "A private act of the driver",
+        "D": "A function of a contractor"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Road construction or maintenance was admittedly a governmental activity. **B, C** and **D** would change the result.\n\n**Bar trap:** do not treat all work involving vehicles as proprietary.",
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (governmental activity)",
+        "excerpt": "We already stressed in the case of Palafox, et. al. vs. Province of Ilocos Norte, the District Engineer, and the Provincial Treasurer (102 Phil 1186) that \"the construction or maintenance of roads in which the truck and the driver worked at the time of the accident are admittedly governmental activities.\""
+      }
+    },
+    {
+      "id": "q-2014",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Torts",
+      "prompt": "When municipal corporations are engaged in governmental functions, they are",
+      "choices": {
+        "A": "private corporations without any public character",
+        "B": "agencies of the national government liable for all torts",
+        "C": "agencies of the State that should enjoy its immunity, though suable by charter",
+        "D": "immune from suit even though their charters say they may be sued"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** They are State agencies in governmental functions, entitled to immunity, yet subject to suit because their charters say they can sue and be sued. **A, B** and **D** misstate the rule.\n\n**Bar trap:** immunity from liability is not immunity from suit when the charter allows suit.",
+      "caseIds": [
+        "case-0226"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Fernando v. Firme",
+        "grNumber": "G.R. No. 52179",
+        "url": "https://lawphil.net/judjuris/juri1991/apr1991/gr_52179_1991.html",
+        "part": "Opinion (agency of the State)",
+        "excerpt": "Municipal corporations, for example, like provinces and cities, are agencies of the State when they are engaged in governmental functions and therefore should enjoy the sovereign immunity from suit. Nevertheless, they are subject to suit even in the performance of such functions because their charter provided that they can sue and be sued."
       }
     }
   ]
