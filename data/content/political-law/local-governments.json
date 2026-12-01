@@ -1366,6 +1366,21 @@
       "ruling": "The petition was **denied**. Neither ground was a ground for disqualification; the term-limit claim belongs to a **Section 78** petition, filed **late**; suspension is not removal. On the merits, he did **not** fully serve the 2007-2010 term (following Abundo), so running in 2016 did not violate the limit.",
       "keyDoctrine": "A three-term limit violation is raised by a petition to deny due course or cancel the certificate within the Section 78 period; serving only part of a term after winning a correction petition does not count as a full term.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html"
+    },
+    {
+      "id": "case-0285",
+      "status": "draft",
+      "name": "Naval v. Commission on Elections",
+      "grNumber": "G.R. No. 207851",
+      "year": 2014,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Angel Naval was a provincial board member of Camarines Sur for the Second District from 2004 to 2010. R.A. No. 9716 reapportioned the province: a new Second District was created, and the old Second District, less two towns, was renamed the Third. Naval won there in 2010 and 2013. A rival sought to cancel his certificate for violating the three-term limit; the Commission on Elections cancelled it.",
+      "issue": "Did Naval's election for the renamed Third District for a third and fourth time violate the three-term limit?",
+      "ruling": "The petition was **denied** and the Commission **affirmed**. The law only **renamed** the district, which was essentially the same one that had elected him, so he had served the **same post** for more than three consecutive terms. The limit is applied **strictly**, and equal representation is unaffected.",
+      "keyDoctrine": "A mere renaming of a district, essentially keeping the same constituency, does not create a new post for the three-term limit.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html"
     }
   ],
   "questions": [
@@ -19798,6 +19813,207 @@
         "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
         "part": "Result",
         "excerpt": "WHEREFORE, the petition is DENIED. The Resolution dated August 24, 2016 of the Commission on Elections En Banc is hereby AFFIRMED."
+      }
+    },
+    {
+      "id": "q-2421",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A provincial board member served **two terms** for the Second District. A reapportionment law **renamed** it the Third District, taking out two of its towns, and he won there **twice** more. Had he served **three consecutive** terms in the **same post**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The renamed district was **essentially the same** district that elected him, so he had been elected to and served the **same post**; he exceeded the limit.",
+        "legalBasis": "**Naval v. COMELEC:** the law **created** a new Second District but merely **renamed** the old Second as the Third; the population difference was **under 10%**. Although board members are elected by district, the district that elected him the third and fourth time was the same one.",
+        "application": "Changing the name did not change the office.",
+        "conclusion": "The fourth election violated the limit.\n\n**Bar trap:** relying on a new district **number**. Look at the district's **substance** and the law's wording."
+      },
+      "keyPoints": [
+        "Rename is not create",
+        "Essentially same district and electorate",
+        "Same post for the limit"
+      ],
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Renamed legislative district",
+        "excerpt": "The verb createmeans to \"make or produce something new.\" On the other hand, the verb renamemeans to \"give a new name to someone or something.\" A complete reading of R.A. No. 9716 yields no logical conclusion other than that the lawmakers intended the old Second District to be merely renamed as the current Third District. … It likewise bears noting that the actual difference in the population of the old Second District from that of the current Third District amounts to less than 10% of the population of the latter. This numericalfact renders the new Third District as essentially, although not literally, the same as the old Second District. Hence, while Naval is correct in his argument that Sanggunianmembers are elected by district, it does not alter the fact that the district which elected him for the third and fourth time is the same one which brought him to office in 2004 and 2007."
+      }
+    },
+    {
+      "id": "q-2422",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Why did the Court say the three-term limit should be applied **strictly**, with no cavalier exceptions?",
+      "suggestedAnswer": {
+        "answer": "Because the **one-term gap** was a **compromise** reached after exhaustive deliberation, and the rule serves to **prevent consolidation of power** while keeping the people's choice after a gap.",
+        "legalBasis": "**Naval v. COMELEC**, citing **Aldovino**: the limit is **inflexible**; granting the exception would let the official hold the same office for **15 years**.",
+        "application": "The framers chose no immediate re-election after three terms.",
+        "conclusion": "Strict application is called for.\n\n**Bar trap:** expanding exceptions because voters kept electing the official. The mandate does not override the limit."
+      },
+      "keyPoints": [
+        "Compromise of the framers",
+        "Inflexible rule (Aldovino)",
+        "Exception would allow 15 years"
+      ],
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Strict application of the term limit",
+        "excerpt": "In sum, the Court finds no compelling reason to grant the reliefs prayed for by Naval. For the Court to declare otherwise would be to create a dangerous precedent unintended by the drafters of our Constitution and of R.A. No. 9716. Considering that the one-term gap or rest after three consecutive elections is a result of a compromise among the members of the Constitutional Commission, no cavalier exemptions or exceptions to its application is to be allowed. Aldovinoaffirms this interpretation. Further, sustaining Naval’s arguments would practically allow him to hold the same office for 15 years. These are the circumstances the Constitution explicitly intends to avert."
+      }
+    },
+    {
+      "id": "q-2423",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana served two terms as board member for a district. A new law **adds two towns** with their voters to **five towns** of that district to form a **newly created** district, and she runs there. Why might her case differ from Naval's, based on how the Court described **Bandillo**?",
+      "suggestedAnswer": {
+        "answer": "Because in that situation the Commission found a **distinctly new** district with **altered territory and constituency**, so it did not apply the limit; Naval's district was **merely renamed**.",
+        "legalBasis": "**Naval v. COMELEC** described the Commission's **Bandillo** ruling that adding the two towns created a new district. The Court decided only Naval's renamed-district case.",
+        "application": "The added voters make a different electorate in Bandillo's setting.",
+        "conclusion": "Her facts resemble Bandillo more than Naval, but the Court's holding is on the renamed district.\n\n**Bar trap:** treating every reapportionment as creating a new office, or none at all."
+      },
+      "keyPoints": [
+        "Bandillo: towns added, new district",
+        "Naval: merely renamed",
+        "Examine the law and constituency"
+      ],
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Newly created district (near-miss)",
+        "excerpt": "In Bandillo, a case decided by the COMELEC, Gainza and Milaor were added to five of the ten towns, which used to comprise Camarines Sur’s old First District, to form the new Second District. The COMELEC declined to apply the three-term limit rule against the elected Provincial Board member on the ground that the addition of Gainza and Milaor distinctively created a new district, with an altered territory and constituency."
+      }
+    },
+    {
+      "id": "q-2424",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben argues that applying the term limit to him after reapportionment **undermines** the constitutional goal of **equal representation**, since the renamed district has a new set of constituents. How should the argument be answered?",
+      "suggestedAnswer": {
+        "answer": "It **fails**: his ineligibility does **not** affect any district's representation, since the district will still be represented by **another eligible person**.",
+        "legalBasis": "**Naval v. COMELEC:** reapportionment aims to equalize population and voting power; disqualifying one candidate does not undo it.",
+        "application": "Representation continues whoever wins.",
+        "conclusion": "The limit applies.\n\n**Bar trap:** mixing the right of a district to representation with a person's claim to run."
+      },
+      "keyPoints": [
+        "Reapportionment: equality of representation",
+        "District still represented",
+        "No personal claim to run"
+      ],
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Equal representation",
+        "excerpt": "The rationale behind reapportionment is the constitutional requirement to achieve equality ofrepresentation among the districts. It is with this mindset that the Court should consider Naval’s argument anent having a new set of constituents electing him into office in 2010 and 2013. Naval’s ineligibility to run, by reason of violation of the three-term limit rule, does not undermine the right toequal representation of any of the districts in Camarines Sur. With or without him, the renamed Third District, which he labels as a new set of constituents, would still be represented, albeit by another eligible person."
+      }
+    },
+    {
+      "id": "q-2425",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How was **reapportionment** defined in Naval?",
+      "choices": {
+        "A": "A change in legislative districts due to population, for equal representation",
+        "B": "A transfer of barangay officials from one town to another by the mayor",
+        "C": "A change in the term of provincial board members by an ordinance",
+        "D": "A vote of the people to merge two provinces into a new region"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It is the **realignment or change** in legislative districts brought about by **changes in population** and mandated by **equality of representation**. B, C and D are not its meaning.\n\n**Bar trap:** confusing it with redrawing local government units by plebiscite.",
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Meaning of reapportionment",
+        "excerpt": "Reapportionment is \"the realignment orchange in legislative districts brought about by changes in population and mandated by the constitutional requirement of equality of representation."
+      }
+    },
+    {
+      "id": "q-2426",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "In a certiorari petition against the Commission, what must the petitioner prove?",
+      "choices": {
+        "A": "Only that the Commission made a reversible error of judgment",
+        "B": "Grave abuse of discretion amounting to lack or excess of jurisdiction",
+        "C": "That the Commission's members were appointed before the election",
+        "D": "That the winner of the election had fewer votes than expected"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The petitioner must show not merely **reversible error** but **grave abuse of discretion**. A, C and D are not the standard.\n\n**Bar trap:** presenting ordinary errors as grave abuse.",
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Burden in certiorari",
+        "excerpt": "In a special civil action for certiorari, the burden rests on the petitioner to prove not merelyreversible error, but grave abuse of discretion amounting to lack or excess of jurisdiction on the part of the public respondent issuing the impugned order, decision or resolution."
+      }
+    },
+    {
+      "id": "q-2427",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What did the Constitutional Commission decide between the two term-limit alternatives?",
+      "choices": {
+        "A": "No further election at all after three successive terms",
+        "B": "No immediate reelection after three successive terms",
+        "C": "No limit for local officials, leaving it to Congress",
+        "D": "A single term of nine years for every local official"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Alternative No. 2, **no immediate reelection** after three successive terms, was approved by **26** votes to 17. A, C and D were not approved.\n\n**Bar trap:** reading the limit as a lifetime ban.",
+      "caseIds": [
+        "case-0285"
+      ],
+      "source": {
+        "caseTitle": "Naval v. Commission on Elections",
+        "grNumber": "G.R. No. 207851",
+        "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
+        "part": "Vote on term-limit alternatives",
+        "excerpt": "With 17 votes in favor of Alternative No. 1 and 26 in favor of Alternative No. 2, the Chair declared Alternative No. 2 approved by the Body."
       }
     }
   ]
