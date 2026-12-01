@@ -901,6 +901,21 @@
       "ruling": "The resolutions were **reversed** and the case **remanded**. The rule limiting the term to those **convicted by final judgment** was an **undue circumscription** of the law, though the writer had personal reservations. The Court noted the general meaning offered by the petitioner, including those who flee to avoid prosecution. It left the **facts** to the Commission, which had made no finding.",
       "keyDoctrine": "An implementing rule cannot narrow the statute it implements; \"fugitive from justice\" in Section 40(e) cannot be confined to those already convicted by final judgment.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1995/apr1995/gr_112889_1995.html"
+    },
+    {
+      "id": "case-0254",
+      "status": "draft",
+      "name": "Rodriguez v. Commission on Elections",
+      "grNumber": "G.R. No. 120099",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Eduardo Rodriguez and Bienvenido Marquez ran for governor of Quezon. Marquez said Rodriguez was a fugitive from justice because of charges in Los Angeles. After the Court's 1995 Marquez ruling, the Commission on Elections found Rodriguez a fugitive and disqualified him; he won again in 1995 and was proclaimed despite a suspension order. Evidence showed he arrived in the Philippines on June 25, 1985, about five months before the foreign complaint and arrest warrant of November 12, 1985. On the Court's directive, the Commission received evidence and reported he was not a fugitive under the definition.",
+      "issue": "Was Rodriguez a fugitive from justice under Section 40(e) of the Local Government Code?",
+      "ruling": "The petition was **granted** and the Commission's resolutions **set aside**. Under the **Marquez** definition (the **law of the case**), the term covers those who flee after conviction to avoid punishment or after being charged to avoid prosecution, so intent to evade requires a conviction or at least a charge **already filed at the time of flight**. Rodriguez left before any charge existed, so he was **not** a fugitive. One Justice wrote a separate concurrence (not included).",
+      "keyDoctrine": "A fugitive from justice under Section 40(e) must have fled after conviction to avoid punishment, or after being charged to avoid prosecution; leaving before any charge exists is not flight.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html"
     }
   ],
   "questions": [
@@ -13102,6 +13117,207 @@
         "url": "https://lawphil.net/judjuris/juri1995/apr1995/gr_112889_1995.html",
         "part": "Nature of the case",
         "excerpt": "Private respondent was proclaimed Governor-elect of Quezon on 29 May 1992. Forthwith, petitioner instituted quo warranto proceedings (EPC 92-28) against private respondent before the COMELEC. In its 02 February 1993 resolution, the COMELEC (Second Division) dismissed the petition."
+      }
+    },
+    {
+      "id": "q-2204",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "How is a **fugitive from justice** understood for purposes of the disqualification from elective local office, and what must be shown about **intent**? Explain.",
+      "suggestedAnswer": {
+        "answer": "It includes those who **flee after conviction to avoid punishment** and those who, **after being charged**, flee **to avoid prosecution**. **Intent to evade** must be established by proof that there was already a conviction, or **at least a charge already filed**, at the time of flight.",
+        "legalBasis": "**Rodriguez v. COMELEC:** following **Marquez**, the definition shows that **intent to evade** animates the flight, and there can be such intent only when the person **knows** of an already filed charge or a promulgated conviction.",
+        "application": "Without a charge or conviction when the person left, there is nothing to flee from.",
+        "conclusion": "Both flight and intent to evade matter.\n\n**Bar trap:** disqualifying someone merely because a case is **now** pending abroad."
+      },
+      "keyPoints": [
+        "After conviction or after charge",
+        "Intent to evade",
+        "Charge or conviction already existing at flight"
+      ],
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Definition of fugitive from justice",
+        "excerpt": "The definition thus indicates that the intent to evade is the compelling factor that animates one's flight from a particular jurisdiction. And obviously, there can only be an intent to evade prosecution or punishment when there is knowledge by the fleeing subject of an already instituted indictment, or of a promulgated judgment of conviction."
+      }
+    },
+    {
+      "id": "q-2205",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Marquez and the Commission urged a **broader** meaning of fugitive from justice, covering one who simply leaves where a charge is pending, even if filed after leaving. Why would the Court not adopt it?",
+      "suggestedAnswer": {
+        "answer": "Because the **law of the case** doctrine forbade crafting an expanded definition different from the one in the earlier **Marquez** decision in the **same** dispute.",
+        "legalBasis": "**Rodriguez v. COMELEC:** what was irrevocably established as the controlling rule between the same parties in the same case remains the **law of the case**, whether right or wrong, while the facts continue; both appeals came from the same quo warranto, with the same parties and issue. Re-defining so soon would also foment **instability**.",
+        "application": "The definition from the first appeal governed the second.",
+        "conclusion": "The broader meaning was rejected.\n\n**Bar trap:** confusing law of the case (same case) with **stare decisis** (other cases)."
+      },
+      "keyPoints": [
+        "Same parties, same case, same issue",
+        "Controlling rule stays, right or wrong",
+        "Redefinition would cause instability"
+      ],
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Law of the case",
+        "excerpt": "To elaborate, the same parties (Rodriguez and Marquez) and issue (whether or not Rodriguez is a \"fugitive from justice\") are involved in the MARQUEZ Decision and the instant petition. The MARQUEZ Decision was an appeal from EPC No. 92-28 (the Marquez' quo warranto petition before the COMELEC). The instant petition is also an appeal from EPC No. 92-28 although the COMELEC resolved the latter jointly with SPA No. 95-089 (Marquez' petition for the disqualification of Rodriguez). Therefore, what was irrevocably established as the controlling legal rule in the MARQUEZ Decision must govern the instant petition."
+      }
+    },
+    {
+      "id": "q-2206",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben lived abroad. He came home to the Philippines and, **five months later**, a criminal complaint and an arrest warrant were first filed against him in that country. He never went back and later ran for **governor**. His rival says staying here with a pending charge makes him a fugitive from justice. Is the rival correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** On these facts Ben is **not** a fugitive from justice.",
+        "legalBasis": "**Rodriguez v. COMELEC:** it was clearly **impossible** to know of a complaint and warrant that did not exist when he left, so he was not **deliberately running from** any prosecution or punishment. Learning of the charge later and not returning to face it does not by itself make him a fugitive.",
+        "application": "His departure was not a flight from a pending prosecution.",
+        "conclusion": "He is not disqualified on this ground.\n\n**Bar trap:** equating later knowledge and non-return with flight. The Court looked at his **intent when he left**."
+      },
+      "keyPoints": [
+        "No charge existed when he left",
+        "No intent to evade",
+        "Later knowledge and non-return not enough"
+      ],
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Application (departed before the charge)",
+        "excerpt": "Rodriguez' case just cannot fit in this concept. There is no dispute that his arrival in the Philippines from the US on June 25, 1985, as per certifications issued by the Bureau of Immigrations dated April 27 and June 26 of 1995, preceded the filing of the felony complaint in the Los Angeles Court on November 12, 1985 and of the issuance on even date of the arrest warrant by the same foreign court, by almost five (5) months. It was clearly impossible for Rodriguez to have known about such felony complaint and arrest warrant at the time he left the US, as there was in fact no complaint and arrest warrant — much less conviction — to speak of yet at such time. What prosecution or punishment then was Rodriguez deliberately running away from with his departure from the US? The very essence of being a \"fugitive from justice\" under the MARQUEZ Decision definition, is just nowhere to be found in the circumstances of Rodriguez."
+      }
+    },
+    {
+      "id": "q-2207",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A rival shows that officials abroad had carried out a long **secret investigation** before Ana left, and that charges were filed **seventeen days** after her departure. He says this shows she **must have known** and left to evade. Using the findings Rodriguez adopted, how should this be weighed?",
+      "suggestedAnswer": {
+        "answer": "It is **not enough** by itself to show intent to evade; the circumstances shown **cannot overturn** the presumption of good faith without further proof.",
+        "legalBasis": "**Rodriguez v. COMELEC**, adopting the Commission's evaluation: investigations are shrouded in **secrecy**, so their size does not show the person knew; a **subjective** fact like purpose cannot be inferred from such objective data **without further proof**.",
+        "application": "Timing alone shows only a sequence of events.",
+        "conclusion": "More proof of her knowledge or intent is needed.\n\n**Bar trap:** presuming knowledge from the scale or timing of an investigation. The evidence of her **purpose** matters."
+      },
+      "keyPoints": [
+        "Investigations are secret",
+        "Timing alone not enough",
+        "Intent needs further proof"
+      ],
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Remand findings and proof of intent",
+        "excerpt": "It is acknowledged that there was an attempt by private respondent to show Rodriguez' intent to evade the law. This was done by offering for admission a voluminous copy of an investigation report (Exhibits I to I-17 and J to J-87 inclusive) on the alleged crimes committed which led to the filing of the charges against petitioner. It was offered for the sole purpose of establishing the fact that it was impossible for petitioner not to have known of said investigation due to its magnitude. Unfortunately, such conclusion misleads because investigations of this nature, no matter how extensive or prolonged, are shrouded with utmost secrecy to afford law enforcers the advantage of surprise and effect the arrest of those who would be charged. Otherwise, the indiscreet conduct of the investigation would be nothing short of a well-publicized announcement to the perpetrators of the imminent filing of charges against them. And having been forewarned, every effort to sabotage the investigation may be resorted to by its intended objects. But if private respondent's attempt to show Rodriguez' intent to evade the law at the time he left the United States has any legal consequence at all, it will be nothing more than proof that even private respondent accepts that intent to evade the law is a material element in the definition of a fugitive. The circumstantial fact that it was seventeen (17) days after Rodriguez' departure that charges against him were filed cannot overturn the presumption of good faith in his favor. The same suggests nothing more than the sequence of events which transpired. A subjective fact as that of petitioner's purpose cannot be inferred from the objective data at hand in the absence of further proof to substantiate such claim."
+      }
+    },
+    {
+      "id": "q-2208",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What did the Court order in **Rodriguez v. COMELEC** about the Commission's resolutions disqualifying the governor?",
+      "choices": {
+        "A": "Set them aside, because he was not a fugitive under the Marquez definition",
+        "B": "Affirmed them, since a charge was pending and he stayed in the Philippines",
+        "C": "Remanded them again so the Commission could receive more evidence on flight",
+        "D": "Dismissed the petition as moot, because the governor had won again in 1995"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition was **granted** and the resolutions of May 7, May 11 and June 23, 1995 were **set aside**, because Rodriguez was not a fugitive from justice under that definition. B, C and D did not happen.\n\n**Bar trap:** assuming the earlier Marquez remand ended against him.",
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Outcome",
+        "excerpt": "To summarize, the term \"fugitive from justice\" as a ground for the disqualification or ineligibility of a person seeking to run for any elective local petition under Section 40(e) of the Local Government Code, should be understood according to the definition given in the MARQUEZ Decision, to wit: A \"fugitive from justice\" includes not only those who flee after conviction to avoid punishment but likewise those who, after being charged, flee to avoid prosecution. (Emphasis ours.) Intent to evade on the part of a candidate must therefore be established by proof that there has already been a conviction or at least, a charge has already been filed, at the time of flight. Not being a \"fugitive from justice\" under this definition, Rodriguez cannot be denied the Quezon Province gubernatorial post. WHEREFORE, in view of the foregoing, the instant petition is hereby GRANTED and the assailed Resolutions of the COMELEC dated May 7, 1995 (Consolidated Resolution), May 11, 1995 (Resolution suspending Rodriguez' proclamation) and June 23, 1995 (Resolution nullifying Rodriguez' proclamation and ordering the Quezon Province Provincial Board and Canvassers to explain why they should not be cited in contempt) are SET ASIDE."
+      }
+    },
+    {
+      "id": "q-2209",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "After the Court directed the Commission to receive evidence, what did its **report** conclude about whether the governor was a fugitive?",
+      "choices": {
+        "A": "He was a fugitive, because a warrant was still outstanding abroad",
+        "B": "He was not one under the Marquez definition, though it voiced discomfort",
+        "C": "The evidence was equal, so the ruling should favor the defeated rival",
+        "D": "He was one, because he failed to return and answer the foreign charges"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The report said he was **not** a fugitive under the definition, a **180-degree turnaround** from its earlier finding, while expressing its \"persistent discomfort\" on how to read the definition and noting other readings. A, C and D are not its conclusion.\n\n**Bar trap:** citing the Commission's first finding as its last.",
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Commission's report on remand",
+        "excerpt": "The COMELEC complied therewith by filing before the Court, on December 26, 1995, a report entitled \"'EVIDENCE OF THE PARTIES and COMMISSION'S EVALUATION\" wherein the COMELEC, after calibrating the parties' evidence, declared that Rodriguez is NOT a \"fugitive from justice\" as defined in the main opinion in the MARQUEZ Decision, thus making a 180-degree turnaround from its finding in the Consolidated Resolution. … But the COMELEC report did not end there. The poll body expressed what it describes as its \"persistent discomfort\" on whether it read and applied correctly the MARQUEZ Decision definition of \"fugitive from justice\". So as not to miss anything, we quote the COMELEC's observations in full:"
+      }
+    },
+    {
+      "id": "q-2210",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What evidence showed **when** the governor arrived in the Philippines, which the Court found came before the felony complaint abroad?",
+      "choices": {
+        "A": "A police report from the foreign city where the charges were filed",
+        "B": "Bureau of Immigration certifications showing his June 1985 arrival",
+        "C": "His own certificate of candidacy that stated the date of his return",
+        "D": "A sworn statement from the rival candidate confirming the arrival date"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Certifications of the **Bureau of Immigration** showed arrival on **June 25, 1985**, almost five months before the complaint and warrant of **November 12, 1985**. A, C and D are not what the Court relied on.\n\n**Bar trap:** ignoring the dates; the order of events decided the case.",
+      "caseIds": [
+        "case-0254"
+      ],
+      "source": {
+        "caseTitle": "Rodriguez v. Commission on Elections",
+        "grNumber": "G.R. No. 120099",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_120099_1996.html",
+        "part": "Proof of departure",
+        "excerpt": "There is no dispute that his arrival in the Philippines from the US on June 25, 1985, as per certifications issued by the Bureau of Immigrations dated April 27 and June 26 of 1995, preceded the filing of the felony complaint in the Los Angeles Court on November 12, 1985 and of the issuance on even date of the arrest warrant by the same foreign court, by almost five (5) months."
       }
     }
   ]
