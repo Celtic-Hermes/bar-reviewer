@@ -1336,6 +1336,21 @@
       "ruling": "The petition was **dismissed**. It was **moot** after the 2010 barangay elections, and no exception applied; in any event it lacked merit, because **COMELEC v. Cruz** had already upheld counting the limit from 1994 with **no retroactive** effect.",
       "keyDoctrine": "A case about a term that has expired is generally moot unless an exception applies; the barangay three-term limit counted from 1994 is constitutional (as settled in COMELEC v. Cruz).",
       "sourceUrl": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html"
+    },
+    {
+      "id": "case-0283",
+      "status": "draft",
+      "name": "Abundo v. Commission on Elections",
+      "grNumber": "G.R. No. 201716",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Abelardo Abundo was elected mayor of Viga, Catanduanes in 2001 and 2007. In 2004 his rival was proclaimed; Abundo's protest succeeded and he served only from May 2006 to June 2007. He ran again in 2010 and won. In a quo warranto case, a trial court and the Commission on Elections held him barred under the three-term limit. After the Commission's ruling was executed he was removed despite a temporary restraining order.",
+      "issue": "Does the partial 2004-2007 term, served after winning an election protest, count as a full term for the three-term limit?",
+      "ruling": "The petition was **partly granted**. The nearly two years his rival served were an **involuntary interruption**: Abundo had no title or right to the office until his protest succeeded, so he did **not fully serve** the 2004-2007 term. Aldovino did not apply. He was **eligible** in 2010 and ordered **reinstated**. The decision summarizes the rules on interruption from earlier cases.",
+      "keyDoctrine": "A protestant who wins and serves only part of a term has an interrupted term that does not count toward the three-term limit.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html"
     }
   ],
   "questions": [
@@ -19366,6 +19381,207 @@
         "url": "https://lawphil.net/judjuris/juri2011/nov2011/gr_191017_2011.html",
         "part": "Facts of the three terms",
         "excerpt": "Prior thereto, Mendoza had been elected as Barangay Captain of Barangay Balatasan for three (3) consecutive terms, on 9 May 1994, 12 May 1997 and 15 July 2002."
+      }
+    },
+    {
+      "id": "q-2407",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A candidate lost at the canvass, **won** the election protest, and took office only with about a **year** left in the term. Does that partial service count as one term for the **three-term limit**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The time his opponent held office was an **involuntary interruption**; he did **not fully serve** the term.",
+        "legalBasis": "**Abundo v. COMELEC:** the limit needs election **and** full service of three consecutive terms. He was duly elected (the first requisite), but until he assumed office he had **no right** to the office and was like a **private citizen** while his opponent served. That was a **break** in service.",
+        "application": "He served only about thirteen months of the term.",
+        "conclusion": "The term does not count.\n\n**Bar trap:** saying he kept \"title\" because he was later declared the winner."
+      },
+      "keyPoints": [
+        "Elected but not fully served",
+        "No title before declared winner",
+        "Gap is involuntary interruption"
+      ],
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Core issue (winner who assumed late)",
+        "excerpt": "It cannot be overemphasized that pending the favorable resolution of his election protest, Abundo was relegated to being an ordinary constituent since his opponent, as presumptive victor in the 2004 elections, was occupying the mayoralty seat. In other words, for almost two years or from July 1, 2004—the start of the term—until May 9, 2006 or during which his opponent actually assumed the mayoralty office, Abundo was a private citizen warming his heels while awaiting the outcome of his protest. Hence, even if declared later as having the right to serve the elective position from July 1, 2004, such declaration would not erase the fact that prior to the finality of the election protest, Abundo did not serve in the mayor’s office and, in fact, had no legal right to said position."
+      }
+    },
+    {
+      "id": "q-2408",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Why did **Aldovino's** rule on **preventive suspension** not apply to the winning protestant in Abundo?",
+      "suggestedAnswer": {
+        "answer": "Aldovino concerned a **temporary inability** while **retaining title**. Before winning the protest, the protestant **did not have title** to retain or lose and had **no right** to assume the office.",
+        "legalBasis": "**Abundo v. COMELEC:** the later declaration that he should have held office from the start did not erase that he had **no legal right** to it during the protest.",
+        "application": "His situation involved a real hiatus.",
+        "conclusion": "Aldovino did not apply.\n\n**Bar trap:** stretching \"temporary incapacity\" to someone who never held title during that time."
+      },
+      "keyPoints": [
+        "Aldovino: title retained",
+        "Protestant had no title yet",
+        "Real hiatus"
+      ],
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Aldovino distinguished",
+        "excerpt": "We rule that the above pronouncement on preventive suspension does not apply to the instant case. Verily, it is erroneous to say that Abundo merely was temporarily unable or disqualified to exercise the functions of an elective post. For one, during the intervening period of almost two years, reckoned from the start of the 2004-2007 term, Abundo cannot be said to have retained title to the mayoralty office as he was at that time not the duly proclaimed winner who would have the legal right to assume and serve such elective office. For another, not having been declared winner yet, Abundo cannot be said to have lost title to the office since one cannot plausibly lose a title which, in the first place, he did not have. Thus, for all intents and purposes, even if the belated declaration in the election protest accords him title to the elective office from the start of the term, Abundo was not entitled to the elective office until the election protest was finally resolved in his favor."
+      }
+    },
+    {
+      "id": "q-2409",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Based on Abundo's summary of the rules: (a) Ana served **by succession** the unexpired term of a higher official; (b) Ben, who **lost an election protest**, was **ousted** before the term ended; (c) Carla lost a protest decided **after** she had served the **full** term. Does each count, or interrupt?",
+      "suggestedAnswer": {
+        "answer": "(a) The succession service **does not count** for that office; returning to the old office after succession by operation of law also involves an **interruption**. (b) The ouster **interrupts** the term. (c) Her full service **counts**; no interruption.",
+        "legalBasis": "**Abundo v. COMELEC**, summarizing **Borja**, **Montebon**, **Lonzanida**, **Dizon**, **Ong** and **Rivera**.",
+        "application": "Timing and the way of leaving decide.",
+        "conclusion": "Only (c) counts as a full term.\n\n**Bar trap:** treating all protest losses alike."
+      },
+      "keyPoints": [
+        "Succession not counted; Montebon interruption",
+        "Ouster mid-term interrupts",
+        "Decision after full service: counts"
+      ],
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Summary of interruption rules",
+        "excerpt": "1. When a permanent vacancy occurs in an elective position and the official merely assumed the position pursuant to the rules on succession under the LGC, then his service for the unexpired portion of the term of the replaced official cannot be treated as one full term as contemplated under the subject constitutional and statutory provision that service cannot be counted in the application of any term limit (Borja, Jr.). If the official runs again for the same position he held prior to his assumption of the higher office, then his succession to said position is by operation of law and is considered an involuntary severance or interruption (Montebon). … 5. When a candidate is proclaimed as winner for an elective position and assumes office, his term is interrupted when he loses in an election protest and is ousted from office, thus disenabling him from serving what would otherwise be the unexpired portion of his term of office had the protest been dismissed (Lonzanida and Dizon). The break or interruption need not be for a full term of three years or for the major part of the 3-year term; an interruption for any length of time, provided the cause is involuntary, is sufficient to break the continuity of service (Socrates, citing Lonzanida). 6. When an official is defeated in an election protest and said decision becomes final after said official had served the full term for said office, then his loss in the election contest does not constitute an interruption since he has managed to serve the term from start to finish. His full service, despite the defeat, should be counted in the application of term limits because the nullification of his proclamation came after the expiration of the term (Ong and Rivera)."
+      }
+    },
+    {
+      "id": "q-2410",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A rival claims that two events **interrupted** Ben's terms: a **preventive suspension**, and the **conversion** of his municipality into a city with him continuing as chief executive. Using Abundo's summary, how should this be answered?",
+      "suggestedAnswer": {
+        "answer": "**Neither** interrupts by itself.",
+        "legalBasis": "**Abundo v. COMELEC:** preventive suspension is not term-interrupting since title and entitlement remain (**Aldovino**); abolishing the municipal office by conversion does not by itself interrupt continuity (**Latasa**).",
+        "application": "Ben never lost his hold on the office or the chief executive role.",
+        "conclusion": "The rival's claim fails.\n\n**Bar trap:** equating any change or inability with interruption."
+      },
+      "keyPoints": [
+        "Preventive suspension no interruption",
+        "Conversion alone no interruption",
+        "Look for loss of title and break"
+      ],
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Preventive suspension and municipal conversion",
+        "excerpt": "3. The abolition of an elective local office due to the conversion of a municipality to a city does not, by itself, work to interrupt the incumbent official’s continuity of service (Latasa). 4. Preventive suspension is not a term-interrupting event as the elective officer’s continued stay and entitlement to the office remain unaffected during the period of suspension, although he is barred from exercising the functions of his office during this period (Aldovino, Jr.)."
+      }
+    },
+    {
+      "id": "q-2411",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Why did the Court agree that Abundo's motion for reconsideration raised **no new arguments**?",
+      "choices": {
+        "A": "His motion only elaborated the same issues already in his appeal brief",
+        "B": "His motion was filed after the Commission had entered judgment",
+        "C": "His motion relied only on cases decided after the Division's ruling",
+        "D": "His motion did not ask the Commission to reverse any ruling"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The arguments in the motion were **elucidations and amplifications** of the same issues in his brief. B, C and D are not the reason.\n\n**Bar trap:** confusing rewording with new issues.",
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Rehash motion",
+        "excerpt": "A comparison of Abundo’s arguments in the latter’s Brief vis-à-vis those in his Motion for Reconsideration (MR) reveals that the arguments in the MR are elucidations and amplications of the same issues raised in the brief."
+      }
+    },
+    {
+      "id": "q-2412",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did Abundo explain **interruption** of service in the term-limit context?",
+      "choices": {
+        "A": "Any day on which the official did not report to the office",
+        "B": "An obstruction cutting a term short or giving a hiatus in office",
+        "C": "Only a resignation that is accepted by the higher official",
+        "D": "Only a removal after a final administrative conviction"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Interruption refers to an **obstruction** to continued service, **cutting short** the term or giving a **hiatus** in occupying the office. A, C and D are too broad or narrow.\n\n**Bar trap:** equating interruption with absence from work.",
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Meaning of interruption",
+        "excerpt": "When the Constitution and the LGC of 1991 speak of interruption, the reference is to the obstruction to the continuance of the service by the concerned elected official by effectively cutting short the service of a term or giving a hiatus in the occupation of the elective office."
+      }
+    },
+    {
+      "id": "q-2413",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What relief did the Court order after finding the winning protestant eligible for the 2010 term?",
+      "choices": {
+        "A": "It ordered his immediate reinstatement and the others to return to their posts",
+        "B": "It ordered a new election for mayor to be held within sixty days",
+        "C": "It declared the vice mayor the rightful mayor for the rest of the term",
+        "D": "It sent the case back to the trial court to retry the quo warranto"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** He was declared **eligible** and ordered **immediately reinstated**, and the officials who took over had to **revert** to their original posts. B, C and D did not happen.\n\n**Bar trap:** assuming the vice mayor keeps the post once installed.",
+      "caseIds": [
+        "case-0283"
+      ],
+      "source": {
+        "caseTitle": "Abundo v. Commission on Elections",
+        "grNumber": "G.R. No. 201716",
+        "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
+        "part": "Relief",
+        "excerpt": "Petitioner Abelardo Abundo, Sr. is DECLARED ELIGIBLE for the position of Mayor of Viga, Catanduanes to which he was duly elected in the May 2010 elections and is accordingly ordered IMMEDIATELY REINSTATED to said position. Withal, Emeterio M. Tarin and Cesar O. Cervantes are ordered to immediately vacate the positions of Mayor and Vice-Mayor of Viga, Catanduanes, respectively, and shall revert to their original positions of Vice-Mayor and First Councilor, respectively, upon receipt of this Decision."
       }
     }
   ]
