@@ -871,6 +871,21 @@
       "ruling": "The petition was **dismissed**. Section 40(b) applies **prospectively**, only to removals from **January 1, 1992**, so Basco was not disqualified; the condonation question was beside the point. The earlier dismissal's bar on **reinstatement** meant appointive posts only. The proclamation was not void: suspending it was **discretionary**, a Comelec rule could not override the law, and the canvassers had a ministerial duty. The seventh placer could not be declared winner.",
       "keyDoctrine": "Section 40(b) of the Local Government Code is not retroactive. Suspension of a proclamation while a disqualification case is pending is discretionary under R.A. No. 6646, and implementing rules cannot override the statute.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html"
+    },
+    {
+      "id": "case-0252",
+      "status": "draft",
+      "name": "Dimapilis v. Commission on Elections",
+      "grNumber": "G.R. No. 227158",
+      "year": 2017,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Joseph Dimapilis, while a barangay kagawad, was found guilty of grave misconduct by the Ombudsman and dismissed with perpetual disqualification; the ruling became final in 2010. He was nevertheless elected punong barangay in 2010 and re-elected in 2013, swearing in his certificate of candidacy that he was eligible. The Commission on Elections Law Department filed a petition; the Commission cancelled his certificate, annulled his proclamation and ordered the qualified top vote-getter proclaimed.",
+      "issue": "Did the Commission gravely abuse its discretion in cancelling Dimapilis's certificate of candidacy?",
+      "ruling": "The petition was **dismissed**. The perpetual disqualification was a material fact that voided his certificate from the start; the Commission had the duty to act **on its own**; re-election did **not** condone the offense (condonation was abandoned prospectively in Carpio Morales, but its conditions did not exist here). He was deemed no candidate, his votes were stray, and the qualified candidate with the highest valid votes was to be proclaimed. **Later change:** Mangudadatu v. COMELEC (2025) abandoned proclaiming the second placer in favor of succession.",
+      "keyDoctrine": "A person under perpetual disqualification from a final ruling is ineligible, and the Commission must cancel the certificate even without a petition. The condonation doctrine could not save him. The second-placer holding was later abandoned in Mangudadatu (2025).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html"
     }
   ],
   "questions": [
@@ -12670,6 +12685,207 @@
         "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
         "part": "Void proclamation cases cited",
         "excerpt": "Finally, the cases of Duremdes, Benito and Aguam, supra, cited by petitioner are all irrelevant and inapplicable to the factual circumstances at bar and serve no other purpose than to muddle the real issue. These three cases do not in any manner refer to void proclamations resulting from the mere pendency of a disqualification case."
+      }
+    },
+    {
+      "id": "q-2190",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A candidate's earlier dismissal from service carried the accessory penalty of **perpetual disqualification** from public office, yet the candidate swore in the certificate of candidacy to being **eligible**. What is the effect on the certificate? Explain.",
+      "suggestedAnswer": {
+        "answer": "The perpetual disqualification is a **material fact on eligibility** that made the certificate **void from the start**.",
+        "legalBasis": "**Dimapilis v. COMELEC:** to be eligible relates to the capacity to be elected and hold office; a candidate must have the required qualifications and **none of the disqualifications**. The final administrative ruling of dismissal for **grave misconduct** carried the accessory penalty.",
+        "application": "The candidate was not eligible when the certificate was filed.",
+        "conclusion": "The certificate could be cancelled.\n\n**Bar trap:** looking only for missing qualifications. A **disqualification** also makes a candidate ineligible."
+      },
+      "keyPoints": [
+        "Eligibility needs no disqualification",
+        "Perpetual disqualification is material",
+        "Certificate void from the start"
+      ],
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part I (perpetual disqualification and eligibility)",
+        "excerpt": "A CoC is a formal requirement for eligibility to public office. Section 74 of the OEC provides that the CoC of the person filing it shall state, among others, that he is eligible for the office he seeks to run, and that the facts stated therein are true to the best of his knowledge. To be \"eligible\" relates to the capacity of holding, as well as that of being elected to an office. Conversely, \"ineligibility\" has been defined as a \"disqualification or legal incapacity to be elected to an office or appointed to a particular position.\" In this relation, a person intending to run for public office must not only possess the required qualifications for the position for which be or she intends to run, but must also possess none of the grounds for disqualification under the law. … Verily, perpetual disqualification to bold public office is a material fact involving eligibility which rendered petitioner's CoC void from the start since he was not eligible to run for any public office at the time he filed the same."
+      }
+    },
+    {
+      "id": "q-2191",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "An official was dismissed for grave misconduct by a ruling that became **final before** his first election as punong barangay. He was later re-elected and claimed **condonation**. Why did the claim fail, even though the abandonment of the condonation doctrine was **prospective** and the case was started earlier?",
+      "suggestedAnswer": {
+        "answer": "Because the doctrine's conditions **did not exist**: the **perpetual disqualification** already made him ineligible, so he could **not have been validly re-elected**.",
+        "legalBasis": "**Dimapilis v. COMELEC:** **Carpio Morales** abandoned condonation, prospectively, so the doctrine was treated as good law at the time. But **Reyes** explained the **Aguinaldo** rationale: the term during which the misconduct happened expired before removal could be decided. Here the dismissal had **already become final**, and \"perpetual\" means a **lifetime** restriction that does not depend on the principal penalty's term.",
+        "application": "The accessory penalty had attached and remained when he filed his certificate.",
+        "conclusion": "No condonation.\n\n**Bar trap:** assuming any pre-2015 re-election condones. Check whether the penalty had **already become final**."
+      },
+      "keyPoints": [
+        "Abandonment of condonation is prospective",
+        "Penalty final before re-election",
+        "Perpetual means lifetime"
+      ],
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part III (condonation and perpetual disqualification)",
+        "excerpt": "Although Carpio Morales clarified that such abandonment should be prospectively applied (thus, treating the condonation doctrine as \"good law\" when the COMELEC's petition was commenced on October 29, 2013, and when petitioner filed his Verified Answer cum Memorandum invoking the same), the parameters for the operation of such doctrine simply do not obtain in petitioner's favor. … In this case, the OMB rulings dismissing petitioner for Grave Misconduct had already attained finality on May 28, 2010, which date was even prior to his first election as Punong Barangay of Brgy. Pulung Maragul in the October 2010 Barangay Elections. As above-stated, \"[t]he penalty of dismissal [from service] shall carry with it that of cancellation of eligibility, forfeiture of retirement benefits, and the perpetual disqualification for re-employment in the government service, unless otherwise provided in the decision.\" Although the principal penalty of dismissal appears to have not been effectively implemented (since petitioner was even able to run and win for two consecutive elections), the corresponding accessory penalty of perpetual disqualification from holding public office had already rendered him ineligible to run for any elective local position. Bearing the same sense as its criminal law counterpart, the term perpetual in this administrative penalty should likewise connote a lifetime restriction and is not dependent on the term of any principal penalty. It is undisputable that this accessory penalty sprung from the same final OMB rulings, and therefore had already attached and consequently, remained effective at the time petitioner filed his CoC on October 11, 2013 and his later re-election in 2013. Therefore, petitioner could not have been validly re-elected so as to avail of the condonation doctrine,"
+      }
+    },
+    {
+      "id": "q-2192",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The election body learns that a candidate for punong barangay was dismissed from government by a **final** ruling carrying perpetual disqualification. **No** private person files a case. Ana, the candidate, says the body cannot act without a petition. Is she correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The Commission has a **duty to act on its own** to cancel the certificate.",
+        "legalBasis": "**Dimapilis v. COMELEC:** under Article IX-C, Section 2(1) of the Constitution the Commission enforces all election laws. Cancellation usually needs a quasi-judicial case on petition, but when the ground is **conclusive from a final and executory judgment**, it is within its **administrative** functions. The Court applied the reasoning on criminal convictions to the **administrative** accessory penalty.",
+        "application": "The final ruling settles the ground.",
+        "conclusion": "The Commission may cancel the certificate as a matter of course.\n\n**Bar trap:** requiring a Section 78 petition even where a final judgment already settles the disqualification. Note the Court still gave a chance to answer."
+      },
+      "keyPoints": [
+        "Constitutional duty to enforce election laws",
+        "Final judgment: administrative function",
+        "Applies to administrative accessory penalty"
+      ],
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part II (COMELEC acting without a petition)",
+        "excerpt": "Under Section 2 (1), Article IX (C) of the 1987 Constitution, the COMELEC has the duty to \"[e]nforce and administer all laws and regulations relative to the conduct of an election x x x.\" The Court had previously ruled that the COMELEC has the legal duty to cancel the CoC of anyone suffering from the accessory penalty of perpetual disqualification to hold public office, albeit, arising from a criminal conviction. Considering, however, that Section 52 (a), Rule 10 of the Revised Rules on Administrative Cases in the Civil Service similarly imposes the penalty of perpetual disqualification from holding public office as an accessory to the penalty of dismissal from service, the Court sees no reason why the ratiocination enunciated in such earlier criminal case should not apply here, viz.: … In Romeo G. Jalosjos v. COMELEC (Jalosjos), the Court had illumined that while the denial of due course to and/or cancellation of one's CoC generally necessitates the exercise of the COMELEC's quasi-judicial functions commenced through a petition based on either Sections 12 or 78 of the OEC, or Section 40 of the LGC, when the grounds therefor are rendered conclusive on account of final and executorv judgments, as in this case, such exercise falls within the COMELEC's administrative functions."
+      }
+    },
+    {
+      "id": "q-2193",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "In Dimapilis, after the certificate was cancelled, who was to take the office, and why did the Court say **succession** did not apply to the proclaimed official? Explain.",
+      "suggestedAnswer": {
+        "answer": "Dimapilis directed that the **qualified candidate with the highest number of valid votes** be proclaimed. It said the ineligible winner was a **de facto officer**, whose ouster creates **no vacancy** for succession.",
+        "legalBasis": "**Dimapilis v. COMELEC**, relying on **Maquiling** and **Svetlana Jalosjos:** a cancelled certificate makes the person no candidate, so the votes are **stray** and the proclamation is invalid.",
+        "application": "The rightful winner had the legal right to the office.",
+        "conclusion": "That is what the case held.\n\n**Later change:** in **Mangudadatu v. COMELEC** (2025, in this app) the Court abandoned proclaiming the second placer and held that **succession** fills a vacancy from a local official's disqualification, whatever the proceeding. Study Dimapilis's answer on **who takes the office** with that in mind.\n\n**Bar trap:** quoting this answer today without noting the 2025 change."
+      },
+      "keyPoints": [
+        "Cancelled certificate: votes stray",
+        "Qualified top vote-getter proclaimed (Dimapilis)",
+        "Later abandoned by Mangudadatu"
+      ],
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part IV (effect of cancellation; de facto officer)",
+        "excerpt": "A person whose CoC had been cancelled is deemed to have not been a candidate at all because his CoC is considered void ab initio, and thus, cannot give rise to a valid candidacy and necessarily to valid votes. The cancellation of the CoC essentially renders the votes cast for him or her as stray votes, and are not considered in determining the winner of an election. This would necessarily invalidate his proclamation and entitle the qualified candidate receiving the highest number of votes to the position. … The rule on succession in Section 44 of the Local Government Code cannot apply in instances when a de facto officer is ousted from office and the de jure officer takes over. The ouster of a de facto officer cannot create a permanent vacancy as contemplated in the Local Government Code. There is no vacancy to speak of as the de jure officer, the rightful winner in the elections, has the legal right to assume the position."
+      }
+    },
+    {
+      "id": "q-2194",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The Court quoted **Jalosjos** on a false representation that arises from a crime carrying a disqualification. Who chooses which provision to anchor the petition on?",
+      "choices": {
+        "A": "The Commission, which must recast every petition as one under Section 12",
+        "B": "The petitioner, since the law gives more than one remedy to choose",
+        "C": "The respondent, who may elect the remedy with the shortest filing period",
+        "D": "No one, since only Section 40 of the Local Government Code may be used"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The law gives **multiple remedies**, and the **choice belongs to the petitioner** (Section 12 or 78 of the Omnibus Election Code, or Section 40 of the Local Government Code). A, C and D take the choice away.\n\n**Bar trap:** thinking only one provision can ever apply to the same facts.",
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part II (choice of remedy)",
+        "excerpt": "What is indisputably clear is that the false material representation of Jalosjos is a ground for a petition under Section 78. However, since the false material representation arises from a crime penalized by prisión mayor, a petition under Section 12 of the Omnibus Election Code or Section 40 of the Local Government Code can also be properly filed. The petitioner has a choice whether to anchor his petition on Section 12 or Section 78 of the Omnibus Election Code, or on Section 40 of the Local Government Code. The law expressly provides multiple remedies and the choice of which remedy to adopt belongs to the petitioner."
+      }
+    },
+    {
+      "id": "q-2195",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "According to **Reyes**, as quoted in Dimapilis, on what was the rule in the **Aguinaldo** cases hinged?",
+      "choices": {
+        "A": "The term when the misconduct happened expired before removal was decided",
+        "B": "The voters' forgiveness expressed by a majority larger than the first win",
+        "C": "A statute that expressly pardoned offenses committed in an earlier term",
+        "D": "The failure of the complainant to appeal to the Office of the President"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Removal **cannot extend beyond the term** during which the misconduct was committed; if the term expired before removal, re-election bars removal for it. B, C and D are not the reason stated.\n\n**Bar trap:** stating condonation as a rule about voter forgiveness alone.",
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part III (rationale of the old Aguinaldo rulings)",
+        "excerpt": "But that was because in that case, before the petition questioning the validity of the administrative decision removing petitioner could be decided, the term of office during which the alleged misconduct was committed expired. Removal cannot extend beyond the term during which the alleged misconduct was committed. If a public official is not removed before his term of office expires, he can no longer be removed if he is thereafter reelected for another term. This is the rationale for the ruling in the two Aguinaldo cases."
+      }
+    },
+    {
+      "id": "q-2196",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The principal penalty of dismissal was apparently **not effectively carried out**, and the official even won two elections. What did the accessory penalty of perpetual disqualification do?",
+      "choices": {
+        "A": "It lapsed because the principal penalty was never carried out in fact",
+        "B": "It was suspended until the official lost an election or resigned",
+        "C": "It had already made the person ineligible to run for any local post",
+        "D": "It applied only to appointive posts and not to elective local posts"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The **accessory** penalty had already made him ineligible for **any elective local position**; it is a lifetime restriction that does not depend on the principal penalty. A, B and D contradict that.\n\n**Bar trap:** tying the accessory penalty to whether the main one was enforced.",
+      "caseIds": [
+        "case-0252"
+      ],
+      "source": {
+        "caseTitle": "Dimapilis v. Commission on Elections",
+        "grNumber": "G.R. No. 227158",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_227158_2017.html",
+        "part": "Part III (dismissal and its accessory)",
+        "excerpt": "Although the principal penalty of dismissal appears to have not been effectively implemented (since petitioner was even able to run and win for two consecutive elections), the corresponding accessory penalty of perpetual disqualification from holding public office had already rendered him ineligible to run for any elective local position. Bearing the same sense as its criminal law counterpart, the term perpetual in this administrative penalty should likewise connote a lifetime restriction and is not dependent on the term of any principal penalty."
       }
     }
   ]
