@@ -1396,6 +1396,21 @@
       "ruling": "The petition was **granted**, and the cancellation petitions were **dismissed**. The executed dismissals made him **lose title**, an **involuntary interruption**, with a permanent vacancy; their later modification and brevity did not matter, so he had not fully served three terms and was eligible in 2019. Several Justices dissented. A **March 2, 2021 Resolution denied reconsideration**, again with dissents.",
       "keyDoctrine": "An executed dismissal, even while appealed, takes away title to the office and interrupts the term for the three-term limit, unlike preventive suspension.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html"
+    },
+    {
+      "id": "case-0287",
+      "status": "draft",
+      "name": "Sambarani v. Commission on Elections",
+      "grNumber": "G.R. No. 160427",
+      "year": 2004,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "facts": "Barangay and SK elections failed in several barangays of Lanao del Sur in 2002, and the August 2002 special elections in five barangays of Tamparan were not held. Candidates, including incumbent punong barangays, asked for another special election. The Commission on Elections declared a failure but refused another special election, citing the thirty-day period and cost, and directed the Interior department to appoint officials.",
+      "issue": "Could the Commission refuse another special election after the thirty-day period, could the Interior department appoint officials, and could the incumbents hold over?",
+      "ruling": "The petition was **granted**. The 30-day period is **directory**, and the Commission's reasons were void; it was ordered to hold **special barangay elections**. Under Section 5 of R.A. No. 9164, the incumbents could **hold over** until successors were elected and qualified. The resolution was void except for its referral of the election officer for investigation.",
+      "keyDoctrine": "Incumbent barangay officials may hold over until successors qualify where the law so provides, and the period for special elections cannot be used to defeat the right of suffrage.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html"
     }
   ],
   "questions": [
@@ -20230,6 +20245,207 @@
         "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
         "part": "Two requisites applied",
         "excerpt": "The first requisite for the application of the three-term limit rule is present inasmuch as the petitioner was elected as Governor of Camarines Norte for three consecutive terms, specifically in the 2010, 2013 and 2016 elections. But the second requisite was not satisfied because his intervening dismissals from the service truly prevented him from fully serving the third consecutive term."
+      }
+    },
+    {
+      "id": "q-2435",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "Elections for **punong barangay** failed. May the **incumbent** stay in office after the three-year barangay term in the Local Government Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, in a **holdover** capacity until successors are **elected and qualified**.",
+        "legalBasis": "**Sambarani v. COMELEC:** Section 5 of R.A. No. 9164 clearly provides that incumbent barangay and SK officials remain in office, unless sooner removed or suspended for cause, until successors qualify. Section 43(c)'s three-year term did not defeat this **express** provision. Holdover keeps **continuity** and prevents a hiatus.",
+        "application": "The failure of both the regular and special elections left no successor.",
+        "conclusion": "The incumbent holds over.\n\n**Bar trap:** contrasting **Kida** (in this app), where officials whose terms the **Constitution** fixes could not hold over. Barangay terms are set by **law**."
+      },
+      "keyPoints": [
+        "R.A. 9164 §5 holdover",
+        "Until successors elected and qualified",
+        "Preserves continuity"
+      ],
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Holdover of barangay officials",
+        "excerpt": "As the law now stands, the language of Section 5 of RA 9164 is clear. It is the duty of this Court to apply the plain meaning of the language of Section 5. Since there was a failure of elections in the 15 July 2002 regular elections and in the 13 August 2002 special elections, petitioners can legally remain in office as barangay chairmen of their respective barangays in a hold-over capacity. They shall continue to discharge their powers and duties as punong barangay, and enjoy the rights and privileges pertaining to the office. … The application of the hold-over principle preserves continuity in the transaction of official business and prevents a hiatus in government pending the assumption of a successor into office."
+      }
+    },
+    {
+      "id": "q-2436",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "Is the **30-day** period after the cause ceases, within which a **special election** should be held after a failure of election, **absolute**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** It is **directory**; the Commission keeps **residual power** to hold special elections beyond it.",
+        "legalBasis": "**Sambarani v. COMELEC:** the deadline in Section 6 of the Omnibus Election Code cannot **defeat the right of suffrage**; for barangay elections, Section 45 requires holding them within 30 days from when the cause **ceases**, whenever that is. **Basher** ordered one years later.",
+        "application": "The Commission treated the period as absolute.",
+        "conclusion": "That view was wrong.\n\n**Bar trap:** reading the 30 days as ending the Commission's power."
+      },
+      "keyPoints": [
+        "Directory, not mandatory",
+        "Right of suffrage prevails",
+        "Section 45 for barangays"
+      ],
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Deadline for special elections",
+        "excerpt": "The prohibition on conducting special elections after thirty days from the cessation of the cause of the failure of elections is not absolute. It is directory, not mandatory, and the COMELEC possesses residual power to conduct special elections even beyond the deadline prescribed by law. The deadline in Section 6 cannot defeat the right of suffrage of the people as guaranteed by the Constitution."
+      }
+    },
+    {
+      "id": "q-2437",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "After two failed elections, the Commission, citing **cost and logistics**, refused another special election and told the **Interior department** to **appoint** barangay officials. Was this proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Both the refusal and the appointment directive were improper; the incumbents were to **hold over** and the Commission was ordered to **hold the elections**.",
+        "legalBasis": "**Sambarani v. COMELEC:** neither candidates nor voters caused the failure; operational and money problems can be solved with planning, and disenfranchisement at the barangay level is not justified. Holdover under R.A. No. 9164 meant there was no need for appointment.",
+        "application": "The incumbents could lawfully continue until elected successors qualified.",
+        "conclusion": "The resolution was void on those points.\n\n**Bar trap:** accepting convenience as a reason to deny an election."
+      },
+      "keyPoints": [
+        "Refusal reasons void",
+        "No need to appoint: holdover",
+        "Special elections ordered"
+      ],
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Appointment by the Interior department",
+        "excerpt": "The fact that the elections involved in this case pertain to the lowest level of our political organization is not a justification to disenfranchise voters. … Had the COMELEC resolved to hold special elections in its Resolution dated 8 October 2003, it would not be as pressed for time as it is now. The operational, logistical and financial problems which COMELEC claims it will encounter with the holding of a second special election can be solved with proper planning, coordination and cooperation among its personnel and other deputized agencies of the government. A special election will require extraordinary efforts, but it is not impossible."
+      }
+    },
+    {
+      "id": "q-2438",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "Ben argues that courts must never **question** the Commission's decision not to call a special election, because the function is **administrative** and discretionary. How should this be answered, based on Sambarani?",
+      "suggestedAnswer": {
+        "answer": "The function is **administrative** and courts generally respect it, but the Commission's discretion cannot rest on an **erroneous reading of law** that defeats suffrage; here the refusal was **void**.",
+        "legalBasis": "**Sambarani v. COMELEC:** the Commission's constitutional powers aim at holding free and credible elections; the Court corrected its mistaken view that the deadline was absolute.",
+        "application": "Discretion is not a license to disenfranchise.",
+        "conclusion": "The Court could set aside the refusal.\n\n**Bar trap:** treating administrative discretion as unreviewable."
+      },
+      "keyPoints": [
+        "Administrative function respected",
+        "Not when based on legal error",
+        "Aim: free, credible elections"
+      ],
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Administrative nature of calling special elections",
+        "excerpt": "In this case, the cause of postponement after the second failure of elections was COMELEC’s refusal to hold a special election because of (1) its erroneous interpretation of the law, and (2) its perceived logistical, operational and financial problems. We rule that COMELEC’s reasons for refusing to hold another special election are void."
+      }
+    },
+    {
+      "id": "q-2439",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "In which barangays did Sambarani concern the **failed** special elections?",
+      "choices": {
+        "A": "Five barangays in Tamparan, Lanao del Sur",
+        "B": "Eleven barangays in Lucena City, Quezon",
+        "C": "Two barangays in San Vicente, Camarines Norte",
+        "D": "All the barangays of the province of Leyte"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The five barangays were all in **Tamparan, Lanao del Sur**. B, C and D are other places not involved.\n\n**Bar trap:** confusing the province-wide failure with the petitioners' barangays.",
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "What failed",
+        "excerpt": "In the 15 July 2002 Synchronized Barangay and Sangguniang Kabataan Elections (\"elections\"), Polala Sambarani (\"Sambarani\"), Jamal Miraato (\"Miraato\"), Samera Abubacar (\"Abubacar\"), Macabigung Mascara (\"Mascara\") and Aliasgar Dayondong (\"Dayondong\") ran for re-election as punong barangay in their respective barangays, namely: Occidental Linuk, Pindolonan Moriatao Sarip, Talub, New Lumbacaingud, and Tatayawan South (\"five barangays\"), all in Tamparan, Lanao del Sur."
+      }
+    },
+    {
+      "id": "q-2440",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "Which broad power of the Commission did the Court quote from Article IX-C?",
+      "choices": {
+        "A": "To enforce and administer all laws on elections and related votes",
+        "B": "To appoint all barangay officials when elections are postponed",
+        "C": "To fix the term of office of every local elective official",
+        "D": "To amend election laws when funds are not enough for elections"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It is to **enforce and administer** all laws and regulations on the conduct of elections, plebiscites, initiatives, referenda and recall. B, C and D are not its powers.\n\n**Bar trap:** reading the broad power as including appointment or lawmaking.",
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Commission's constitutional power",
+        "excerpt": "Section 2(1) of Article IX(C) of the Constitution gives the COMELEC the broad power to \"enforce and administer all laws and regulations relative to the conduct of an election, plebiscite, initiative, referendum, and recall.\" Indisputably, the text and intent of this constitutional provision is to give COMELEC all the necessary and incidental powers for it to achieve its primordial objective of holding free, orderly, honest, peaceful and credible elections."
+      }
+    },
+    {
+      "id": "q-2441",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Hold-over Principle",
+      "prompt": "What did the Court declare about the petitioners' **right** to their offices?",
+      "choices": {
+        "A": "They may stay as barangay chairmen in holdover until successors qualify",
+        "B": "They must vacate at once so the Interior department may appoint",
+        "C": "They are elected for a new full term because the elections failed",
+        "D": "They may stay only until the end of thirty days from the ruling"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** They have the right to remain in **holdover** until successors are **elected and qualified**, and special elections were ordered within **30 days from finality**. B, C and D are not what it said.\n\n**Bar trap:** turning holdover into a new term.",
+      "caseIds": [
+        "case-0287"
+      ],
+      "source": {
+        "caseTitle": "Sambarani v. Commission on Elections",
+        "grNumber": "G.R. No. 160427",
+        "url": "https://lawphil.net/judjuris/juri2004/sep2004/gr_160427_2004.html",
+        "part": "Result on the officials",
+        "excerpt": "Petitioners have the right to remain in office as barangay chairmen in a hold-over capacity until their successors shall have been elected and qualified. The Commission on Elections is ordered to conduct special Barangay elections in Barangays Occidental Linuk, Pindolonan Moriatao Sarip, Talub, New Lumbacaingud, all in Tamparan, Lanao del Sur within thirty (30) days from finality of this decision."
       }
     }
   ]
