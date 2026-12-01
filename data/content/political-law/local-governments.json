@@ -616,6 +616,21 @@
       "ruling": "**Decision modified.**\n\n(1) The CSC, the central personnel agency, **has standing** to appeal.\n\n(2) She was qualified and had **no basis** for removal; as a permanent appointee with **security of tenure**, she was entitled to **backwages, RATA and bonuses** from dismissal to reinstatement.\n\n(3) With **no finding of malice or bad faith**, the officials were not personally liable; the **municipality** must pay.",
       "keyDoctrine": "An illegally dismissed and reinstated government employee gets **backwages and benefits**, paid by the **local government** unless the officials acted with **malice or bad faith**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/may2005/gr_152833_2005.html"
+    },
+    {
+      "id": "case-0235",
+      "status": "draft",
+      "name": "Laganapan v. Asedillo",
+      "grNumber": "G.R. No. L-28353",
+      "year": 1987,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "facts": "**Solano Laganapan**, chief of police of **Kalayaan, Laguna** under a **provisional** appointment, was **summarily dismissed** in 1967 by Mayor Asedillo, with no charges or hearing, and replaced the same day; the council then **abolished the salary appropriation**. He sued for reinstatement and back salaries. The trial court ruled for him against the mayor and the town. On appeal, the town said only the mayor should pay. Meanwhile a permanent station commander was appointed and the mayor died.",
+      "issue": "Was the dismissal legal, was exhaustion of administrative remedies required, and who is liable for back salaries?",
+      "ruling": "**Affirmed with modification.**\n\n(1) **Exhaustion** was not required: no due process and no adequate remedy.\n\n(2) A **provisional** appointee could be removed only 30 days after the mayor received a list of eligibles; the dismissal was **illegal**.\n\n(3) The mayor was sued **officially**, and the council **confirmed** the dismissal by defunding the post, so the **town** was liable too. Cases holding officials personally liable did not apply.\n\nSince reinstatement was no longer feasible and the mayor had died, the **town** was ordered to pay **five years** of back salaries.",
+      "keyDoctrine": "A municipality that **approves** its mayor's illegal dismissal is **liable** for back salaries; officials sued officially differ from those held **personally** liable for arbitrary, defiant or political removals.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html"
     }
   ],
   "questions": [
@@ -8981,6 +8996,210 @@
         "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_152833_2005.html",
         "part": "Disposition",
         "excerpt": "But we hereby sustain the decision of the Court of Appeals insofar as it declares that Jocelyn S. Gentallan should be reinstated to her position with backwages, RATA, and bonuses to be paid by the Municipality of Jasaan, Misamis Oriental."
+      }
+    },
+    {
+      "id": "q-2071",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "Give **at least four** situations in which the rule on **exhaustion of administrative remedies** does not apply, as listed by the Court in a case on a summarily dismissed chief of police.",
+      "suggestedAnswer": {
+        "answer": "It does not apply when: the question is **purely legal**; the act is **patently illegal** or without or in excess of jurisdiction; the respondent is a **department secretary** acting as the President's alter ego; there is **urgency**; the respondent acted in **utter disregard of due process**; insisting on it would **nullify** the claim; or it gives **no plain, speedy and adequate remedy**.",
+        "legalBasis": "**Laganapan v. Asedillo.**",
+        "application": "Here the chief was dismissed with no charges or hearing and replaced the same day, so an administrative appeal was not adequate; and appeal was neither a prerequisite nor a bar to quo warranto.",
+        "conclusion": "Any four of these.\n\n**Bar trap:** treating exhaustion as absolute even when due process was ignored and a short quo warranto period is running."
+      },
+      "keyPoints": [
+        "Purely legal question",
+        "Patently illegal or without jurisdiction",
+        "Alter ego",
+        "Urgency; disregard of due process",
+        "Nullification; no adequate remedy"
+      ],
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (exceptions to exhaustion)",
+        "excerpt": "While there are precedents which hold that before a litigant can bring a matter to court, it is necessary that he first exhaust all the remedies in the administrative branch of the government, the doctrine of exhaustion of administrative remedies is not a hard and fast rule. It has been repeatedly held that the principle requiring previous exhaustion of administrative remedies is not applicable where the question in dispute is purely a legal one; where the controverted act is patently illegal or was performed without jurisdiction or in excess of jurisdiction; where the respondent is a department secretary, whose acts as an alter ego of the President, bear the implied or assumed approval of the latter; where there are circumstances indicating the urgency of judicial intervention; or where the respondent has acted in utter disregard of due process. The rule does not also apply where insistence on its observance would result in nullification of the claim being asserted; and when the rule does not provide a plain, speedy and adequate remedy."
+      }
+    },
+    {
+      "id": "q-2072",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "A mayor summarily dismisses a **provisional** police chief, saying a provisional appointee without civil service eligibility serves at pleasure. No list of eligibles had been received from the Civil Service Commission.\n\nIs the dismissal valid, under the law applied in the case? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Laganapan v. Asedillo:** a provisional appointee is **not** a temporary official dismissible at any time; the appointment could be terminated only **thirty days after** the appointing officer **received a list of eligibles**. The law then also required a sworn written complaint and a board for removing local police, and there was no charge or hearing.",
+        "application": "No certification of eligibles had come, and not even basic due process was observed.",
+        "conclusion": "The dismissal was illegal.\n\n**Bar trap:** equating \"provisional\" with \"at pleasure.\" (This applied the civil service and police laws then in force.)"
+      },
+      "keyPoints": [
+        "Provisional is not at pleasure",
+        "Terminable only 30 days after list of eligibles",
+        "No due process"
+      ],
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (provisional appointee)",
+        "excerpt": "We also find no merit in the appellants' contention that, since the appointments extended to the appellee as chief of police of Kalayaan, Laguna were all provisional in nature, and not permanent, his services could be terminated with or without cause, at the pleasure of the appointing officer. While it may be true that the appellee was holding a provisional appointment at the time of his dismissal, he was not a temporary official who could be dismissed at any time. His provisional appointment could only be terminated thirty (30) days after receipt by the appointing officer of a list of eligibles from the Civil Service Commission. Here, no such certification was received by Mayor Elpidio Asedillo thirty (30) days prior to his dismissal of the appellee."
+      }
+    },
+    {
+      "id": "q-2073",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "A mayor, sued **in an official capacity**, summarily dismisses a town employee. Instead of protesting, the town council **abolishes the appropriation** for the post's salary. The town says only the mayor should answer for the back salaries.\n\nIs the town liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, **equally** with the mayor in the official capacity.",
+        "legalBasis": "**Laganapan v. Asedillo:** the suit was against the mayor **not personally** but as mayor; and the council's abolition of the salary appropriation **approved or confirmed** the dismissal, making the municipality equally liable for reinstatement and back salaries.",
+        "application": "The council ratified the mayor's act by its conduct.",
+        "conclusion": "The town is liable.\n\n**Bar trap:** assuming every illegal dismissal by a mayor is the mayor's personal debt only."
+      },
+      "keyPoints": [
+        "Mayor sued in official capacity",
+        "Council approved by abolishing appropriation",
+        "Town equally liable"
+      ],
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (municipality's liability by approval)",
+        "excerpt": "We, likewise, find no merit in the contention of the respondent Municipality of Kalayaan, Laguna that Mayor Elpidio Asedillo alone should be held liable for the back salaries of the petitioner, because the records show that the action was instituted against Mayor Asedillo, not personally, but in his capacity as Municipal Mayor of Kalayaan, Laguna, and he appeared and defended the action in such capacity. Furthermore, it is of record that, after the summary dismissal of the petitioner by respondent Mayor Asedillo on 16 February 1967, the Municipal Council of Kalayaan instead of opposing or at least protesting the petitioner's summary dismissal from his position, even abolished the appropriation for the salary of the Chief of Police of Kalayaan, Laguna, We consider this act of the Municipal Council of Kalayaan as an approval or confirmation of the act of respondent Mayor in summarily dismissing the petitioner, as to make said municipality equally liable, as held by the trial court, as respondent Mayor for the reinstatement of petitioner and for the payment of his back salaries."
+      }
+    },
+    {
+      "id": "q-2074",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "The Court distinguished cases where only the **mayor or officials personally** were made to pay dismissed employees. Describe the circumstances in those cases.",
+      "suggestedAnswer": {
+        "answer": "(a) A mayor who dismissed a police chief arbitrarily **and defied** the Civil Service Commissioner's order to reinstate; (b) a mayor who dismissed an **eligible** police corporal **without justifiable cause and without any investigation**; (c) provincial officials who eased out about 200 employees **because of their party affiliations**, held jointly and severally liable personally.",
+        "legalBasis": "**Laganapan v. Asedillo**, describing **Salcedo v. CA**, **Nemenzo v. Sabillano** and **Rama v. CA**.",
+        "application": "These involved arbitrariness, defiance or political motive, unlike a suit against a mayor officially whose council confirmed the act.",
+        "conclusion": "Personal liability followed aggravated conduct.\n\n**Bar trap:** treating those cases as saying the town never pays. The Court found them inapplicable on the facts before it."
+      },
+      "keyPoints": [
+        "Defiance of reinstatement order",
+        "Eligible dismissed without cause or hearing",
+        "Political purge",
+        "Distinguished here"
+      ],
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (when officials are personally liable)",
+        "excerpt": "A number of cases decided by the Court where the municipal mayor alone was held liable for back salaries of, or damages to dismissed municipal employees, to the exclusion of the municipality, are not applicable in this instance. In Salcedo vs. Court of Appeals, for instance, the municipal mayor was held liable for the back salaries of the Chief of Police he had dismissed, not only because the dismissal was arbitrary but also because the mayor refused to reinstate him in defiance of an order of the Commissioner of Civil Service to reinstate. In Nemenzo vs. Sabillano, the municipal mayor was held personally liable for dismissing a police corporal who possessed the necessary civil service eligibility, the dismissal being done without justifiable cause and without any administrative investigation. In Rama vs. Court of Appeals, the governor, vice-governor, members of the Sangguniang Panlalawigan, provincial auditor, provincial treasurer and provincial engineer were ordered to pay jointly and severally in their individual and personal capacity damages to some 200 employees of the province of Cebu who were eased out from their positions because of their party affiliations."
+      }
+    },
+    {
+      "id": "q-2075",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "Because reinstatement became no longer feasible, how did the Court limit the back salaries?",
+      "choices": {
+        "A": "To one year of back salaries paid by the mayor",
+        "B": "To five years of back salaries paid by the municipality",
+        "C": "To the full period until the appeal was decided",
+        "D": "To none, since a permanent chief had been appointed"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Only five years of back salaries, to be paid by the municipality alone, since the mayor, sued officially, had died. **A, C** and **D** are not the ruling.\n\n**Bar trap:** supervening events changed the relief but not the finding of illegality.",
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (relief after supervening events)",
+        "excerpt": "Such being the case, the petitioner-appellee is entitled only to backsalaries which, however, should be limited to a period of five (5) years. In addition, respondent Mayor Asedillo who was sued in his official capacity as municipal mayor, having passed away, the liability to pay petitioner his back salaries must now devolve upon the respondent municipality alone."
+      }
+    },
+    {
+      "id": "q-2076",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "What is the relation between an appeal to the Civil Service Commissioner and a quo warranto action, as the Court stated?",
+      "choices": {
+        "A": "The appeal must be finished before quo warranto may be filed",
+        "B": "Filing the appeal bars any later quo warranto action",
+        "C": "The appeal is neither a prerequisite nor a bar to quo warranto",
+        "D": "The appeal stops the period for quo warranto from running"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Appeal is not a prerequisite to, nor a bar to, quo warranto. **A** could forever bar the employee. **B** and **D** are not the rule.\n\n**Bar trap:** requiring exhaustion could cost the employee the right to sue at all.",
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Ruling (quo warranto)",
+        "excerpt": "Furthermore, appeal to the Commissioner of Civil Service is not a pre-requisite to, nor a bar to the institution of quo warranto proceedings, so that, as pointed out by the trial court, to require the appellee to exhaust administrative remedies before bringing this action, could easily result in a grave injustice of barring him forever from bringing the matter to the courts of justice for judicial determination."
+      }
+    },
+    {
+      "id": "q-2077",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Personal Liability of Officials",
+      "prompt": "What did the municipal council do five days after the police chief's summary dismissal?",
+      "choices": {
+        "A": "Abolished the appropriation for the chief's salary",
+        "B": "Passed a resolution asking the mayor to reinstate him",
+        "C": "Filed charges against him with a board of investigators",
+        "D": "Appointed a permanent chief with civil service eligibility"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It abolished the salary appropriation, which the Court treated as approval of the dismissal. **B** would have been a protest. **C** and **D** did not happen.\n\n**Bar trap:** silence plus defunding counted as confirmation.",
+      "caseIds": [
+        "case-0235"
+      ],
+      "source": {
+        "caseTitle": "Laganapan v. Asedillo",
+        "grNumber": "G.R. No. L-28353",
+        "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-28353_1987.html",
+        "part": "Facts",
+        "excerpt": "Subsequently, or on 21 February 1967, the Municipal Council of Kalayaan, Laguna abolished the appropriation for the salary of the chief of police of Kalayaan, Laguna."
       }
     }
   ]
