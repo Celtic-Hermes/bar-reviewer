@@ -61,6 +61,21 @@
       "ruling": "The petition was **dismissed**.\n\n(1) The proper remedy was an appeal under Rule 45. The Rule 65 petition could not be treated as an appeal because it was filed late and without explanation.\n\n(2) Even on the merits there was **no grave abuse**. The civil case issues (ratification, APRI's qualification, bidding, compliance with the BOT law, disadvantage) were **logical antecedents** of the criminal charges. The final civil findings did not by themselves decide guilt, but they showed the informations could no longer be sustained.\n\n(3) A prejudicial question differs from res judicata, so no identity of parties is needed. The prosecution had also not challenged the earlier resolution finding a prejudicial question.\n\nThe professor lists this case under the local government's power to sue and be sued; the decision itself turns mainly on prejudicial questions and remedies.",
       "keyDoctrine": "A final civil ruling on issues that are **logical antecedents** of a criminal charge may show that the prosecution cannot be sustained. A **prejudicial question is not res judicata** and needs no identity of parties. Final orders of the Sandiganbayan are appealed under **Rule 45**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/mar2006/gr_162748_2006.html"
+    },
+    {
+      "id": "case-0198",
+      "status": "draft",
+      "name": "Office of the Solicitor General v. Court of Appeals",
+      "grNumber": "G.R. No. 199027",
+      "year": 2014,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "facts": "Former members of the Sangguniang Bayan of **Saguiran, Lanao del Sur**, filed a mandamus case to make the municipality pay their terminal leave benefits. The trial court dismissed the petition but directed the town to include the claims in its budget, and the town partly appealed. The Court of Appeals ordered the **Office of the Solicitor General (OSG)** to file the town's memorandum. After first asking for more time, the OSG asked to be excused for lack of legal authority, citing the Local Government Code's provision on the legal officer. The Court of Appeals refused, reasoning that a local government unit is part of the government.",
+      "issue": "May the OSG be compelled to represent a municipality in its lawsuit?",
+      "ruling": "**No.** The petition was granted.\n\n(1) The OSG's mandate under the Administrative Code looks broad, but must be read with other laws on representation in court.\n\n(2) Section 481(b)(3)(i) of the Local Government Code names the **legal officer** as the local government unit's counsel, with a special legal officer only when a component city or municipality is adverse to the province or to another component city or municipality. As the **special law**, it prevails over the general Administrative Code.\n\n(3) The OSG's earlier request for more time did **not estop** it, since no act of its own could give it authority the law does not.\n\nThe town's legal officer, or **if none, the Provincial Attorney**, had to represent it.",
+      "keyDoctrine": "A local government unit is represented in court by its **legal officer** (LGC, Sec. 481), **not the OSG**; the special law prevails over the general Administrative Code, and the OSG is not estopped from saying it lacks authority.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html"
     }
   ],
   "questions": [
@@ -883,6 +898,209 @@
         "url": "https://lawphil.net/judjuris/juri2006/mar2006/gr_162748_2006.html",
         "part": "Ruling (remedy)",
         "excerpt": "Section 7 of Presidential Decree No. 1606 (Revising Presidential Decree No. 1486 Creating a Special Court to be Known as \"Sandiganbayan\" and For Other Purposes\"), as amended by Republic Act No. 8249, provides that decisions and final orders of the Sandiganbayan shall be appealable to the Supreme Court by petition for review on certiorari raising pure questions of law in accordance with Rule 45 of the Rules of Court. Likewise, Section 1, Rule 45 of the Rules of Court provides that a judgment or final order or resolution of the Sandiganbayan may be appealed to the Supreme Court on a petition for review on certiorari."
+      }
+    },
+    {
+      "id": "q-1812",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "Who represents a municipality in a civil action to which it is a party: the Office of the Solicitor General or the local government's legal officer? When may a **special** legal officer be used? Explain.",
+      "suggestedAnswer": {
+        "answer": "The local government's **legal officer**, not the OSG. A **special legal officer** may be deployed only to represent the adverse party when a component city or municipality is against the provincial government or another component city or municipality.",
+        "legalBasis": "**Section 481(b)(3)(i), Local Government Code.** In **OSG v. Court of Appeals** the Court said the provision not only lists the legal officer's functions but **restricts, as it names,** the lawyer who may represent a local government unit in court. The legal officer's appointment is mandatory for provinces and cities and optional for municipalities.",
+        "application": "The law gives the legal officer the duty in all civil actions and special proceedings where the unit, or an official in an official capacity, is a party. The special legal officer is allowed only on the strict condition stated in the proviso.",
+        "conclusion": "In the case, the Court held that the municipality's legal officer, or if there was none, the **Provincial Attorney**, had to represent it.\n\n**Bar trap:** answering \"the OSG\" because a municipality is part of the government."
+      },
+      "keyPoints": [
+        "Section 481(b)(3)(i), LGC",
+        "Legal officer represents the LGU",
+        "Special legal officer only under the proviso",
+        "In the case: provincial attorney if the town has no legal officer"
+      ],
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (Sec. 481, LGC)",
+        "excerpt": "Specifically for local government units, the LGC limits the lawyers who are authorized to represent them in court actions, as the law defines the mandate of a local government unit’s legal officer. … Evidently, this provision of the LGC not only identifies the powers and functions of a local government unit’s legal officer. It also restricts, as it names, the lawyer who may represent the local government unit as its counsel in court proceedings. … Even the employment of a special legal officer is expressly allowed by the law only upon a strict condition that the action or proceeding which involves the component city or municipality is adverse to the provincial government or to another component city or municipality."
+      }
+    },
+    {
+      "id": "q-1813",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "The Administrative Code of 1987 says the Office of the Solicitor General shall represent the Government, its agencies and instrumentalities in any litigation. The Local Government Code names the legal officer as the local government unit's counsel. A municipality is part of the government. How are the two laws reconciled? Explain the rule of construction.",
+      "suggestedAnswer": {
+        "answer": "The **Local Government Code prevails** as to local government units.",
+        "legalBasis": "**OSG v. Court of Appeals:** laws on the same subject are **in pari materia** and are read together and harmonized. On representation in court, the Local Government Code is a **special law** applying only to local government units, while the Administrative Code is a **general law**. The special law is treated as an **exception to or qualification of** the general one.",
+        "application": "Although the OSG's mandate looks broad enough to cover a municipality, it must be read with the Code's specific rule on who may appear for a local government unit. Jurisprudence also limits the OSG's authority in other ways.",
+        "conclusion": "The OSG is not the municipality's counsel.\n\n**Bar trap:** relying on the broad wording of the general law without looking for a special law on the same subject."
+      },
+      "keyPoints": [
+        "Statutes in pari materia are harmonized",
+        "LGC is the special law",
+        "Special law prevails as an exception",
+        "Broad OSG mandate is qualified"
+      ],
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (special law over general law)",
+        "excerpt": "A cursory reading of this provision may create the impression that the OSG’s mandate under the Administrative Code is unqualified, and thus broad enough to include representation of a local government unit in any case filed by or against it, as local government units, indisputably, form part of the Government of the Philippines. Towards a proper resolution of the pending issue, however, the OSG’s mandate under the Administrative Code must be construed taking into account the other statutes that pertain to the same subject of representation in courts. … Being a special law on the issue of representation in court that is exclusively made applicable to local government units, the LGC must prevail over the provisions of the Administrative Code, which classifies only as a general law on the subject matter."
+      }
+    },
+    {
+      "id": "q-1814",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "The Court of Appeals ordered the Office of the Solicitor General to file a memorandum for the Municipality of Maligaya. The OSG first asked for more time to file it. Months later it asked to be excused because it had no legal authority to represent the municipality. The appellate court held that the OSG was bound by its earlier request.\n\nIs the appellate court correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The OSG is **not estopped**.",
+        "legalBasis": "**OSG v. Court of Appeals:** the OSG's mandate comes from **existing laws**, and no action of the OSG could validate an act **beyond the scope of its authority**. Under the Local Government Code, the legal officer, not the OSG, represents the local government unit.",
+        "application": "Asking for an extension did not give the OSG a power that the law does not give it.",
+        "conclusion": "The OSG should be excused. The municipality's legal officer, or as the Court ordered in the case when the town had none, the Provincial Attorney, should act.\n\n**Bar trap:** applying estoppel to enlarge a public office's legal authority."
+      },
+      "keyPoints": [
+        "No estoppel",
+        "Authority comes from law",
+        "The OSG's acts cannot validate what is beyond its authority"
+      ],
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (no estoppel)",
+        "excerpt": "The mere fact that the OSG initially filed before the CA a motion for extension of time to file the required memorandum could not have estopped it from later raising the issue of its lack of authority to represent the Municipality of Saguiran. Its mandate was to be traced from existing laws. No action of the OSG could have validated an act that was beyond the scope of its authority."
+      }
+    },
+    {
+      "id": "q-1815",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "The Municipality of Bagong Silang has no legal officer. It is sued by former council members for unpaid leave benefits and appeals an adverse order. The mayor asks the Office of the Solicitor General to handle the appeal, saying that with no municipal legal officer, the national government's law office must step in.\n\nWho should represent the municipality, following how the Court resolved the same problem? Explain.",
+      "suggestedAnswer": {
+        "answer": "The **Provincial Attorney** of the province, not the OSG.",
+        "legalBasis": "**OSG v. Court of Appeals** held that the Local Government Code vests the authority to be a local government unit's counsel in **legal officers**, and disposed that the municipality's legal officer, **or if there is none, the Provincial Attorney**, had the duty to represent it. Under Section 481, a legal officer is **optional** for municipalities.",
+        "application": "Bagong Silang may validly have no legal officer. That gap does not move the duty to the OSG.",
+        "conclusion": "The Provincial Attorney should represent the town.\n\n**Bar trap:** filling the gap with the OSG because the municipality has no legal officer of its own."
+      },
+      "keyPoints": [
+        "Municipal legal officer is optional",
+        "If none, the Provincial Attorney",
+        "Not the OSG"
+      ],
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (the legal officer is the only counsel the Code names)",
+        "excerpt": "The appointment of legal officer shall be mandatory for the provincial and city governments and optional for the municipal government. … The Legal Officer of the Municipal Government of Saguiran, Lanao del Sur, or if there is none, the Provincial Attorney of the Province of Lanao del Sur, and not the Office of the Solicitor General, has the duty to represent the local government unit as counsel in CA-G.R. SP No. 02816-MIN."
+      }
+    },
+    {
+      "id": "q-1816",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "Why did the Local Government Code prevail over the Administrative Code on who represents a municipality in court?",
+      "choices": {
+        "A": "It is the special law on local governments' representation in court",
+        "B": "It is the older law, so it was never changed by the later one",
+        "C": "The Administrative Code does not cover lawyers or court cases",
+        "D": "The municipality may choose whichever of the two laws it prefers"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Local Government Code is a special law applying exclusively to local government units, so it prevails over the general Administrative Code on this subject. **B** gives an age rule the Court did not rely on. **C** is wrong: the Administrative Code expressly defines the OSG's duty to represent the government in litigation. **D** is wrong: the choice is made by law.\n\n**Bar trap:** both laws can \"stand together\"; the special one operates as an exception.",
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (statutory construction)",
+        "excerpt": "Being a special law on the issue of representation in court that is exclusively made applicable to local government units, the LGC must prevail over the provisions of the Administrative Code, which classifies only as a general law on the subject matter."
+      }
+    },
+    {
+      "id": "q-1817",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "Under the disposition in the Saguiran case, if the municipality had no legal officer, who had the duty to represent it?",
+      "choices": {
+        "A": "The Office of the Solicitor General",
+        "B": "Any private lawyer hired by the mayor",
+        "C": "The Provincial Attorney of the province",
+        "D": "The Municipal Treasurer who signed the answer"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court named the legal officer of the municipality, or if there is none, the Provincial Attorney of Lanao del Sur, and not the OSG. **A** was expressly rejected. **B** was not the order. **D** signed the town's answer in the trial court but was not named its counsel.\n\n**Bar trap:** remembering \"not the OSG\" and forgetting who takes over.",
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Antecedents and Ruling (disposition)",
+        "excerpt": "The Legal Officer of the Municipal Government of Saguiran, Lanao del Sur, or if there is none, the Provincial Attorney of the Province of Lanao del Sur, and not the Office of the Solicitor General, has the duty to represent the local government unit as counsel in CA-G.R. SP No. 02816-MIN."
+      }
+    },
+    {
+      "id": "q-1818",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Sue and Be Sued",
+      "prompt": "Which statement agrees with the Court's discussion of the Solicitor General's authority?",
+      "choices": {
+        "A": "Its broad mandate under the Administrative Code has no exceptions at all",
+        "B": "An earlier motion for extension waives its lack of authority to appear",
+        "C": "It may defend any public official accused in a criminal case",
+        "D": "Other laws and case law may limit its broadly worded mandate"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Local Government Code is not the only qualification: case law also limits the OSG. **A** is the reading the Court rejected. **B** is wrong: there was no estoppel. **C** is wrong: the Court cited Urbano v. Chavez, which held that the OSG could not represent a public official accused in a criminal case, to avoid a conflict of interest.\n\n**Bar trap:** \"law office of the Government\" does not mean counsel for every government officer in every kind of case.",
+      "caseIds": [
+        "case-0198"
+      ],
+      "source": {
+        "caseTitle": "Office of the Solicitor General v. Court of Appeals",
+        "grNumber": "G.R. No. 199027",
+        "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
+        "part": "The Court's Ruling (limits on the OSG)",
+        "excerpt": "It bears mentioning that notwithstanding the broad language of the Administrative Code on the OSG's functions, the LGC is not the only qualification to its scope. Jurisprudence also provides limits to its authority. In Urbano v. Chavez, for example, the Court ruled that the OSG could not represent at any stage a public official who was accused in a criminal case. This was necessary to prevent a clear conflict of interest in the event that the OSG would become the appellate counsel of the People of the Philippines once a judgment of the public official's conviction was brought on appeal."
       }
     }
   ]
