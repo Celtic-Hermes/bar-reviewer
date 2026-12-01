@@ -1,6 +1,14 @@
 {
   "topics": [
     {
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "file": "data/content/political-law/local-governments.json",
+      "subtopics": [
+        {"name": "To Sue and Be Sued", "rule": "G.R. No. L-28972", "essay": ["q-1784", "q-1785", "q-1786", "q-1787"], "mcq": ["q-1788", "q-1789", "q-1790"], "fillblank": []}
+      ]
+    },
+    {
       "subject": "Civil Law",
       "topic": "Torts and Quasi-delicts",
       "file": "data/content/civil-law/torts-and-quasi-delicts.json",
@@ -304,7 +312,8 @@
     {"id": "case-0190", "name": "Aboitiz Shipping Corporation v. Court of Appeals", "grNumber": "G.R. No. 84458", "year": 1989, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Duration of Liability", "status": "draft", "questions": ["q-1756", "q-1757", "q-1758", "q-1759", "q-1760", "q-1761", "q-1762"]},
     {"id": "case-0191", "name": "People v. Go", "grNumber": "G.R. No. 210816", "year": 2018, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Civil Action Based on Law or Contract", "status": "draft", "questions": ["q-1763", "q-1764", "q-1765", "q-1766", "q-1767", "q-1768", "q-1769"]},
     {"id": "case-0192", "name": "Cathay Pacific Airways, Ltd. v. Spouses Fuentebella", "grNumber": "G.R. No. 188283", "year": 2016, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Interests of the Injured Party", "status": "draft", "questions": ["q-1770", "q-1771", "q-1772", "q-1773", "q-1774", "q-1775", "q-1776"]},
-    {"id": "case-0193", "name": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.", "grNumber": "G.R. No. 191937", "year": 2017, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Culpa Aquiliana and Culpa Contractual", "status": "draft", "questions": ["q-1777", "q-1778", "q-1779", "q-1780", "q-1781", "q-1782", "q-1783"]}
+    {"id": "case-0193", "name": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.", "grNumber": "G.R. No. 191937", "year": 2017, "subject": "Mercantile Law", "topic": "Transportation Law", "subtopic": "Culpa Aquiliana and Culpa Contractual", "status": "draft", "questions": ["q-1777", "q-1778", "q-1779", "q-1780", "q-1781", "q-1782", "q-1783"]},
+    {"id": "case-0194", "name": "City Council of Cebu City v. Cuizon", "grNumber": "G.R. No. L-28972", "year": 1972, "subject": "Political Law", "topic": "Local Governments", "subtopic": "To Sue and Be Sued", "status": "draft", "questions": ["q-1784", "q-1785", "q-1786", "q-1787", "q-1788", "q-1789", "q-1790"]}
   ],
   "rules": [
     {"id": "rule-0001", "title": "The Rule on the Writ of Amparo", "number": "A.M. No. 07-9-12-SC", "status": "draft", "subject": "Remedial Law", "topic": "Special Proceedings"},

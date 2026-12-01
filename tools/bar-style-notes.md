@@ -64,3 +64,23 @@ Read on 2026-11-29: the transportation items in the Mercantile Law questionnaire
 - **A defense that sounds complete:** "not an absolute insurer", "fortuitous event", "act of a stranger" (2018 IV); the answer must test it against the carrier's duty and the facts.
 - **One fact that changes the result:** the assailant is a fellow passenger instead of a stranger (2018 IV(c)); a passenger who had already left the plane (2013 IX).
 - **Who operates the vessel decides the carrier's status** (2017): ownership alone is not the test.
+
+## Political Law: Local Governments
+
+Read on 2026-12-01: Political Law questionnaires 2013 to 2018 and 2022 (`https://lawphil.net/courts/bm/barQ/<year>/poliQ.html`), from LawPhil's archive index `https://lawphil.net/courts/bm/barQ/barQs.html`. **Limits:** only the passages matching local-government keywords were read (at most 14 per year), not whole exams; 2006 to 2012 and 2019 were not read; the 2022 items are not checked against the Supreme Court's own PDF. **No item squarely on a local government's power to sue or be sued was seen** in what was read, so questions on it follow the general delivery below, not a real sample on that point.
+
+### Delivery
+- **Fact patterns** with a named or fictional local government, official or candidate, ending in one call on a party's position: "Is the city ordinance valid?" with "Explain briefly. (5 points)" (2022); "Who … is correct? Explain your answer. (5%)", "Rule on her defense. (5%)" (2016); "Is the claim of exemption tenable? Explain. (4%)" (2015); "How tenable is the position of the proponents?" (2014).
+- **Split calls** (a), (b), up to (e), some at 2.5% each: a follow-up that changes the angle on the same facts (2022; 2016 on term limits; 2018).
+- **Multiple choice** (2013) with options (A) to (E) built as "Yes, because …" / "No, because …". The app keeps four options.
+
+### Angles seen
+- An ordinance tested against a statute, such as one that goes further than the national law (2022), or against the Constitution (a billboard removal ordinance as a taking, 2022).
+- Who has the power: mayor against governor, and who votes in a plebiscite (2016); a governor's emergency powers under the Local Government Code (2015); a delegation of power to a barangay (2016).
+- Claimed exemptions and taxing power: a city charter's exemption from legal fees (2015); real property tax on a government entity's property leased to private users (2022).
+- Creating or converting a local government unit and its requirements (2014; 2016; 2017).
+
+### Traps seen
+- **A local measure that sounds reasonable** but must be tested against the higher law (2022).
+- **A rule that appears to grant an exemption** from a statutory requirement, which the answer must test (2014).
+- **A second part that shifts the question** to a different party or remedy, so the first answer cannot simply be repeated (2022).
