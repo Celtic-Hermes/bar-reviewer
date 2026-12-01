@@ -1066,6 +1066,21 @@
       "ruling": "The petition was **granted**. The suspension of the notice rule was valid with no due process violation. On residence, the Commission used wrong considerations: **property ownership** is not required, the barangay certification and tax returns deserved weight, and the evidence **taken together** was substantial proof of a **new domicile**, so there was **no misrepresentation**. The Court also noted the voters' choice. A dissent is mentioned in the decision (not included here).",
       "keyDoctrine": "Residence may be proved by substantial evidence weighed together; ownership of property is not required, and a change of residence need not be completed at once.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2012/apr2012/gr_193261_2012.html"
+    },
+    {
+      "id": "case-0265",
+      "status": "draft",
+      "name": "Dano v. Commission on Elections",
+      "grNumber": "G.R. No. 210200",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Juliet Dano, born in Sevilla, Bohol, had become a US citizen. In 2012 she got a community tax certificate, took the oath of allegiance, applied to register as a voter on May 2, returned to the US from May 10 to September 28 to wind up affairs, executed a renunciation of foreign citizenship on September 30, and filed to run for mayor, stating residence from May 2, 2012. The Commission on Elections cancelled her certificate, stressing the four months away; she had already assumed office when reconsideration was denied.",
+      "issue": "Did the Commission gravely abuse its discretion in cancelling the certificate for failure to meet the one-year residency requirement?",
+      "ruling": "The petition was **granted**. Presence need **not be unbroken**; her specific acts showed intent to remain and return, and the sworn statements of the barangay captain and a resident deserved consideration. The cancellation also lacked a **prior determination of intent to deceive**. The question of who would succeed was **moot** because the term had expired. One Justice wrote a concurring opinion (not included).",
+      "keyDoctrine": "A candidate's physical presence for residence need not be unbroken, and a certificate cannot be cancelled for misrepresentation without considering intent to deceive.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html"
     }
   ],
   "questions": [
@@ -15478,6 +15493,207 @@
         "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_193261_2012.html",
         "part": "Moving in order to run",
         "excerpt": "More importantly, we have gone so far as to rule that there is nothing \"wrong in an individual changing residences so he could run for an elective post, for as long as he is able to prove with reasonable certainty that he has effected a change of residence for election law purposes for the period required by law."
+      }
+    },
+    {
+      "id": "q-2281",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A candidate was **abroad for several months** within the year before the election to wind up affairs after returning home. Does this absence by itself defeat the **one-year residence** requirement? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Physical presence with intent to stay and return is essential, but it **need not be unbroken**.",
+        "legalBasis": "**Dano v. COMELEC:** citing **Japzon**, a candidate need not stay and never leave for a full year; citing **Sabili**, a candidate need not be home 24 hours a day, 7 days a week. The Commission wrongly treated a four-month absence as making compliance impossible without weighing the evidence.",
+        "application": "The absence must be weighed with the acts showing intent.",
+        "conclusion": "An absence alone does not defeat residence.\n\n**Bar trap:** treating any long trip within the year as breaking residence."
+      },
+      "keyPoints": [
+        "Presence plus intent needed",
+        "Presence need not be unbroken",
+        "Weigh explanation of absence"
+      ],
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Physical presence need not be unbroken",
+        "excerpt": "Physical presence, along with animus manendi et revertendi, is an essential requirement for the acquisition of a domicile of choice. However, the law does not require that physical presence be unbroken. In Japzon v. Comelec, this Court ruled that to be considered a resident of a municipality, the candidate is not required to stay and never leave the place for a full one-year period prior to the date of the election. In Sabili v. Comelec, this Court reiterated that the law does not require a candidate to be at home 24 hours a day 7 days a week to fulfill the residency requirement."
+      }
+    },
+    {
+      "id": "q-2282",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "May the Commission **cancel** a certificate of candidacy for misrepresenting residence **without** determining whether the candidate **intended to deceive** the electorate? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Cancelling without first determining intent to deceive was **grave abuse of discretion**.",
+        "legalBasis": "**Dano v. COMELEC:** cancellation must rest on a finding that a material representation was **false**; a material misrepresentation is done with intent to gain an advantage by **deceitfully claiming** qualifications. In **Mitra** the cancellation was reversed for failure to consider deliberate deception.",
+        "application": "Without that finding, cancellation cannot stand.",
+        "conclusion": "The Commission erred.\n\n**Bar trap:** equating an error or a disputed fact with a deliberate lie."
+      },
+      "keyPoints": [
+        "Finding of material falsity required",
+        "Intent to deceive must be considered",
+        "Without it, cancellation fails"
+      ],
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Intent to deceive before cancellation",
+        "excerpt": "In addition, COMELEC cancelled petitioner's COC without any prior determination of whether or not she had intended to deceive or mislead the electorate. This omission also constitutes grave abuse of discretion. … It must be emphasized that the denial of due course to, or the cancellation of, a COC must be anchored on a finding that the candidate made a material representation that was false. In the sphere of election laws, a material misrepresentation pertains to a candidate's act done with the intention to gain an advantage by deceitfully claiming possession of all the qualifications and none of the disqualifications when, in fact, the contrary is true."
+      }
+    },
+    {
+      "id": "q-2283",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana, who had become a foreign citizen, announced early in the year before the election that she would run for mayor in her hometown and began the **reacquisition process**, started living in the **family home**, got a community tax certificate, **registered as a voter**, and then spent months abroad **selling her properties** there. Rivals say she was away too long. How should these acts be weighed under Dano?",
+      "suggestedAnswer": {
+        "answer": "They are **specific acts** that can show **intent to remain and return**, which the Commission should not disregard; her absence to dispose of property is consistent with leaving the foreign domicile.",
+        "legalBasis": "**Dano v. COMELEC:** such acts clearly demonstrated intent in that case, and neighbors' and the punong barangay's statements that she had kept visiting the town deserved consideration.",
+        "application": "The trip's purpose supports, rather than breaks, the transfer.",
+        "conclusion": "On facts like these, the absence alone should not defeat her.\n\n**Bar trap:** looking only at calendar absence and ignoring the **purpose** and surrounding acts."
+      },
+      "keyPoints": [
+        "Acts showing intent",
+        "Absence to sell foreign property",
+        "Do not disregard evidence"
+      ],
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Evidence of intent to return",
+        "excerpt": "Considering that the only material issue before COMELEC was the completeness of the period of residence, it should not have disregarded the following evidence showing specific acts performed by petitioner one year before the elections, or by 13 May 2012, which clearly demonstrated her animus manendi et revertendi: 1. She made public her intention to run for the mayoralty position. In preparation for this aspiration, and in order to qualify for the position, she went through the reacquisition process under Republic Act No. 9225. 2. She started to reside in her ancestral home, and even obtained a CTC, during the first quarter of 2012. 3. She applied for voter's registration in Sevilla. 4. She went back to the US to dispose of her properties located there."
+      }
+    },
+    {
+      "id": "q-2284",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The Commission rejected affidavits of Ben's **punong barangay** and a **long-time resident** because they were not \"substantiated by proof.\" Was this proper under Dano? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Dismissing them that way was wrong; the punong barangay's certification deserves **due consideration**, as in **Sabili**.",
+        "legalBasis": "**Dano v. COMELEC:** two **disinterested** persons attested that the candidate kept visiting the hometown to join community affairs, even after naturalization abroad, and the barangay captain said the candidate often expressed a wish to come home.",
+        "application": "Such statements helped show that the return was for good.",
+        "conclusion": "They should have been weighed.\n\n**Bar trap:** demanding separate proof for every sworn statement of a community official."
+      },
+      "keyPoints": [
+        "Disinterested witnesses",
+        "Barangay captain deserves weight",
+        "Shows intent to return"
+      ],
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Affidavits of the barangay captain and a resident",
+        "excerpt": "COMELEC was also wrong in dismissively disregarding the affidavits of the punong barangay and a long-time resident of Sevilla for not being \"substantiated by proof.\" In Sabili, We said that the certification of the punong barangay should be given due consideration. COMELEC should have likewise done so in this case. Two disinterested persons attested that even after her naturalization as an American citizen, petitioner had regularly visited her hometown to participate in community affairs. According to the punong barangay, petitioner expressed, on several occasions, the latter's desire to come home. In this light, it should have been apparent to COMELEC that when petitioner returned in the first quarter of 2012, it was for good; and that when she left for the US on 10 May 2012, her purpose was to confirm her permanent abandonment of her US domicile."
+      }
+    },
+    {
+      "id": "q-2285",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What did Dano say about the **summary** nature of Section 78 proceedings?",
+      "choices": {
+        "A": "They let the Commission decide any question of law without evidence",
+        "B": "They only allow rulings on patent material misrepresentations of fact",
+        "C": "They require the Commission to hold a full trial before any ruling",
+        "D": "They bar the Commission from looking at affidavits of any witness"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The summary nature only allows ruling on **patent material misrepresentations of fact**, not on conclusions of law even contrary to jurisprudence. A, C and D misstate it.\n\n**Bar trap:** using a summary proceeding to decide contested legal conclusions.",
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Summary proceedings",
+        "excerpt": "We remind the commission that the summary nature of proceedings under Section 78 only allows it to rule on patent material misrepresentations of facts, not to make conclusions of law that are even contrary to jurisprudence."
+      }
+    },
+    {
+      "id": "q-2286",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The vice mayor-elect intervened, claiming she should succeed if the certificate were cancelled. What did the Court do with that issue?",
+      "choices": {
+        "A": "It ruled for the vice mayor under the succession provision",
+        "B": "It ruled for the next highest vote-getter among the qualified",
+        "C": "It dispensed with it as moot because the 2013 term had expired",
+        "D": "It sent it to the Department of Interior for a separate ruling"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court **dispensed** with it as **moot** because the term of the 2013 winners had expired. It decided neither A nor B.\n\n**Bar trap:** citing Dano for a rule on who succeeds.",
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Second issue (successor)",
+        "excerpt": "We dispense with the second issue for being moot in view of the expiration of the term of office of the winners of the 2013 elections."
+      }
+    },
+    {
+      "id": "q-2287",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Though initially divided, the Members agreed that the Commission should have done what?",
+      "choices": {
+        "A": "Given the candidate sufficient benefit of the doubt on her evidence",
+        "B": "Counted her residence only from her sworn renunciation in September",
+        "C": "Cancelled her certificate for not owning property before May 2012",
+        "D": "Waited for a quo warranto case before deciding on her residence"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It was more in keeping with the Election Code and residence doctrine to give the candidate **sufficient benefit of the doubt** and credit her allegations and evidence. B, C and D are not what it said.\n\n**Bar trap:** presuming against the candidate on close residence evidence.",
+      "caseIds": [
+        "case-0265"
+      ],
+      "source": {
+        "caseTitle": "Dano v. Commission on Elections",
+        "grNumber": "G.R. No. 210200",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_210200_2016.html",
+        "part": "Agreement of the Court",
+        "excerpt": "While this Court was initially divided on whether the evidence presented before COMELEC could sustain the latter's finding of material misrepresentation in petitioner's COC because petitioner had not satisfied the one-year residency requirement in the locality in which she sought to be elected as mayor, there was eventual agreement by its Members, that it is more in keeping with the spirit of the Omnibus Election Code, and in line with jurisprudence relating the definition of \"residence\" with the concept of animus manendi et revertendi, that the Court concludes that COMELEC should have given petitioner sufficient benefit of the doubt, and accorded credit to her allegations and evidence."
       }
     }
   ]
