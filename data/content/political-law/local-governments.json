@@ -1006,6 +1006,21 @@
       "ruling": "The petitions were **dismissed**. The unqualified grant of the petition **cancelled** Ramon's certificate, which was also void from the start because of the **three-term limit**, so there was **no valid candidate to substitute**, and her own filing was out of time. The **vice mayor** succeeded under Section 44 of the Local Government Code; Castillo, the second placer, could not assume. **Note:** Mangudadatu (2025) later held that succession fills such vacancies.",
       "keyDoctrine": "A valid certificate of candidacy is needed before there can be a substitute; a cancelled certificate gives no candidacy to substitute. The second placer did not take over, and the vice mayor succeeded.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html"
+    },
+    {
+      "id": "case-0261",
+      "status": "draft",
+      "name": "Jalosjos v. Commission on Elections",
+      "grNumber": "G.R. No. 205033",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Romeo Jalosjos was convicted by final judgment of statutory rape and acts of lasciviousness, penalized by reclusion perpetua and reclusion temporal, with perpetual absolute disqualification. His prison term was commuted and he was discharged in 2009. In 2012 his registration as a voter in Zamboanga City was denied, and the denial became final; he filed a certificate of candidacy for mayor stating he was a registered voter. The Commission en banc on its own cancelled his certificate.",
+      "issue": "Could the Commission en banc cancel the certificate motu proprio, and had Section 40(a) of the Local Government Code removed his perpetual absolute disqualification?",
+      "ruling": "The petition was **dismissed**. Though moot, the issues were discussed. The en banc acted in its **administrative** capacity on a disqualification settled by final conviction, with no due process violation; the final denial of voter registration was also a ground. Section 40(a) did **not** remove the **perpetual absolute disqualification**: the Revised Penal Code's specific provisions prevail, and commutation did not expressly remit it. (A separate opinion is noted and not included.)",
+      "keyDoctrine": "Where a disqualification is conclusive from a final conviction, the Commission may cancel the certificate on its own. The two-year rule of Section 40(a) does not end a perpetual absolute disqualification imposed by the Revised Penal Code.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html"
     }
   ],
   "questions": [
@@ -14614,6 +14629,207 @@
         "url": "https://lawphil.net/judjuris/juri2012/oct2012/gr_196804_2012.html",
         "part": "Purposes of the CoC filing period",
         "excerpt": "The evident purposes of the requirement for the filing of CoCs and in fixing the time limit for filing them are, namely: (a) to enable the voters to know, at least 60 days prior to the regular election, the candidates from among whom they are to make the choice; and (b) to avoid confusion and inconvenience in the tabulation of the votes cast."
+      }
+    },
+    {
+      "id": "q-2253",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A rule requires election cases to be heard in **division** first, with only reconsideration en banc. When may the Commission **en banc**, **on its own**, cancel a certificate of candidacy, and why does the rule not apply?",
+      "suggestedAnswer": {
+        "answer": "When it performs an **administrative** function, as when a candidate's disqualification is already **conclusive from a final judgment of conviction**. The division-first rule applies only to **quasi-judicial** cases.",
+        "legalBasis": "**Jalosjos v. COMELEC:** following **Jalosjos, Jr. and Cardino** and **Aratea**, the Commission has a **duty** to cancel such certificates motu proprio under its mandate to enforce election laws; it assumed no jurisdiction over any pending petition and resolved no election case, so there was no violation of due process either.",
+        "application": "The disqualification was already beyond dispute.",
+        "conclusion": "The en banc could act.\n\n**Bar trap:** applying the division-first rule to every en banc act. Ask whether the function is **quasi-judicial or administrative**."
+      },
+      "keyPoints": [
+        "Division rule: quasi-judicial only",
+        "Final conviction: administrative duty",
+        "No due process violation"
+      ],
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "A. Motu proprio cancellation (en banc)",
+        "excerpt": "The above-cited constitutional provision requiring a motion for reconsideration before the COMELEC En Banc may take action is confined only to cases where the COMELEC exercises its quasi-judicial power. It finds no application, however, in matters concerning the COMELEC’s exercise of administrative functions. … Applying these principles to the case at bar, it is clear that the COMELEC En Banc did not exercise its quasi-judicial functions when it issued Resolution No. 9613 as it did not assume jurisdiction over any pending petition or resolve any election case before it or any of its divisions. Rather, it merely performed its duty to enforce and administer election laws in cancelling petitioner’s CoC on the basis of his perpetual absolute disqualification, the fact of which had already been established by his final conviction. In this regard, the COMELEC En Banc was exercising its administrative functions, dispensing with the need for a motion for reconsideration of a division ruling under Section 3, Article IX-C of the Constitution, the same being required only in quasi-judicial proceedings."
+      }
+    },
+    {
+      "id": "q-2254",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Does Section 40(a) of the Local Government Code (disqualification **within two years after serving sentence**) **remove** the **perpetual absolute disqualification** under the Revised Penal Code? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Section 40(a) does not cover cases where a penal law itself imposes a penalty that disqualifies from elective office; the **specific** penal provisions prevail.",
+        "legalBasis": "**Jalosjos v. COMELEC:** the statutes are harmonized by **lex specialis derogat generali**. Article 41 with Article 30 of the Revised Penal Code is more **direct and specific** in disqualifying the convict, while Section 40(a) is of **general** application. Perpetual disqualification is a **lifetime** restriction not dependent on the prison term.",
+        "application": "The two years after serving the commuted term did not end it.",
+        "conclusion": "He remained disqualified.\n\n**Bar trap:** counting two years from release and concluding eligibility is restored. Also see **Moreno** and probation, which turned on a different point."
+      },
+      "keyPoints": [
+        "Special law over general",
+        "Perpetual means lifetime",
+        "Two-year lapse irrelevant"
+      ],
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "B. Section 40(a) and the Revised Penal Code",
+        "excerpt": "In particular, while Section 40(a) of the LGC allows a prior convict to run for local elective office after the lapse of two (2) years from the time he serves his sentence, the said provision should not be deemed to cover cases wherein the law imposes a penalty, either as principal or accessory, which has the effect of disqualifying the convict to run for elective office. … Accordingly, Section 40(a) of the LGC should be considered as a law of general application and therefore, must yield to the more definitive RPC provisions in line with the principle of lex specialis derogat generali – general legislation must give way to special legislation on the same subject, and generally is so interpreted as to embrace only cases in which the special provisions are not applicable. In other words, where two statutes are of equal theoretical application to a particular case, the one specially designed therefor should prevail."
+      }
+    },
+    {
+      "id": "q-2255",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana was convicted of a felony punished by **reclusion perpetua**. The President **commuted** her prison term, and she finished the shorter term. The commutation said **nothing** about her disqualification. Two years later she files for **mayor**. Is she eligible? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The **perpetual absolute disqualification** subsists.",
+        "legalBasis": "**Jalosjos v. COMELEC:** under **Article 41**, reclusion perpetua carries **perpetual absolute disqualification**, suffered **even if pardoned** as to the principal penalty unless **expressly remitted** in the pardon. Neither the commutation nor any later pardon remitted it; Article 30 deprives the convict of the right to be elected.",
+        "application": "Shortening the prison term did not touch the accessory penalty.",
+        "conclusion": "She remains disqualified.\n\n**Bar trap:** reading commutation or completion of the term as ending the accessory penalty."
+      },
+      "keyPoints": [
+        "Art. 41: perpetual disqualification",
+        "Survives pardon unless expressly remitted",
+        "Commutation did not remit it"
+      ],
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "Commutation and the accessory penalty",
+        "excerpt": "Notably, Article 41 of the RPC expressly states that one who is previously convicted of a crime punishable by reclusion perpetua or reclusion temporal continues to suffer the accessory penalty of perpetual absolute disqualification even though pardoned as to the principal penalty, unless the said accessory penalty shall have been expressly remitted in the pardon. In this case, the same accessory penalty had not been expressly remitted in the Order of Commutation or by any subsequent pardon and as such, petitioner’s disqualification to run for elective office is deemed to subsist."
+      }
+    },
+    {
+      "id": "q-2256",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben's application to be a **registered voter** was denied, and the denial became **final** through the court appeal. His certificate of candidacy states he is a registered voter. Under Jalosjos, what effect does the final denial have on his certificate?",
+      "suggestedAnswer": {
+        "answer": "His failure to meet the **voter registration** requirement is **beyond question** and is by itself a sufficient ground to **cancel** the certificate.",
+        "legalBasis": "**Jalosjos v. COMELEC:** Section 39(a) of the Local Government Code requires registration as a voter; the RTC's order on inclusion, final under Section 138 of the Omnibus Election Code, settled it.",
+        "application": "A final ruling on registration settles a required qualification.",
+        "conclusion": "His certificate may be cancelled on this ground.\n\n**Bar trap:** treating voter registration as a minor detail of the certificate. It is a **qualification**."
+      },
+      "keyPoints": [
+        "Registration is a qualification",
+        "Final denial settles it",
+        "Sufficient ground to cancel"
+      ],
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "Denied voter registration",
+        "excerpt": "Equally compelling is the fact that the denial of petitioner’s Petition for Inclusion as a registered voter in Zamboanga City had already attained finality by virtue of the RTC’s Order dated October 31, 2012. In this accord, petitioner’s non-compliance with the voter registration requirement under Section 39(a) of the LGC is already beyond question and likewise provides a sufficient ground for the cancellation of his CoC altogether."
+      }
+    },
+    {
+      "id": "q-2257",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The petitioner had already been **excluded** from the May 2013 elections. Why did the Court still discuss the issues?",
+      "choices": {
+        "A": "Because the winning candidate asked the Court to rule on them first",
+        "B": "Because of their doctrinal value to guide the bench and the bar later",
+        "C": "Because mootness never applies to cases involving elective offices",
+        "D": "Because he would automatically be declared mayor if he won the case"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Though **moot**, the issues had **doctrinal value** to guide the bench and bar in the future. A, C and D are not the reason.\n\n**Bar trap:** assuming a moot case is never discussed.",
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "Mootness",
+        "excerpt": "At the outset, the Court observes that the controversy in this case had already been mooted by the exclusion of petitioner in the May 2013 Elections. Nevertheless, in view of the doctrinal value of the issues raised herein, which may serve to guide both the bench and the bar in the future, the Court takes this opportunity to discuss on the same."
+      }
+    },
+    {
+      "id": "q-2258",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "According to the passage quoted from earlier rulings, **when** does the accessory penalty of **perpetual special disqualification** take effect?",
+      "choices": {
+        "A": "Only after the convict has completely served the principal penalty",
+        "B": "Immediately once the judgment of conviction becomes final",
+        "C": "Only after the Commission on Elections rules on a petition",
+        "D": "When the convict files a certificate of candidacy for office"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It takes effect **immediately once the conviction is final**; it does not depend on the length of the principal penalty or whether the jail sentence is served, and a public office held at finality becomes vacant. A, C and D delay it wrongly.\n\n**Bar trap:** tying its start to service of the prison term.",
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "Effect of finality of the accessory penalty",
+        "excerpt": "The accessory penalty of perpetual special disqualification takes effect immediately once the judgment of conviction becomes final. The effectivity of this accessory penalty does not depend on the duration of the principal penalty, or on whether the convict serves his jail sentence or not. The last sentence of Article 32 states that \"the offender shall not be permitted to hold any public office during the period of his [perpetual special] disqualification.\" Once the judgment of conviction becomes final, it is immediately executory. Any public office that the convict may be holding at the time of his conviction becomes vacant upon finality of the judgment, and the convict becomes ineligible to run for any elective public office perpetually."
+      }
+    },
+    {
+      "id": "q-2259",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Which is an effect of perpetual or temporary **absolute** disqualification listed in **Article 30** of the Revised Penal Code?",
+      "choices": {
+        "A": "Deprivation of the right to vote in any election or to be elected",
+        "B": "Loss of Filipino citizenship and of the right to own land",
+        "C": "Automatic loss of all civil rights, including the right to marry",
+        "D": "Removal of any right to appeal the judgment of conviction"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Article 30 includes loss of public offices, **deprivation of the right to vote or to be elected**, disqualification from public offices and loss of retirement pay for former offices. B, C and D are not listed.\n\n**Bar trap:** adding effects the Article does not state.",
+      "caseIds": [
+        "case-0261"
+      ],
+      "source": {
+        "caseTitle": "Jalosjos v. Commission on Elections",
+        "grNumber": "G.R. No. 205033",
+        "url": "https://lawphil.net/judjuris/juri2013/jun2013/gr_205033_2013.html",
+        "part": "Effects of absolute disqualification",
+        "excerpt": "ART. 30. Effects of the penalties of perpetual or temporary absolute disqualification. - The penalties of perpetual or temporary absolute disqualification for public office shall produce the following effects: 1. The deprivation of the public offices and employments which the offender may have held, even if conferred by popular election. 2. The deprivation of the right to vote in any election for any popular office or to be elected to such office. 3. The disqualification for the offices or public employments and for the exercise of any of the rights mentioned. In case of temporary disqualification, such disqualification as is comprised in paragraphs 2 and 3 of this Article shall last during the term of the sentence. 4. The loss of all rights to retirement pay or other pension for any office formerly held."
       }
     }
   ]
