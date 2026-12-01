@@ -1276,6 +1276,21 @@
       "ruling": "The petition was partly granted. (1) In an action for breach of contract of carriage, the passenger need not prove the carrier's fault or negligence, only the contract and its nonperformance. The courts found the spouses entitled to First Class, and the records showed they held First Class tickets on the day of the flight. Quoting FGU v. G.P. Sarmiento Trucking, the Court noted that a party cannot be freed from liability for any misperformance, and that the remedy protects the injured party's expectation, reliance or restitution interest. By issuing First Class tickets that day, the airline led them to believe the upgrade was approved; it did not show they understood open-dated tickets, and the tickets did not even use that term. (2) Moral and exemplary damages are not ordinarily awarded for breach of contract, only where the breach is wanton and deliberately injurious or there is fraud, malice or bad faith, which must be proved by clear and convincing evidence. Bad faith was shown: the injured party's testimony needs no independent corroboration, and ground staff insulted and physically shoved the passengers. But ₱5 million was excessive: a passenger's being a Congressman does not automatically raise damages. Moral damages were reduced to ₱500,000 and exemplary damages to ₱50,000, with 6% interest from finality.",
       "keyDoctrine": "In breach of contract of carriage, the passenger need prove only the contract and its nonperformance, not fault. The law protects the injured party's expectation, reliance and restitution interests. Moral and exemplary damages require a wanton and deliberately injurious breach, fraud, malice or bad faith proved by clear and convincing evidence; rude and physically abusive treatment by ground staff can amount to bad faith, and the injured party's testimony need not be corroborated. The passenger's high position does not by itself justify larger damages.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/jul2016/gr_188283_2016.html"
+    },
+    {
+      "id": "case-0193",
+      "status": "draft",
+      "name": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+      "grNumber": "G.R. No. 191937",
+      "year": 2017,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "facts": "Keihin-Everett had a service agreement with Matsushita and subcontracted the work to Orient Freight under their own Trucking Service Agreement; Orient Freight in turn subcontracted to Schmitz Transport. In April 2002, a tabloid reported that police had intercepted a stolen truck carrying Matsushita's video monitors and CCTV systems. Asked to investigate, Orient Freight told Keihin-Everett and Matsushita that the truck had merely broken down and been towed. When the shipment reached Japan, 10 pallets worth US$34,226.14 were missing; Keihin-Everett's own investigation found a police report showing the driver had made off with the truck, and Orient Freight then admitted its report was wrong. Matsushita ended its contract with Keihin-Everett for loss of confidence. Keihin-Everett sued Orient Freight for damages. The trial court awarded ₱1,666,667 for lost net profit and ₱50,000 attorney's fees, and the Court of Appeals affirmed.",
+      "issue": "(1) Was the petition fatally defective for not naming the parties in its body? (2) Was Orient Freight's liability a quasi-delict under Article 2176, or negligence in performing an obligation? (3) Was it negligent, and was the award of damages proper?",
+      "ruling": "The petition was denied. (1) The parties were clear from the caption; the defect was not fatal. (2) Negligence may give rise to culpa aquiliana (between persons not bound by another obligation, Art. 2176) or culpa contractual (incident to performing an existing obligation, Arts. 1170 to 1174). A contract does not rule out a tort: an act that breaks a contract may also be a tort if it would be actionable even without the contract, or under Article 21 for bad faith. But the duty to investigate and report was not in the Trucking Service Agreement; it arose when Keihin-Everett asked Orient Freight to investigate, so it existed before the negligent act. The negligence did not create the legal tie and depended on that obligation; no conscious act to harm, fraud or bad faith was shown. Articles 1170, 1172 and 1173 therefore apply, not Article 2176. (3) With no diligence set by law or contract, that of a good father of a family applies. Orient Freight had about two days and clear warning signs but did not investigate properly or report in time. It could reasonably be foreseen that failing to disclose the facts would destroy trust, so it was liable for the lost profit from Matsushita's termination. The amount, supported by documents, is a factual matter not reviewable under Rule 45.",
+      "keyDoctrine": "Negligence incident to performing an existing obligation is culpa contractual, governed by Articles 1170 to 1174; Article 2176 applies only where the negligent act could be the basis of an independent action had the parties not been bound. An existing contract does not bar a tort that is actionable independently of it (or a bad-faith act under Article 21). In culpa contractual, negligence is presumed once breach is proved; in quasi-delict, the claimant must prove it. Without a stipulated or legal standard, the diligence of a good father of a family applies, and an obligor in good faith answers for the natural, probable and foreseeable consequences of the breach, including lost profits.",
+      "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503"
     }
   ],
   "questions": [
@@ -19010,6 +19025,215 @@
         "url": "https://lawphil.net/judjuris/juri2016/jul2016/gr_188283_2016.html",
         "part": "Decision, on when a reservation is confirmed",
         "excerpt": "According to Montillana, a reservation is deemed confirmed when there is a seat available on the plane."
+      }
+    },
+    {
+      "id": "q-1777",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "Distinguish culpa aquiliana from culpa contractual as to their nature, the Civil Code provisions that govern each, the presumption and burden of proof, and the defense of the diligence of a good father of a family in selecting and supervising employees.",
+      "suggestedAnswer": {
+        "answer": "Culpa aquiliana is the wrongful or negligent act or omission that itself creates a legal tie and gives rise to an obligation between persons not formally bound by any other obligation; it is governed by Article 2176. Culpa contractual is the fault or negligence incident to the performance of an obligation that already exists, which increases the liability from that obligation; it is governed by Articles 1170 to 1174. In quasi-delict, negligence is direct, substantive and independent, and there is no presumption of negligence: the injured party must prove it. In breach of contract, negligence is merely incidental to the performance of the contract, and it is presumed once the breach is proved, so the defendant must prove it was not at fault. In quasi-delict, the diligence of a good father of a family is a complete and proper defense for parents, guardians and employers; in breach of contract, it is not a complete defense as to the selection and supervision of employees. The two actions generally cannot co-exist.",
+        "legalBasis": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Co., Inc., citing Huang v. Phil. Hoteliers: \"Once a breach of contract is proved, the defendant is presumed negligent and must prove not being at fault. In a quasi-delict, however, the complaining party has the burden of proving the other party's negligence.\"",
+        "application": "The differences decide who must prove negligence and what defenses are open.",
+        "conclusion": "They differ in source, governing law, burden and defenses. **Bar trap:** diligence in selecting and supervising employees does not fully excuse a party sued on a contract."
+      },
+      "keyPoints": [
+        "Aquiliana: no prior obligation; Art. 2176",
+        "Contractual: incident to an existing obligation; Arts. 1170-1174",
+        "Contract: negligence presumed on proof of breach",
+        "Quasi-delict: claimant proves negligence",
+        "Good father defense complete only in quasi-delict"
+      ],
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part II of the decision, on culpa aquiliana and culpa contractual",
+        "excerpt": "Actions based on contractual negligence and actions based on quasi-delicts differ in terms of conditions, defenses, and proof. They generally cannot co-exist. Once a breach of contract is proved, the defendant is presumed negligent and must prove not being at fault. In a quasi-delict, however, the complaining party has the burden of proving the other party's negligence. … In quasi-delict, negligence is direct, substantive and independent, while in breach of contract, negligence is merely incidental to the performance of the contractual obligation; there is a pre-existing contract or obligation, In quasi-delict, the defense of \"good father of a family\" is a complete and proper defense insofar as parents, guardians and employers are concerned, while in breach of contract, such is not a complete and proper defense in the selection and supervision of employees."
+      }
+    },
+    {
+      "id": "q-1778",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "A forwarder subcontracted trucking work to a trucker under a written trucking agreement that said nothing about reporting incidents. A truck was hijacked. When the forwarder read about it and asked the trucker to investigate, the trucker carelessly reported that the truck had only broken down. The forwarder lost its client as a result and sued the trucker. The courts below treated the careless report as a quasi-delict because the written agreement had no reporting duty. Were they correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The trucker's liability is for negligence in performing an obligation, not for a quasi-delict. Although the duty to investigate and report did not appear in the written trucking agreement, it arose when the forwarder contacted the trucker and asked it to investigate; the obligation therefore existed before the negligent act. The negligence did not create the legal tie between them that would give rise to a quasi-delict; it arose from performing that obligation and depended on it. The doctrine that the act that breaks a contract may also be a tort does not apply, and neither does Article 21, absent a conscious act to cause harm or misconduct approaching fraud or bad faith. Articles 1170, 1172 and 1173 apply.",
+        "legalBasis": "In Orient Freight v. Keihin-Everett, \"[p]etitioner's duty to respondent existed prior to its negligent act. When respondent contacted petitioner regarding the news report and asked it to investigate the incident, petitioner's obligation was created. Thereafter, petitioner was alleged to have performed its obligation negligently, causing damage to respondent.\"",
+        "application": "The request created the duty; the careless report breached it.",
+        "conclusion": "The courts below erred: this is culpa contractual in the sense of negligence in performing an obligation. **Bar trap:** a duty missing from the written contract is not automatically a quasi-delict."
+      },
+      "keyPoints": [
+        "Duty arose on the request to investigate",
+        "Obligation existed before the negligent act",
+        "Negligence did not create the legal tie",
+        "Neither tort doctrine nor Art. 21 applies",
+        "Arts. 1170, 1172, 1173 govern"
+      ],
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part II of the decision, on the duty to investigate and report",
+        "excerpt": "Both the Regional Trial Court and Court of Appeals erred in finding petitioner's negligence of its obligation to report to be an action based on a quasi-delict Petitioner's negligence did not create the vinculum juris or legal relationship with the respondent, which would have otherwise given rise to a quasi-delict. Petitioner's duty to respondent existed prior to its negligent act. When respondent contacted petitioner regarding the news report and asked it to investigate the incident, petitioner's obligation was created. Thereafter, petitioner was alleged to have performed its obligation negligently, causing damage to respondent. The doctrine \"the act that breaks the contract may also be a tort,\" on which the lower courts relied, is inapplicable here."
+      }
+    },
+    {
+      "id": "q-1779",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "(a) An airline employee forcibly ousts a ticketed passenger from a First Class seat to give it to another person. (b) A bank fails to perform a duty that exists only because of its agreement with a depositor, through ordinary carelessness, with no intent to harm and no fraud or bad faith. May the injured party in each case proceed on quasi-delict or tort despite the contract? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) Yes. A contract between the parties does not bar the commission of a tort by one against the other; if the act that breaches the contract would have given rise to extra-contractual liability had there been no contract, the contract is deemed breached by a tort. Liability in tort was recognized for a passenger illegally ousted from first-class accommodation, since the act that breaks the contract may also be a tort. (b) No. If the act or omission would not give rise to a quasi-delict independently of the contract, the rules on tort do not apply. Where the contract is indispensable to hold the party liable, there must be a finding that the act was done in bad faith and in violation of Article 21; Article 21 contemplates a conscious act to cause harm, and ordinary carelessness without fraud or bad faith does not meet it.",
+        "legalBasis": "In Orient Freight v. Keihin-Everett, \"[i]f a contracting party's act that breaches the contract would have given rise to an extra-contractual liability had there been no contract, the contract would be deemed breached by a tort,\" but \"if the act complained of would not give rise to a cause of action for a quasi-delict independent of the contract, then the provisions on quasi-delict or tort would be inapplicable.\"",
+        "application": "(a) The ouster is wrongful even without a contract. (b) The duty exists only through the contract.",
+        "conclusion": "(a) Yes; (b) no. **Bar trap:** the test is whether the act would be an actionable tort even without the contract."
+      },
+      "keyPoints": [
+        "A contract does not bar a tort between the parties",
+        "Test: actionable even without the contract",
+        "Ouster from first class can be a tort",
+        "Contract indispensable: need bad faith under Art. 21",
+        "Art. 21 requires a conscious act to harm"
+      ],
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part II of the decision, on when a contract is breached by a tort",
+        "excerpt": "If a contracting party's act that breaches the contract would have given rise to an extra-contractual liability had there been no contract, the contract would be deemed breached by a tort, and the party may be held liable under Article 2176 and its related provisions. … However, if the act complained of would not give rise to a cause of action for a quasi-delict independent of the contract, then the provisions on quasi-delict or tort would be inapplicable. … In situations where the contractual relation is indispensable to hold a party liable, there must be a finding that the act or omission complained of was done in bad faith and in violation of Article 21 of the Civil Code to give rise to an action based on tort."
+      }
+    },
+    {
+      "id": "q-1780",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "Ana's firm, asked by its business partner Ben to look into news that a delivery truck had been seized, had two days to check. Although the driver had vanished and the truck was found off its route at a police station, Ana's firm did not ask the police for a report and told Ben it was a simple breakdown. Ben's biggest client later dropped Ben for not telling it the truth. Neither law nor their contract states the diligence required. Is Ana's firm liable for Ben's lost profits? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. Under Article 1170, those guilty of negligence in performing their obligations are liable for damages. Negligence is the failure to observe the degree of care, precaution and vigilance that the circumstances justly demand; where neither law nor contract sets the diligence, that of a good father of a family is required, tested by whether the party used the reasonable care and caution of an ordinarily prudent person. With two days and clear warning signs (the vanished driver, the truck off its route and held by police), failing to inquire of the police and to report the truth in time was negligent. Under Articles 2200 and 2201, indemnity covers lost profits, and an obligor in good faith is liable for the natural and probable consequences of the breach that the parties foresaw or could reasonably have foreseen. It was reasonably foreseeable that failing to disclose the true facts of a possible crime would destroy trust and cost Ben the client.",
+        "legalBasis": "In Orient Freight v. Keihin-Everett, \"[i]t could be reasonably foreseen that the failure to disclose the true facts of an incident, especially when it turned out that a crime might have been committed, would lead to a loss of trust and confidence in the party which was bound to disclose these facts.\"",
+        "application": "Warning signs ignored; the loss of the client was foreseeable.",
+        "conclusion": "Liable for the lost profits. **Bar trap:** good faith limits damages to foreseeable consequences; it does not remove liability for negligence."
+      },
+      "keyPoints": [
+        "Art. 1170: negligence in performance",
+        "Diligence of a good father of a family by default",
+        "Test: ordinarily prudent person",
+        "Arts. 2200-2201: lost profits recoverable",
+        "Loss of the client was foreseeable"
+      ],
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Parts III and IV of the decision, on negligence and lost profits",
+        "excerpt": "Under Article 1170 of the Civil Code, liability for damages arises when those in the performance of their obligations are guilty of negligence, among others. Negligence here has been defined as \"the failure to observe that degree of care, precaution and vigilance that the circumstances just demand, whereby that other person suffers injury.\" If the law or contract does not provide for the degree of diligence to be exercised, then the required diligence is that of a good father of a family. … It could be reasonably foreseen that the failure to disclose the true facts of an incident, especially when it turned out that a crime might have been committed, would lead to a loss of trust and confidence in the party which was bound to disclose these facts."
+      }
+    },
+    {
+      "id": "q-1781",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "\"The fault or negligence incident in the performance of an obligation which already existed, and which increases the liability from such already existing obligation.\" This describes",
+      "choices": {
+        "A": "culpa aquiliana.",
+        "B": "culpa criminal.",
+        "C": "damnum absque injuria.",
+        "D": "culpa contractual."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** This is negligence in culpa contractual, governed by Articles 1170 to 1174. **A** creates an obligation between persons not already bound. **B** refers to criminal negligence. **C** is damage without legal injury. **Bar trap:** culpa contractual presupposes an obligation that already exists.",
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part II of the decision, on culpa contractual",
+        "excerpt": "Negligence in culpa contractual, on the other hand, is \"the fault or negligence incident in the performance of an obligation which already-existed, and which increases the liability from such already existing obligation.\""
+      }
+    },
+    {
+      "id": "q-1782",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "According to the rule quoted in Orient Freight v. Keihin-Everett, when the existence of a loss of profits is established,",
+      "choices": {
+        "A": "no recovery is allowed unless the amount is certain to the centavo.",
+        "B": "absolute certainty as to its amount is not required.",
+        "C": "only nominal damages may be awarded.",
+        "D": "the amount is fixed by law."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"When the existence of a loss is established, absolute certainty as to its amount is not required,\" though the injured party must produce the best evidence the case allows. **A, C and D are wrong.** **Bar trap:** the loss itself must still be shown, with reasonable certainty of the profits missed.",
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part IV of the decision, on certainty of lost profits",
+        "excerpt": "\"When the existence of a loss is established, absolute certainty as to its amount is not required."
+      }
+    },
+    {
+      "id": "q-1783",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Culpa Aquiliana and Culpa Contractual",
+      "prompt": "A Rule 45 petition does not state the names of the parties in its body, though they are readily seen from its caption. Following Orient Freight v. Keihin-Everett, the petition",
+      "choices": {
+        "A": "does not violate the rule in a way that defeats it, as the parties are readily discernible from the caption.",
+        "B": "must be dismissed outright.",
+        "C": "is treated as a petition for certiorari under Rule 65.",
+        "D": "must be refiled within five days or be deemed withdrawn."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition did not violate the rule on stating the parties' names, since they were readily discernible from the caption; wrongly impleading the lower court was also only a formal defect. **B, C and D are wrong.** **Bar trap:** a formal defect is not automatically fatal.",
+      "caseIds": [
+        "case-0193"
+      ],
+      "source": {
+        "caseTitle": "Orient Freight International, Inc. v. Keihin-Everett Forwarding Company, Inc.",
+        "grNumber": "G.R. No. 191937",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
+        "part": "Part I of the decision, on the form of the petition",
+        "excerpt": "The names of the parties are readily discernable from the caption of the petition, clearly showing the appealing party as the petitioner and the adverse party as the respondent."
       }
     }
   ]
