@@ -121,6 +121,21 @@
       "ruling": "**No right to stay; the petition was dismissed.**\n\n(1) A **public plaza** is beyond the commerce of man and cannot be leased or made the object of any contract. The vendors had no right to occupy it.\n\n(2) The officer-in-charge had the duty to clear the area and restore its public use under the court decision and the council resolution. The prior investigation and notice respected due process, though the status of the plaza alone justified the order.\n\n(3) The stalls caused fire, sanitation, traffic and public-use problems that the municipality could address under **police power** delegated by the general welfare clause. Even a valid lease could have been ended, since the police power cannot be bargained away, and the impairment clause yields to it.",
       "keyDoctrine": "A **public plaza is beyond the commerce of man** and cannot be leased. The **police power** cannot be contracted away, and every contract affecting the public interest carries an implied reservation of it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html"
+    },
+    {
+      "id": "case-0202",
+      "status": "draft",
+      "name": "Dacanay v. Asistio",
+      "grNumber": "G.R. No. 93654",
+      "year": 1992,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "facts": "A Metro Manila Commission ordinance designated certain streets as flea market sites, and Caloocan City licensed vendors on several streets, including Heroes del '96 Street, where **Francisco Dacanay** lived. An officer-in-charge mayor began removing the stalls. The stallholders sued to stop him, but the trial court dismissed their case, finding the streets to be of public dominion and the city entitled to demolish the stalls. A new mayor, **Asistio**, did not continue clearing the streets. After letters, a letter to the President and an Ombudsman complaint did not clear the street, Dacanay petitioned for **mandamus**. The officials cited the difficulty of relocating many vendors and authorizations for the flea market.",
+      "issue": "May public streets be leased or licensed to stallholders, and may the city officials be compelled by mandamus to remove the stalls?",
+      "ruling": "**The petition was granted.**\n\n(1) A **public street** is for public use and **outside the commerce of man**, so it cannot be leased. Collecting fees for spaces amounted to leasing the streets; the leases or licenses are **void**, and the public's right cannot be bargained away.\n\n(2) The executive order authorizing the vending area contravened the general law reserving streets for public use.\n\n(3) The petitioner and the public had a legal right, and the officials a **duty arising from public office**, to clear the streets. The officials had had ample time to relocate vendors.\n\nThe mayor and city engineer were ordered to enforce the earlier decision and remove the stalls within 30 days from notice.",
+      "keyDoctrine": "A **public street** is outside the commerce of man and **cannot be leased or licensed** to vendors; officials have a **duty**, enforceable by **mandamus**, to clear it for public use.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html"
     }
   ],
   "questions": [
@@ -1758,6 +1773,210 @@
         "url": "https://lawphil.net/judjuris/juri1987/sep1987/gr_l-61311_1987.html",
         "part": "Ruling (impairment clause)",
         "excerpt": "This power can be activated at any time to change the provisions of the contract, or even abrogate it entirely, for the promotion or protection of the general welfare. Such an act will not militate against the impairment clause, which is subject to and limited by the paramount police power."
+      }
+    },
+    {
+      "id": "q-1840",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "May a city lease or license portions of a public street to market stallholders who pay it fees? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Such leases or licenses are **null and void**.",
+        "legalBasis": "**Dacanay v. Asistio:** a public street is property for **public use**, hence **outside the commerce of man** (Arts. 420 and 424, Civil Code), and may not be the subject of lease or any other contract. The public's right to use the streets **may not be bargained away through contract**.",
+        "application": "When stallholders pay the city fees to occupy portions of a street, the city is in effect leasing the street to them, contrary to law. The interests of a few should not prevail over the good of the greater number.",
+        "conclusion": "The city has no power to make such arrangements.\n\n**Bar trap:** calling the arrangement a mere \"license\" or \"permit.\" Whatever the name, leases or licenses of this kind are void."
+      },
+      "keyPoints": [
+        "Public street: public use, outside commerce of man",
+        "Arts. 420 and 424, Civil Code",
+        "Fees show a lease; leases or licenses void",
+        "Public right cannot be bargained away"
+      ],
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (public streets and leases)",
+        "excerpt": "There is no doubt that the disputed areas from which the private respondents' market stalls are sought to be evicted are public streets, as found by the trial court in Civil Case No. C-12921. A public street is property for public use hence outside the commerce of man (Arts. 420, 424, Civil Code). Being outside the commerce of man, it may not be the subject of lease or other contract … As the stallholders pay fees to the City Government for the right to occupy portions of the public street, the City Government, contrary to law, has been leasing portions of the streets to them. Such leases or licenses are null and void for being contrary to law. The right of the public to use the city streets may not be bargained away through contract. The interests of a few should not prevail over the good of the greater number in the community whose health, peace, safety, good order and general welfare, the respondent city officials are under legal obligation to protect."
+      }
+    },
+    {
+      "id": "q-1841",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "An executive order of a metropolitan mayor authorized a city street to be used as a vending area, and the city issued licenses to stallholders. Can the order justify the stallholders' occupation of the street? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Dacanay v. Asistio:** such an order **contravenes the general law** that reserves city streets and roads for public use. It may not infringe the **vested right of the public** to use the streets for their intended purpose, as **arteries of travel** for vehicles and pedestrians.",
+        "application": "An executive issuance cannot override the general law or take away the public's right, so licenses resting on it give no right to stay.",
+        "conclusion": "The order does not protect the occupation.\n\n**Bar trap:** treating an authorization by a higher local or metropolitan official as enough. It cannot defeat the general law reserving streets for public use."
+      },
+      "keyPoints": [
+        "Contravenes general law",
+        "Public has a vested right to use streets",
+        "Streets are arteries of travel",
+        "Licenses give no right to occupy"
+      ],
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (executive order contrary to general law)",
+        "excerpt": "The Executive Order issued by Acting Mayor Robles authorizing the use of Heroes del '96 Street as a vending area for stallholders who were granted licenses by the city government contravenes the general law that reserves city streets and roads for public use. Mayor Robles' Executive Order may not infringe upon the vested right of the public to use city streets for the purpose they were intended to serve: i.e., as arteries of travel for vehicles and pedestrians."
+      }
+    },
+    {
+      "id": "q-1842",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "A resident of Magiting Street asks the mayor and city engineer to remove vendors' stalls that occupy the public street. A final court decision had already held that the street is for public use. The officials do nothing, explaining that evicting so many vendors would be harsh and relocating them is hard. They have had many months to find other sites. The resident files a petition for mandamus.\n\nWill it prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Mandamus lies to compel the officials to clear the street.",
+        "legalBasis": "**Dacanay v. Asistio:** the petitioner and the general public have a **legal right** to the relief, and the officials have the **corresponding duty, arising from public office**, to clear the city streets and restore them to their public purpose.",
+        "application": "The street is public and was already so declared. The officials' concern for the vendors does not remove their duty, and they have had more than enough time to relocate them.",
+        "conclusion": "The court should order the removal of the stalls.\n\n**Bar trap:** saying the mayor's decision whether to clear the streets is a matter of discretion that mandamus cannot reach. The Court found a clear duty here."
+      },
+      "keyPoints": [
+        "Legal right of petitioner and public",
+        "Duty arising from public office",
+        "Final decision on the street's public character",
+        "Hardship to vendors is no excuse"
+      ],
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion and disposition (mandamus)",
+        "excerpt": "As early as 1989, the public respondents bad started to look for feasible alternative sites for flea markets. They have had more than ample time to relocate the street vendors. … WHEREFORE, it having been established that the petitioner and the general public have a legal right to the relief demanded and that the public respondents have the corresponding duty, arising from public office, to clear the city streets and restore them to their specific public purpose … the respondents City Mayor and City Engineer of Caloocan City or their successors in office are hereby ordered to immediately enforce and implement the decision in Civil Case No. C-1292 declaring that Heroes del '96, V. Gozon, and Gonzales Streets are public streets for public use, and they are ordered to remove or demolish, or cause to be removed or demolished, the market stalls occupying said city streets with utmost dispatch within thirty (30)days from notice of this decision."
+      }
+    },
+    {
+      "id": "q-1843",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "For years the City of Liwanag collected daily fees from vendors whose stalls stand on a public sidewalk. The vendors argue that by accepting the fees, the city leased the spaces to them and may not remove them while they keep paying.\n\nIs their argument correct? Explain, using the Court's treatment of fees paid for street spaces.",
+      "suggestedAnswer": {
+        "answer": "**No.** The supposed lease is **void**, and paying fees gives no right to stay.",
+        "legalBasis": "**Dacanay v. Asistio:** collecting fees for the right to occupy portions of a public street amounted to the city **leasing** the street, **contrary to law**; such leases or licenses are null and void. The public's right to use the streets cannot be bargained away.",
+        "application": "That the city took the money does not make the contract valid. A void arrangement cannot bar the city from restoring public use.",
+        "conclusion": "The vendors may be removed.\n\n**Bar trap:** arguing estoppel or a continuing lease from the city's acceptance of payments."
+      },
+      "keyPoints": [
+        "Fees show an unlawful lease",
+        "Lease void",
+        "Public right cannot be bargained away"
+      ],
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (the fees collected)",
+        "excerpt": "As the stallholders pay fees to the City Government for the right to occupy portions of the public street, the City Government, contrary to law, has been leasing portions of the streets to them. Such leases or licenses are null and void for being contrary to law. The right of the public to use the city streets may not be bargained away through contract."
+      }
+    },
+    {
+      "id": "q-1844",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Why may a public street not be leased?",
+      "choices": {
+        "A": "It is the city's patrimonial property, which only the national government may lease",
+        "B": "It is property for public use and therefore outside the commerce of man",
+        "C": "It may be leased only by an ordinance of the city council",
+        "D": "It may be leased only to residents who pay daily fees"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A public street is property for public use, outside the commerce of man, so it cannot be the subject of lease or other contract. **A** misclassifies it as patrimonial. **C** and **D** assume a lease is possible with the right form or the right lessee.\n\n**Bar trap:** looking for the correct procedure to lease something that cannot be leased at all.",
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (nature of a public street)",
+        "excerpt": "A public street is property for public use hence outside the commerce of man (Arts. 420, 424, Civil Code). Being outside the commerce of man, it may not be the subject of lease or other contract"
+      }
+    },
+    {
+      "id": "q-1845",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "What was the basis for ordering the mayor and city engineer to remove the stalls?",
+      "choices": {
+        "A": "Their contract with the petitioner to keep his street clear",
+        "B": "The Ombudsman's recommendation that they be prosecuted",
+        "C": "A public legal right and the officials' corresponding duty from their office",
+        "D": "Their discretion to choose which streets to keep as flea markets"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The petitioner and the public had a legal right to the relief, and the officials had the corresponding duty, arising from public office, to clear the streets. **A** is not a basis at all. **B** is a separate matter that was not the ground of the mandamus. **D** contradicts the duty the Court found.\n\n**Bar trap:** a pending or recommended criminal charge is not what makes mandamus lie.",
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (remedy against officials)",
+        "excerpt": "WHEREFORE, it having been established that the petitioner and the general public have a legal right to the relief demanded and that the public respondents have the corresponding duty, arising from public office, to clear the city streets and restore them to their specific public purpose"
+      }
+    },
+    {
+      "id": "q-1846",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Which statement reflects the Court's view of the vendors' interest against the public's use of the streets?",
+      "choices": {
+        "A": "The interests of a few should not prevail over the good of the greater number",
+        "B": "The vendors' livelihood outweighs the public's right to use the streets",
+        "C": "The city may keep the flea market so long as it earns revenue",
+        "D": "Long toleration by officials gives the stallholders a right to stay"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court said the interests of a few should not prevail over the good of the greater number whose health, safety and general welfare officials must protect. **B, C and D** let private interest, revenue or tolerance override the public's right.\n\n**Bar trap:** officials' tolerance is not a source of right.",
+      "caseIds": [
+        "case-0202"
+      ],
+      "source": {
+        "caseTitle": "Dacanay v. Asistio",
+        "grNumber": "G.R. No. 93654",
+        "url": "https://lawphil.net/judjuris/juri1992/may1992/gr_93654_1992.html",
+        "part": "Opinion (balancing interests)",
+        "excerpt": "The interests of a few should not prevail over the good of the greater number in the community whose health, peace, safety, good order and general welfare, the respondent city officials are under legal obligation to protect."
       }
     }
   ]
