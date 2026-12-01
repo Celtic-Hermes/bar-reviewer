@@ -1351,6 +1351,21 @@
       "ruling": "The petition was **partly granted**. The nearly two years his rival served were an **involuntary interruption**: Abundo had no title or right to the office until his protest succeeded, so he did **not fully serve** the 2004-2007 term. Aldovino did not apply. He was **eligible** in 2010 and ordered **reinstated**. The decision summarizes the rules on interruption from earlier cases.",
       "keyDoctrine": "A protestant who wins and serves only part of a term has an interrupted term that does not count toward the three-term limit.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html"
+    },
+    {
+      "id": "case-0284",
+      "status": "draft",
+      "name": "Albania v. Commission on Elections",
+      "grNumber": "G.R. No. 226792",
+      "year": 2017,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Edgardo Tallado lost the 2007 count for governor of Camarines Norte but won a petition to correct a manifest error and served only from March to June 2010. He won in 2010 and 2013. In 2015 he filed to run again. A voter petitioned to disqualify him for the three-term limit and for a one-year Ombudsman suspension. The Commission treated the petition as one to cancel his certificate, found it late, and also ruled he had not fully served three terms.",
+      "issue": "Were the grounds proper for disqualification, was the petition timely, and did Tallado violate the three-term limit?",
+      "ruling": "The petition was **denied**. Neither ground was a ground for disqualification; the term-limit claim belongs to a **Section 78** petition, filed **late**; suspension is not removal. On the merits, he did **not** fully serve the 2007-2010 term (following Abundo), so running in 2016 did not violate the limit.",
+      "keyDoctrine": "A three-term limit violation is raised by a petition to deny due course or cancel the certificate within the Section 78 period; serving only part of a term after winning a correction petition does not count as a full term.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html"
     }
   ],
   "questions": [
@@ -19582,6 +19597,207 @@
         "url": "https://lawphil.net/judjuris/juri2013/jan2013/gr_201716_2013.html",
         "part": "Relief",
         "excerpt": "Petitioner Abelardo Abundo, Sr. is DECLARED ELIGIBLE for the position of Mayor of Viga, Catanduanes to which he was duly elected in the May 2010 elections and is accordingly ordered IMMEDIATELY REINSTATED to said position. Withal, Emeterio M. Tarin and Cesar O. Cervantes are ordered to immediately vacate the positions of Mayor and Vice-Mayor of Viga, Catanduanes, respectively, and shall revert to their original positions of Vice-Mayor and First Councilor, respectively, upon receipt of this Decision."
+      }
+    },
+    {
+      "id": "q-2414",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Is a violation of the **three-term limit** a ground for a **petition for disqualification** or for a petition to **deny due course to or cancel** a certificate of candidacy? What follows for the **filing period**?",
+      "suggestedAnswer": {
+        "answer": "It is an **ineligibility**, a proper ground for a petition under **Section 78** (deny due course or cancel), not for disqualification; it must be filed within **25 days** from the filing of the certificate of candidacy.",
+        "legalBasis": "**Albania v. COMELEC:** the grounds for disqualification are those in Sections 12 and 68 of the Omnibus Election Code and Section 40 of the Local Government Code, which do not include the term limit; being **eligible** means having the qualifications and no ineligibilities.",
+        "application": "The petition was filed after the 25-day period.",
+        "conclusion": "It was dismissed as late.\n\n**Bar trap:** using the later disqualification period (up to proclamation) for a term-limit challenge."
+      },
+      "keyPoints": [
+        "Term limit: ineligibility",
+        "Section 78 petition",
+        "25 days from CoC filing"
+      ],
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Grounds for disqualification versus cancellation",
+        "excerpt": "While the alleged violation of the three-term limit rule is not a ground for a petition for disqualification, however, the COMELEC Second Division found that it is an ineligibility which is a proper ground for a petition to deny due course to or to cancel a Certificate of Candidacy under Section 78 of the OEC, hence considered the petition as such."
+      }
+    },
+    {
+      "id": "q-2415",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A rival seeks to disqualify a governor because the Ombudsman **suspended** the governor for **one year** in an administrative case. Is suspension a ground for disqualification? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Section 40(b) disqualifies those **removed** from office in an administrative case; **suspension** is not removal.",
+        "legalBasis": "**Albania v. COMELEC:** under Section 66(b) of the Local Government Code, the penalty of suspension is **not a bar** to candidacy so long as the official is qualified.",
+        "application": "The penalty imposed was only suspension.",
+        "conclusion": "It is not a ground.\n\n**Bar trap:** treating a long suspension as equivalent to removal."
+      },
+      "keyPoints": [
+        "40(b): removal only",
+        "Suspension no bar (66(b))",
+        "Still must be qualified"
+      ],
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Suspension and disqualification",
+        "excerpt": "Respondent's suspension from office is indeed not a ground for a petition for disqualification as Section 40 (b) clearly speaks of removal from office as a result of an administrative offense that would disqualify a candidate from running for any elective local position. In fact, the penalty of suspension cannot be a bar to the candidacy of the respondent so suspended as long as he meets the qualifications for the office as provided under Section 66(b) of R.A. No. 7160, to wit: SEC. 66. Form and Notice of Decision. - x x x (b) The penalty of suspension shall not exceed the unexpired term of the respondent or a period of six (6) months for every administrative offense, nor shall said penalty be a bar to the candidacy of the respondent so suspended as long as he meets the qualifications for the office."
+      }
+    },
+    {
+      "id": "q-2416",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana lost the canvass for governor, **won** a petition to correct a manifest error, and served only the **last three months** of that term. She then won two more terms. May she run again? Explain, as in this case.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The first term was **not fully served**, so she was **not** a three-term incumbent.",
+        "legalBasis": "**Albania v. COMELEC:** following **Abundo**, the time out of office **involuntarily interrupted** her continuity; both being elected and fully serving three consecutive terms are required.",
+        "application": "Her short service after winning does not make a full term.",
+        "conclusion": "She may run.\n\n**Bar trap:** counting the first term because she was ultimately declared elected for it."
+      },
+      "keyPoints": [
+        "Abundo applied",
+        "Time out of office interrupts",
+        "Not fully served first term"
+      ],
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Winning a correction petition mid-term",
+        "excerpt": "In this case, while respondent ran as Governor of Camarines Norte in the 2007 elections, he did not win as such. It was only after he filed la petition for correction of manifest error that he was proclaimed as the duly-elected Governor. He assumed the post and served the unexpired term of his opponent from March 22, 2010 until June 30, 2010. Consequently, he did not hold the office for the full term of three years to which he was supposedly entitled to. Thus, such period of time that respondent served as Governor did not constitute a complete and full service of his term. The period when he was out of office involuntarily interrupted the continuity of his service as Governor. As he had not fully served the 2007-2010 term, and had not been elected for three consecutive terms as Governor, there was no violation of the three-term limit rule when he ran again in the 2016 elections."
+      }
+    },
+    {
+      "id": "q-2417",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben's rival files a pleading **captioned** as a petition for **disqualification** but alleging only a **three-term limit** violation. How should the Commission classify it, and why may it do so?",
+      "suggestedAnswer": {
+        "answer": "As a **Section 78** petition to deny due course or cancel; the Commission may determine a petition's **true nature** from its **averments**, not its **title**.",
+        "legalBasis": "**Albania v. COMELEC:** this follows from the Commission's broad powers over elections and its own rules of procedure.",
+        "application": "The ground alleged decides the remedy.",
+        "conclusion": "Ben's petition is judged as a Section 78 case, with its period.\n\n**Bar trap:** letting the caption choose a longer filing period."
+      },
+      "keyPoints": [
+        "Averments control, not caption",
+        "COMELEC may determine nature",
+        "Section 78 period applies"
+      ],
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Nature of the petition",
+        "excerpt": "The Constitution has vested in the COMELEC broad powers, involving not only the enforcement and administration of all laws and regulations relative to the conduct of elections, but also the resolution and determination of election controversies. It also granted the COMELEC the power and authority to promulgate its rules of procedure, with the primary objective of ensuring the expeditious disposition of election cases. Concomitant to such powers is the authority of the COMELEC to determine the true nature of the cases filed before it. Thus, it examines the allegations of every pleading filed, obviously aware that in determining the nature of the complaint or petition, its averments, rather than its title/caption, are the proper· gauges."
+      }
+    },
+    {
+      "id": "q-2418",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What must be shown for a Rule 64 petition against a Commission resolution to **prosper**?",
+      "choices": {
+        "A": "That the Court would have weighed the evidence in another way",
+        "B": "Grave abuse of discretion amounting to lack of jurisdiction",
+        "C": "That the Commission was divided in voting on the resolution",
+        "D": "That the petitioner had a better candidate for the office"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Without **grave abuse of discretion**, a Rule 64 petition will not prosper. A, C and D are not the test.\n\n**Bar trap:** treating the petition as an ordinary appeal.",
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Standard of review",
+        "excerpt": "In a petition for certiorari under Rule 64, in relation to Rule 65 of the Rules of Court, the primordial issue to be resolved is whether the respondent tribunal committed grave abuse of discretion amounting to lack or excess ofjurisdiction in issuing the assailed resolution. The term \"grave abuse of discretion\" is defined as a capricious and whimsical exercise of judgment so patent and gross as to amount to an evasion of a positive duty or a virtual refusal to perform a duty enjoined by law, as where the power is exercised in an arbitrary and despotic manner because of passion or hostility. Grave abuse of discretion arises when a court or tribunal violates the Constitution, the law or .existing jurisprudence. and as a matter of policy, this Court will not interfere with the resolutions of the Comelec unless it is shown that it had committed grave abuse of discretion. Thus, in the absence of grave abuse of discretion, a Rule 64 petition will not prosper."
+      }
+    },
+    {
+      "id": "q-2419",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What does **\"eligible\"** mean in Section 74 of the Omnibus Election Code, according to the decision?",
+      "choices": {
+        "A": "Having the right to run, with all qualifications and no ineligibility",
+        "B": "Having won at least one earlier election to the same public office",
+        "C": "Having been nominated by a registered political party for the post",
+        "D": "Having paid the filing fee and filed the certificate on time"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It means having the **right to run**, with **all the qualifications and none of the ineligibilities**. B, C and D are not its meaning.\n\n**Bar trap:** reading eligibility as only formal requirements.",
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Meaning of eligible",
+        "excerpt": "The word \"eligible\" in Section 74 means having the right to run for elective public office, that is, having all the qualifications and none of the ineligibilities to run for the public office."
+      }
+    },
+    {
+      "id": "q-2420",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did the Court resolve the challenge to the governor's 2016 candidacy?",
+      "choices": {
+        "A": "It denied the petition and affirmed the Commission en banc",
+        "B": "It granted it and disqualified the governor from the office",
+        "C": "It granted it and proclaimed the second placer as governor",
+        "D": "It remanded it so the Commission could hear new evidence"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition was **denied** and the en banc resolution **affirmed**. B, C and D did not happen.\n\n**Bar trap:** assuming a late petition still removes the official.",
+      "caseIds": [
+        "case-0284"
+      ],
+      "source": {
+        "caseTitle": "Albania v. Commission on Elections",
+        "grNumber": "G.R. No. 226792",
+        "url": "https://lawphil.net/judjuris/juri2017/jun2017/gr_226792_2017.html",
+        "part": "Result",
+        "excerpt": "WHEREFORE, the petition is DENIED. The Resolution dated August 24, 2016 of the Commission on Elections En Banc is hereby AFFIRMED."
       }
     }
   ]
