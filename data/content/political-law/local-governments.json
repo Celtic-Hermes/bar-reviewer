@@ -1381,6 +1381,21 @@
       "ruling": "The petition was **denied** and the Commission **affirmed**. The law only **renamed** the district, which was essentially the same one that had elected him, so he had served the **same post** for more than three consecutive terms. The limit is applied **strictly**, and equal representation is unaffected.",
       "keyDoctrine": "A mere renaming of a district, essentially keeping the same constituency, does not create a new post for the three-term limit.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html"
+    },
+    {
+      "id": "case-0286",
+      "status": "draft",
+      "name": "Tallado v. Commission on Elections",
+      "grNumber": "G.R. No. 246679",
+      "year": 2019,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Edgardo Tallado was elected governor of Camarines Norte in 2010, 2013 and 2016. In his third term, the Ombudsman twice ordered him dismissed; the orders were implemented while on appeal (November-December 2016 and March-September 2018), and the vice governor took office as governor. The Court of Appeals later lifted or modified the penalties. When Tallado ran in 2019, the Commission on Elections cancelled his certificate for the three-term limit. He won and was proclaimed.",
+      "issue": "Did the executed Ombudsman dismissals, though appealed, interrupt Tallado's third term?",
+      "ruling": "The petition was **granted**, and the cancellation petitions were **dismissed**. The executed dismissals made him **lose title**, an **involuntary interruption**, with a permanent vacancy; their later modification and brevity did not matter, so he had not fully served three terms and was eligible in 2019. Several Justices dissented. A **March 2, 2021 Resolution denied reconsideration**, again with dissents.",
+      "keyDoctrine": "An executed dismissal, even while appealed, takes away title to the office and interrupts the term for the three-term limit, unlike preventive suspension.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html"
     }
   ],
   "questions": [
@@ -20014,6 +20029,207 @@
         "url": "https://lawphil.net/judjuris/juri2014/jul2014/gr_207851_2014.html",
         "part": "Vote on term-limit alternatives",
         "excerpt": "With 17 votes in favor of Alternative No. 1 and 26 in favor of Alternative No. 2, the Chair declared Alternative No. 2 approved by the Body."
+      }
+    },
+    {
+      "id": "q-2428",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "An elective governor in the **third** consecutive term was twice **dismissed** by the **Ombudsman**; the orders were carried out although **appealed**, and the vice governor took over. The penalty was later reduced. Was the third term **interrupted**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Executing the dismissal made the governor **lose title** to the office, an **involuntary interruption**, so he did **not fully serve** the term.",
+        "legalBasis": "**Tallado v. COMELEC:** the Ombudsman's decisions are **immediately executory** despite appeal; the vice governor took oath as **Governor** and exercised the office. Non-finality did not make the loss of title any less, and the appeal results could not undo what had been implemented. The length of the interruption was immaterial.",
+        "application": "He ceased to exercise any power during the periods of dismissal.",
+        "conclusion": "The term does not count.\n\n**Bar trap:** equating a dismissal under appeal with **preventive suspension**."
+      },
+      "keyPoints": [
+        "Dismissal executed despite appeal",
+        "Loss of title: interruption",
+        "Later modification does not undo it"
+      ],
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Ombudsman dismissal and loss of title",
+        "excerpt": "Moreover, it should be pointed out that the decisions directing the dismissal of the petitioner included no indication of the petitioner being thereby placed under any type of suspension. In fact, the decisions did not state any conditions whatsoever. As such, he was dismissed for all intents and purposes of the law in the periods that he was dismissed from office even if he had appealed. In that status, he ceased to hold the title to the office in the fullest sense."
+      }
+    },
+    {
+      "id": "q-2429",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Why did the Court hold that the dismissal produced a **permanent** vacancy under **Section 44** of the Local Government Code, rather than a **temporary** one under **Section 46**?",
+      "suggestedAnswer": {
+        "answer": "Because **removal from office** is a listed cause of permanent vacancy, and the dismissals **divested title**; the causes of temporary vacancy (leave, travel abroad, suspension) share a **definite term to be re-assumed**, which a dismissed official lacks.",
+        "legalBasis": "**Tallado v. COMELEC:** the Interior department's later citing of Section 46 was **irrelevant**, since it only implements and cannot characterize the dismissal.",
+        "application": "The Ombudsman's directive was removal.",
+        "conclusion": "A permanent vacancy ensued.\n\n**Bar trap:** relying on what the implementing department cited."
+      },
+      "keyPoints": [
+        "Section 44 lists removal",
+        "Section 46 causes allow return",
+        "Implementor's view irrelevant"
+      ],
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Permanent versus temporary vacancy",
+        "excerpt": "Under Section 44 of the LGC, a permanent vacancy arises whenever an elective local official fills a higher vacant office, or refuses to assume office, or fails to qualify, or dies, or is removed from office, or voluntarily resigns, or is otherwise permanently incapacitated to discharge the functions of his office. In contrast, Section 46 of the LGC enumerates as resulting in a temporary vacancy in the office of the local chief executive leave of absence, travel abroad, and suspension from office. Although Section 46 of the LGC specifically states that the causes of a temporary vacancy are not limited to such circumstances, what is evident is that the enumeration therein share something in common, which is that there is a definite term to be re-assumed. However, the petitioner's dismissals, even if still not final, were not akin to the instances enumerated in Section 46 of the LGC because the loss of his title to the office denied to him the expectancy to re-assume his term."
+      }
+    },
+    {
+      "id": "q-2430",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben, an elective mayor, was dismissed and won on appeal a lesser penalty. A rule says a respondent who wins is **considered under preventive suspension**. A rival says Ben's term was therefore **not** interrupted. How did Tallado treat this characterization for **dismissal**?",
+      "suggestedAnswer": {
+        "answer": "It was called **absurd and illogical** as to dismissal, and it did **not change** that the official had actually been **ousted**; the term was interrupted.",
+        "legalBasis": "**Tallado v. COMELEC:** during the dismissal another person held title and exercised the office; **Latasa** speaks of a rest period during which the official steps down and ceases to exercise power.",
+        "application": "The fiction cannot erase what happened to Ben's title.",
+        "conclusion": "His term was interrupted.\n\n**Bar trap:** applying **Aldovino's** preventive suspension rule to an actual removal."
+      },
+      "keyPoints": [
+        "Clause illogical for dismissal",
+        "Actual ouster matters",
+        "Rest period occurred"
+      ],
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "OMB preventive-suspension clause",
+        "excerpt": "The provision of the OMB's Rules allowing the petitioner to re­-assume on the basis of the interim being considered as a period of preventive suspension after his appeals resulted in the imposition of lesser penalties did not alter the reality that he had actually been ousted from office. In other words, there was still an interruption of the term of office."
+      }
+    },
+    {
+      "id": "q-2431",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Distinguish, as the decision did, an **interruption of term** from a **failure to render service**, with an example of each.",
+      "suggestedAnswer": {
+        "answer": "An **interruption** is **involuntary loss of title** (for example, removal by an executed dismissal, or succession by operation of law). **Failure to render service** happens while the official **keeps title** but cannot exercise functions (for example, **preventive suspension**).",
+        "legalBasis": "**Tallado v. COMELEC**, quoting **Aldovino** and following **Abundo's** summary.",
+        "application": "Only the first breaks the count.",
+        "conclusion": "Different effects on the term limit.\n\n**Bar trap:** treating every absence from the office as an interruption, or none."
+      },
+      "keyPoints": [
+        "Interruption: loss of title",
+        "Failure of service: title kept",
+        "Examples of each"
+      ],
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Interruption concept (compare)",
+        "excerpt": "An interruption occurs when the term is broken because the office holder lost the right to hold on to his office, and cannot be equated with the failure to render service. The latter occurs during an office holder's term when he retains title to the office but cannot exercise his functions for reasons established by law. Of course, the \"failure to serve\" cannot be used once the right to office is lost; without the right to hold office or to serve, then no service can be rendered so that none is really lost."
+      }
+    },
+    {
+      "id": "q-2432",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "What happened to the **motions for reconsideration** against this Decision? (A resolution of **March 2, 2021** in the same case.)",
+      "choices": {
+        "A": "They were denied by a majority, with several Justices dissenting",
+        "B": "They were granted, and the governor was ordered to vacate",
+        "C": "They were referred to a division for new oral arguments",
+        "D": "They were never resolved because the term had expired"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The March 2, 2021 Resolution **denied** all motions; several Justices **dissented** and maintained their votes. B, C and D did not happen.\n\n**Bar trap:** assuming no later ruling exists. Always check for reconsideration.",
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Reconsideration",
+        "excerpt": "WHEREFORE, the Court GRANTS the petition for certiorari; ANNULS and SETS ASIDE the resolution issued on March 29, 2019 by the Commission on Elections First Division and the resolution issued on May 9, 2019 by the Commission on Elections En Banc in SPA No. 18-041 (DC) and SPA No. 18-137 (DC); DISMISSES the consolidated petitions in SPA No. 18-041 (DC) and SPA No. 18-137 (DC) for the cancellation of petitioner Edgardo A. Tallado's Certificate of Candidacy for the position of Provincial Governor of Camarines Norte in the 2019 Local Elections; DECLARES this decision immediately executory"
+      }
+    },
+    {
+      "id": "q-2433",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Did the **brevity** of the periods of dismissal prevent them from interrupting the term?",
+      "choices": {
+        "A": "Yes, since only a loss lasting over six months interrupts a term",
+        "B": "No, since an involuntary loss of title of any length interrupts it",
+        "C": "Yes, since the interrupted time must cover most of the term",
+        "D": "No, but only because the vice governor served for a full year"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court adopted that it does **not matter** that the loss was brief; involuntary loss of title **however short** interrupts. A, C and D add requirements.\n\n**Bar trap:** requiring a minimum duration.",
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Duration of interruption",
+        "excerpt": "The length of time of the involuntary interruption of the term of office was also immaterial. The Court adopts with approval the following excerpt from the dissent of COMELEC Commissioner Parreño, which dealt with such issue, viz.: It matters not that the duration of such loss of title to office appears to be brief and short. In fact, in Aldovino, it was held that the elective official must have involuntarily left his office for a length of time, however short, for an effective interruption to occur, thus: From all the above, we conclude that the interruption of a term exempting an elective official from the three-term limit rule is one that involves no less than the involuntary loss of title to office. The elective official must have involuntarily left his office for a length of time, however short, for an effective interruption to occur."
+      }
+    },
+    {
+      "id": "q-2434",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Which requisite of the three-term limit did the Court find **missing** for the governor?",
+      "choices": {
+        "A": "He had not been elected for three consecutive terms to the same post",
+        "B": "He had not fully served the third consecutive term as governor",
+        "C": "He had not been proclaimed by the board after the 2016 election",
+        "D": "He had not taken his oath of office for the third term as governor"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** He **had** been elected three times, but his dismissals prevented him from **fully serving** the third term. A, C and D are not what the Court found.\n\n**Bar trap:** denying he was elected.",
+      "caseIds": [
+        "case-0286"
+      ],
+      "source": {
+        "caseTitle": "Tallado v. Commission on Elections",
+        "grNumber": "G.R. No. 246679",
+        "url": "https://lawphil.net/judjuris/juri2019/sep2019/gr_246679_2019.html",
+        "part": "Two requisites applied",
+        "excerpt": "The first requisite for the application of the three-term limit rule is present inasmuch as the petitioner was elected as Governor of Camarines Norte for three consecutive terms, specifically in the 2010, 2013 and 2016 elections. But the second requisite was not satisfied because his intervening dismissals from the service truly prevented him from fully serving the third consecutive term."
       }
     }
   ]
