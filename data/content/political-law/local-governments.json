@@ -256,6 +256,21 @@
       "ruling": "**No. The orders were proper.**\n\nThe record disproved the lack of funds and showed appropriated funds, with a board resolution authorizing payment. The officials **sat on** the resolution and took no step to obtain the Auditor General's approval, which the claimant got. The claim rested on a final judgment. The officials in charge of disbursing provincial funds could not claim to be strangers, and their **willful disobedience** justified the orders of arrest.",
       "keyDoctrine": "Where funds are **appropriated** and the claim is established by final judgment, the officials who **disburse public funds** may be ordered to deposit payment and may be **arrested for willful disobedience**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1960/may1960/gr_l-14619_1960.html"
+    },
+    {
+      "id": "case-0211",
+      "status": "draft",
+      "name": "Municipality of Paoay v. Manaois",
+      "grNumber": "G.R. No. L-3485",
+      "year": 1950,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "facts": "**Teodoro Manaois** won the bid to lease fishery lots in the municipal waters of **Paoay, Ilocos Norte**, and paid the rent, but the former lessee kept him out. He sued the town and obtained a final judgment in 1940. On execution the sheriff levied on rent paid by another fishery lessee that was in the municipal treasury and attached about forty **fishery lots** leased to others. The town's motion to dissolve the attachment was denied, and it filed a petition for certiorari.",
+      "issue": "Are the town's fishery lots, and the rental income from them, subject to execution?",
+      "ruling": "**The order was reversed as to the fishery lots and affirmed in all other respects.**\n\n(1) Public-use property and public revenues are exempt; patrimonial property and its income are not.\n\n(2) The **fishery lots**, meaning the town's usufruct over State-owned municipal waters under a legislative grant, were **not** subject to execution.\n\n(3) The **rental income** was subject to execution, including the money in the treasury and rents still due, because it came from a business for profit and was not indispensable to government, unlike taxes and fees.\n\nThe Court added that the power to sue and be sued carries execution and attachment against non-exempt municipal property, and it would not condone repudiation of just obligations. (Later cases, such as Hagonoy v. Dumdum (2010), stress that execution against public property needs an appropriation.)",
+      "keyDoctrine": "Public-use property, public revenues and a town's **legislative usufruct over municipal waters** are **exempt from execution**, but income from its **proprietary business**, like fishery rentals, may be **levied**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html"
     }
   ],
   "questions": [
@@ -3723,6 +3738,211 @@
         "url": "https://lawphil.net/judjuris/juri1960/may1960/gr_l-14619_1960.html",
         "part": "Opinion (who got the approval)",
         "excerpt": "Knowing because they had always alleged in the hearing in the court below before the order of arrest of the Provincial Treasurer was issued on October 30, 1958, and before the order to deposit directed to the Assistant Provincial Treasurer was issued on November 3, 1958, that payment out of current appropriations need the approval of the Auditor General, petitioners did not take any step to get such approval (despite the Resolution of the Board to pay such claim). They sat on the Board Resolution. It was claimant who procured the Auditor General's approval on November 5, 1958."
+      }
+    },
+    {
+      "id": "q-1903",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Which property and funds of a municipality are exempt from execution, and which may be levied upon? State the reason for the exemption.",
+      "suggestedAnswer": {
+        "answer": "**Exempt:** property held for **public use** and **public revenues** meant for municipal expenses, such as taxes. **Leviable:** **patrimonial** property held in a **proprietary** capacity, and municipal funds derived from such property.",
+        "legalBasis": "**Municipality of Paoay v. Manaois,** following **Viuda de Tan Toco**: public-use property and public revenues are **held in trust for the people** for the purposes for which municipal corporations are created; execution would impede, defeat or destroy those purposes.",
+        "application": "So classify the property or fund first; then decide whether execution can reach it.",
+        "conclusion": "Public use and public revenue are protected; patrimonial assets are not.\n\n**Bar trap:** treating everything a municipality receives as exempt public revenue."
+      },
+      "keyPoints": [
+        "Public-use property exempt",
+        "Public revenues such as taxes exempt",
+        "Patrimonial property and its income leviable",
+        "Reason: held in trust for public purposes"
+      ],
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (public and patrimonial property in execution)",
+        "excerpt": "There can be no question that properties for public use held by municipal corporation are not subject to levy and execution. The authorities are unanimous on this point. This Court in the case of Viuda de Tantoco vs. Municipal Council of Iloilo (49 Phil., 52) after citing Manresa, the works of McQuillin and Dillon on Municipal Corporations, and Corpus Juris, held that properties for public use like trucks used for sprinkling the streets, police patrol wagons, police stations, public markets, together with the land on which they stand are exempt from execution. Even public revenues of municipal corporations destined for the expenses of the municipality are also exempt from the execution. The reason behind this exemption extended to properties for public use, and public municipal revenues is that they are held in trust for the people, intended and used for the accomplishment of the purposes for which municipal corporations are created, and that to subject said properties and public funds to execution would materially impede, even defeat and in some instances destroy said purpose. … Property however, which is patrimonial and which is held by municipality in its proprietary capacity is treated by great weight of authority as the private asset of the town and may be levied upon and sold under an ordinary execution."
+      }
+    },
+    {
+      "id": "q-1904",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "A town leases fishing lots in its **municipal waters** to the highest bidders, under a legislative grant allowing it to grant fishery privileges for profit. A judgment creditor levies on **the lots themselves**.\n\nIs the levy valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The lots, meaning the town's **right of fishery or usufruct** over municipal waters, are **not subject to execution**.",
+        "legalBasis": "**Paoay v. Manaois:** the waters are **property of the State**; the town holds only a usufruct based on a more or less **temporary legislative grant** that the Legislature may repeal or modify. If the right were sold, the buyer would step into the town's place, conducting public bidding over State waters for private gain, and the town would lose a source of income the law gave it.",
+        "application": "The town does not own the right permanently or absolutely, so it cannot lose it through execution.",
+        "conclusion": "The attachment on the lots is void.\n\n**Bar trap:** equating a business-like activity with ownership of an attachable asset."
+      },
+      "keyPoints": [
+        "Waters belong to the State",
+        "Town holds only a legislative usufruct",
+        "Sale would put a private person in the town's place",
+        "Not subject to execution"
+      ],
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (the fishery lots)",
+        "excerpt": "In the first place, it is not a usufruct based on or derived from an inherent right of the town. It is based merely on a grant, more or less temporary, made by the Legislature. Take the right of fishery over the sea or marine waters bordering a certain municipality. These marine waters are ordinarily for public use, open to navigation and fishing by the people. The Legislature thru section 2321 of the Administrative Code, as already stated, saw fit to grant the usufruct of said marine waters for fishery purpose, to the towns bordering said waters. Said towns have no visited right over said marine waters. The Legislature, for reasons it may deem valid or as a matter of public policy, may at any time, repeal or modify said section 2321 … All this only goes to prove that the municipality of Paoay is not holding this usufruct or right of fishery in a permanent or absolute manner so as to enable it to dispose of it or to allow it to be taken away from it as its property through execution. … Because of all this, we hold that the right or usufruct of the town of Paoay over its municipal waters, particularly, the forty odd fishery lots included in the attachment by the Sheriff, is not subject to execution."
+      }
+    },
+    {
+      "id": "q-1905",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "The same creditor garnishes the **rent** already paid into the municipal treasury by a lessee of one fishing lot, and rents still due from the other lessees. The town says all its income is exempt public money.\n\nIs the garnishment valid? Distinguish this income from taxes and market fees.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The rental income **may** be attached or garnished.",
+        "legalBasis": "**Paoay v. Manaois:** taxes, licenses and market fees are imposed by law and meant primarily for **governmental functions**, and budgets rest on them. Fishery rentals are **uncertain** in amount, **not indispensable** to government (many towns have no municipal waters yet function), and come from what is a **business** the law lets towns engage in **for profit**. A town in business should pay obligations connected with it from its income.",
+        "application": "The rentals are the fruit of a side business, not essential public revenue, and the judgment arose from that business.",
+        "conclusion": "Garnishment of the rentals is valid even though the lots themselves cannot be sold.\n\n**Bar trap:** assuming that because the lots are protected, the income from them is protected too."
+      },
+      "keyPoints": [
+        "Rentals are leviable",
+        "Differ from taxes and fees: uncertain, not indispensable",
+        "Business for profit",
+        "Lots themselves still exempt"
+      ],
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (rental income from the fishery lots)",
+        "excerpt": "But we hold that the revenue or income coming from the renting of these fishery lots is certainly subject to execution. … Not so with the income derived form fisheries. In the first place, the usufruct over municipal waters was granted by the Legislature merely to help or bolster up the economy of municipal government. There are many towns in the Philippines, specially in the interior, which do not have municipal waters for fishery purpose and yet without much source of revenue, they can function, which goes to prove that this kind of revenue is not indispensable for the performance of governmental functions. In the second place, the amount of this income is far from definite or fixed. It depends upon the amounts which prospective bidders or lessees are willing to pay. If fishing on these marine water, lakes and rivers in the municipality is good, the bids would be high and the income would be substantial. If the fish in these waters is depleted or, if for some reasons or another, fishing is not profitable, then the income would be greatly reduced. In other words, to many municipalities engaged in this business of letting out municipal waters for fishing purposes, it is a sort of sideline, so that even for fishing purposes, it is sort of sideline, so that even without it the municipality may still continue functioning and perform its essential duties as such municipal corporations. … We call this activity of municipalities in renting municipal waters for fishing purposes as a business for the reasons that the law itself (Sec. 2321, Administrative Code already mentioned and quoted) allowed said municipalities to engage in it for profit. And it is but just that a town so engaged should pay and liquidate obligations contracted in connection with said fishing business, with the income derived therefrom."
+      }
+    },
+    {
+      "id": "q-1906",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Beyond the fishery lots, what did the Court say the statutory power of municipal corporations to **sue and be sued** carries with it, and what limits did it recognize?",
+      "suggestedAnswer": {
+        "answer": "It naturally carries **all the remedies and court processes**, including **execution and attachment**, but **not** against property held for **public use** or **public revenues** such as taxes.",
+        "legalBasis": "**Paoay v. Manaois** (Sec. 2165, Revised Administrative Code): other municipal property **not held for public use**, including funds **not essential** to public functions, may be levied and sold to satisfy valid claims. Courts cannot condone repudiation of just municipal obligations.",
+        "application": "The line is drawn by the public character of the asset. (Later cases, such as Municipality of Hagonoy v. Dumdum, stress that public property cannot be executed upon without an appropriation.)",
+        "conclusion": "The power to be sued has real consequences, within these limits.\n\n**Bar trap:** reading the exemption so broadly that a judgment against a town could never be enforced."
+      },
+      "keyPoints": [
+        "Carries execution and attachment",
+        "Public-use property and taxes protected",
+        "Non-public-use property and non-essential funds leviable",
+        "No repudiation of just obligations"
+      ],
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (the power to sue and be sued)",
+        "excerpt": "Municipal corporations are authorized by law to sue and be sued. (Sec. 2165, Rev. Adm. Code). This authority naturally carries with it all the remedies and court processes, including writs of execution and attachment against municipal corporations. While we are willing and ready to protect properties of municipalities held for public use, as well as public revenues such as taxes, from execution, we believe that other properties of such municipalities not held for public use, including funds which are not essential to the performance of their public functions, may be levied upon and sold to satisfy valid claims against said municipalities."
+      }
+    },
+    {
+      "id": "q-1907",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "How did the Court distinguish revenue such as **market fees** from the fishery rentals?",
+      "choices": {
+        "A": "Market fees are uncertain, while fishery rentals are fixed",
+        "B": "Market fees are fixed revenues on which budgets rely",
+        "C": "Market fees come from a business the town runs for profit",
+        "D": "Market fees belong to the province and not to the town"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Taxes, licenses and market fees are provided by law for governmental functions and are fixed and definite enough that appropriations are based on them. **A** reverses the contrast. **C** describes the fishery business. **D** is wrong; only real estate taxes were noted as partly going to the province.\n\n**Bar trap:** not all money a town earns is of the same kind.",
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (market fees)",
+        "excerpt": "It may be profitable, if not necessary, to distinguish this kind of revenue from that derived from taxes, municipal licenses and market fees are provided for and imposed by the law, they are intended primarily and exclusively for the purpose of financing the governmental activities and functions of municipal corporations. In fact, the real estate taxes collected by a municipality do not all go to it. A portion thereof goes to the province, in the proportion provided for by law. For the same reason, municipal markets are established not only to provide a place where the people may sell and buy commodities but also to provide public revenues for the municipality. To many towns, market fees constitute the bulk of their assets and incomes. These revenues are fixed and definite, so much so that the annual appropriations for the expenses of the municipalities are based on these revenues."
+      }
+    },
+    {
+      "id": "q-1908",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "What happened to the attachment of the P1,712.01 in the municipal treasury, representing a lessee's rent?",
+      "choices": {
+        "A": "It was upheld as a proper subject of levy",
+        "B": "It was dissolved as exempt public revenue",
+        "C": "It was dissolved because the lots could not be sold",
+        "D": "It was held until the Legislature appropriated it"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The money was a proper subject of levy, and the attachment was valid. **B** and **C** confuse the income with the lots. **D** was not ordered.\n\n**Bar trap:** the order was reversed only as to the fishery lots.",
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (disposition)",
+        "excerpt": "However, the amount of P1,712.01 in the municipal treasury of Paoay representing the rental paid by Demetrio Tabije on fishery lots let out by the municipality of Paoay is a proper subject of levy, and the attachment made thereon by the Sheriff is valid."
+      }
+    },
+    {
+      "id": "q-1909",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "What example did the Court give of municipal property held in a proprietary capacity that is subject to execution?",
+      "choices": {
+        "A": "Police stations and their lots",
+        "B": "Trucks used for sprinkling streets",
+        "C": "Taxes collected for municipal expenses",
+        "D": "Shares of stock held by the municipal corporation"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Shares of stock held by municipal corporations were given as subject to execution, and with more reason their dividends or interest. **A** and **B** are public-use property; **C** is public revenue.\n\n**Bar trap:** the examples in Tan Toco are exempt ones.",
+      "caseIds": [
+        "case-0211"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Paoay v. Manaois",
+        "grNumber": "G.R. No. L-3485",
+        "url": "https://lawphil.net/judjuris/juri1950/jun1950/gr_l-3485_1950.html",
+        "part": "Opinion (patrimonial funds)",
+        "excerpt": "The same rule applies to municipal funds derived from patrimonial properties, for instance, it has been held that shares of stocks held by municipal corporations are subject to execution."
       }
     }
   ]
