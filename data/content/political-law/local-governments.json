@@ -361,6 +361,21 @@
       "ruling": "**Petition dismissed.**\n\n(1) Courts do not interfere with the Ombudsman's probable cause determinations except for grave abuse or listed exceptions; certiorari does not review facts, and the findings had substantial evidence. **Undue injury** under Sec. 3(e) means actual damage proved by evidence, which was not shown.\n\n(2) The Local Government Code requires **prior authorization**, **not ratification**. Resolution No. 280 gave the authority, so the lack of ratification alone showed no bad faith, unwarranted benefits or undue injury.",
       "keyDoctrine": "A local chief executive needs the sanggunian's **prior authority**, **not ratification**, to contract; courts respect the Ombudsman's probable cause findings absent **grave abuse of discretion**.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/mar2009/gr_174567_2009.html"
+    },
+    {
+      "id": "case-0218",
+      "status": "draft",
+      "name": "Verceles v. Commission on Audit",
+      "grNumber": "G.R. No. 211553",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "facts": "**Catanduanes Governor Verceles** signed five agreements with the provincial environment office for tree seedling production (2001-2002), paid from the **Economic Development Fund (EDF)** or its savings. The sanggunian had earlier given a **blanket authority** to contract, which it later revoked. The **Commission on Audit** disallowed about **P7.5 million**: the governor lacked specific authority, and the budget augmentations were unauthorized. A later 2003 ordinance purported to ratify all past augmentations.",
+      "issue": "Did the COA gravely abuse its discretion in disallowing the payments and holding the governor liable?",
+      "ruling": "**Petition partly granted.**\n\n(1) An appropriation ordinance that **specifically** covers a project is the governor's authority; **generic** or **lump-sum** ones need specific sanggunian approval, and a blanket authority is not enough.\n\n(2) **First MOA** (2001 lump sum): unauthorized. **Third MOA**: validly authorized by the **itemized** 2002 allocation.\n\n(3) **Second, fourth and fifth MOAs:** the augmentations were invalid. There was no item in 2001 to augment, and in 2002 the governor lacked prior authority by ordinance; the blanket ratification was ineffective.\n\n(4) The governor was **personally liable** for the unlawful expenditures; relying on an opinion did not excuse him. Only the disallowance for the third agreement was annulled.",
+      "keyDoctrine": "A **specific** appropriation authorizes the contract implementing it; **lump-sum** funds need **specific** sanggunian authority; budget **augmentation** needs **prior** authority by ordinance and is **strictly construed**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html"
     }
   ],
   "questions": [
@@ -5258,6 +5273,209 @@
         "url": "https://lawphil.net/judjuris/juri2009/mar2009/gr_174567_2009.html",
         "part": "Price and findings",
         "excerpt": "The Ombudsman found that the subject lots were bought at ₱3,800 per square meter, an amount lower than their zonal valuation of ₱6,000 per square meter."
+      }
+    },
+    {
+      "id": "q-1952",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Harmonize **Section 22(c)** of the Local Government Code, requiring prior sanggunian authorization for contracts, with **Section 465(b)(1)(vi)**, which lets the governor sign contracts upon sanggunian authority **or pursuant to law or ordinance**.",
+      "suggestedAnswer": {
+        "answer": "The governor needs **prior authorization** to contract. But for **specific** projects with **corresponding appropriations**, the **appropriation ordinance is itself** that authority, so **no separate** authorization is needed. Projects identified only **generically** need a covering contract that the sanggunian approves.",
+        "legalBasis": "**Verceles v. COA**, following **Quisumbing v. Garcia**: the governor must check whether the ordinance **specifically covers** the expense or contract.",
+        "application": "Requiring another approval for a project already specifically identified and approved would be contrary to a responsive local government.",
+        "conclusion": "Specific appropriation suffices; generic ones do not.\n\n**Bar trap:** treating any budgeted fund as enough authority."
+      },
+      "keyPoints": [
+        "Prior authority required",
+        "Specific appropriation is the authority",
+        "Generic appropriation needs sanggunian-approved contract"
+      ],
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Contracts (harmonizing Sections 22(c) and 465)",
+        "excerpt": "Explained simply, the LGC requires the local chief executive to secure prior authorization from the sanggunian before he can enter into contracts on behalf of the LGU. A separate prior authorization is no longer required if the specific projects are covered by appropriations in the annual budget of the LGU. The appropriation ordinance passed by the sanggunian is the local chief executive's authority to enter into a contract implementing the project. … In summary and to harmonize the two provisions: Section 22 (c) of the LGC requires the local chief executive to obtain prior authorization from the sanggunian before he can enter into contracts in behalf of the LGU. Section 465 (b) (1) (vi), on the other hand, allows the local chief executive to implement specific or specified projects with corresponding appropriations without securing a separate authority from the sanggunian. In the latter provision, the appropriation ordinance is the authority from the sanggunian required in the former provision."
+      }
+    },
+    {
+      "id": "q-1953",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A province's budget sets aside a **lump sum** Economic Development Fund without listing projects, and says its appropriations need the sanggunian's approval. The sanggunian earlier gave the governor **blanket authority** to sign contracts. The governor signs a tree-seedling agreement funded from the lump sum.\n\nIs the agreement authorized? What would change if the next year's ordinance expressly set aside an amount for the tree-seedling project? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Not authorized** in the first year; **authorized** in the second.",
+        "legalBasis": "**Verceles v. COA:** a blanket authority is not per se ineffective, but it **does not suffice** for projects funded by **lump-sum** appropriations; the nature of a lump sum and the sanggunian's **power of the purse** require **definite and specific authorization**, unless the ordinance already identifies the projects and their costs. When the ordinance **specifically** set aside an amount for the project, it was sufficient authority.",
+        "application": "\"Economic development\" is a generic term. The itemized provision in the later year identified the project and amount.",
+        "conclusion": "The first agreement was properly disallowed; the later one was funded and authorized.\n\n**Bar trap:** relying on a general blanket resolution for a lump-sum fund."
+      },
+      "keyPoints": [
+        "Blanket authority insufficient for lump sums",
+        "Need specific authority",
+        "Exception: ordinance identifies projects and costs",
+        "Itemized appropriation is authority"
+      ],
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "First and third MOAs (lump sum and blanket authority)",
+        "excerpt": "While a blanket authority is not per se ineffective, it does not suffice for purposes of implementing projects funded by lump-sum appropriations. The nature of lump-sum appropriations vis-a-vis the power of the purse of the SP (as the legislative organ of the LGU) requires the local chief executive to obtain definite and specific authorizations before he can enter into contracts funded by lump-sum appropriations. The exception is when the appropriation ordinance already identifies the specific projects and the costs of the projects to be funded by lump-sum appropriations. … In stark contrast to the previous year's EDF, the CY 2002 appropriation ordinance clearly, specifically and expressly set aside P3,000,000.00 to fund the tree seedlings production project of the Province. This served as sufficient authority for Verceles to execute the third MOA."
+      }
+    },
+    {
+      "id": "q-1954",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A governor realigns savings to augment a project during the year, without an ordinance authorizing augmentation; a provincial ordinance even requires that all realignments be approved by the sanggunian. The next year's budget ordinance, in one sweeping clause, \"ratifies all augmentations\" of all past budgets.\n\nAre the earlier augmentations validated? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Verceles v. COA:** under **Section 336**, funds are available only for their specific purpose, and augmentation is an **exception strictly construed**: the chief executive must **by ordinance be authorized** before augmenting; \"authorized\" does not automatically include \"ratified.\" The Code does not forbid ratification in every case (narrow instances where all other requisites were met), but a **blanket** ratification that bypasses the requisites, such as the existence of savings, is **ineffective**.",
+        "application": "The sweeping clause approved everything without regard to legality, and the ordinance for that year had even required sanggunian approval of realignments.",
+        "conclusion": "The augmentations remain unauthorized.\n\n**Bar trap:** saying ratification is always valid, or always impossible. The Court left a narrow door but rejected the blanket one."
+      },
+      "keyPoints": [
+        "Exception strictly construed",
+        "Authority by ordinance before augmenting",
+        "Narrow ratification not barred",
+        "Blanket ratification ineffective"
+      ],
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Augmentation (prior authority)",
+        "excerpt": "Under Section 336, the general rule is that funds shall be available exclusively for the specific purpose for which they have been appropriated. The exception is when the local chief executive is authorized by ordinance to augment any item in the approved annual budget from savings in other items within the same expense class. … Consistent with the strict construction approach, we rale that the requisite \"authorized by ordinance\" does not necessarily and automatically include \"ratified by ordinance.\" … Nevertheless, our ruling in the present case should not be taken to mean that the LGC prohibits the ratification of previously unauthorized augmentations. We only want to underscore the necessity of an existing authority before the local chief executive can make augmentations. The Court recognizes that there may be narrow instances where past augmentations can be shown to have fully complied with all the requisites (except for the authority by ordinance requisite) for a valid augmentation, in which cases, ratification is allowed. … We note the very broad wording of Section 8 of CY 2003 appropriation ordinance. Without qualification, it approved all past augmentations regardless of whether such augmentations could have been legally permissible. By the expedient passing of the CY 2003 appropriation ordinance, the SP presumed that all requisites for augmentation were complied with, effectively bypassing the said requisites. This cannot be allowed"
+      }
+    },
+    {
+      "id": "q-1955",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A governor augments budget items and signs a contract without the sanggunian's authority, relying on an opinion of the Department of the Interior and Local Government. The Commission on Audit disallows the payments.\n\nMay the governor be held personally liable despite relying on the opinion? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.**",
+        "legalBasis": "**Section 103**, Government Auditing Code: expenditures in violation of law are the **personal liability** of the official directly responsible. **Verceles v. COA:** reliance on an opinion may support **good faith** but does **not exculpate** where the law's language is **clear and precise** and leaves no room for interpretation.",
+        "application": "The Code and the provincial ordinance clearly required sanggunian authority.",
+        "conclusion": "The governor is liable for the disallowed amounts.\n\n**Bar trap:** assuming that reliance on a legal opinion always excuses."
+      },
+      "keyPoints": [
+        "Sec. 103: personal liability",
+        "Reliance on opinion supports good faith only",
+        "Clear law, no excuse"
+      ],
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Personal liability",
+        "excerpt": "Section 103 of the Government Auditing Code declares that expenditures of government funds or uses of government property in violation of law or regulations shall be a personal liability of the official or employee found to be directly responsible therefor. The public official's personal liability arises only if the expenditure of government funds was made in violation of law. In this case, Verceles' acts of: (1) making augmentations without prior authority and (2) entering into a contract on behalf of the province without requisite authority were in violation of the LGC. In one case, we held that while the public official may have relied on the opinion of the City Legal Officer, such reliance only serves to buttress his good faith. It does not, however, exculpate him from his personal liability under the Government Auditing Code, as the ordinance in question was clear and precise and left no room for interpretation. The same is true in the present case where Verceles' reliance on, among others, the opinion of the Department of Interior and Local Government, does not exculpate him from his personal liability."
+      }
+    },
+    {
+      "id": "q-1956",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "For the second agreement, the earlier year's lump-sum fund identified no projects. Why was the claimed augmentation invalid?",
+      "choices": {
+        "A": "There was no item from which savings could come or to be augmented",
+        "B": "The governor failed to publish the augmentation in a newspaper",
+        "C": "Augmentation is forbidden to all local government units",
+        "D": "The Commission on Audit had not first approved the transfer"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** With no identified items, there were no savings to generate and no item to augment: augmentation was legally impossible. **C** is wrong: Section 336 allows augmentation on conditions. **B** and **D** were not requirements.\n\n**Bar trap:** you cannot top up an item that does not exist.",
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Augmentation requisites",
+        "excerpt": "There was no valid augmentation made in CY 2001 that could have covered the cost of the second MOA. As discussed above, the CY 2001 appropriation ordinance did not identify the specific projects or items to be funded by the EDF. How could Verceles transfer savings from nonexistent items (in the EDF) to augment the tree seedlings propagation project? The project that was supposed to be augmented was also not identified in the CY 2001 appropriation ordinance. The augmentation was legally impossible as there were no items from which savings could have been generated from and there was no item to which such savings could have been transferred."
+      }
+    },
+    {
+      "id": "q-1957",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Why did the COA gravely abuse its discretion in disallowing the third agreement?",
+      "choices": {
+        "A": "The sanggunian had ratified it in the following year's budget",
+        "B": "The governor's blanket authority had never been revoked",
+        "C": "It ignored the ordinance that expressly set aside money for the project",
+        "D": "The agreement did not involve any public funds at all"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The 2002 ordinance specifically allotted P3,000,000 to tree seedlings production, which was sufficient authority. **A** and **B** are not why; **D** is false.\n\n**Bar trap:** look for the line item before demanding a separate resolution.",
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Third MOA",
+        "excerpt": "Thus, the COA gravely abused its discretion when it disallowed the third MOA and insisted that Verceles should have secured a separate and additional authority from the SP. The COA ignored Section 3 of the CY 2002 appropriation ordinance, which specifically identified the tree seedlings production project with a P3,000,000.00 allocation."
+      }
+    },
+    {
+      "id": "q-1958",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "How did the Court dispose of the governor's petition?",
+      "choices": {
+        "A": "Dismissed it, upholding all the disallowances",
+        "B": "Partly granted it, annulling the disallowance for the third agreement only",
+        "C": "Granted it fully, annulling all the notices of disallowance",
+        "D": "Remanded the whole case to the Commission on Audit"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Only the disallowance covering the third agreement was annulled. **A, C** and **D** misstate the result.\n\n**Bar trap:** each agreement was judged on its own funding.",
+      "caseIds": [
+        "case-0218"
+      ],
+      "source": {
+        "caseTitle": "Verceles v. Commission on Audit",
+        "grNumber": "G.R. No. 211553",
+        "url": "https://lawphil.net/judjuris/juri2016/sep2016/gr_211553_2016.html",
+        "part": "Disposition",
+        "excerpt": "WHEREFORE, in view of the foregoing, we PARTLY GRANT the petition and accordingly MODIFY the October 28, 2010 decision and December 6, 2013 resolution of the Commission on Audit (COA) in Case No. 2008-016, such that the Notices of Disallowance which covered the third Memorandum of Agreement, dated May 6, 2002, between the Province of Catanduanes and the Provincial Environment and Natural Resources Office, are ANNULLED."
       }
     }
   ]
