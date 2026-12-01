@@ -1036,6 +1036,21 @@
       "ruling": "The petition was **dismissed**. After his proclamation and assumption, the **House Electoral Tribunal** had exclusive jurisdiction. In any event, substantial evidence showed residence in Tuguegarao since 1990; registration and earlier certificate statements elsewhere did not defeat it, and the purpose of the law was met. Some Justices concurred only in the result (one only on jurisdiction). The ruling on jurisdiction concerns a House member.",
       "keyDoctrine": "For a proclaimed and sworn Representative, eligibility goes to the House Electoral Tribunal. Residence is decided by fact, not by statements in certificates or voter registration alone.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html"
+    },
+    {
+      "id": "case-0263",
+      "status": "draft",
+      "name": "Jalover v. Osmeña",
+      "grNumber": "G.R. No. 209286",
+      "year": 2014,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "John Henry Osmeña, former representative of the district that includes Toledo City, filed in 2012 to run for mayor, stating he had resided there fifteen years. Petitioners sought to cancel his certificate, saying he owned no property there, the house was his son's and rundown, and he was never seen there. He showed land bought in 1995, houses he built, voter transfer, utility bills, headquarters, other property and community ties. The Commission on Elections dismissed the petition; he won and was proclaimed.",
+      "issue": "Did the Commission gravely abuse its discretion in holding that Osmeña made no material misrepresentation about his residence in Toledo City?",
+      "ruling": "The petition was **dismissed**. Substantial evidence showed his residence; **property ownership** is not required, \"hardly seen\" affidavits are weak, and the rundown-house argument relied on **subjective standards**. No material misrepresentation was shown, so the popular mandate was not needed, though the Court noted the voters had spoken.",
+      "keyDoctrine": "A false statement under Section 78 must be material and deliberate. Residence needs bodily presence with intent to stay permanently, not ownership of property or constant presence, judged by legal standards.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html"
     }
   ],
   "questions": [
@@ -15046,6 +15061,207 @@
         "url": "https://lawphil.net/judjuris/juri1999/oct1999/gr_133944_1999.html",
         "part": "Evidence of change of residence",
         "excerpt": "In the case at bar, the COMELEC found that private respondent changed his residence from Gattaran to Tuguegarao, the capital of Cagayan, in July 1990 on the basis of the following: (1) the affidavit of Engineer Alfredo Ablaza, the owner of the residential apartment at 13-E Magallanes St., Tuguegarao, Cagayan, where private respondent had lived in 1990; (2) the contract of lease between private respondent, as lessee, and Tomas T. Decena, as lessor, of a residential apartment at Kamias St., Tanza, Tuguegarao, Cagayan, for the period July 1, 1995 to June 30, 1996; (3) the marriage certificate, dated January 18, 1998, between private respondent and Lerma Dumaguit; (4) the certificate of live birth of private respondent's second daughter; and (5) various letters addressed to private respondent and his family, which all show that private respondent was a resident of Tuguegarao, Cagayan for at least one (1) year immediately preceding the elections on May 11, 1998."
+      }
+    },
+    {
+      "id": "q-2267",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "For a certificate of candidacy to be cancelled for a false representation, what must the **falsity** concern, and what **state of mind** must accompany it? Explain.",
+      "suggestedAnswer": {
+        "answer": "It must concern a **material fact** (a **qualification** such as citizenship or residence), and be a **deliberate attempt** to mislead, misinform or hide a fact that would make the candidate ineligible, with **intent to deceive** the electorate.",
+        "legalBasis": "**Jalover v. Osmeña**, with **Mitra:** it is not a mere **innocuous mistake**, and cannot exist where intent to deceive is patently absent or the electorate is not deceived. The consequences (cannot run or serve, may be prosecuted) show why it must be deliberate.",
+        "application": "A candidate who honestly believed in ties going back years is not automatically a liar.",
+        "conclusion": "Materiality and deliberate deception are required.\n\n**Bar trap:** treating a disputed length of residence as automatically fatal."
+      },
+      "keyPoints": [
+        "Material fact: qualification",
+        "Deliberate intent to deceive",
+        "Innocuous mistake excluded"
+      ],
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "False representation under Section 78",
+        "excerpt": "The false representation that these provisions mention pertains to a material fact, not to a mere innocuous mistake. This is emphasized by the consequences of any material falsity: a candidate who falsifies a material fact cannot run; if he runs and is elected, cannot serve; in both cases, he or she can be prosecuted for violation of the election laws. Obviously, these facts are those that refer to a candidate’s qualifications for elective office, such as his or her citizenship and residence. … Separate from the requirement of materiality, a false representation under Section 78 must consist of a \"deliberate attempt to mislead, misinform, or hide a fact, which would otherwise render a candidate ineligible.\" In other words, it must be made with the intention to deceive the electorate as to the would-be candidate's qualifications for public office."
+      }
+    },
+    {
+      "id": "q-2268",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A candidate for mayor owns **no real property** in the city; the house he lives in is titled to his son. Does this show he is **not a resident**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** **Property ownership is not a qualification** for local candidates; it is enough that the candidate **live** in the locality, even in a rented house or that of a friend or relative.",
+        "legalBasis": "**Jalover v. Osmeña:** making ownership the test would mean only the **landed** could meet the residency requirement. In **Perez**, even a mere lease of an apartment counted as evidence of domicile.",
+        "application": "Actual living in the place is what counts.",
+        "conclusion": "The lack of titled property does not disprove residence.\n\n**Bar trap:** equating a domicile with a house one owns."
+      },
+      "keyPoints": [
+        "Ownership not a qualification",
+        "Rented or relative's house suffices",
+        "Only the landed would qualify otherwise"
+      ],
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "Property ownership and residence",
+        "excerpt": "Similarly, the fact that Osmeña has no registered property under his name does not belie his actual residence in Toledo City because property ownership is not among the qualifications required of candidates for local election. It is enough that he should livein the locality, even in a rented house or that of a friend or relative. To use ownership of property in the district as the determinative indicium of permanence of domicile or residence implies that only the landed can establish compliance with the residency requirement."
+      }
+    },
+    {
+      "id": "q-2269",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Rivals present affidavits from townspeople that Ana was **hardly ever seen** in the town. Ana presents affidavits of others that she lives there, plus her voter transfer, a house, an office headquarters and local activities. How should the \"hardly seen\" statements be weighed under Jalover?",
+      "suggestedAnswer": {
+        "answer": "They deserve **little consideration** and are weak evidence, especially when met by contrary sworn statements and other proof of residence.",
+        "legalBasis": "**Jalover v. Osmeña**, citing **Fernandez:** the law does **not** require a person to be at home **24 hours a day, 7 days a week**; a person may be away for work or business when others look.",
+        "application": "Ana's other proof shows presence and intent to settle.",
+        "conclusion": "The affidavits do not conclusively prove non-residence.\n\n**Bar trap:** counting those who did not see her as proof she did not live there."
+      },
+      "keyPoints": [
+        "Not required to be home 24/7",
+        "'Hardly seen' is weak",
+        "Weigh contrary proof and other acts"
+      ],
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "Affidavits that the candidate was 'hardly seen'",
+        "excerpt": "The law does not require a person to be in his home twenty-four (24) hours a day, seven (7) days a week, tofulfill the residency requirement. … Under the circumstances, the evidence submitted by the petitioners do not conclusively prove that Osmeña did not in fact reside in Toledo City for at least the year before election day; most especially since the sworn statements of some Toledo City residents attesting that they never saw Osmeña inToledo City were controverted by similar sworn statements by other ToledoCity residents who claimed that Osmeña resided in Toledo City."
+      }
+    },
+    {
+      "id": "q-2270",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben, a former senator from a well-known political family, says he lives in a **modest, rundown house** in the town. A rival argues that a man of his stature would **never** live there, so the residence is fake. How should this argument be treated?",
+      "suggestedAnswer": {
+        "answer": "It should be **rejected** as based on **subjective, non-legal standards**.",
+        "legalBasis": "**Jalover v. Osmeña**, following **Mitra:** a dwelling cannot be judged by what seems fitting to a person's stature, in isolation from the circumstances of the transfer of residence.",
+        "application": "Ben's physical presence and the steps showing intent to settle are what matter.",
+        "conclusion": "The stature argument fails by itself.\n\n**Bar trap:** judging residence by social expectations. Look at the evidence of **presence and intent**."
+      },
+      "keyPoints": [
+        "No subjective standards",
+        "Consider all circumstances",
+        "Presence plus intent"
+      ],
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "Modest house of a prominent candidate",
+        "excerpt": "We cannot accord credence either to the petitioners’ contention that the dilapidated house in Ibo, Toledo City, could not serve as Osmeña’s residence in view of the latter’s stature. At the outset, the photographs submitted by Osmeña in evidence show that the house is modestly furnished and contains the comforts of a simple abode.Moreover, the petitioners’ speculation involves the use of subjective non-legal standards, which we previously condemnedin the case of Mitra v. Commission on Elections."
+      }
+    },
+    {
+      "id": "q-2271",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "In a petition challenging the Commission's resolution on residence, when does the Supreme Court **intervene** in its weighing of evidence?",
+      "choices": {
+        "A": "Whenever the Court would itself have weighed the evidence another way",
+        "B": "Only when its action is so grossly unreasonable as to be grave abuse",
+        "C": "Never, because findings of the Commission are final for all purposes",
+        "D": "Only when the losing candidate has not yet been proclaimed a winner"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Findings supported by **substantial evidence** are final; ordinary errors are errors of judgment. The Court intervenes in exceptional cases of **grossly unreasonable** appreciation amounting to **grave abuse**. A, C and D misstate the standard.\n\n**Bar trap:** treating certiorari as a second appeal on the facts.",
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "Limited review",
+        "excerpt": "In exceptional cases, however, when the COMELEC's action on the appreciation and evaluation of evidence oversteps the limits of its discretion to the point of being grossly unreasonable, the Court is not only obliged, but has the constitutional duty to intervene. When grave abuse of discretion is present, resulting errors arising from the grave abuse mutatefrom error of judgment to one of jurisdiction."
+      }
+    },
+    {
+      "id": "q-2272",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "To establish a **new domicile of choice**, what did Jalover say personal presence must be coupled with?",
+      "choices": {
+        "A": "Ownership of a house titled in the candidate's own name",
+        "B": "Conduct indicating an intent to make it a permanent abode",
+        "C": "A certificate from the barangay captain of the new place",
+        "D": "Payment of business taxes in the new city for one year"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Bodily presence must be joined with **conduct showing intention** and a declared and probable intent to make it a **fixed and permanent** abode. A, C and D are not required.\n\n**Bar trap:** requiring a particular document instead of looking at conduct.",
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "New domicile of choice",
+        "excerpt": "To establish a new domicile of choice, personal presence in the place must be coupled with conduct indicative of this intention. It requires not only such bodily presence in that placebut also a declared and probable intent to make it one’s fixed and permanent place of abode."
+      }
+    },
+    {
+      "id": "q-2273",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "What reminder did Jalover repeat about winning an election and **material** certificate defects?",
+      "choices": {
+        "A": "A win cures any false statement once the winner has taken the oath",
+        "B": "Winning cannot cure defects that involve material misrepresentation",
+        "C": "A win cures them only when the margin of victory is very large",
+        "D": "A win cures them only for candidates for city mayor and councilor"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Defects **beyond form** involving **material misrepresentations** do not get the benefit of treating pre-election rules as directory after the vote. Here none was found. A, C and D are the opposite.\n\n**Bar trap:** relying on the popular mandate despite a material falsehood.",
+      "caseIds": [
+        "case-0263"
+      ],
+      "source": {
+        "caseTitle": "Jalover v. Osmeña",
+        "grNumber": "G.R. No. 209286",
+        "url": "https://lawphil.net/judjuris/juri2014/sep2014/gr_209286_2014.html",
+        "part": "Mandate and material misrepresentation",
+        "excerpt": "Nonetheless, we wish to remind that COC defects beyond matters of formand that involve material misrepresentations cannot avail of the benefit of our ruling that COC mandatory requirements before elections are considered merely directory after the people shall have spoken. Where a material COC misrepresentation under oathis made, thereby violating both our election and criminal laws, we are faced as well with an assault on the will of the people of the Philippines as expressed in our laws. In a choice between provisions on material qualifications of elected officials, on the one hand, and the will of the electorate in any given locality, on the other, we believe and so hold that we cannot choose the electorate"
       }
     }
   ]
