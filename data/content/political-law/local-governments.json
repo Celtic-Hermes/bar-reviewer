@@ -451,6 +451,21 @@
       "ruling": "**Yes. Decision modified.**\n\n(1) Under **Teotico**, **Article 2189** governs over the charter's general exemption, and it needs only **control or supervision**.\n\n(2) The city **kept control**: the contract said so, its mayor admitted it, its market master was to check safety, and its treasurer supervised markets.\n\n(3) The customer was not negligent for going during a storm; ordinary precautions could have covered the long-open drain. The city was also a **tort-feasor** under **Article 2176**.\n\nThe city and Asiatic, as joint tort-feasors, were **solidarily liable** (Art. 2194).",
       "keyDoctrine": "A city that **retains control or supervision** of a public market, even under a management contract, is liable for injuries from its defects (**Art. 2189**) and, with the operator, **solidarily** as a joint tort-feasor.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html"
+    },
+    {
+      "id": "case-0224",
+      "status": "draft",
+      "name": "Municipality of San Juan v. Court of Appeals",
+      "grNumber": "G.R. No. 121920",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "facts": "A contractor of the **Metropolitan Waterworks and Sewerage System (MWSS)** dug on **Santolan Road**, a national road in **San Juan**, to lay water pipes, and refilled the hole before the work was finished. Eleven days later, on a rainy night, a car carrying **Prosecutor Laura Biglang-awa** fell into it, breaking her arm. A police officer saw no barricades. The lower courts held the municipality liable with the MWSS and, on appeal, the contractor. The town said it answered only for municipal roads and that an MMC ordinance placed liability on the excavator.",
+      "issue": "Is the Municipality of San Juan liable for the injury from the excavation on a national road?",
+      "ruling": "**Yes. Affirmed.**\n\n(1) **Art. 2189** needs only **control or supervision**; B.P. Blg. 337, **Sec. 149(1)(bb)**, gave the town power to **regulate** excavations and guard against open manholes, **whatever the road's class**.\n\n(2) A permit from another agency and a contractor's work did not free the town.\n\n(3) The duty is **continuing**; **constructive notice** is enough.\n\n(4) The MMC ordinance made the excavator liable but did not exempt municipalities from their **own** negligence.",
+      "keyDoctrine": "A municipality with **control or supervision** over excavations, even on a **national road**, must keep it safe; **constructive notice** suffices, and a rule making the excavator liable does not excuse the town's **own negligence**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html"
     }
   ],
   "questions": [
@@ -6572,6 +6587,209 @@
         "url": "https://lawphil.net/judjuris/juri1987/may1987/gr_l-71049_1987.html",
         "part": "Opinion (disposition)",
         "excerpt": "PREMISES CONSIDERED, the decision of the Court of Appeals is hereby MODIFIED, making the City of Manila and the Asiatic Integrated Corporation solidarily liable to pay the plaintiff P221.90 actual medical expenses, P900.00 for the amount paid for the operation and management of the school bus, P20,000.00 as moral damages due to pain, sufferings and sleepless nights and P10,000.00 as attorney's fees."
+      }
+    },
+    {
+      "id": "q-1994",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A contractor digs a hole on a **national road** inside a municipality to lay water pipes, under a national agency's job order and permit. A motorist's passenger is injured when the car falls into it. The municipality says it answers only for **municipal** roads. Is it correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The municipality may be liable, since it had **control or supervision** over excavations within its territory.",
+        "legalBasis": "**Art. 2189, Civil Code,** needs only control or supervision, not ownership. **Municipality of San Juan v. CA:** under **Section 149(1)(bb)** of B.P. Blg. 337, the municipality **regulated** drilling and excavation for water and other pipes and was to adopt safety measures against open manholes and similar hazards. These powers were **not limited to municipal roads**; \"regulate\" meant at least supervision.",
+        "application": "The excavation was within the municipality's territory, whatever the road's classification.",
+        "conclusion": "The municipality cannot escape because the road is national.\n\n**Bar trap:** relying only on the clause about maintaining municipal streets and ignoring the power to regulate excavations."
+      },
+      "keyPoints": [
+        "Art. 2189: control or supervision",
+        "Sec. 149(1)(bb): regulate excavations",
+        "Not limited to municipal roads",
+        "National road no defense"
+      ],
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (national road)",
+        "excerpt": "Clear it is from the above that the Municipality of San Juan can \"regulate\" the drilling and excavation of the ground for the laying of gas, water, sewer, and other pipes within its territorial jurisdiction. Doubtless, the term \"regulate\" found in the aforequoted provision of Section 149 can only mean that petitioner municipality exercises the power of control, or, at the very least, supervision over all excavations for the laying of gas, water, sewer and other pipes within its territory. We must emphasize that under paragraph [bb] of Section 149, supra, of the Local Government Code, the phrases \"regulate the drilling and excavation of the ground for the laying of gas, water, sewer, and other pipes\", and \"adopt measures to ensure public safety against open canals, manholes, live wires and other similar hazards to life and property\", are not modified by the term \"municipal road\". And neither can it be fairly inferred from the same provision of Section 149 that petitioner’s power of regulation vis-à-vis the activities therein mentioned applies only in cases where such activities are to be performed in municipal roads. To our mind, the municipality’s liability for injuries caused by its failure to regulate the drilling and excavation of the ground for the laying of gas, water, sewer, and other pipes, attaches regardless of whether the drilling or excavation is made on a national or municipal road, for as long as the same is within its territorial jurisdiction."
+      }
+    },
+    {
+      "id": "q-1995",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "May a municipality avoid liability for an unsafe excavation because **another government agency** issued the permit and a **contractor** of a public water agency did the work? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Municipality of San Juan v. CA:** the municipality could not shirk its obligation to maintain the road's safety merely because another agency issued the permit or a contractor did the digging. Its own witness admitted that if the highways department failed to refill, the municipality had to take **precautionary measures**.",
+        "application": "The duty to keep the road safe rested on the municipality's own power and responsibility.",
+        "conclusion": "Permits and contractors do not transfer the municipality's duty.\n\n**Bar trap:** treating a permit from another agency as a transfer of responsibility."
+      },
+      "keyPoints": [
+        "Permit from another entity no defense",
+        "Contractor no defense",
+        "Duty to take precautions"
+      ],
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (permit by another agency; contractor)",
+        "excerpt": "While it may be true that the Department of Public Works and Highways may have issued the requisite permit to the Appellee KC and/or concessionaires for the excavation on said road, the Appellant San Juan is not thereby relieved of its liability to [Biglang-awa] for its own gross negligence. Indeed, Evangeline Alfonso, the witness for the Appellant San Juan unabashedly [sic] admitted, when she testified in the Court a ­ quo, that even if the Department of Public Works and Highways failed to effect the requisite refilling, the Appellant San Juan was mandated to undertake the necessary precautionary measures to avert accidents and insure the safety of pedestrians and commuters: … The [petitioner] cannot validly shirk from its obligation to maintain and insure the safe condition of the road merely because the permit for the excavation may have been issued by a government entity or unit other than the Appellant San Juan or that the excavation may have been done by a contractor under contract with a public entity like the Appellee MWSS."
+      }
+    },
+    {
+      "id": "q-1996",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A gaping hole has been in the middle of a busy road in a town for **eleven days** before an accident. The town says it never received a report and so had no notice. Does this excuse it? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Municipality of San Juan v. CA:** the duty to keep roads safe is **continuing** and not suspended during repairs. Knowledge may be **actual or constructive**: it is enough that authorities **should have known** with ordinary care. Municipal authorities must exercise **active vigilance** and cannot shut their eyes and claim no notice.",
+        "application": "A large hole on a busy thoroughfare could not have been missed with proper monitoring.",
+        "conclusion": "The lack of a report does not excuse the town.\n\n**Bar trap:** requiring actual, written notice."
+      },
+      "keyPoints": [
+        "Continuing duty",
+        "Actual or constructive notice",
+        "Active vigilance",
+        "Busy road, visible hole"
+      ],
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (notice)",
+        "excerpt": "Neither is the [petitioner] relieved of liability based on its purported lack of knowledge of the excavation and the condition of the road during the period from May 20, 1988 up to May 30, 1988 when the accident occurred. It must be borne in mind that the obligation of the [petitioner] to maintain the safe condition of the road within its territory is a continuing one which is not suspended while a street is being repaired (Corpus Juris Secundum, Municipal Corporations, page 120). Knowledge of the condition of the road and the defects and/or obstructions on the road may be actual or constructive. It is enough that the authorities should have known of the aforesaid circumstances in the exercise of ordinary care (City of Louiseville versus Harris, 180 Southwestern Reporter. page 65). In the present recourse, Santolan Road and the Greenhills area coming from Ortigas Avenue going to Pinaglabanan, San Juan, Metro Manila is a busy thoroughfare. The gaping hole in the middle of the road of Santolan Road could not have been missed by the authorities concerned. After all, the [petitioner] San Juan is mandated to effect a constant and unabated monitoring of the conditions of the roads to insure the safety of motorists. … It is the duty of the municipal authorities to exercise an active vigilance over the streets; to see that they are kept in a reasonably safe condition for public travel. They cannot fold their arms and shut their eyes and say they have no notice."
+      }
+    },
+    {
+      "id": "q-1997",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "A Metro Manila ordinance says the **excavator or permit holder** assumes all liability for injuries from unfinished work or lack of precautions. The injured person sues the municipality too. Does the ordinance free the municipality? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Municipality of San Juan v. CA:** the ordinance makes the permittee liable, but **nowhere exempts** municipalities from liability for **their own negligence**, so other laws on the municipality's liability may be applied.",
+        "application": "Making one party liable does not by itself excuse another's own fault.",
+        "conclusion": "The municipality may still be liable.\n\n**Bar trap:** reading an assumption-of-liability clause as an exemption it does not contain."
+      },
+      "keyPoints": [
+        "Ordinance makes excavator liable",
+        "No exemption for municipality's own negligence",
+        "Other laws apply"
+      ],
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (ordinance making excavator liable)",
+        "excerpt": "Nor can petitioner seek shelter on Section 8 of Ordinance 82-01 of the Metropolitan Manila Commission. Concededly, Section 8 of the Ordinance makes the permittee/excavator liable for death, injury and/or damages caused by the non-completion of works and/or failure of the one undertaking the works to adopt the required precautionary measures for the protection of the general public. Significantly, however, nowhere can it be found in said Ordinance any provision exempting municipalities in Metro Manila from liabilities caused by their own negligent acts. Afortiori, nothing prevents this Court from applying other relevant laws concerning petitioner’s liability for the injuries sustained by Biglang-awa on that fateful rainy evening of 31 May 1988."
+      }
+    },
+    {
+      "id": "q-1998",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "What did the Court say the power to \"**regulate**\" excavations meant?",
+      "choices": {
+        "A": "Power of control, or at the very least supervision",
+        "B": "Power to collect fees without any duty to inspect",
+        "C": "A purely advisory role to the national government",
+        "D": "Power limited to municipal roads and streets only"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"Regulate\" meant the power of control or at least supervision over all excavations for pipes within the territory. **B**, **C** and **D** were not accepted.\n\n**Bar trap:** the Court refused to read \"municipal road\" into the provision.",
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (meaning of regulate)",
+        "excerpt": "Doubtless, the term \"regulate\" found in the aforequoted provision of Section 149 can only mean that petitioner municipality exercises the power of control, or, at the very least, supervision over all excavations for the laying of gas, water, sewer and other pipes within its territory."
+      }
+    },
+    {
+      "id": "q-1999",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "When is knowledge of a road defect enough to bind municipal authorities?",
+      "choices": {
+        "A": "Only when a written complaint has been received and recorded",
+        "B": "Only when a police officer reports the defect to the mayor",
+        "C": "When they should have known of it by exercising ordinary care",
+        "D": "Only after a first accident has happened at the same place"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Constructive knowledge suffices. **A, B** and **D** require actual notice or a prior accident.\n\n**Bar trap:** constructive notice counts.",
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (knowledge)",
+        "excerpt": "Knowledge of the condition of the road and the defects and/or obstructions on the road may be actual or constructive. It is enough that the authorities should have known of the aforesaid circumstances in the exercise of ordinary care"
+      }
+    },
+    {
+      "id": "q-2000",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Liability for Defective Public Works",
+      "prompt": "Under the Civil Code provision applied, which is **not** a controlling factor in the liability of a local government for a defective public work?",
+      "choices": {
+        "A": "Whether it had supervision over the work",
+        "B": "Whether it owned the road or public work",
+        "C": "Whether it had control over the work",
+        "D": "Whether the injury resulted from the defect"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Ownership is not controlling; control or supervision suffices. **A** and **C** are what matter, and **D** is part of any damage claim under the article.\n\n**Bar trap:** do not defend on title.",
+      "caseIds": [
+        "case-0224"
+      ],
+      "source": {
+        "caseTitle": "Municipality of San Juan v. Court of Appeals",
+        "grNumber": "G.R. No. 121920",
+        "url": "https://lawphil.net/judjuris/juri2005/aug2005/gr_121920_2005.html",
+        "part": "Opinion (ownership)",
+        "excerpt": "Jurisprudence teaches that for liability to arise under Article 2189 of the Civil Code, ownership of the roads, streets, bridges, public buildings and other public works, is not a controlling factor, it being sufficient that a province, city or municipality has control or supervision thereof."
       }
     }
   ]
