@@ -1216,6 +1216,21 @@
       "ruling": "The petition was **dismissed**. His 1998 **defeat** broke the continuity of his service; the recall term did not make three **consecutive** terms, the comment on Representatives did not apply, and the recall victory was no voluntary renunciation.",
       "keyDoctrine": "The three-term limit needs three consecutive terms, elected and fully served; a lost election interrupts consecutiveness even if the official later returns by recall.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html"
+    },
+    {
+      "id": "case-0275",
+      "status": "draft",
+      "name": "Socrates v. Commission on Elections",
+      "grNumber": "G.R. No. 154512",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "facts": "Barangay officials of Puerto Princesa, sitting as a preparatory recall assembly, voted to recall Mayor Victorino Socrates in 2002. Edward Hagedorn, who had been mayor for three consecutive terms (1992-2001) and did not run in 2001, ran in the recall election and won. Socrates challenged the recall resolution; others challenged Hagedorn's qualification; another petition questioned the campaign period. The cases (G.R. Nos. 154512, 154683 and 155083-84) were consolidated.",
+      "issue": "Was the recall resolution validly adopted, and could Hagedorn run in the recall election despite having served three consecutive terms?",
+      "ruling": "The petitions were **dismissed**. The recall resolution was upheld (the campaign-period issue was moot). Hagedorn was **qualified**: the Constitution bars only an **immediate** fourth term; his time out of office was an **involuntary interruption**; the recall term does not reach back; and term limits are **strictly construed**. A recall term counts as one term. Chief Justice Davide concurred and dissented, another Justice wrote a concurrence, and some concurred only in the result (separate opinions not included).",
+      "keyDoctrine": "The three-term limit bars only an immediate fourth term; an involuntary gap of any length breaks consecutiveness, and a recall term is itself one term that does not reach back to cover the predecessor's time.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html"
     }
   ],
   "questions": [
@@ -17638,6 +17653,207 @@
         "url": "https://lawphil.net/judjuris/juri2002/feb2002/gr_147927_2002.html",
         "part": "Recall victory and renunciation",
         "excerpt": "Neither can respondent’s victory in the recall election be deemed a violation of Section 8, Article X of the Constitution as \"voluntary renunciation\" for clearly it is not."
+      }
+    },
+    {
+      "id": "q-2351",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "A mayor has served **three consecutive** full terms and sits out the next regular election. Midway through the following term there is a **recall** election. Does the three-term limit bar him from running in it? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The Constitution bars only an **immediate** re-election for a fourth term. A recall election afterwards is **not** immediate re-election, and the gap is an **involuntary interruption**.",
+        "legalBasis": "**Socrates v. COMELEC:** the framers chose **no immediate re-election** over no further election ever; the prohibited election is the **next regular** one for the same office after the third term.",
+        "application": "He did not run in that regular election and was a private citizen until the recall.",
+        "conclusion": "He may run.\n\n**Bar trap:** reading the limit as barring every election during the next three-year term."
+      },
+      "keyPoints": [
+        "Bar is on immediate re-election",
+        "Recall is a subsequent election",
+        "Gap is involuntary interruption"
+      ],
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Second issue (immediate re-election)",
+        "excerpt": "After three consecutive terms, an elective local official cannot seek immediate reelection for a fourth term. The prohibited election refers to the next regular election for the same office following the end of the third consecutive term. Any subsequent election, like a recall election, is no longer covered by the prohibition for two reasons. First, a subsequent election like a recall election is no longer an immediate reelection after three consecutive terms. Second, the intervening period constitutes an involuntary interruption in the continuity of service."
+      }
+    },
+    {
+      "id": "q-2352",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Must an interruption of a local official's continuity of service last a **full three-year term**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** An **involuntary** interruption **for any length of time** is enough to break continuity; here nearly fifteen months sufficed.",
+        "legalBasis": "**Socrates v. COMELEC**, with **Lonzanida** and **Adormeo:** a voluntary renunciation does not interrupt, but involuntary severance does.",
+        "application": "Being kept out by the legal bar was involuntary.",
+        "conclusion": "No full term is needed.\n\n**Bar trap:** requiring the gap to equal a full term."
+      },
+      "keyPoints": [
+        "Any length of time",
+        "Must be involuntary",
+        "15 months sufficed"
+      ],
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Length of the interruption",
+        "excerpt": "In Hagedorn's case, the nearly 15-month period he was out of office, although short of a full term of three years, constituted an interruption in the continuity of his service as mayor. The Constitution does not require the interruption or hiatus to be a full term of three years. The clear intent is that interruption \"for any length of time,\" as long as the cause is involuntary, is sufficient to break an elective local official's continuity of service."
+      }
+    },
+    {
+      "id": "q-2353",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ana won a **recall** election midway through a term after having completed three consecutive terms and sitting out a year. A rival argues her recall term should be **backdated** to the start of the term to make it a fourth consecutive one. How should this be answered?",
+      "suggestedAnswer": {
+        "answer": "It **cannot** be backdated. The recall winner serves only the **unexpired** term from taking office, and the earlier period under another official is an **interruption**.",
+        "legalBasis": "**Socrates v. COMELEC:** following **Adormeo**, the recall winner is not charged with the predecessor's full term; backdating would be a legal fiction that curtails voters' choice, and **term limits are construed strictly** in favor of the people's will.",
+        "application": "Another person was mayor before the recall.",
+        "conclusion": "The recall term is not a fourth consecutive one.\n\n**Bar trap:** treating the three-year term as one block for the winner."
+      },
+      "keyPoints": [
+        "No retroaction of recall term",
+        "Predecessor's tenure interrupts",
+        "Term limits construed strictly"
+      ],
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Recall term does not reach back",
+        "excerpt": "In the same manner, Hagedorn's recall term does not retroact to include the tenure in office of Socrates. Hagedorn can only be disqualified to run in the September 24, 2002 recall election if the recall term is made to retroact to June 30, 2001, for only then can the recall term constitute a fourth consecutive term. But to consider Hagedorn's recall term as a full term of three years, retroacting to June 30, 2001, despite the fact that he won his recall term only last September 24, 2002, is to ignore reality."
+      }
+    },
+    {
+      "id": "q-2354",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "Ben wins a recall election and serves the **rest** of the recalled mayor's term. When he later counts his terms for the limit, does the recall term **count**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The unexpired term served is **itself one term** for the three-term count.",
+        "legalBasis": "**Socrates v. COMELEC:** otherwise an official with a recall term could serve over **nine consecutive** years, the recall term plus three full terms. This is the limit one accepts by running in a recall.",
+        "application": "It is shorter than three years but counts.",
+        "conclusion": "It counts as one term.\n\n**Bar trap:** thinking only full three-year terms count. Compare **Lonzanida** and **Borja**, where the official was not elected to the term."
+      },
+      "keyPoints": [
+        "Recall term is one term",
+        "Prevents over nine years in a row",
+        "Elected term though short"
+      ],
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "A recall term still counts as a term",
+        "excerpt": "A necessary consequence of the interruption of continuity of service is the start of a new term following the interruption. An official elected in recall election serves the unexpired term of the recalled official. This unexpired term is in itself one term for purposes of counting the three-term limit. … Although the discussion referred to special elections for Senators and Representatives of the House, the same principle applies to a recall election of local officials. Otherwise, an elective local official who serves a recall term can serve for more than nine consecutive years comprising of the recall term plus the regular three full terms. A local official who serves a recall term should know that the recall term is in itself one term although less than three years."
+      }
+    },
+    {
+      "id": "q-2355",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "The recalled mayor argued the barangay officials in the recall assembly had no authority because most were **seeking re-election** days later. How was this answered?",
+      "choices": {
+        "A": "Their terms had not expired, so they were qualified members of the assembly",
+        "B": "Their votes were void because campaigning officials may not take part",
+        "C": "Only newly elected barangay officials may start any recall process",
+        "D": "The assembly needed the approval of the incumbent mayor to proceed"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** When they adopted the resolution their **terms had not expired** and they were **de jure** members with no disqualification. B, C and D invent limits.\n\n**Bar trap:** treating an upcoming election as ending current authority.",
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Validity of the recall resolution",
+        "excerpt": "Socrates also claims that the PRA members had no authority to adopt the Recall Resolution on July 2, 2002 because a majority of PRA members were seeking a new electoral mandate in the barangay elections scheduled on July 15, 2002. This argument deserves scant consideration considering that when the PRA members adopted the Recall Resolution their terms of office had not yet expired. They were all de jure sangguniang barangay members with no legal disqualification to participate in the recall assembly under Section 70 of the Local Government Code."
+      }
+    },
+    {
+      "id": "q-2356",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "How did the Court treat the Commission's **factual findings** on whether notices of the recall assembly were properly sent?",
+      "choices": {
+        "A": "It reviewed them anew and reweighed every proof of service",
+        "B": "It accepted them, finding no patent error in the findings",
+        "C": "It set them aside because some members had not been notified",
+        "D": "It sent them back to the barangay captains for a new hearing"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Propriety of notice is **factual**; absent **patent error** or serious inconsistency, the findings are conclusive (**Malonzo**). A, C and D are not what it did.\n\n**Bar trap:** reopening factual findings without showing patent error.",
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Notice and COMELEC findings",
+        "excerpt": "In the instant case, we do not find any valid reason to hold that the COMELEC's findings of fact are patently erroneous."
+      }
+    },
+    {
+      "id": "q-2357",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Term of Office",
+      "prompt": "The recalled mayor claimed the way the assembly was run violated his right to **information**. Why was there no violation?",
+      "choices": {
+        "A": "The right to information does not apply to local government records",
+        "B": "He got notice, sent representatives and could examine the public records",
+        "C": "He waived it by running again in the recall election that followed",
+        "D": "Only voters, not officials, may invoke the right to information"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** He admitted notice and had representatives present, and he could **examine and copy** the records with the Commission, which he did not claim was denied. A, C and D are not the reason.\n\n**Bar trap:** asserting the right without showing any denied access.",
+      "caseIds": [
+        "case-0275"
+      ],
+      "source": {
+        "caseTitle": "Socrates v. Commission on Elections",
+        "grNumber": "G.R. No. 154512",
+        "url": "https://lawphil.net/judjuris/juri2002/nov2002/gr_154512_2002.html",
+        "part": "Right to information",
+        "excerpt": "Socrates bewails that the manner private respondents conducted the PRA proceedings violated his constitutional right to information on matters of public concern. Socrates, however, admits receiving notice of the PRA meeting and of even sending his representative and counsel who were present during the entire PRA proceedings. Proponents of the recall election submitted to the COMELEC the Recall Resolution, minutes of the PRA proceedings, the journal of the PRA assembly, attendance sheets, notices sent to PRA members, and authenticated master list of barangay officials in Puerto Princesa. Socrates had the right to examine and copy all these public records in the official custody of the COMELEC. Socrates, however, does not claim that the COMELEC denied him this right. There is no legal basis in Socrates' claim that respondents violated his constitutional right to information on matters of public concern."
       }
     }
   ]
