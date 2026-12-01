@@ -961,6 +961,21 @@
       "ruling": "The petition was **dismissed**. Tambunting was a **dual citizen from birth**, which did not disqualify him; the **twin requirements** of R.A. No. 9225 apply to natural-born Filipinos **later naturalized abroad**, not to him. His residency did not depend on citizenship, since he was not naturalized. The complainant failed to show willful false entries.",
       "keyDoctrine": "A dual citizen from birth need only file the certificate of candidacy with its oath; the R.A. No. 9225 oath-and-renunciation requirements are for former Filipinos naturalized abroad.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html"
+    },
+    {
+      "id": "case-0258",
+      "status": "draft",
+      "name": "Dela Torre v. Commission on Elections",
+      "grNumber": "G.R. No. 121592",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Rolando Dela Torre was convicted by a Municipal Trial Court of violating the Anti-Fencing Law; the conviction was affirmed and became final in January 1991. He was later granted probation. When he ran for mayor of Cavinti, Laguna in 1995, the Commission on Elections disqualified him under Section 40(a) of the Local Government Code for a crime involving moral turpitude.",
+      "issue": "Does fencing involve moral turpitude, and does the grant of probation affect the disqualification under Section 40(a)?",
+      "ruling": "The petition was **dismissed** and the Commission affirmed. Fencing involves **moral turpitude**, shown by the element that the accused knows or should know the goods came from robbery or theft. **Probation only suspends execution** of the sentence; the conviction subsists. The ruling is a 1996 resolution; for how the two-years-after-serving-sentence ground treats probation, see Moreno (2006).",
+      "keyDoctrine": "Fencing is a crime of moral turpitude. Probation does not erase the conviction for purposes of the moral-turpitude disqualification.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html"
     }
   ],
   "questions": [
@@ -13966,6 +13981,207 @@
         "url": "https://lawphil.net/judjuris/juri2009/feb2009/gr_176947_2009.html",
         "part": "Oath of allegiance of the naturalized",
         "excerpt": "The act of taking an oath of allegiance is an implicit renunciation of a naturalized citizen’s foreign citizenship."
+      }
+    },
+    {
+      "id": "q-2232",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Does the crime of **fencing** involve **moral turpitude**? Explain the reasoning from the elements of the offense.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Moral turpitude is deducible from the element that the accused **knows or should know** the item came from **robbery or theft**.",
+        "legalBasis": "**Dela Torre v. COMELEC:** actual knowledge shows the same malicious deprivation of rightful property as robbery or theft, crimes of moral turpitude; the fence also invades the owner's dominion **for gain**, contrary to justice, honesty and good morals. The duty not to appropriate what was wrongly acquired is basic (Civil Code Arts. 19 to 22 and 2154).",
+        "application": "The elements alone showed it, without reviewing the facts, since the conviction was not disputed.",
+        "conclusion": "Fencing involves moral turpitude.\n\n**Bar trap:** calling it mere **malum prohibitum** because a special law punishes it."
+      },
+      "keyPoints": [
+        "Knowledge element",
+        "Same deprivation as theft",
+        "Civil Code duty to return"
+      ],
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Issue 1 (fencing and moral turpitude)",
+        "excerpt": "Moral turpitude is deducible from the third element. Actual knowledge by the \"fence\" of the fact that property received is stolen displays the same degree of malicious deprivation of one's rightful property as that which animated the robbery or theft which, by their very nature, are crimes of moral turpitude."
+      }
+    },
+    {
+      "id": "q-2233",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A person convicted by final judgment of an offense involving moral turpitude was granted **probation**. Does probation suspend the disqualification under Section 40(a) of the Local Government Code as Dela Torre read it? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Probation **only suspends the execution of the sentence**; the **conviction subsists** and remains unaffected.",
+        "legalBasis": "**Dela Torre v. COMELEC:** a judgment of conviction **ipso facto attains finality** when the accused applies for probation, although it is not yet executory while the application is pending.",
+        "application": "The conviction for fencing fell squarely under the moral turpitude ground.",
+        "conclusion": "The disqualification applied.\n\n**Bar trap:** equating suspension of the sentence with erasing the conviction. Also check the later case on the **two-years-after-service** ground, since Moreno (also in this app) treats probation differently for that part."
+      },
+      "keyPoints": [
+        "Probation suspends execution only",
+        "Conviction subsists",
+        "Final upon application for probation"
+      ],
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Issue 2 (effect of probation)",
+        "excerpt": "Anent the second issue where petitioner contends that his probation had the effect of suspending the applicability of Section 40 (a) of the Local Government Code, suffice it to say that the legal effect of probation is only to suspend the execution of the sentence. Petitioner's conviction of fencing which we have heretofore declared as a crime of moral turpitude and thus falling squarely under the disqualification found in Section 40 (a), subsists and remains totally unaffected notwithstanding the grant of probation. In fact, a judgment of conviction in a criminal case ipso facto attains finality when the accused applies for probation, although it is not executory pending resolution of the application for probation."
+      }
+    },
+    {
+      "id": "q-2234",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ben ran a shop and bought several gadgets at night from a stranger who does not sell such goods, at a price and place far from usual trade. The gadgets turn out to be stolen, and Ben is convicted of **fencing** by final judgment, on the theory that he **should have known**. He says without actual knowledge there is no moral turpitude. Is he correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The **same reason** applies where the fence **should have known**.",
+        "legalBasis": "**Dela Torre v. COMELEC:** \"should know\" means a person of reasonable prudence would **ascertain** the fact or act on the assumption it exists. The time and place of sale, the nature and condition of the goods, and a seller not regularly in that business can **forewarn** a reasonably vigilant buyer, which also justifies the presumption of fencing from possession of stolen goods.",
+        "application": "The warning signs in Ben's purchases fit these examples.",
+        "conclusion": "The conviction still involves moral turpitude.\n\n**Bar trap:** requiring **actual** knowledge. Constructive knowledge was enough in this analysis."
+      },
+      "keyPoints": [
+        "'Should know' standard",
+        "Circumstances that forewarn",
+        "Prima facie presumption from possession"
+      ],
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Moral turpitude: 'should have known'",
+        "excerpt": "The same underlying reason holds even if the \"fence\" did not have actual knowledge, but merely \"should have known\" the origin of the property received. In this regard, the Court held: When knowledge of the existence of a particular fact is an element of the offense, such knowledge is established if a person is aware of the high probability of its existence unless he actually believes that it does not exist. On the other hand, the words \"should know\" denote the fact that a person of reasonable prudence and intelligence would ascertain the fact in the performance of his duty to another or would govern his conduct upon assumption that such fact exists. [Emphasis supplied.] Verily, circumstances normally exist to forewarn, for instance, a reasonably vigilant buyer that the object of the sale may have been derived from the proceeds of robbery or theft. Such circumstances include the time and place of the sale, both of which may not be in accord with the usual practices of commerce. The nature and condition of the goods sold, and the fact that the seller is not regularly engaged in the business of selling goods may likewise suggest the illegality of their source, and therefor should caution the buyer."
+      }
+    },
+    {
+      "id": "q-2235",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A lawyer argues: \"The offense is under a **special law**, so it is **malum prohibitum** and can never involve moral turpitude.\" How does Dela Torre answer this kind of argument?",
+      "suggestedAnswer": {
+        "answer": "It is **too simple**. The mala in se / mala prohibita rule is only a **general guide**; some mala prohibita involve moral turpitude, and the question is ultimately one of **fact** depending on all circumstances.",
+        "legalBasis": "**Dela Torre v. COMELEC**, citing **IRRI v. NLRC**: it cannot always be ascertained by classifying a crime. The determination of what involves moral turpitude is for the **Supreme Court**.",
+        "application": "The label from the statute does not decide the matter.",
+        "conclusion": "The argument fails.\n\n**Bar trap:** stopping at the classification of the offense."
+      },
+      "keyPoints": [
+        "General rule only",
+        "Some mala prohibita involve turpitude",
+        "Question of fact; Court decides"
+      ],
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Test (mala in se is a guide)",
+        "excerpt": "This guidelines nonetheless proved short of providing a clear-cut solution, for in \"International Rice Research Institute v. NLRC, the Court admitted that it cannot always be ascertained whether moral turpitude does or does not exist by merely classifying a crime as malum in se or as malum prohibitum. There are crimes which are mala in se and yet but rarely involve moral turpitude and there are crimes which involve moral turpitude and are mala prohibita only. In the final analysis, whether or not a crime involves moral turpitude is ultimately a question of fact and frequently depends on all the circumstances surrounding the violation of the statue."
+      }
+    },
+    {
+      "id": "q-2236",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Why did the Court say it could **dispense** with reviewing the facts and circumstances of the commission of the crime?",
+      "choices": {
+        "A": "Because the Commission had already held a full trial on the facts",
+        "B": "Because he did not assail his conviction, so its elements were admitted",
+        "C": "Because the law forbids any look at facts in disqualification cases",
+        "D": "Because probation had wiped out the facts found by the trial court"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Since he **did not assail** the conviction, he effectively **admitted all the elements**, and the question could be answered by analyzing the elements alone. A, C and D are not the reason.\n\n**Bar trap:** thinking facts are never examined; the Court said the question is often one of fact.",
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Why no review of facts",
+        "excerpt": "The Court in this case shall nonetheless dispense with a review of the facts and circumstances surrounding the commission of the crime, inasmuch as petitioner after all does not assail his conviction. Petitioner has in effect admitted all the elements of the crime of fencing. At any rate, the determination of whether or not fencing involves moral turpitude can likewise be achieved by analyzing the elements alone."
+      }
+    },
+    {
+      "id": "q-2237",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Under Section 5 of the Anti-Fencing Law as quoted, what is **prima facie evidence** of fencing?",
+      "choices": {
+        "A": "Being seen near the place where the goods were first stolen",
+        "B": "Mere possession of goods that were the subject of robbery or theft",
+        "C": "Having a prior conviction for theft or robbery on record",
+        "D": "Failing to issue an official receipt for goods that were sold"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** **Mere possession** of goods that were the subject of robbery or thievery is **prima facie evidence** of fencing, a presumption the Court called reasonable. A, C and D are not in the provision.\n\n**Bar trap:** confusing a presumption with conclusive proof.",
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Presumption of fencing",
+        "excerpt": "This justifies the presumption found in Section 5 of P.D. No. 1612 that \"mere possession of any goods, . . . , object or anything of value which has been the subject of robbery or thievery shall be prima facie evidence of fencing\" — a presumption that is, according to the Court, \"reasonable for no other natural or logical inference can arise from the established fact of . . . possession of the proceeds of the crime of robbery or theft.\""
+      }
+    },
+    {
+      "id": "q-2238",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Which is **not** among the elements of fencing listed in Dela Torre?",
+      "choices": {
+        "A": "A robbery or theft has already been committed",
+        "B": "The accused knows or should know the item came from it",
+        "C": "The accused took part as a principal in the robbery or theft",
+        "D": "There is on the accused's part an intent to gain"
+      },
+      "correct": "C",
+      "explanation": "**C is correct** as the item that is **not** an element: the accused must **not** be a principal or accomplice in the robbery or theft. A, B and D are elements.\n\n**Bar trap:** mixing fencing with principal liability for theft.",
+      "caseIds": [
+        "case-0258"
+      ],
+      "source": {
+        "caseTitle": "Dela Torre v. Commission on Elections",
+        "grNumber": "G.R. No. 121592",
+        "url": "https://lawphil.net/judjuris/juri1996/jul1996/gr_121592_1996.html",
+        "part": "Definition of fencing",
+        "excerpt": "1. A crime of robbery or theft has been committed; 2. The accused who is not a principal or accomplice in the crime of robbery or theft, buys, receives, possesses, keeps, acquires, conceals, sells or disposes, or buys and sells, or in any manner deals in any article, item, object or anything of value, which have been derived from the proceeds of the said crime; 3. The accused knows or should have known that the said article, item, object or anything of value has been derived from the proceeds of the crime of robbery or theft; and [Emphasis supplied.] 4. There is, on the part of the accused, intent to gain for himself or for another."
       }
     }
   ]
