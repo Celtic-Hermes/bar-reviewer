@@ -406,6 +406,21 @@
       "ruling": "**Conviction affirmed.**\n\n(1) **Public bidding** is the rule. The **personal canvass** requirements were not met: no three-member canvass of three suppliers, no award by the **Committee on Awards**, a prohibited **dual capacity**, and spending beyond the P20,000 monthly limit.\n\n(2) The mayor was **grossly negligent**: he pre-signed canvass sheets and followed an illegal practice of predecessors.\n\n(3) Even without proof of injury to the government, he gave suppliers **unwarranted benefit**, which suffices under the second mode.\n\nThe penalty for each count was upheld. (This applied the Local Government Code's procurement rules as then in force; check current procurement law.)",
       "keyDoctrine": "Public bidding is the rule; exceptions like **personal canvass** have **mandatory** safeguards. Under **Sec. 3(e)**, giving **unwarranted benefit** is enough, even **without damage** to the government.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html"
+    },
+    {
+      "id": "case-0221",
+      "status": "draft",
+      "name": "Ong v. People",
+      "grNumber": "G.R. No. 176546",
+      "year": 2009,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "facts": "As mayor of **Angadanan, Isabela**, **Felicitas Ong** bought a dump truck for **P750,000** in 1996 by **negotiated purchase**, without public bidding or a Sangguniang Bayan resolution, against an appropriation of P1,000,000. Her successor and councilors complained that it was reconditioned and overpriced. Witnesses and quotations showed similar or better trucks cost no more than P500,000. She relied on **COA resolutions** and a COA engineer's inspection, and said COA issued no disallowance. The **Sandiganbayan** convicted her under **Sec. 3(e) of R.A. No. 3019**.",
+      "issue": "Was the negotiated purchase without bidding valid, and was the mayor guilty under Section 3(e)?",
+      "ruling": "**Conviction affirmed.**\n\n(1) A local chief executive may resort to **negotiated purchase** only after **two consecutive failed biddings** with no qualified supplier, with the sanggunian's approval; the COA resolutions had to be read with the Local Government Code.\n\n(2) Skipping bidding and sanggunian authority was **gross and inexcusable negligence**.\n\n(3) Overpricing caused **undue injury** and gave the seller **unwarranted benefits**.\n\nShe was sentenced to six years and one month to ten years and one day, perpetual disqualification, and return of P250,000.",
+      "keyDoctrine": "**Negotiated purchase** by a local government is allowed only after **two failed biddings** and with **sanggunian approval**; ignoring this can be **gross inexcusable negligence** under **Sec. 3(e)**.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html"
     }
   ],
   "questions": [
@@ -5914,6 +5929,211 @@
         "url": "https://lawphil.net/judjuris/juri2010/mar2010/gr_170339_2010.html",
         "part": "Penalty",
         "excerpt": "Any person guilty of violating Section 3 (e) of RA 3019 is punishable with imprisonment for not less than six years and one month nor more than fifteen years and perpetual disqualification from public office. Thus, the penalty imposed by the Sandiganbayan which is an imprisonment term ranging from six years and one month as minimum to ten years as maximum and perpetual disqualification from holding public office for each count of the offense, is in accord with law."
+      }
+    },
+    {
+      "id": "q-1973",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "Under the Local Government Code as applied in the case, when may a local government unit procure supplies by **negotiated purchase** without public bidding, and what approval does the contract need?",
+      "suggestedAnswer": {
+        "answer": "Only when (1) **public biddings have failed for two consecutive times** and (2) **no suppliers have qualified** to participate or win. The contract must be **approved by the sanggunian**.",
+        "legalBasis": "**Sections 356, 366 and 369, R.A. No. 7160;** **Ong v. People:** competitive bidding is the general rule, and negotiated purchase is qualified by Section 369.",
+        "application": "The exception exists only after bidding has actually been tried and has failed.",
+        "conclusion": "Two failed biddings, no qualified supplier, then sanggunian approval.\n\n**Bar trap:** treating negotiated purchase as an option available from the start."
+      },
+      "keyPoints": [
+        "Competitive bidding is the rule",
+        "Two consecutive failed biddings",
+        "No qualified supplier",
+        "Sanggunian approves the contract"
+      ],
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Negotiated purchase",
+        "excerpt": "Section 369. Negotiated Purchase.- (a) In cases where public biddings have failed for two (2) consecutive times and no suppliers have qualified to participate or win in the biddings, local government units may, through the local chief executive concerned, undertake the procurement of supplies by negotiated purchase, regardless of amount, without public bidding: provided, however, that the contract covering the negotiated purchase shall be approved by the Sanggunian concerned … Thus, a local chief executive could only resort to a negotiated purchase under Section 366 of RA No. 7160 and COA Resolution Nos. 95-244 and 95-244-A, if the following two requisites are present: (1) public biddings have failed for at least two consecutive times and; (2) no suppliers have qualified to participate or win in the biddings."
+      }
+    },
+    {
+      "id": "q-1974",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A mayor buys equipment by negotiated purchase without any bidding, relying on Commission on Audit resolutions saying there is no need to set a limit on purchases not subject to bidding, and on an executive order allowing negotiated purchases advantageous to the government. Is the reliance justified? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Ong v. People:** the COA resolutions are **implementing guidelines** that must be read and applied **together with** the Local Government Code's procurement title, under which negotiated purchase requires **two failed biddings** and no qualified suppliers.",
+        "application": "An implementing guideline cannot remove the conditions set by the law it must be read with.",
+        "conclusion": "The purchase did not follow the law.\n\n**Bar trap:** reading an administrative issuance alone, without the statute it implements."
+      },
+      "keyPoints": [
+        "COA resolutions are implementing guidelines",
+        "Read with R.A. 7160",
+        "Conditions of negotiated purchase remain"
+      ],
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "COA resolutions",
+        "excerpt": "The contention that the acquisition through a negotiated purchase was valid the same being pursuant to COA Resolution Nos. 95-244 and 95-244-A, is untenable. Petitioner’s reliance on said COA Resolutions is misplaced. COA Resolution No. 95-244 as amended by Resolution No. 95-244-A states that there is no necessity of prescribing the limit of purchases not subject to public bidding since Executive Order No. 301 authorizes the heads of an agency with the approval of the Department Heads to enter into a negotiated purchase as long as the same is advantageous to the government. Both resolutions are implementing guidelines which must be read and applied in conjunction with Title VI, Book II, of Republic Act No. 7160 otherwise known as the Local Government Code of 1991. Section 356 thereof states the general rule that the acquisition of supplies by the local government units shall be through competitive bidding. … Thus, a local chief executive could only resort to a negotiated purchase under Section 366 of RA No. 7160 and COA Resolution Nos. 95-244 and 95-244-A, if the following two requisites are present: (1) public biddings have failed for at least two consecutive times and; (2) no suppliers have qualified to participate or win in the biddings."
+      }
+    },
+    {
+      "id": "q-1975",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A mayor buys a dump truck without public bidding and without sanggunian authority. Quotations from other suppliers and witnesses show that a similar or better truck could have been bought for much less.\n\nAre the elements of Section 3(e) of R.A. No. 3019 on negligence and injury met? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, on these facts.",
+        "legalBasis": "**Ong v. People:** buying without the required bidding and sanggunian authority shows **gross and inexcusable negligence**; a chief executive is expected to know and bound to follow procurement rules. Overpricing shows **undue injury** to the government, and the negligence also gave **unwarranted benefits** to the seller.",
+        "application": "Had the proper procedure been followed, the town could have obtained the truck for much less.",
+        "conclusion": "The elements are established.\n\n**Bar trap:** arguing good faith from the existence of an appropriation. An appropriation does not excuse skipping bidding."
+      },
+      "keyPoints": [
+        "Public officer in official functions",
+        "Gross inexcusable negligence",
+        "Undue injury through overpricing",
+        "Unwarranted benefit to supplier"
+      ],
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Negligence and injury",
+        "excerpt": "We find that all the elements of the offense charged have been duly established beyond reasonable doubt. Petitioner, being then the Mayor of Angadanan, Isabela is a public officer discharging administrative and official functions. The act of purchasing the subject truck without the requisite public bidding and authority from the Sangguniang Bayan displays gross and inexcusable negligence. Undue injury was caused to the Government because said truck could have been purchased at a much lower price. … The Sandiganbayan correctly ruled that by procuring the subject truck through a negotiated purchase without public bidding, petitioner failed to comply with the above stated procedure. Indeed, as the local chief executive, petitioner is not only expected to know the proper procedure in the procurement of supplies, she is also duty bound to follow the same and her failure to discharge this duty constitutes gross and inexcusable negligence. Price quotations obtained from several suppliers as well as the testimonies of Ramon de Guzman Sevilla, Ruben Lappay and Mirasol Lappay proved that the dump truck purchased by petitioner was over-priced. Hence, had petitioner observed the proper procurement procedure, the municipality of Angadanan could have acquired a dump truck similar to, if not better than the one originally bought, at a much lower price of not more than P500,000.00. Without doubt, petitioner’s negligence caused undue injury to the government while at the same time gave unwarranted benefits to Josephine Ching."
+      }
+    },
+    {
+      "id": "q-1976",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "When may the Supreme Court disregard the Sandiganbayan's findings of fact on appeal? Give the exceptions the Court listed.",
+      "suggestedAnswer": {
+        "answer": "Such findings are **conclusive**, **except** where: (1) the conclusion is grounded entirely on **speculation**, surmise or conjecture; (2) the inference is **manifestly mistaken**; (3) there is **grave abuse of discretion**; (4) the judgment rests on a **misapprehension of facts** and findings premised on absence of evidence and contradicted by the record.",
+        "legalBasis": "**Ong v. People.**",
+        "application": "None applied in the case.",
+        "conclusion": "Facts bind the Court absent an exception.\n\n**Bar trap:** asking the Court to reweigh evidence without invoking an exception."
+      },
+      "keyPoints": [
+        "Conclusive as a rule",
+        "Speculation",
+        "Manifestly mistaken inference",
+        "Grave abuse",
+        "Misapprehension of facts"
+      ],
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Findings of the Sandiganbayan",
+        "excerpt": "It is a well-entrenched rule that factual findings of the Sandiganbayan are conclusive upon the Supreme Court except where: (1) the conclusion is a finding grounded entirely on speculation, surmise and conjectures; (2) the inference made is manifestly mistaken; (3) there is grave abuse of discretion; (4) the judgment is based on misapprehension of facts and the findings of fact of the Sandiganbayan are premised on the absence of evidence and are contradicted by evidence on record. None of the above exceptions obtains in this case."
+      }
+    },
+    {
+      "id": "q-1977",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "A negotiated purchase after two failed biddings requires that the contract be approved by",
+      "choices": {
+        "A": "The Commission on Audit's regional director",
+        "B": "The sanggunian concerned",
+        "C": "The provincial treasurer alone",
+        "D": "The Department of Public Works and Highways"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Section 369 requires approval by the sanggunian concerned. **A, C** and **D** are not the approving authority under the provision.\n\n**Bar trap:** even a lawful negotiated purchase needs council approval.",
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Approval",
+        "excerpt": "Section 369. Negotiated Purchase.- (a) In cases where public biddings have failed for two (2) consecutive times and no suppliers have qualified to participate or win in the biddings, local government units may, through the local chief executive concerned, undertake the procurement of supplies by negotiated purchase, regardless of amount, without public bidding: provided, however, that the contract covering the negotiated purchase shall be approved by the Sanggunian concerned"
+      }
+    },
+    {
+      "id": "q-1978",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "What was the evidence of **undue injury** in the dump truck purchase?",
+      "choices": {
+        "A": "A notice of disallowance issued by the Commission on Audit",
+        "B": "The truck's lack of a certificate of registration",
+        "C": "The mayor's failure to appropriate any money for it",
+        "D": "Proof that a similar or better truck could be bought for much less"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Quotations and testimony showed overpricing. **A** did not happen: the mayor argued none was issued. **B** was not raised as the proof. **C** is wrong: there was an appropriation.\n\n**Bar trap:** the lack of a COA disallowance did not save her.",
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Facts",
+        "excerpt": "Price quotations obtained from several suppliers as well as the testimonies of Ramon de Guzman Sevilla, Ruben Lappay and Mirasol Lappay proved that the dump truck purchased by petitioner was over-priced. Hence, had petitioner observed the proper procurement procedure, the municipality of Angadanan could have acquired a dump truck similar to, if not better than the one originally bought, at a much lower price of not more than P500,000.00."
+      }
+    },
+    {
+      "id": "q-1979",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Procurement of Supplies",
+      "prompt": "How does the Indeterminate Sentence Law apply when, as in this case, the offense is punished by a **special law**?",
+      "choices": {
+        "A": "The maximum may not exceed, and the minimum may not be below, the law's limits",
+        "B": "The court must impose the single maximum penalty fixed by the law",
+        "C": "The sentence is reduced one degree from the minimum in the law",
+        "D": "No indeterminate sentence may be imposed for special law offenses"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The maximum term may not exceed the maximum fixed by the law, and the minimum may not be less than the law's minimum. **B, C** and **D** are not the rule.\n\n**Bar trap:** do not apply the degree system of the Revised Penal Code to this offense.",
+      "caseIds": [
+        "case-0221"
+      ],
+      "source": {
+        "caseTitle": "Ong v. People",
+        "grNumber": "G.R. No. 176546",
+        "url": "https://lawphil.net/judjuris/juri2009/sep2009/gr_176546_2009.html",
+        "part": "Indeterminate sentence",
+        "excerpt": "Under the Indeterminate Sentence Law, if the offense is punished by special law, as in the present case, an indeterminate penalty shall be imposed on the accused, the maximum term of which shall not exceed the maximum fixed by the law, and the minimum not less than the minimum prescribed therein."
       }
     }
   ]
