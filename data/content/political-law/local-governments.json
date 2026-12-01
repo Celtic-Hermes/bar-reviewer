@@ -331,6 +331,21 @@
       "ruling": "**Affirmed: the city is liable.**\n\n(1) The city has governmental and proprietary powers. Without a special law, the North Cemetery was **patrimonial property** held in a **proprietary** character.\n\n(2) The receipt was itself a **lease contract**, which was the law between the parties; its breach gave rise to damages even with no penalty clause.\n\n(3) For proprietary functions a city may be liable in contract and tort. Under **respondeat superior** the city answered for its agents' failure to check the lease's duration. The five-year order covered only new leases.",
       "keyDoctrine": "A city operating a **cemetery** acts in a **proprietary** capacity and is liable **ex contractu and ex delicto**, including for its employees' negligence under respondeat superior.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1989/nov1989/gr_71159_1989.html"
+    },
+    {
+      "id": "case-0216",
+      "status": "draft",
+      "name": "Quisumbing v. Garcia",
+      "grNumber": "G.R. No. 175527",
+      "year": 2008,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "facts": "A Commission on Audit report on the **Province of Cebu** for 2004 found about **P102 million** in contracts without a **Sangguniang Panlalawigan** resolution authorizing the Governor to sign them. **Governor Garcia** sought reconsideration and filed for **declaratory relief**, saying the contracts were bid out and covered by appropriation ordinances. The trial court held that no prior authority was needed when an appropriation ordinance already existed. Board members appealed, saying the province was running on a **reenacted 2003 budget** in 2004.",
+      "issue": "Must the governor secure the sanggunian's prior authority before entering into contracts that bind the province, and was declaratory relief proper?",
+      "ruling": "**Petition partly granted; remanded.**\n\n(1) **Sec. 22(c)** requires prior sanggunian authority. Sections 306 and 346, on disbursements, are not exceptions: they cover payment of already authorized obligations, while new contracts need authority.\n\n(2) Under a **reenacted budget**, only the items in Sec. 323 are reenacted; new contracts need prior approval.\n\n(3) Under an **annual budget**, the appropriation ordinance may itself be the authority if it describes the project and cost in enough detail; **generic** items need specific approval. The authority may be by resolution, and the procurement law is consistent.\n\n(4) Declaratory relief was improper after the breach, but conversion to an ordinary action was warranted. The trial court must receive evidence on the contracts and ordinances.",
+      "keyDoctrine": "A local chief executive needs the **sanggunian's prior authority** to bind the unit to **new** obligations; a **sufficiently specific** annual appropriation may be that authority, but a **generic** one, or a **reenacted** budget, may not suffice.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html"
     }
   ],
   "questions": [
@@ -4818,6 +4833,210 @@
         "url": "https://lawphil.net/judjuris/juri1989/nov1989/gr_71159_1989.html",
         "part": "Opinion (the five-year administrative order)",
         "excerpt": "The contention of the petitioner-city that the lease is covered by Administrative Order No. 5, series of 1975 dated March 6, 1975 of the City of Manila for five (5) years only beginning from June 6, 1971 is not meritorious for the said administrative order covers new leases. When subject lot was certified on January 25, 1978 as ready for exhumation, the lease contract for fifty (50) years was still in full force and effect."
+      }
+    },
+    {
+      "id": "q-1938",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Is a separate sanggunian authorization needed before a local chief executive signs a contract for a project already funded in the **annual appropriation ordinance**? Distinguish according to how the ordinance describes the project.",
+      "suggestedAnswer": {
+        "answer": "**It depends.** If the ordinance already states the project and cost in **sufficient detail**, no further authorization is needed after public bidding. If it describes projects only in **generic terms** (such as \"infrastructure projects\" or \"roads and bridges\"), **sanggunian approval** is needed for each specific contract.",
+        "legalBasis": "**Sec. 22(c), R.A. No. 7160;** **Quisumbing v. Garcia:** under an annual budget, the appropriation may itself be the required authorization, because an appropriation is an authorization made by ordinance. Specific approval may also be needed for goods and services neither specified in it nor within regular personal services and operating expenses.",
+        "application": "The test is whether a provision **specifically covers** the expense or contract.",
+        "conclusion": "Read the ordinance and decide case by case.\n\n**Bar trap:** both extremes: \"any appropriation is enough\" and \"a separate resolution is always required.\""
+      },
+      "keyPoints": [
+        "Appropriation may be the authority",
+        "Sufficiently detailed item: no further approval",
+        "Generic item: specific approval needed",
+        "Depends on particular circumstances"
+      ],
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (Sec. 22(c) and the appropriation ordinance)",
+        "excerpt": "This Decision, however, should not be so construed as to proscribe any and all contracts entered into by the local chief executive without formal sanggunian authorization. In cases, for instance, where the local government unit operates under an annual as opposed to a re-enacted budget, it should be acknowledged that the appropriation passed by the sanggunian may validly serve as the authorization required under Sec. 22(c) of R.A. No. 7160. … The question of whether a sanggunian authorization separate from the appropriation ordinance is required should be resolved depending on the particular circumstances of the case. Resort to the appropriation ordinance is necessary in order to determine if there is a provision therein which specifically covers the expense to be incurred or the contract to be entered into. Should the appropriation ordinance, for instance, already contain in sufficient detail the project and cost of a capital outlay such that all that the local chief executive needs to do after undergoing the requisite public bidding is to execute the contract, no further authorization is required, the appropriation ordinance already being sufficient. On the other hand, should the appropriation ordinance describe the projects in generic terms such as \"infrastructure projects,\" \"inter-municipal waterworks, drainage and sewerage, flood control, and irrigation systems projects,\" \"reclamation projects\" or \"roads and bridges,\" there is an obvious need for a covering contract for every specific project that in turn requires approval by the sanggunian."
+      }
+    },
+    {
+      "id": "q-1939",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A provincial governor argues that Sections 306 and 346 of the Local Government Code, on disbursements under the appropriation ordinance without prior sanggunian approval, are exceptions to Section 22(c), so she may sign new contracts without further authority. Is she correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.**",
+        "legalBasis": "**Quisumbing v. Garcia:** treating those sections as exceptions would make the prior authorization requirement **superfluous**. It was added as a **check and balance** on the chief executive. \"**Disbursement**\" in Sec. 346 means paying obligations the sanggunian already authorized through the budget; \"**contracts**\" in Sec. 22(c) are those binding the unit to **new** obligations, which need prior authority.",
+        "application": "Paying what is already owed differs from creating a new debt with new terms.",
+        "conclusion": "Section 22(c) applies to new contracts.\n\n**Bar trap:** reading a rule on paying out funds as authority to make new contracts."
+      },
+      "keyPoints": [
+        "Sec. 346 is about disbursement",
+        "Not an exception to Sec. 22(c)",
+        "New obligations need prior authority",
+        "Check and balance"
+      ],
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (disbursement versus contract; check and balance)",
+        "excerpt": "To construe Sections 306 and 346 of R.A. No. 7160 as exceptions to Sec. 22(c) would render the requirement of prior sanggunian authorization superfluous, useless and irrelevant. There would be no instance when such prior authorization would be required, as in contracts involving the disbursement of appropriated funds. Yet, this is obviously not the effect Congress had in mind when it required, as a condition to the local chief executive’s representation of the local government unit in business transactions, the prior authorization of the sanggunian concerned. The requirement was deliberately added as a measure of check and balance, to temper the authority of the local chief executive, and in recognition of the fact that the corporate powers of the local government unit are wielded as much by its chief executive as by its council. … And so, to give life to the obvious intendment of the law and to avoid a construction which would render Sec. 22(c) of R.A. No. 7160 meaningless, disbursement, as used in Sec. 346, should be understood to pertain to payments for statutory and contractual obligations which the sanggunian has already authorized thru ordinances enacting the annual budget and are therefore already subsisting obligations of the local government unit. Contracts, as used in Sec. 22(c) on the other hand, are those which bind the local government unit to new obligations, with their corresponding terms and conditions, for which the local chief executive needs prior authority from the sanggunian."
+      }
+    },
+    {
+      "id": "q-1940",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "The Sangguniang Panlalawigan fails to pass a new budget, so last year's budget is **reenacted**. The governor then signs a new contract for a project that was not in last year's annual or supplemental budgets, without any sanggunian authority.\n\nMay the contract be paid under the reenacted budget, and was prior approval needed? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No** disbursement may be made under the reenacted budget, and the new contract **required prior sanggunian approval**.",
+        "legalBasis": "**Sec. 323, R.A. No. 7160** reenacts **only** appropriations for salaries and wages of existing positions, statutory and contractual obligations and essential operating expenses authorized in the preceding year's budgets. **Quisumbing v. Garcia** held that the list is **exclusive**.",
+        "application": "A project absent from last year's budgets is not a reenacted contractual obligation.",
+        "conclusion": "The contract cannot be charged to the reenacted budget and needed approval.\n\n**Bar trap:** assuming a reenacted budget carries over the power to start new projects."
+      },
+      "keyPoints": [
+        "Sec. 323 exclusive items",
+        "Excluded contractual obligations cannot be paid",
+        "New contracts need prior approval"
+      ],
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (reenacted budget)",
+        "excerpt": "The fact that the Province of Cebu operated under a reenacted budget in 2004 lent a complexion to this case which the trial court did not apprehend. Sec. 323 of R.A. No. 7160 provides that in case of a reenacted budget, \"only the annual appropriations for salaries and wages of existing positions, statutory and contractual obligations, and essential operating expenses authorized in the annual and supplemental budgets for the preceding year shall be deemed reenacted and disbursement of funds shall be in accordance therewith.\" It should be observed that, as indicated by the word \"only\" preceding the above enumeration in Sec. 323, the items for which disbursements may be made under a reenacted budget are exclusive. Clearly, contractual obligations which were not included in the previous year’s annual and supplemental budgets cannot be disbursed by the local government unit. It follows, too, that new contracts entered into by the local chief executive require the prior approval of the sanggunian."
+      }
+    },
+    {
+      "id": "q-1941",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "After the Commission on Audit finds that a mayor violated Section 22(c) by signing contracts without sanggunian authority, the mayor files a petition for **declaratory relief** to settle whether authority was required.\n\nIs the remedy proper? What may the court do? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No** as declaratory relief, but the petition may be **converted into an ordinary civil action**.",
+        "legalBasis": "**Quisumbing v. Garcia:** a petition for declaratory relief must be filed **before breach or violation** (Sec. 1, Rule 63). Once the law has been contravened, a cause of action has accrued and there is nothing to merely declare. Conversion into an ordinary action is warranted under **Sec. 6, Rule 63**.",
+        "application": "The COA finding was already a claimed breach before filing.",
+        "conclusion": "The court may proceed as an ordinary action, receiving evidence on disputed facts.\n\n**Bar trap:** deciding disputed facts on memoranda as if it were still declaratory relief."
+      },
+      "keyPoints": [
+        "Declaratory relief only before breach",
+        "COA finding shows breach",
+        "Convert into ordinary civil action",
+        "Receive evidence"
+      ],
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (declaratory relief after breach)",
+        "excerpt": "Parenthetically, Gov. Garcia’s petition for declaratory relief should have been dismissed because it was instituted after the COA had already found her in violation of Sec. 22(c) of R.A. No. 7160. One of the important requirements for a petition for declaratory relief under Sec. 1, Rule 63 of the Rules of Court is that it be filed before breach or violation of a deed, will, contract, other written instrument, statute, executive order, regulation, ordinance or any other governmental regulation. In Martelino v. National Home Mortgage Finance Corporation, we held that the purpose of the action is to secure an authoritative statement of the rights and obligations of the parties under a statute, deed, contract, etc., for their guidance in its enforcement or compliance and not to settle issues arising from its alleged breach. It may be entertained only before the breach or violation of the statute, deed, contract, etc. to which it refers. Where the law or contract has already been contravened prior to the filing of an action for declaratory relief, the court can no longer assume jurisdiction over the action. Under such circumstances, inasmuch as a cause of action has already accrued in favor of one or the other party, there is nothing more for the court to explain or clarify, short of a judgment or final order. Thus, the trial court erred in assuming jurisdiction over the action despite the fact that the subject thereof had already been breached by Gov. Garcia prior to the filing of the action. Nonetheless, the conversion of the petition into an ordinary civil action is warranted under Sec. 6, Rule 63 of the Rules of Court."
+      }
+    },
+    {
+      "id": "q-1942",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "What form must the sanggunian's authorization to contract take, according to the Court?",
+      "choices": {
+        "A": "It must always be an ordinance read three times",
+        "B": "The law states no form; it may be given by a resolution",
+        "C": "It must be a written letter of the presiding officer",
+        "D": "It must be approved by the Commission on Audit"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** R.A. No. 7160 does not state the form; it may be done by resolution enacted in the manner of ordinances, without a third reading unless a majority decides otherwise. **A, C** and **D** add requirements.\n\n**Bar trap:** \"ordinance only\" is not what the Code says.",
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (form of authorization)",
+        "excerpt": "Note should be taken of the fact that R.A. No. 7160 does not expressly state the form that the authorization by the sanggunian has to take. Such authorization may be done by resolution enacted in the same manner prescribed by ordinances, except that the resolution need not go through a third reading for final consideration unless the majority of all the members of the sanggunian decides otherwise."
+      }
+    },
+    {
+      "id": "q-1943",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "How did the Court read Section 37 of the Government Procurement Reform Act, which refers to the approval of the contract \"by the appropriate authority,\" for local government units?",
+      "choices": {
+        "A": "It removes the need for any sanggunian approval after bidding",
+        "B": "It makes the Bids and Awards Committee the approving authority",
+        "C": "It applies only to national government agencies",
+        "D": "The appropriate authority is the sanggunian; the law fits with Section 22(c)"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** For local governments the sanggunian is the approving authority; the chief executive acts as an instrumentality of the council in the exercise of corporate powers. **A, B** and **C** are not the Court's reading.\n\n**Bar trap:** public bidding does not replace council authority.",
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (procurement law)",
+        "excerpt": "R.A. No. 9184 establishes the law and procedure for public procurement. Sec. 37 thereof explicitly makes the approval of the appropriate authority which, in the case of local government units, is the sanggunian, the point of reference for the notice to proceed to be issued to the winning bidder. This provision, rather than being in conflict with or providing an exception to Sec. 22(c) of R.A. No. 7160, blends seamlessly with the latter and even acknowledges that in the exercise of the local government unit’s corporate powers, the chief executive acts merely as an instrumentality of the local council. Read together, the cited provisions mandate the local chief executive to secure the sanggunian’s approval before entering into procurement contracts and to transmit the notice to proceed to the winning bidder not later than seven (7) calendar days therefrom."
+      }
+    },
+    {
+      "id": "q-1944",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "How did the Court dispose of the case?",
+      "choices": {
+        "A": "Remanded for evidence on the contracts and any ordinances authorizing them",
+        "B": "Declared all the contracts void and ordered the governor to refund them",
+        "C": "Affirmed that no authority is needed whenever any appropriation exists",
+        "D": "Dismissed the whole petition for lack of the petitioners' standing"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The trial court's ruling was reversed and the case remanded to receive evidence on the contracts' nature and any authorizing ordinances. **B** decides the facts. **C** was the trial court's view, reversed. **D** did not happen.\n\n**Bar trap:** the Court set the framework but did not decide whether these particular contracts were valid.",
+      "caseIds": [
+        "case-0216"
+      ],
+      "source": {
+        "caseTitle": "Quisumbing v. Garcia",
+        "grNumber": "G.R. No. 175527",
+        "url": "https://lawphil.net/judjuris/juri2008/dec2008/gr_175527_2008.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "In view of the foregoing, the instant case should be treated as an ordinary civil action requiring for its complete adjudication the confluence of all relevant facts. Guided by the framework laid out in this Decision, the trial court should receive further evidence in order to determine the nature of the questioned contracts entered into by Gov. Garcia, and the existence of ordinances authorizing her acts. WHEREFORE, the petition is GRANTED IN PART. The Decision dated July 11, 2006, of the Regional Trial Court of Cebu City, Branch 9, in Civil Case No. CEB-31560, and its Order dated October 25, 2006, are REVERSED and SET ASIDE. The case is REMANDED to the court a quo for further proceedings in accordance with this Decision."
       }
     }
   ]
