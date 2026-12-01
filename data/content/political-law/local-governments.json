@@ -76,6 +76,21 @@
       "ruling": "**No.** The petition was granted.\n\n(1) The OSG's mandate under the Administrative Code looks broad, but must be read with other laws on representation in court.\n\n(2) Section 481(b)(3)(i) of the Local Government Code names the **legal officer** as the local government unit's counsel, with a special legal officer only when a component city or municipality is adverse to the province or to another component city or municipality. As the **special law**, it prevails over the general Administrative Code.\n\n(3) The OSG's earlier request for more time did **not estop** it, since no act of its own could give it authority the law does not.\n\nThe town's legal officer, or **if none, the Provincial Attorney**, had to represent it.",
       "keyDoctrine": "A local government unit is represented in court by its **legal officer** (LGC, Sec. 481), **not the OSG**; the special law prevails over the general Administrative Code, and the OSG is not estopped from saying it lacks authority.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html"
+    },
+    {
+      "id": "case-0199",
+      "status": "draft",
+      "name": "Province of Zamboanga del Norte v. City of Zamboanga",
+      "grNumber": "G.R. No. L-24440",
+      "year": 1968,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "facts": "When the Municipality of Zamboanga became **Zamboanga City** (1936), the law required the city to pay for provincial buildings and properties that the province would abandon on moving its capital. These were **50 titled lots** with some buildings, used for the capitol, schools, hospitals, a leprosarium, playgrounds and other purposes, with many vacant. The province later split into Zamboanga del Norte and Zamboanga del Sur, and Zamboanga del Norte was entitled to 54.39% of the properties' appraised value. Part of it had been paid.\n\nIn 1961, **R.A. No. 3039** transferred all the old province's properties in the city to the city **free of charge**. Further payments stopped, and most of what had been paid was returned to the city. Zamboanga del Norte sued, claiming deprivation of property without due process and just compensation.",
+      "issue": "Is R.A. No. 3039 valid, which depends on whether the lots were held in a governmental or a proprietary capacity?",
+      "ruling": "**Valid in part.**\n\n(1) Congress has **absolute control** over property held in a governmental capacity, but not over **patrimonial** property, which cannot be taken without due process and just compensation.\n\n(2) The Court preferred the **law of municipal corporations** over the Civil Code test for this controversy: property devoted to governmental purposes is public.\n\n(3) The law was valid for **24 lots** (capitol, schools, hospitals, leprosarium, high school playgrounds and the adjoining school grounds) and their buildings. Registration did not make them private.\n\n(4) It could not deprive the province of its share in the **26 patrimonial lots**.\n\n(5) There was no laches. The law was not retroactive, so the money the city took back had to be returned at once; the remaining share was to be paid by quarterly installments.",
+      "keyDoctrine": "Local property held for **governmental purposes** is public and under the **absolute control of Congress**; **patrimonial** property cannot be taken **without due process and just compensation**. Here the **law of municipal corporations**, not the Civil Code test, classified the property.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html"
     }
   ],
   "questions": [
@@ -1101,6 +1116,208 @@
         "url": "https://lawphil.net/judjuris/juri2014/jun2014/gr_199027_2014.html",
         "part": "The Court's Ruling (limits on the OSG)",
         "excerpt": "It bears mentioning that notwithstanding the broad language of the Administrative Code on the OSG's functions, the LGC is not the only qualification to its scope. Jurisprudence also provides limits to its authority. In Urbano v. Chavez, for example, the Court ruled that the OSG could not represent at any stage a public official who was accused in a criminal case. This was necessary to prevent a clear conflict of interest in the event that the OSG would become the appellate counsel of the People of the Philippines once a judgment of the public official's conviction was brought on appeal."
+      }
+    },
+    {
+      "id": "q-1819",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "How far may Congress control the property of a province or other municipal corporation? Distinguish property held in a governmental capacity from property held in a proprietary capacity, and say what determines the capacity.",
+      "suggestedAnswer": {
+        "answer": "If the property is held in the unit's **public and governmental** capacity, it is public and **Congress has absolute control**. If held in its **private or proprietary** capacity, it is **patrimonial**: Congress has no absolute control, and the unit cannot be deprived of it **without due process and just compensation**.",
+        "legalBasis": "**Province of Zamboanga del Norte v. City of Zamboanga.** The capacity in which property is held **depends on the use** to which it is intended and devoted.",
+        "application": "So the first step is to ask how the property is used, not merely whose name is on the title.",
+        "conclusion": "Governmental use: Congress may dispose of it. Proprietary use: the unit must get due process and just compensation.\n\n**Bar trap:** assuming Congress may do anything with local property because the local unit is its creation."
+      },
+      "keyPoints": [
+        "Governmental: public; absolute control of Congress",
+        "Proprietary: patrimonial; due process and just compensation",
+        "Capacity depends on use"
+      ],
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (legislative control over municipal property)",
+        "excerpt": "The validity of the law ultimately depends on the nature of the 50 lots and buildings thereon in question. For, the matter involved here is the extent of legislative control over the properties of a municipal corporation, of which a province is one. The principle itself is simple: If the property is owned by the municipality (meaning municipal corporation) in its public and governmental capacity, the property is public and Congress has absolute control over it. But if the property is owned in its private or proprietary capacity, then it is patrimonial and Congress has no absolute control. The municipality cannot be deprived of it without due process and payment of just compensation. … The capacity in which the property is held is, however, dependent on the use to which it is intended and devoted."
+      }
+    },
+    {
+      "id": "q-1820",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Compare the classification of local government property under Articles 423 and 424 of the Civil Code with that under the law of municipal corporations. Which did the Court apply to property taken from a province by a special law, and why?",
+      "suggestedAnswer": {
+        "answer": "Under the **Civil Code**, only property for **free and indiscriminate public use** is property for public use; the rest, even a capitol or hospital site, is patrimonial. Under the **law of municipal corporations**, property **held and devoted to governmental purposes** is public. The Court applied the **law of municipal corporations**.",
+        "legalBasis": "**Zamboanga del Norte v. City of Zamboanga:** the controversy was more in the domain of municipal corporations (State against province) than of civil law. Treating property devoted to public service as ordinary private property would have dire consequences: it could be **levied upon, attached, or acquired by adverse possession**. Article 424 is also **without prejudice to special laws**, and for this purpose the principles of municipal corporation law count as special laws.",
+        "application": "Under the Civil Code test, only the two high school playgrounds would have been public. Under the test applied, the capitol, school, hospital and leprosarium sites were public too.",
+        "conclusion": "For this controversy, devotion to a governmental purpose was enough to make the property public.\n\n**Bar trap:** answering from Article 424 alone and calling a city hall or public hospital site patrimonial."
+      },
+      "keyPoints": [
+        "Civil Code: free and indiscriminate use (ejusdem generis)",
+        "Municipal corporation law: devoted to governmental purposes",
+        "The latter applied: State v. province; consequences; special laws"
+      ],
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (two classifications)",
+        "excerpt": "Applying the above cited norm, all the properties in question, except the two (2) lots used as High School playgrounds, could be considered as patrimonial properties of the former Zamboanga province. Even the capital site, the hospital and leprosarium sites, and the school sites will be considered patrimonial for they are not for public use. They would fall under the phrase \"public works for public service\" for it has been held that under the ejusdem generis rule, such public works must be for free and indiscriminate use by anyone, just like the preceding enumerated properties in the first paragraph of Art 424. The playgrounds, however, would fit into this category. … On the other hand, applying the norm obtaining under the principles constituting the law of Municipal Corporations, all those of the 50 properties in question which are devoted to public service are deemed public; the rest remain patrimonial. Under this norm, to be considered public, it is enough that the property be held and, devoted for governmental purposes like local administration, public education, public health, etc. … We are more inclined to uphold this latter view. The controversy here is more along the domains of the Law of Municipal Corporations — State vs. Province — than along that of Civil Law. Moreover, this Court is not inclined to hold that municipal property held and devoted to public service is in the same category as ordinary private property. The consequences are dire. As ordinary private properties, they can be levied upon and attached. They can even be acquired thru adverse possession — all these to the detriment of the local community. Lastly, the classification of properties other than those for public use in the municipalities as patrimonial under Art. 424 of the Civil Code — is \"... without prejudice to the provisions of special laws.\" For purpose of this article, the principles, obtaining under the Law of Municipal Corporations can be considered as \"special laws\". Hence, the classification of municipal property devoted for distinctly governmental purposes as public should prevail over the Civil Code classification in this particular case."
+      }
+    },
+    {
+      "id": "q-1821",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "A law transfers to Bagumbayan City, free of charge, all lots of the Province of Silangan found within the city. The province holds titles in its name over: (1) a lot with a provincial hospital; (2) a lot with a public school; and (3) twenty vacant lots not used for any governmental purpose. The province claims that the law deprives it of property without just compensation.\n\nRule on the claim as to each group of lots.",
+      "suggestedAnswer": {
+        "answer": "The law is **valid** as to the hospital and school lots, but **cannot deprive** the province of its rights in the vacant lots without due process and just compensation.",
+        "legalBasis": "**Zamboanga del Norte v. City of Zamboanga:** property devoted to governmental purposes such as public education and public health is **public** and under Congress's absolute control; lots not used for distinctly governmental purposes are **patrimonial**. Registration of public property does not convert it to private.",
+        "application": "The hospital and school lots serve governmental purposes, so the province's title does not protect them from Congress. The vacant lots are held in a proprietary capacity; their registration supports their private character.",
+        "conclusion": "Congress may transfer the first two lots free; the province is entitled to compensation for the vacant lots.\n\n**Bar trap:** letting a Torrens title decide. Registration did not make the governmental lots private."
+      },
+      "keyPoints": [
+        "Hospital and school lots: public",
+        "Vacant lots: patrimonial",
+        "Registration cannot convert public to private",
+        "Compensation needed only for the patrimonial lots"
+      ],
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (applying the test to the lots)",
+        "excerpt": "Following this classification, Republic Act 3039 is valid insofar as it affects the lots used as capitol site, school sites and its grounds, hospital and leprosarium sites and the high school playground sites — a total of 24 lots — since these were held by the former Zamboanga province in its governmental capacity and therefore are subject to the absolute control of Congress. … But Republic Act 3039 cannot be applied to deprive Zamboanga del Norte of its share in the value of the rest of the 26 remaining lots which are patrimonial properties since they are not being utilized for distinctly, governmental purposes. … Moreover, the fact that these 26 lots are registered strengthens the proposition that they are truly private in nature. On the other hand, that the 24 lots used for governmental purposes are also registered is of no significance since registration cannot convert public property to private."
+      }
+    },
+    {
+      "id": "q-1822",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Before a law transferring provincial lots to a city for free took effect, the city had already paid the province part of the price of the lots, including patrimonial ones. The law was silent on retroactivity. After the law took effect, the city got back most of that partial payment from the province.\n\nWas the return of the money to the city proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The amount taken back should be **returned to the province** at once.",
+        "legalBasis": "**Zamboanga del Norte v. City of Zamboanga:** because the law did **not provide for retroactivity**, it could not validly affect a **completed act**, the partial payment made before it took effect.",
+        "application": "The payment was already done when the law came into force. Nothing in the law reached back to undo it.",
+        "conclusion": "The city must give back what it retrieved. (In the case, that sum was to be paid in a lump sum, while the remaining share was paid by quarterly installments from the city's allotments, as originally arranged.)\n\n**Bar trap:** assuming a transfer \"free of charge\" automatically wipes out payments already made."
+      },
+      "keyPoints": [
+        "No retroactivity clause",
+        "Completed payment unaffected",
+        "Amount returned to the province"
+      ],
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (retroactivity; laches)",
+        "excerpt": "The return of said amount to defendant was without legal basis. Republic Act 3039 took effect only on June 17, 1961 after a partial payment of P57,373.46 had already been made. Since the law did not provide for retroactivity, it could not have validly affected a completed act. Hence, the amount of P43,030.11 should be immediately returned by defendant City to plaintiff province."
+      }
+    },
+    {
+      "id": "q-1823",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Under the Civil Code classification as the Court explained it, which of these provincial properties would be property for **public use**?",
+      "choices": {
+        "A": "The lot where the provincial capitol stands",
+        "B": "The lots used as sites of a provincial hospital",
+        "C": "The lots used as high school playgrounds",
+        "D": "The vacant lots held for future use"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Under Article 424, applying ejusdem generis, public works for public service must be for free and indiscriminate use by anyone, like roads and squares; only the playgrounds fit. **A** and **B** would be patrimonial under that norm, although public under the law of municipal corporations. **D** is patrimonial under either norm.\n\n**Bar trap:** the question asks for the **Civil Code** norm, not the one the Court finally applied.",
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (Civil Code test)",
+        "excerpt": "Applying the above cited norm, all the properties in question, except the two (2) lots used as High School playgrounds, could be considered as patrimonial properties of the former Zamboanga province. Even the capital site, the hospital and leprosarium sites, and the school sites will be considered patrimonial for they are not for public use. They would fall under the phrase \"public works for public service\" for it has been held that under the ejusdem generis rule, such public works must be for free and indiscriminate use by anyone, just like the preceding enumerated properties in the first paragraph of Art 424. The playgrounds, however, would fit into this category."
+      }
+    },
+    {
+      "id": "q-1824",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Of what significance was it that the lots used for governmental purposes were covered by titles in the province's name?",
+      "choices": {
+        "A": "It made them patrimonial, so Congress could not transfer them",
+        "B": "None, because registration cannot convert public property into private",
+        "C": "It proved that the province had bought them with its own funds",
+        "D": "It barred any later law from changing their use"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Registration cannot convert public property to private. For the 26 lots not used for governmental purposes, registration did strengthen their private character, but it could not change the nature of the 24 governmental lots. **A, C and D** give the title an effect the Court did not.\n\n**Bar trap:** the same fact (registration) helped one group and did nothing for the other.",
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (registration)",
+        "excerpt": "Moreover, the fact that these 26 lots are registered strengthens the proposition that they are truly private in nature. On the other hand, that the 24 lots used for governmental purposes are also registered is of no significance since registration cannot convert public property to private."
+      }
+    },
+    {
+      "id": "q-1825",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Acquire and Convey Property",
+      "prompt": "Even assuming that provincial funds had been used for the buildings on the public lots, how did the Court treat them?",
+      "choices": {
+        "A": "As patrimonial property needing separate payment to the province",
+        "B": "As property of the city residents alone",
+        "C": "As accessories that follow the public nature of the land",
+        "D": "As property outside the power of Congress"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The buildings were mere accessories to the lands, which are public in nature, so they followed the nature of the land. **A** and **D** would give the buildings a different character from the land. **B** is wrong: the Court noted that provincial residents could still use them.\n\n**Bar trap:** valuing the building separately from a public lot.",
+      "caseIds": [
+        "case-0199"
+      ],
+      "source": {
+        "caseTitle": "Province of Zamboanga del Norte v. City of Zamboanga",
+        "grNumber": "G.R. No. L-24440",
+        "url": "https://lawphil.net/judjuris/juri1968/mar1968/gr_l-24440_1968.html",
+        "part": "Ruling (buildings on public lots)",
+        "excerpt": "But even assuming that provincial funds were used, still the buildings constitute mere accessories to the lands, which are public in nature, and so, they follow the nature of said lands, i.e., public. Moreover, said buildings, though located in the city, will not be for the exclusive use and benefit of city residents for they could be availed of also by the provincial residents. The province then — and its successors-in-interest — are not really deprived of the benefits thereof."
       }
     }
   ]
