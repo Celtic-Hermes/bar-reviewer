@@ -856,6 +856,21 @@
       "ruling": "The petition was **granted**. The issue was **not moot**, since the five-year disqualification would still run into the 2010 elections. The crime did **not involve moral turpitude**: he did not use his office, did not hide his interest (the transfer of management came before the ban), the interest became unlawful only under the 1991 Local Government Code, and the lighter fine reflected lack of awareness.",
       "keyDoctrine": "Not every crime involves moral turpitude. Whether it does is ultimately a question of fact depending on all the circumstances of the violation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html"
+    },
+    {
+      "id": "case-0251",
+      "status": "draft",
+      "name": "Grego v. Commission on Elections",
+      "grNumber": "G.R. No. 125955",
+      "year": 1997,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "facts": "Humberto Basco, a deputy sheriff, was dismissed by the Supreme Court in 1981 for serious misconduct, with prejudice to reinstatement to any government position. He was later elected councilor of Manila in 1988, 1992 and 1995. In 1995 Wilmer Grego petitioned to disqualify him under Section 40(b) of the Local Government Code; the board of canvassers proclaimed Basco sixth-place winner while the case was pending. The Commission on Elections dismissed the petition.",
+      "issue": "Does Section 40(b) reach removals before 1992; did re-election condone the dismissal; was the proclamation during the pending case void; and could the seventh placer be declared winner?",
+      "ruling": "The petition was **dismissed**. Section 40(b) applies **prospectively**, only to removals from **January 1, 1992**, so Basco was not disqualified; the condonation question was beside the point. The earlier dismissal's bar on **reinstatement** meant appointive posts only. The proclamation was not void: suspending it was **discretionary**, a Comelec rule could not override the law, and the canvassers had a ministerial duty. The seventh placer could not be declared winner.",
+      "keyDoctrine": "Section 40(b) of the Local Government Code is not retroactive. Suspension of a proclamation while a disqualification case is pending is discretionary under R.A. No. 6646, and implementing rules cannot override the statute.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html"
     }
   ],
   "questions": [
@@ -12454,6 +12469,207 @@
         "url": "https://lawphil.net/judjuris/juri2009/apr2009/gr_180363_2009.html",
         "part": "Whether he used his office",
         "excerpt": "The Sandiganbayan found that the charge against Mayor Teves for causing the issuance of the business permit or license to operate the Valencia Cockpit and Recreation Center is \"not well-founded.\" This it based, and rightly so, on the additional finding that only the Sangguniang Bayan could have issued a permit to operate the Valencia Cockpit in the year 1992. Indeed, under Section 447(3) of the LGC of 1991, which took effect on 1 January 1992, it is the Sangguniang Bayan that has the authority to issue a license for the establishment, operation, and maintenance of cockpits. Unlike in the old LGC, Batas Pambansa Blg. 337, wherein the municipal mayor was the presiding officer of the Sangguniang Bayan, under the LGC of 1991, the mayor is not so anymore and is not even a member of the Sangguniang Bayan. Hence, Mayor Teves could not have intervened or taken part in his official capacity in the issuance of a cockpit license during the material time, as alleged in the information, because he was not a member of the Sangguniang Bayan."
+      }
+    },
+    {
+      "id": "q-2183",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Does the disqualification of **those removed from office as a result of an administrative case** (Section 40(b), Local Government Code) reach a person removed **before** the Code took effect? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Section 40(b) applies only to those removed **on or after January 1, 1992**, when the Code took effect.",
+        "legalBasis": "**Grego v. COMELEC** (following **Aguinaldo**, **Reyes** and **Salalima**): statutes are not read to operate retroactively unless that intent is **expressly declared or clearly and necessarily implied**, and nothing in the Code does so. The past tense and the lack of a date do not change this: **the law looks forward, not backward**.",
+        "application": "A removal in 1981 is outside the provision.",
+        "conclusion": "The provision operates prospectively.\n\n**Bar trap:** arguing from the past tense of the wording. The Court rejected that."
+      },
+      "keyPoints": [
+        "Prospective only",
+        "No express or necessarily implied retroactivity",
+        "Past tense does not make it retroactive"
+      ],
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Issue I (Section 40(b), prospective)",
+        "excerpt": "That the provision of the Code in question does not qualify the date of a candidate's removal from office and that it is couched in the past tense should not deter us from applying the law prospectively. The basic tenet in legal hermeneutics that laws operate only prospectively and not retroactively provides the qualification sought by petitioner. A statute, despite the generality in its language, must not be so construed as to overreach acts, events or matters which transpired before its passage. Lex prospicit, non respicit. The law looks forward, not backward."
+      }
+    },
+    {
+      "id": "q-2184",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "A petition for disqualification is still pending when the votes are counted. Must the proclamation of the winning candidate be **suspended**, and may a Comelec rule make suspension mandatory? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Under Section 6 of R.A. No. 6646, suspension is **discretionary** (\"may\") and only upon motion when the evidence of guilt is **strong**; what is mandatory is **continuing** the case. A Comelec rule saying the proclamation \"shall\" be suspended **cannot override** the law.",
+        "legalBasis": "**Grego v. COMELEC:** implementing rules must be in harmony with the statute and cannot amend or expand it; in a conflict, the **basic law prevails**.",
+        "application": "The Commission had found no ground to suspend.",
+        "conclusion": "A proclamation despite the pending case is not void on that ground alone.\n\n**Bar trap:** quoting the procedural rule as if it controlled over the statute."
+      },
+      "keyPoints": [
+        "Suspension discretionary under R.A. 6646",
+        "Continuation of the case is mandatory",
+        "Rule cannot override the statute"
+      ],
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Issue III (proclamation while disqualification pends)",
+        "excerpt": "This provision, however, does not support petitioner's contention that the COMELEC, or more properly speaking, the Manila City BOC, should have suspended the proclamation. The use of the word \"may\" indicates that the suspension of a proclamation is merely directory and permissive in nature and operates to confer discretion. What is merely made mandatory, according to the provision itself, is the continuation of the trial and hearing of the action, inquiry or protest. … However, being merely an implementing rule, the same must not override, but instead remain consistent with and in harmony with the law it seeks to apply and implement. Administrative rules and regulations are intended to carry out, neither to supplant nor to modify, the law."
+      }
+    },
+    {
+      "id": "q-2185",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "Ana was dismissed from a court post years ago \"with prejudice to **reinstatement** to any position in the national or local government\". Later she runs for **councilor**. A rival says the order bars her from running. Following Grego's reading of such wording under the law then in force, is the rival correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** On that wording and under the law in force at that dismissal, the bar covered **reinstatement to appointive positions**, not **election**.",
+        "legalBasis": "**Grego v. COMELEC:** under the former Civil Service Decree and its rules, **reinstatement** had a technical meaning: **reappointment** to a position in the career service. It therefore did not bar running for an elective post. The decision read the **particular order** and the law applicable when it was issued.",
+        "application": "Running for office is not reappointment.",
+        "conclusion": "The order did not disqualify her from candidacy.\n\n**Bar trap:** assuming every dismissal with prejudice bars elective office. Check the **words and the law then in force**."
+      },
+      "keyPoints": [
+        "Reinstatement meant reappointment",
+        "Refers to appointive posts",
+        "Did not bar candidacy"
+      ],
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Tordesillas ruling (reinstatement)",
+        "excerpt": "In this regard, particular attention is directed to the use of the term \"reinstatement.\" Under the former Civil Service Decree, the law applicable at the time Basco, a public officer, was administratively dismissed from office, the term \"reinstatement\" had a technical meaning, referring only to an appointive position. … In light of these definitions, there is, therefore, no basis for holding that Basco is likewise barred from running for an elective position inasmuch as what is contemplated by the prohibition in Tordesillas is reinstatement to an appointive position."
+      }
+    },
+    {
+      "id": "q-2186",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The returns show Ben won a seat. No order stops the canvass, and no irregularity in the returns is shown, but his **qualifications** are disputed. May the board of canvassers refuse to proclaim him because of the dispute? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Absent a determination of irregularity in the returns or an order enjoining the canvass and proclamation, proclaiming the winner is its **mandatory and ministerial duty**.",
+        "legalBasis": "**Grego v. COMELEC**, relying on **Dizon v. Provincial Board of Canvassers of Laguna:** the board's duty is to ascertain and declare the apparent result; other questions are tried before the proper tribunal. The rule on void proclamations over **contested returns** does not apply to contested **qualifications**.",
+        "application": "Ben's disputed eligibility is for another forum.",
+        "conclusion": "He should be proclaimed.\n\n**Bar trap:** applying the contested-returns rule (R.A. No. 7166, Section 20(i)) to a qualifications dispute."
+      },
+      "keyPoints": [
+        "Ministerial duty to declare result",
+        "Qualifications tried elsewhere",
+        "Contested-returns rule not applicable"
+      ],
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Issue III (duty of canvassers)",
+        "excerpt": "Moreover, there is no reason why the Manila City BOC should not have proclaimed Basco as the sixth winning City Councilor. Absent any determination of irregularity in the election returns, as well as an order enjoining the canvassing and proclamation of the winner, it is a mandatory and ministerial duty of the Board of Canvassers concerned to count the votes based on such returns and declare the result."
+      }
+    },
+    {
+      "id": "q-2187",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "It was argued that the voters' repeated election of the councilor **wiped away** his earlier dismissal. How did Grego dispose of that argument?",
+      "choices": {
+        "A": "It held that three elections amounted to a pardon of the dismissal",
+        "B": "It held that no election can ever cure an administrative penalty",
+        "C": "It found it beside the point, as he was never disqualified by Section 40(b)",
+        "D": "It referred the question to the Civil Service Commission for decision"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The issue assumed he was disqualified in the earlier elections, but Section 40(b) reaches only removals **from 1992 on**, so he was **not** disqualified; the Court did not need to decide the condonation question. A and B are answers it did not give.\n\n**Bar trap:** citing Grego as ruling for or against condonation. It did not decide it.",
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Issue II (condonation by re-election)",
+        "excerpt": "At first glance, there seems to be a prima facie semblance of merit to petitioner's argument. However, the issue of whether or not Basco's triple election to office cured his alleged ineligibility is actually beside the point because the argument proceeds on the assumption that he was in the first place disqualified when he ran in the three previous elections. This assumption, of course, is untenable considering that Basco was NOT subject to any disqualification at all under Section 40 (b) of the Local Government Code which, as we said earlier, applies only to those removed from office on or after January 1, 1992. In view of the irrelevance of the issue posed by petitioner, there is no more reason for the Court to still dwell on the matter at length."
+      }
+    },
+    {
+      "id": "q-2188",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The seventh placer for city councilor asked to be declared winner, citing the **notoriety exception** in Labo. Why did it fail? (Note: in **Mangudadatu** (2025, in this app) the Court later held that succession rules fill vacancies from a local official's disqualification, whatever the proceeding.)",
+      "choices": {
+        "A": "The winner was qualified and no notoriety was shown by facts on record",
+        "B": "The exception had already been removed by the Local Government Code",
+        "C": "The exception applies only to mayoral races and not to councilors",
+        "D": "The seventh placer had not filed his own petition for quo warranto"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Both assumptions were absent: the winner was **not** disqualified, and the claim that voters knew of any disqualification was **speculative**. B, C and D are not reasons the Court gave.\n\n**Bar trap:** asserting notoriety without proof. Also check the later change in Mangudadatu before relying on the exception.",
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Issue IV (second placer and notoriety)",
+        "excerpt": "Thus, petitioner's emphatic reference to Labo v. COMELEC, where we laid down a possible exception to the rule that a second placer may not be declared the winning candidate, finds no application in this case. The exception is predicated on the concurrence of two assumptions, namely: (1) the one who obtained the highest number of votes is disqualified; and (2) the electorate is fully aware in fact and in law of a candidate's disqualification so as to bring such awareness within the realm of notoriety but would nonetheless cast their votes in favor of the ineligible candidate. Both assumptions, however, are absent in this case. Petitioner's allegation that Basco was well-known to have been disqualified in the small community where he ran as a candidate is purely speculative and conjectural, unsupported as it is by any convincing facts of record to show notoriety of his alleged disqualification."
+      }
+    },
+    {
+      "id": "q-2189",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disqualifications",
+      "prompt": "The petitioner cited **Duremdes, Benito and Aguam** to argue that the proclamation was void. What did the Court say of those cases?",
+      "choices": {
+        "A": "They were controlling because each involved a pending disqualification",
+        "B": "None referred to proclamations made void by a pending disqualification case",
+        "C": "They were overruled by the passage of R.A. No. 6646 in the same year",
+        "D": "They applied only to proclamations of candidates for national office"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** None of them held a proclamation void because a **disqualification case** was pending; they dealt with contested returns, a canvassing board's wrong proclamation after a death, and advance copies of returns. A, C and D misstate them.\n\n**Bar trap:** citing a void-proclamation case without checking what made it void.",
+      "caseIds": [
+        "case-0251"
+      ],
+      "source": {
+        "caseTitle": "Grego v. Commission on Elections",
+        "grNumber": "G.R. No. 125955",
+        "url": "https://lawphil.net/judjuris/juri1997/jun1997/gr_125955_1997.html",
+        "part": "Void proclamation cases cited",
+        "excerpt": "Finally, the cases of Duremdes, Benito and Aguam, supra, cited by petitioner are all irrelevant and inapplicable to the factual circumstances at bar and serve no other purpose than to muddle the real issue. These three cases do not in any manner refer to void proclamations resulting from the mere pendency of a disqualification case."
       }
     }
   ]
