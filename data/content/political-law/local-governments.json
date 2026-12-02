@@ -2056,6 +2056,21 @@
       "ruling": "No. The constitutional ban on midnight appointments applies only to the President or Acting President; the appointees had acquired a legal right that cannot be taken away without cause, notice and hearing; recall of an approved appointment belongs to the Civil Service Commission on set grounds; and the new allegations came too late. The petition was denied. (There was a dissent.)",
       "keyDoctrine": "A completed appointment accepted and assumed cannot be unilaterally recalled by the successor of the appointing authority; the midnight appointments ban in Article VII, Section 15 does not apply to local officials.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2001/feb2001/gr_131136_2001.html"
+    },
+    {
+      "id": "case-0331",
+      "status": "draft",
+      "name": "People v. Toledano",
+      "grNumber": "G.R. No. 110220",
+      "year": 2000,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "facts": "Rolando Bunao, while a member of the Sangguniang Bayan of Sta. Cruz, Zambales, leased two public market stalls from the municipality. The Ombudsman dismissed the administrative cases but recommended prosecution under the old Local Government Code. The trial court dismissed the information, citing the administrative dismissal and Bunao's reelection.",
+      "issue": "Do the dismissal of the administrative charges and the accused's reelection extinguish his criminal liability for a prohibited business transaction with the municipality?",
+      "ruling": "No. Administrative and criminal actions are independent; exoneration is not among the modes of extinction under Article 89; Aguinaldo v. Santos does not apply to criminal cases; and the repeal of the old Code with reenactment of the prohibition did not erase the offense. The orders were reversed and the case ordered to proceed.",
+      "keyDoctrine": "Dismissal of an administrative case and reelection do not extinguish criminal liability; a prohibition reenacted in the new Local Government Code continues to make the act a crime.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html"
     }
   ],
   "questions": [
@@ -29801,6 +29816,208 @@
         "url": "https://lawphil.net/judjuris/juri2001/feb2001/gr_131136_2001.html",
         "part": "Ruling: review by the Supreme Court",
         "excerpt": "It must be recalled that the jurisdiction of the Supreme Court in a petition for review on certiorari under Rule 45 of the Revised Rules of Court is limited to reviewing only errors of law, not of fact. That is, of course, unless the factual findings assailed by petitioner are devoid of support by the evidence on record or the impugned judgment is based on a misapprehension of facts."
+      }
+    },
+    {
+      "id": "q-2743",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "A councilor is charged in court with having a prohibited business deal with the town. The Ombudsman had dismissed the administrative complaint over the same lease, and the trial court dismissed the criminal case for that reason. **Is the trial court correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Dismissal of an administrative charge is not a ground for extinguishing criminal liability; administrative and criminal actions are independent.",
+        "legalBasis": "People v. Toledano: Article 89 of the Revised Penal Code lists how criminal liability is extinguished, and dismissal of an administrative charge is not among them.",
+        "application": "The Ombudsman's dismissal of the administrative case does not end the information in court.",
+        "conclusion": "The criminal case should proceed. **Bar trap:** same facts, two separate kinds of liability."
+      },
+      "keyPoints": [
+        "Art. 89 RPC lists the modes of extinction",
+        "Administrative dismissal is not one",
+        "Administrative and criminal cases are independent"
+      ],
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: administrative dismissal and criminal liability",
+        "excerpt": "But Article 89 of the Revised Penal Code enumerates the grounds for extinction of criminal liability; and, dismissal of an administrative charge against accused is not one of them … The law is clear and unequivocal. There is nothing in it which states that exoneration from an administrative charge extinguishes criminal liability. … It is indeed a fundamental principle of administrative law that administrative cases are independent from criminal actions for the same act or omission."
+      }
+    },
+    {
+      "id": "q-2744",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "A kagawad charged with a crime committed in his earlier term wins reelection and moves to dismiss the information, invoking Aguinaldo v. Santos. **Rule on the motion.**",
+      "suggestedAnswer": {
+        "answer": "**Deny it.** The doctrine against removal for administrative misconduct of a prior term does not apply to criminal cases pending against the official.",
+        "legalBasis": "People v. Toledano: the reliance on Aguinaldo v. Santos was misplaced. (The condonation doctrine itself was later abandoned prospectively in Carpio Morales v. Court of Appeals.)",
+        "application": "Reelection cannot extinguish criminal liability.",
+        "conclusion": "The prosecution continues. **Bar trap:** condonation was never about crimes."
+      },
+      "keyPoints": [
+        "Aguinaldo concerned administrative removal",
+        "Not applicable to criminal cases",
+        "Reelection does not extinguish criminal liability"
+      ],
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: reelection and pending criminal cases",
+        "excerpt": "Besides, the reliance made by respondent judge on the re-election of private respondent as Kagawad in the May 1992 election so as to warrant the dismissal of the information filed against him, citing Aguinaldo vs. Santos is misplaced. The ruling in said case which forbids the removal from office of a public official for administrative misconduct committed during a prior term, finds no application to criminal cases, pending against said public officer."
+      }
+    },
+    {
+      "id": "q-2745",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "Ben committed an act punished by the old Local Government Code. Before his trial, that Code was repealed, but the new Code reenacted the same prohibition. Ben says the repeal erased the offense. **Is Ben correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** When the repealing law reenacts the provision and penalizes the same act, the act remains a crime and prosecution proceeds under the new provisions.",
+        "legalBasis": "People v. Toledano: R.A. No. 7160 repealed B.P. Blg. 337 but reenacted in Section 89 the prohibition of former Section 41; prosecution proceeds under Section 89 in relation to Section 514 of R.A. No. 7160.",
+        "application": "Because the same act is still penalized, no gap in the law frees Ben.",
+        "conclusion": "Ben may still be prosecuted. **Bar trap:** a repeal with reenactment is not a decriminalization."
+      },
+      "keyPoints": [
+        "Old Code repealed",
+        "Same prohibition reenacted in Sec. 89",
+        "Act continues to be a crime",
+        "Penalty provision: Sec. 514"
+      ],
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: repeal and reenactment",
+        "excerpt": "Finally, Republic Act 7160, otherwise known as the Local Government Code of 1991, which repealed B.P. Blg. 337 reenacted in its Section 89 the legal provision of Section 41 of B.P. Blg. 337 under which private respondent Bunao was charged and penalizes the same act previously penalized under the repealed law, such that the act committed before the reenactment continuous to be a crime. … Hence, prosecution will proceed under the provisions of Section 89 in relation to Section 514 of R.A. 7160."
+      }
+    },
+    {
+      "id": "q-2746",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "A provincial prosecutor, not the Solicitor General, files in the Supreme Court a petition on behalf of the People. The Solicitor General later adopts it and asks that the People be impleaded, and the Court grants this. **May the petition be entertained? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The defect was cured when the Court noted and granted the Solicitor General's manifestation adopting the petition.",
+        "legalBasis": "People v. Toledano: the Solicitor General is authorized to bring and defend actions for the People in the Supreme Court and Court of Appeals; the adoption cured the infirmity and the People became the sole petitioner.",
+        "application": "The People is now represented by the proper officer.",
+        "conclusion": "The petition may be decided. **Bar trap:** the cure came from the Solicitor General's adoption, not from the prosecutor's own authority."
+      },
+      "keyPoints": [
+        "Solicitor General represents the People on appeal",
+        "Defect in filing",
+        "Cured by adoption granted by the Court"
+      ],
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: who may bring the petition",
+        "excerpt": "Initially, the procedural infirmity regarding the filing of this petition, having been filed by the provincial prosecutor and assistant provincial prosecutor of Zambales instead of the Solicitor General who is authorized to bring and defend actions in behalf of the People or Republic of the Philippines in cases brought before the Supreme Court or the Court of Appeals was cured when this Court, in a Resolution dated February 21, 1994, noted and granted the manifestation and motion filed by the Solicitor General \"stating that they adopt the petition as their own, and prays that the People be impleaded as party petitioner and the reliefs prayed for in the petition be granted.\" … In view thereof, we now consider the People as the sole petitioner in this case duly represented by the Solicitor General."
+      }
+    },
+    {
+      "id": "q-2747",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "Which of these does **not** appear in the list of ways criminal liability is totally extinguished quoted in People v. Toledano?",
+      "choices": {
+        "A": "Prescription of the crime or of the penalty imposed",
+        "B": "Amnesty, which wipes out the penalty and its effects",
+        "C": "Dismissal of an administrative charge on the same act",
+        "D": "Service of the sentence imposed upon the offender"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Article 89 does not list dismissal of an administrative charge. A, B and D appear in the article.\n\n**Bar trap:** exoneration in an administrative case is not on the list.",
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: modes of extinguishing criminal liability",
+        "excerpt": "Criminal liability is totally extinguished: 1. By the death of the convict, as to the personal penalties; and as to pecuniary penalties, liability therefor is extinguished only when the death of the offender occurs before the final judgment; 2. By the service of the sentence; 3. By amnesty, which completely extinguishes the penalty and all its effects; 4. By absolute pardon; 5. By prescription of the crime; 6. By the prescription of the penalty;"
+      }
+    },
+    {
+      "id": "q-2748",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "What did the Court do with the order dismissing the information against Bunao?",
+      "choices": {
+        "A": "Affirmed it, because the lease had already become moot and academic",
+        "B": "Affirmed it, because Bunao's reelection had condoned the whole act",
+        "C": "Remanded the case to the Ombudsman for a fresh administrative probe",
+        "D": "Reversed it and ordered the lower court to proceed with the case"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The petition was granted, the orders reversed, and the trial court ordered to proceed. A and B repeat grounds the Court rejected; C is not part of the ruling.\n\n**Bar trap:** neither mootness nor reelection saved the accused.",
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Ruling: result",
+        "excerpt": "WHEREFORE, the petition is GRANTED and ACCORDINGLY, the orders of respondent judge dated February 26, 1993 and April 12, 1993 are hereby REVERSED and SET ASIDE and the lower court is ordered to proceed with the case."
+      }
+    },
+    {
+      "id": "q-2749",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "Bunao, a councilor and bids committee member, was charged for:",
+      "choices": {
+        "A": "Leasing two public market stalls from his own municipality",
+        "B": "Collecting rentals from stall holders without any ordinance",
+        "C": "Appointing a relative to manage the town's public market",
+        "D": "Voting on a budget while holding a private bank account"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The information charged that he executed a lease with the municipality for two market stalls in his favor. B, C and D are not in the case.\n\n**Bar trap:** the prohibition reaches business dealings with one's own local government unit.",
+      "caseIds": [
+        "case-0331"
+      ],
+      "source": {
+        "caseTitle": "People v. Toledano",
+        "grNumber": "G.R. No. 110220",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_110220_2000.html",
+        "part": "Facts and ruling: the offense charged",
+        "excerpt": "On June 25, 1990, private respondent Rolando Bunao, while allegedly a member of the Sangguniang Bayan of Sta. Cruz, Zambales and its Committee on Bids and Awards, entered into a lease contract with said municipality covering two (2) public market stalls."
       }
     }
   ]
