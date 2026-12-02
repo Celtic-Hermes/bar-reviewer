@@ -1606,6 +1606,21 @@
       "ruling": "The petition was **denied**. Under the last paragraph of Section 60 of the Local Government Code, removal of an elective local official is **exclusively** for the proper court. Article 124(b), Rule XIX of the implementing rules, which let the disciplining authority remove, is **void**. Although the term had expired and the case was moot, the Court resolved the legal issue.",
       "keyDoctrine": "Only a court may remove an elective local official; the sangguniang and the Office of the President may not, and an implementing rule cannot give them that power.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/jul2002/gr_147870_2002.html"
+    },
+    {
+      "id": "case-0301",
+      "status": "draft",
+      "name": "Bunye v. Escareal",
+      "grNumber": "G.R. No. 110216",
+      "year": 1993,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "facts": "The mayor, vice-mayor and councilors of Muntinlupa were charged before the Sandiganbayan with violating Section 3(e) of the Anti-Graft and Corrupt Practices Act for enacting a resolution and taking over the public market in Alabang despite a valid 25-year lease to a cooperative. The Sandiganbayan preventively suspended them under Section 13 of R.A. No. 3019. They went to the Supreme Court, saying they had already admitted the acts, so no suspension was needed, and that the local government would be paralyzed.",
+      "issue": "Was the Sandiganbayan's order of preventive suspension valid?",
+      "ruling": "The petition was **dismissed**. Preventive suspension under Section 13 of R.A. No. 3019 is **mandatory** once the information is valid, is **not a penalty**, and is not defeated by the officials' admissions or by the fear of paralyzing the local government.",
+      "keyDoctrine": "Suspension under Section 13 of the Anti-Graft Law is mandatory upon a valid information and is not a penalty.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html"
     }
   ],
   "questions": [
@@ -23256,6 +23271,208 @@
         "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_147870_2002.html",
         "part": "Construction of the law",
         "excerpt": "The law on suspension or removal of elective public officials must be strictly construed and applied, and the authority in whom such power of suspension or removal is vested must exercise it with utmost good faith, for what is involved is not just an ordinary public official but one chosen by the people through the exercise of their constitutional right of suffrage. Their will must not be put to naught by the caprice or partisanship of the disciplining authority."
+      }
+    },
+    {
+      "id": "q-2533",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "A **mayor** and several **councilors** are charged before the Sandiganbayan under a valid information for violating the Anti-Graft and Corrupt Practices Act. They say they have **already admitted** doing the acts charged, so there is nothing to tamper with and **no need to suspend** them. Should the court still suspend them? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Under Section 13 of R.A. No. 3019, a public officer against whom a prosecution under a valid information is pending in court **shall be suspended**. The suspension is **mandatory**: there are \"no ifs and buts.\"",
+        "legalBasis": "**Bunye v. Escareal:** it is not for the accused to say that their admissions are all the evidence the prosecution will need; **the prosecution must be given the opportunity** to gather and prepare the facts for trial under conditions of non-interference.",
+        "application": "The admissions do not take away the court's duty to suspend.",
+        "conclusion": "They must be suspended.\n\n**Bar trap:** treating the Ganzon objective (to prevent tampering) as a condition that the court must find present."
+      },
+      "keyPoints": [
+        "Section 13, R.A. No. 3019",
+        "Suspension is mandatory",
+        "Admissions are not a defense to suspension",
+        "Prosecution must prepare without interference"
+      ],
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Mandatory preventive suspension",
+        "excerpt": "The Court finds no merit in those arguments. Section 13 of R.A. No. 3019, as amended, unequivocally provides that the accused public officials \"shall be suspended from office\" while the criminal prosecution is pending in court. In Gonzaga vs. Sandiganbayan, 201 SCRA 417, 422, 426, this Court ruled that such preventive suspension is mandatory; there are no ifs and buts about it. … There is no merit in the petitioners' argument that because they have repeatedly admitted that they had committed the acts constituting the offense charged against them, there is no cause for apprehension that they might tamper with the records in the offices under their control, or intimidate prospective witnesses against them. The Solicitor General correctly replied that it is not for the petitioners to say that their admissions are all the evidence that the prosecution will need to hold up its case against them. \"The prosecution must be given the opportunity to gather and prepare the facts for trial under conditions which would ensure nonintervention and noninterference for ninety (90) straight days from petitioners' camp\""
+      }
+    },
+    {
+      "id": "q-2534",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "An accused public officer argues that **preventive suspension** under Section 13 of R.A. No. 3019 is in effect a **penalty** imposed before conviction, violating the **presumption of innocence**. Is the argument sound? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Preventive suspension is **not a penalty**, so it does not violate the Constitution. Under Section 13 it is **mandatory** once the validity of the information is determined.",
+        "legalBasis": "**Bunye v. Escareal**, citing *People v. Albano* and *People v. CA*: suspension of a public officer upon the filing of a valid information is mandatory and is not a penalty.",
+        "application": "The suspension is a measure while the case is pending and does not decide guilt.",
+        "conclusion": "The argument fails.\n\n**Bar trap:** equating a preventive measure with a punishment."
+      },
+      "keyPoints": [
+        "Not a penalty",
+        "No violation of the presumption of innocence",
+        "Mandatory once information is valid"
+      ],
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Suspension and presumption of innocence",
+        "excerpt": "Petitioner at the outset contends that Section 13 of Rep. Act 3019, as amended, is unconstitutional as the suspension provided thereunder partake of a penalty even before a judgement of conviction is reached, and is thus violative of her constitutional right to be presumed innocent. We do not accept the contention because: firstly, under Section 13, Rep. Act 3019, suspension of a public officer upon the filing of a valid information is mandatory (People vs. Albano, G.R. Nos. L-45376-77, July 26, 1988, 163 SCRA 511). . . . x x x x x x x x x All told, preventive suspension is not violative of the Constitution as it is not a penalty. … In fact, suspension particularly under Section 13 of Rep. Act 3019 is mandatory once the validity of the information is determined (People vs. CA, 135 SCRA 372)."
+      }
+    },
+    {
+      "id": "q-2535",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "**Mayor Ana** and **six councilors** of a municipality are to be preventively suspended under Section 13 of R.A. No. 3019. They plead that the local government will be **paralyzed**, since the remaining councilors cannot form a quorum. Should the suspension be set aside? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**No.** The fear is **remote**. The remaining councilors can still meet as the Sangguniang Bayan, and the **President or the DILG Secretary** will know how to fill the temporarily vacant positions under the **Local Government Code**.",
+        "legalBasis": "**Bunye v. Escareal:** the municipal government was not expected to be paralyzed during the suspension; the law provides for the filling of temporary vacancies.",
+        "application": "A claim that the office would be paralyzed does not defeat a mandatory suspension.",
+        "conclusion": "The suspension stands.\n\n**Bar trap:** assuming practical difficulty can excuse a mandatory suspension."
+      },
+      "keyPoints": [
+        "Fear is remote",
+        "Remaining councilors can meet",
+        "Temporary vacancies filled under the Code"
+      ],
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Hypothetical: the council would lose its quorum",
+        "excerpt": "The fear of the petitioners that the municipal government of Muntinlupa will be paralyzed for ninety (90) days when they (petitioners) are preventively suspended, is remote. There will still remain eight (8) councilors who can meet as the Sangguniang Bayan. The President or his alter ego, the Secretary of Interior and Local Government, will surely know how to deal with the problem of filling up the temporarily vacant positions of mayor, vice-mayor and six councilors in accordance with the provisions of the Local Government Code, R.A. No. 7160"
+      }
+    },
+    {
+      "id": "q-2536",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "(a) **Ben**, a councilor, is charged under an information that is **valid**; the court suspends him. (b) **Carla**, another official, is charged under an information that she says **does not charge any offense** under the Act, and the court has not yet ruled on that. If Ben is later **acquitted**, what is he entitled to? Is Carla's suspension automatic? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "(a) Ben's suspension is **mandatory**, but if he is **acquitted** he is **entitled to reinstatement** and to the **salaries and benefits** he failed to receive during suspension (unless administrative proceedings were meanwhile filed). (b) Suspension is mandatory \"once the **validity of the information** is determined,\" so the court must first determine whether the information is valid.",
+        "legalBasis": "**Section 13 of R.A. No. 3019**, as applied in **Bunye v. Escareal**.",
+        "application": "Ben's suspension is not a punishment, and the law makes him whole on acquittal; Carla's depends on a valid information.",
+        "conclusion": "Ben is reinstated with pay; Carla's suspension waits for the validity of the information to be determined.\n\n**Bar trap:** forgetting the \"valid information\" condition, or forgetting the exception for administrative proceedings filed in the meantime."
+      },
+      "keyPoints": [
+        "Acquittal means reinstatement and back salaries",
+        "Exception: administrative proceedings filed",
+        "Mandatory only on a valid information"
+      ],
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Hypothetical: valid information and acquittal",
+        "excerpt": "Any public officer against whom any criminal prosecution under a valid information under this Act or under the provisions of the Revised Penal Code on bribery is pending in court, shall be suspended from office. Should he be convicted by final judgment, he shall lose all retirement or gratuity benefits under any law, but if he is acquitted, he shall been titled to reinstatement and to the salaries and benefits which he failed to receive during suspension … suspension particularly under Section 13 of Rep. Act 3019 is mandatory once the validity of the information is determined"
+      }
+    },
+    {
+      "id": "q-2537",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "In *Gonzaga v. Sandiganbayan*, as quoted in this case, how was preventive suspension under Section 13 of R.A. No. 3019 described?",
+      "choices": {
+        "A": "Mandatory, with no ifs and buts",
+        "B": "Discretionary, depending on the risk of tampering",
+        "C": "Allowed only after a hearing on the evidence",
+        "D": "Allowed only for high-ranking officials"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court said suspension is **mandatory**; \"there are no ifs and buts about it.\" B, C and D are wrong.\n\n**Bar trap:** reading the Ganzon objective into Section 13.",
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Gonzaga ruling",
+        "excerpt": "In Gonzaga vs. Sandiganbayan, 201 SCRA 417, 422, 426, this Court ruled that such preventive suspension is mandatory; there are no ifs and buts about it."
+      }
+    },
+    {
+      "id": "q-2538",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "What did the Court say about preventive suspension under Section 13 of R.A. No. 3019 and the Constitution?",
+      "choices": {
+        "A": "It is a penalty, but a valid one",
+        "B": "It is a penalty that needs a conviction",
+        "C": "It is a penalty only for local officials",
+        "D": "It is not a penalty, so it is valid"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Preventive suspension is **not violative of the Constitution as it is not a penalty**. A, B and C are wrong.\n\n**Bar trap:** calling any suspension a penalty.",
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "Preventive suspension is not a penalty",
+        "excerpt": "All told, preventive suspension is not violative of the Constitution as it is not a penalty."
+      }
+    },
+    {
+      "id": "q-2539",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Disciplinary Actions",
+      "prompt": "What did the information allege the municipal officials did to the cooperative's market lease?",
+      "choices": {
+        "A": "Sold the public market to a private buyer without public bidding",
+        "B": "Took over the public market by resolution despite a valid lease",
+        "C": "Closed the public market for lack of a sanitary permit",
+        "D": "Raised the cooperative's monthly rental by a new resolution"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The officials enacted **Kapasiyahan Bilang 45** and **forcibly took possession** of the public market despite a valid and subsisting 25-year lease. A, C and D are not the facts.\n\n**Bar trap:** mixing up the allegations.",
+      "caseIds": [
+        "case-0301"
+      ],
+      "source": {
+        "caseTitle": "Bunye v. Escareal",
+        "grNumber": "G.R. No. 110216",
+        "url": "https://lawphil.net/judjuris/juri1993/sep1993/gr_110216_1993.html",
+        "part": "The act charged",
+        "excerpt": "did then and there wilfully, unlawfully and feloniously enact Kapasiyahan Bilang 45 on August 1, 1988, and on the basis thereof, forcibly took possession of the new Public Market in Alabang, Muntinlupa, Metro Manila, and thereafter took over the operation and management of the aforesaid public market starting August 19, 1988, despite the fact that, there was a valid and subsisting lease contract"
       }
     }
   ]
