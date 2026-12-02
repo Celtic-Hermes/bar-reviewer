@@ -1861,6 +1861,21 @@
       "ruling": "The petitions were denied. The city could enact traffic rules under Section 458 and the general welfare clause of the Local Government Code. Illegally parked vehicles fall within \"encroachment\" and \"obstacles\". The ordinance met the substantive tests: it allowed protest and release, clamping applied only when needed, and prior notice, hearing or court intervention was not indispensable. A trial court's contrary ruling in another case did not bind the Court.",
       "keyDoctrine": "A valid ordinance must be within the LGU's powers, passed by the required procedure, and not contrary to law, unfair, discriminatory, prohibitory of trade, against public policy or unreasonable. Clamping illegally parked vehicles, with a chance to protest, does not violate due process.",
       "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472"
+    },
+    {
+      "id": "case-0318",
+      "status": "draft",
+      "name": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+      "grNumber": "G.R. Nos. 189185 and 189305",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "Davao City enacted Ordinance No. 0309-07 banning aerial spraying in all agricultural activities, effective after three months, and requiring a 30-meter buffer zone planted with trees. Banana growers challenged it. The trial court upheld it; the Court of Appeals declared it unconstitutional. Residents and the city appealed.",
+      "issue": "Is the ordinance a valid exercise of the city's police power, considering due process, equal protection, the precautionary principle and national law?",
+      "ruling": "The petitions were denied. The city had authority to legislate for health and met the formal requisites, but: the three-month period was oppressive and impossible to comply with; the total ban and the uniform buffer zone were an invidious classification (underinclusive and overinclusive); the precautionary principle could not justify it without scientific basis; and it was ultra vires because pesticide regulation belongs to the Fertilizer and Pesticide Authority. The buffer zone was not a compensable taking. The ordinance was struck down entirely and its enforcement permanently enjoined.",
+      "keyDoctrine": "An ordinance must pass formal and substantive tests. A worthy police power aim cannot justify means that are oppressive, discriminatory, without scientific basis, or contrary to national law; local governments may regulate, not prohibit, in conformity with national policy.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html"
     }
   ],
   "questions": [
@@ -26969,6 +26984,212 @@
         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
         "part": "Ruling, C (meaning of encroachment and obstacles)",
         "excerpt": "To us, the terms encroachment and obstacles used in Section 458 of the LGC, supra, were broad enough to include illegally parked vehicles or whatever else obstructed the streets, alleys and sidewalks,"
+      }
+    },
+    {
+      "id": "q-2652",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**What are the requisites of a valid classification under the equal protection clause? Explain when a classification in an ordinance is \"underinclusive\".**",
+      "suggestedAnswer": {
+        "answer": "A valid classification must rest on substantial distinctions, be germane to the purpose of the law, not be limited to existing conditions, and apply equally to all members of the class. It is **underinclusive** when it does not include all who are tainted with the same mischief the law seeks to eliminate.",
+        "legalBasis": "Mosqueda: (1) based on substantial distinctions; (2) germane to the purposes of the law; (3) not limited to existing conditions only; (4) equally applicable to all members of the class. A drastically underinclusive classification appears as an irrational means to the legislative end because it poorly serves the law's purpose.",
+        "application": "A ban on aerial spraying alone was underinclusive: drift also results from manual and truck-mounted boom spraying, so banning only one mode did not weed out the harm.",
+        "conclusion": "The classification must fit the mischief. **Bar trap:** an ordinance can be both underinclusive (leaving out others who cause the same harm) and overinclusive (burdening those unrelated to it); do not treat the two as exclusive."
+      },
+      "keyPoints": [
+        "Substantial distinctions",
+        "Germane to the purpose",
+        "Not limited to existing conditions",
+        "Applies equally to all in the class",
+        "Underinclusive: leaves out others causing the same mischief"
+      ],
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, III (valid classification; equal protection)",
+        "excerpt": "In other word, a valid classification must be: (1) based on substantial distinctions; (2) germane to the purposes of the law; (3) not limited to existing conditions only; and (4) equally applicable to all members of the class. … A ban against aerial spraying does not weed out the harm that the ordinance seeks to achieve. In the process, the ordinance suffers from being \"underinclusive\" because the classification does not include all individuals tainted with the same mischief that the law seeks to eliminate. A classification that is drastically underinclusive with respect to the purpose or end appears as an irrational means to the legislative end because it poorly serves the intended purpose of the law."
+      }
+    },
+    {
+      "id": "q-2653",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**When is the precautionary principle relevant, and may a local government invoke it without any scientific study?**",
+      "suggestedAnswer": {
+        "answer": "It is relevant only when **uncertainty**, a **threat of environmental damage** and **serious or irreversible harm** concur. It does not dispense with scientific study: its application is still premised on empirical studies.",
+        "legalBasis": "Mosqueda: the three elements must concur; where the threat is relatively certain or the causal link can be established, only preventive measures may be taken. Lack of full scientific certainty is allowed, but scientific analysis remains a necessary basis for policy choices; resort to the principle must not rest on anxiety or emotion.",
+        "application": "Davao City had no scientific study; a fact-finding team's report was not one, and it had recommended only regulation. So the ban could not be sustained on precaution.",
+        "conclusion": "The ordinance was unreasonable for lack of scientific data. **Bar trap:** \"lack of full scientific certainty\" does not mean \"no science at all\"."
+      },
+      "keyPoints": [
+        "Three concurring elements",
+        "Preventive, not precautionary, measures if the risk is known",
+        "Scientific inquiry is still required",
+        "Not based on anxiety or emotion"
+      ],
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, IV (precautionary principle)",
+        "excerpt": "It is notable, therefore, that the precautionary principle shall only be relevant if there is concurrence of three elements, namely: uncertainty, threat of environmental damage and serious or irreversible harm. In situations where the threat is relatively certain, or that the causal link between an action and environmental damage can be established, or the probability of occurrence can be calculated, only preventive, not precautionary measures, may be taken. … Although the precautionary principle allows lack of full scientific certainty in establishing a connection between the serious or irreversible harm and the human activity, its application is still premised on empirical studies. Scientific analysis is still a necessary basis for effective policy choices under the precautionary principle."
+      }
+    },
+    {
+      "id": "q-2654",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The City of Malaya bans a long-used farming method and gives growers only 30 days to shift to another method, although the evidence shows the needed works take years and violators face fines and cancellation of permits. The growers invoke due process. **Is the transition clause valid? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No**, on these facts. A compulsion to abandon the practice within a period that is impracticable is unreasonable, oppressive and impossible to comply with.",
+        "legalBasis": "A local government properly exercises police power only if (1) the interests of the public generally require it and (2) the means are reasonably necessary and not unduly oppressive. In Mosqueda, a three-month period to shift from aerial spraying, when the conversion needed costly and lengthy works, was struck down even though the ban did not close any enterprise.",
+        "application": "Thirty days against years of required works, under pain of penalties, is likewise impossible compliance.",
+        "conclusion": "The transition clause fails due process. **Bar trap:** a good public health purpose does not save an oppressive means. Different facts, such as a period shown to be enough to convert, would call for a different assessment."
+      },
+      "keyPoints": [
+        "Two requisites of police power",
+        "Means must not be unduly oppressive",
+        "An impracticable compliance period is oppressive",
+        "A worthy purpose does not cure it"
+      ],
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, II (due process; period to comply)",
+        "excerpt": "A local government unit is considered to have properly exercised its police powers only if it satisfies the following requisites, to wit: (1) the interests of the public generally, as distinguished from those of a particular class, require the interference of the State; and (2) the means employed are reasonably necessary for the attainment of the object sought to be accomplished and not unduly oppressive. … This Court, therefore, finds Section 5 of Ordinance No. 0309-07 an invalid provision because the compulsion thereunder to abandon aerial spraying within an impracticable period of \"three (3) months after the effectivity of this Ordinance\" is \"unreasonable, oppressive and impossible to comply with."
+      }
+    },
+    {
+      "id": "q-2655",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A national agency created by law has power to control and regulate a class of agricultural chemicals, including restricting or banning them, and has issued rules regulating how they are applied by a certain method. A province then enacts an ordinance completely prohibiting that method. The devolved functions of local governments do not include control of those chemicals. **Is the ordinance valid? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** It is ultra vires: it prohibits what national law places under the agency and contravenes the national regulatory policy.",
+        "legalBasis": "A local government derives its legislative authority from Congress and can act only as its agent; its ordinance cannot run against existing laws. In Mosqueda, regulation and control of pesticides belonged to the FPA and was not among the devolved functions; local governments may promote the general welfare through **regulatory, not prohibitive,** ordinances that conform with national policy.",
+        "application": "The province's flat ban covers conduct the national agency regulates, so it arrogates the agency's authority.",
+        "conclusion": "The ordinance must be struck down. **Bar trap:** the general welfare clause is not blanket authority, and the presumption of validity does not stop judicial review."
+      },
+      "keyPoints": [
+        "LGU legislative power is only delegated",
+        "Matter not devolved and lodged in a national agency",
+        "Ordinance cannot contravene national law or policy",
+        "Regulate, not prohibit"
+      ],
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, V (ultra vires; regulatory and not prohibitive)",
+        "excerpt": "On the other hand, the enumerated devolved functions to the local government units do not include the regulation and control of pesticides and other agricultural chemicals. The non-inclusion should preclude the Sangguniang Bayan of Davao City from enacting Ordinance No. 0309-07, for otherwise it would be arrogating unto itself the authority to prohibit the aerial application of pesticides in derogation of the authority expressly vested in the FPA by Presidential Decree No. 1144. … In enacting Ordinance No. 0309-07 without the inherent and explicit authority to do so, the City of Davao performed an ultra vires act. As a local government unit, the City of Davao could act only as an agent of Congress, and its every act should always conform to and reflect the will of its principal. … We must emphasize that our ruling herein does not seek to deprive the LGUs their right to regulate activities within their jurisdiction. They are empowered under Section 16 of the Local Government Code to promote the general welfare of the people through regulatory, not prohibitive, ordinances that conform with the policy directions of the National Government."
+      }
+    },
+    {
+      "id": "q-2656",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The general welfare clause in Section 16 of the Local Government Code comprehends which two branches of delegated powers?",
+      "choices": {
+        "A": "Taxation and eminent domain",
+        "B": "General legislative power and police power proper",
+        "C": "Executive power and quasi-judicial power",
+        "D": "Corporate power and proprietary power"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Section 16 comprehends the general legislative power and the police power proper. A, C and D are not the two branches the Court identified.\n\n**Bar trap:** taxation and eminent domain are other delegated powers, not the two branches of the clause.",
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, II (branches of Section 16)",
+        "excerpt": "Section 16 comprehends two branches of delegated powers, namely: the general legislative power and the police power proper. General legislative power refers to the power delegated by Congress to the local legislative body, or the Sangguniang Panlungsod in the case of Dayao City, to enable the local legislative body to enact ordinances and make regulations. This power is limited in that the enacted ordinances must not be repugnant to law, and the power must be exercised to effectuate and discharge the powers and duties legally conferred to the local legislative body. The police power proper, on the other hand, authorizes the local government unit to enact ordinances necessary and proper for the health and safety, prosperity, morals, peace, good order, comfort, and convenience of the local government unit and its constituents, and for the protection of their property."
+      }
+    },
+    {
+      "id": "q-2657",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Davao's ordinance required a planted 30-meter buffer zone. On the claim of confiscation without just compensation, the Court held that compensation is due only if the measure:",
+      "choices": {
+        "A": "Causes any loss in the owner's income",
+        "B": "Permanently denies all economically beneficial or productive use of the land",
+        "C": "Requires the owner to plant any kind of tree",
+        "D": "Applies to more than one landowner at a time"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The owners could still cultivate or make other productive use of the buffer areas, so the requirement was not confiscatory. A is too wide; C and D are not tests.\n\n**Bar trap:** the buffer zone survived the taking challenge but was still struck down on equal protection.",
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, II (buffer zone and taking)",
+        "excerpt": "A landowner may only be entitled to compensation if the taking amounts to a permanent denial of all economically beneficial or productive uses of the land. … The respondents cannot be said to be permanently and completely deprived of their landholdings because they can still cultivate or make other productive uses of the areas to be identified as the buffer zones."
+      }
+    },
+    {
+      "id": "q-2658",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "What was the effect of the finding that the ban on aerial spraying was unconstitutional?",
+      "choices": {
+        "A": "Only the ban fell and the rest stayed in force",
+        "B": "It rendered the ordinance nugatory in its entirety",
+        "C": "The ordinance was suspended until a study is made",
+        "D": "The case was returned to the trial court for trial"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The unconstitutionality of the ban rendered the whole ordinance nugatory, so the lack of a separability clause became irrelevant. A, C and D are not what the Court did; it affirmed the Court of Appeals and permanently enjoined enforcement.\n\n**Bar trap:** do not argue separability once the central measure falls.",
+      "caseIds": [
+        "case-0318"
+      ],
+      "source": {
+        "caseTitle": "Mosqueda v. Pilipino Banana Growers and Exporters Association, Inc.",
+        "grNumber": "G.R. Nos. 189185 and 189305",
+        "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
+        "part": "Ruling, final part (scope of the judgment)",
+        "excerpt": "Finally, the unconstitutionality of the ban renders nugatory Ordinance No. 0309-07 in its entirety. Consequently, any discussion on the lack of the separability clause becomes entirely irrelevant."
       }
     }
   ]
