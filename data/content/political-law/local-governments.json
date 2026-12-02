@@ -1756,6 +1756,21 @@
       "ruling": "The petition was **partly granted**. The suspensions in the cases that rested on acts of the prior term were **annulled**, as re-election extinguished the officials' administrative liability for them (a rule later abandoned prospectively). The finding of abuse of authority for failing to share the NAPOCOR payment with the municipalities stood, since those shares were trust funds, and the suspensions did not exceed Section 66(b)'s limits per offense.",
       "keyDoctrine": "Suspensions are capped per offense by Section 66(b); money belonging to other local government units is held in trust; and re-election once extinguished liability for prior-term misconduct (doctrine since abandoned prospectively).",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/may1996/gr_117589_1996.html"
+    },
+    {
+      "id": "case-0311",
+      "status": "draft",
+      "name": "Dagadag v. Tongnawa",
+      "grNumber": "G.R. Nos. 161166-67",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "As mayor of Tanudan, Kalinga, Rhustom Dagadag suspended the municipal engineer and planning coordinator, Michael Tongnawa and Antonio Gammod, and later dropped them from the rolls for absences. The CSC affirmed him, but the Court of Appeals reversed and ordered their reinstatement with backwages. By the time he filed his petition, Dagadag was no longer mayor.",
+      "issue": "Who may appeal from the Court of Appeals' decision, and could a mayor who has left office continue to do so?",
+      "ruling": "The petition was **denied**. The CSC and the mayor are real parties in interest, the mayor because his power to appoint carries the power to remove and the salaries come from municipal funds. But Dagadag had ceased to be mayor and his successor did not continue the appeal, so he **lost his legal personality** (Section 17, Rule 3).",
+      "keyDoctrine": "A mayor, as appointing authority, may appeal a reversal of his disciplinary order, but if he leaves office the appeal continues only if his successor takes it up.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html"
     }
   ],
   "questions": [
@@ -25438,6 +25453,211 @@
         "url": "https://lawphil.net/judjuris/juri1996/may1996/gr_117589_1996.html",
         "part": "No distinction",
         "excerpt": "The fine distinction does not impress us. The rule makes no distinction."
+      }
+    },
+    {
+      "id": "q-2603",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The **Court of Appeals** reverses the **Civil Service Commission** and reinstates two municipal employees whom the **mayor** had suspended and dropped from the rolls. The CSC does not appeal. Who may appeal to the Supreme Court? Define the concept you use.",
+      "suggestedAnswer": {
+        "answer": "Both the **CSC** and the **mayor** are **real parties in interest**. A real party in interest is one who **stands to be benefited or injured** by the judgment or is entitled to the avails of the suit: a **material, real or present substantial interest**, not a mere expectancy or incidental interest. The CSC is adversely affected because it is mandated by the Constitution to preserve the **integrity of the civil service**; the mayor, for the reasons in the next essay.",
+        "legalBasis": "**Dagadag v. Tongnawa**, applying Section 2, Rule 3 of the 1997 Rules of Civil Procedure: every action must be prosecuted or defended in the name of the real party in interest.",
+        "application": "The mayor may challenge the Court of Appeals decision even though the CSC has not.",
+        "conclusion": "The CSC and the mayor may appeal.\n\n**Bar trap:** assuming only the CSC, as the adverse party, may appeal."
+      },
+      "keyPoints": [
+        "Real party in interest defined",
+        "Material interest, not mere incidental",
+        "CSC protects integrity of civil service",
+        "Mayor also a real party"
+      ],
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Real party in interest to appeal",
+        "excerpt": "The established rule is that a real party in interest is one who would be benefited or injured by the judgment, or one entitled to the avails of the suit. The word \"interest,\" as contemplated by the Rules, means material interest or an interest in issue and to be affected by the judgment, as distinguished from mere interest in the question involved or a mere incidental interest. Stated differently, the rule refers to a real or present substantial interest as distinguished from a mere expectancy, or a future, contingent, subordinate, or consequential interest. As a general rule, one who has no right or interest to protect cannot invoke the jurisdiction of the court as party-plaintiff in an action. … We hold that the CSC and the mayor of Tanudan are real parties in interest in this case and, therefore, can contest the assailed joint Decision of the Court of Appeals before us. … The CSC is the party adversely affected by the questioned Decision of the Court of Appeals because it has been mandated by the Constitution to preserve and safeguard the integrity of our civil service system. Thus, any transgression by herein respondents of the CSC rules and regulations will adversely affect its integrity. Significantly, it has not challenged the assailed Decision."
+      }
+    },
+    {
+      "id": "q-2604",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Why may a **municipal mayor** appeal a decision reversing his order suspending or dropping an **employee** from the rolls? Explain the two reasons.",
+      "suggestedAnswer": {
+        "answer": "**First**, his **power to appoint** officials and employees carries with it the **power to remove**; as chief executive he has **disciplinary power** over appointive municipal officials and employees, and when his order is reversed or nullified he has the right to contest it. **Second**, the **salaries** of the employees are drawn from **municipal funds**, so the mayor has a **real and substantial interest** in the outcome.",
+        "legalBasis": "**Dagadag v. Tongnawa**, applying *Abella v. Civil Service Commission* (the mayor, being the appointing authority, is the real party in interest to challenge the CSC's disapproval of his appointee).",
+        "application": "Both reasons applied to the mayor of Tanudan while he held office.",
+        "conclusion": "A mayor in office may defend his disciplinary action.\n\n**Bar trap:** limiting the mayor's interest to appointments, without the removal power and municipal funds."
+      },
+      "keyPoints": [
+        "Power to appoint carries power to remove",
+        "Disciplinary power over appointive employees",
+        "Salaries from municipal funds",
+        "Real and substantial interest"
+      ],
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "The mayor's interest",
+        "excerpt": "Similarly, where a municipal mayor orders the suspension or dismissal of a municipal employee on grounds he believes to be proper, but his order is reversed or nullified by the CSC or the Court of Appeals (as in this case), he has the right to contest such adverse ruling. His right to appeal flows from the fact that his power to appoint carries with it the power to remove. Being chief executive of the municipality, he possesses this disciplinary power over appointive municipal officials and employees. … The second reason why the municipal mayor of Tanudan has legal personality to challenge the Decision of the Court of Appeals is because the salaries of the respondents, being municipal officials, are drawn from the municipal funds. Obviously, the mayor has real and substantial interest in the outcome of the administrative cases against respondents."
+      }
+    },
+    {
+      "id": "q-2605",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "**Mayor Ana** suspends an engineer for two months, and the **CSC** affirms. The **Court of Appeals** reverses and orders his reinstatement with backwages. Ana, **still the mayor**, wants to bring the matter to the Supreme Court, but the engineer says only the CSC can. Who is right? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Ana may appeal.** As the municipal chief executive and **appointing authority**, her power to appoint carries the power to remove; the engineer's **salary** is paid from municipal funds. She is a **real party in interest**, whether or not the CSC appeals.",
+        "legalBasis": "**Dagadag v. Tongnawa:** \"Being chief executive of the municipality, he possesses this disciplinary power over appointive municipal officials and employees.\"",
+        "application": "The engineer's argument fails because Ana stands to be affected by the judgment.",
+        "conclusion": "Ana has the personality to appeal.\n\n**Bar trap:** assuming that the CSC alone may challenge a reversal of its own ruling."
+      },
+      "keyPoints": [
+        "Appointing authority",
+        "Power to remove",
+        "Municipal funds",
+        "Real party in interest"
+      ],
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Hypothetical: the mayor who is still in office",
+        "excerpt": "Similarly, where a municipal mayor orders the suspension or dismissal of a municipal employee on grounds he believes to be proper, but his order is reversed or nullified by the CSC or the Court of Appeals (as in this case), he has the right to contest such adverse ruling. His right to appeal flows from the fact that his power to appoint carries with it the power to remove. Being chief executive of the municipality, he possesses this disciplinary power over appointive municipal officials and employees. … The second reason why the municipal mayor of Tanudan has legal personality to challenge the Decision of the Court of Appeals is because the salaries of the respondents, being municipal officials, are drawn from the municipal funds. Obviously, the mayor has real and substantial interest in the outcome of the administrative cases against respondents."
+      }
+    },
+    {
+      "id": "q-2606",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "**Mayor Ben** loses office while his petition to the Supreme Court is pending. (a) His **successor** files nothing. (b) Alternatively, the successor files, within the allowed time, a manifestation that she is **continuing** the appeal because there is a substantial need to do so. What is the effect in each case? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "(a) The petition is **dismissed**, because Ben has **lost his legal personality**. (b) The appeal may be **continued and maintained by his successor** if there is a **substantial need** to do so. Under Section 17, Rule 3, when a public officer ceases to hold office the action may be continued by his successor if, within thirty days after she takes office or such time as the court grants, it is shown that there is a substantial need and that she adopts or continues the action.",
+        "legalBasis": "**Dagadag v. Tongnawa**, citing *Miranda v. Carreon*, *Heirs of Mayor Galvez v. Court of Appeals* and *Roque v. Delgado*: \"If the successor failed to pursue the appeal and/or action, the same should be dismissed.\"",
+        "application": "Dagadag's successor filed no manifestation, so his petition was denied.",
+        "conclusion": "(a) dismissal; (b) the action may go on.\n\n**Bar trap:** assuming the appeal survives automatically once the officer who began it leaves office."
+      },
+      "keyPoints": [
+        "Section 17, Rule 3",
+        "Substantial need",
+        "Successor must continue",
+        "Otherwise dismissed"
+      ],
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Hypothetical: the mayor who loses office",
+        "excerpt": "Interpreting the above rule, in Miranda vs. Carreon, Heirs of Mayor Nemencio Galvez vs. Court of Appeals, and Roque, et al. vs. Delgado, et al., we held that where the petitioner (a public officer) ceases to be mayor, the appeal and/or action he initiated may be continued and maintained by his successor if there is substantial need to do so. If the successor failed to pursue the appeal and/or action, the same should be dismissed. … Records show that upon petitioner’s cessation from public office, his successor did not file any manifestation to the effect that he is continuing and maintaining this appeal. We thus agree with the respondents that petitioner has lost his legal personality to interpose the instant petition."
+      }
+    },
+    {
+      "id": "q-2607",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Who is a real party in interest under the Rules of Civil Procedure?",
+      "choices": {
+        "A": "Anyone who has an interest in the legal question involved",
+        "B": "The party who stands to be benefited or injured by the judgment",
+        "C": "Only the party who won in the lower court",
+        "D": "Only a government official acting in his official capacity"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A real party in interest is the party who **stands to be benefited or injured by the judgment**, or entitled to the avails of the suit. A, C and D are wrong.\n\n**Bar trap:** equating any interest in the question with a real interest.",
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Real party in interest",
+        "excerpt": "A real party in interest is the party who stands to be benefited or injured by the judgment in the suit, or the party entitled to the avails of the suit."
+      }
+    },
+    {
+      "id": "q-2608",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What was the Court's ruling on the mayor's petition?",
+      "choices": {
+        "A": "It was granted, and the employees were suspended",
+        "B": "It was denied because the mayor had lost his legal personality to sue",
+        "C": "It was denied because the CSC alone had the right to appeal",
+        "D": "It was remanded to the Court of Appeals for decision on the merits"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Upon ceasing to be mayor, and with no successor continuing, he lost his legal personality; the petition was **denied**. A, C and D are wrong.\n\n**Bar trap:** assuming the Court ruled on the merits of the suspension.",
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Outcome of the petition",
+        "excerpt": "We thus agree with the respondents that petitioner has lost his legal personality to interpose the instant petition."
+      }
+    },
+    {
+      "id": "q-2609",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "According to the Court, what follows from a mayor's power to appoint municipal employees?",
+      "choices": {
+        "A": "It carries the power to remove them",
+        "B": "It prevents any appeal by the mayor",
+        "C": "It excludes any role of the CSC",
+        "D": "It lets the mayor disregard due process"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"His power to appoint carries with it the power to remove.\" B, C and D are wrong.\n\n**Bar trap:** reading the power as unlimited.",
+      "caseIds": [
+        "case-0311"
+      ],
+      "source": {
+        "caseTitle": "Dagadag v. Tongnawa",
+        "grNumber": "G.R. Nos. 161166-67",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
+        "part": "Power to appoint",
+        "excerpt": "His right to appeal flows from the fact that his power to appoint carries with it the power to remove."
       }
     }
   ]
