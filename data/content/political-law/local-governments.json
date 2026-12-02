@@ -1831,6 +1831,21 @@
       "ruling": "The petition was **denied**, the Court of Appeals' decision **affirmed with modification** to a three-month suspension without pay. The condonation doctrine rests on the sovereign will of the electorate; it does not extend to coterminous appointive officials, and there is no denial of equal protection since elective and appointive officials are substantially different.",
       "keyDoctrine": "Condonation (since abandoned prospectively) was not extended to appointive officials; elective and appointive officials are substantially different classes.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html"
+    },
+    {
+      "id": "case-0316",
+      "status": "draft",
+      "name": "Municipality of Parañaque v. V.M. Realty Corporation",
+      "grNumber": "G.R. No. 127820",
+      "year": 1998,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "facts": "The Municipality of Parañaque filed a complaint to expropriate two parcels of land of V.M. Realty for a socialized housing project. It acted on a **resolution** of its Sangguniang Bayan. An earlier expropriation case over the same land had been dismissed with prejudice. The trial court dismissed the new case, and the Court of Appeals affirmed.",
+      "issue": "(1) Is a resolution enough to authorize a local chief executive to exercise eminent domain? (2) Does res judicata bar the new expropriation case?",
+      "ruling": "The petition was denied. (1) Section 19 of R.A. No. 7160 requires an **ordinance**. A resolution is not the same as an ordinance, and an implementing rule mentioning a resolution cannot prevail over the Code. The complaint therefore stated no cause of action. (2) Although the requisites of res judicata were present, it cannot bar the State or its agent from exercising eminent domain, though it applies to specific issues already decided. The dismissal was without prejudice to a proper exercise of the power.",
+      "keyDoctrine": "A local government unit may expropriate only through its chief executive acting pursuant to an **ordinance**; a resolution will not do. Res judicata cannot permanently bar the exercise of eminent domain.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html"
     }
   ],
   "questions": [
@@ -26532,6 +26547,210 @@
         "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
         "part": "Why condonation does not reach appointees",
         "excerpt": "It is the will of the populace, not the whim of one person who happens to be the appointing authority, that could extinguish an administrative liability."
+      }
+    },
+    {
+      "id": "q-2638",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "Petitioner, a municipality, argues that \"ordinance\" and \"resolution\" are synonymous for the purpose of authorizing its mayor to file an expropriation case. **Is the argument correct? Explain, and give the differences between the two.**",
+      "suggestedAnswer": {
+        "answer": "**No.** An ordinance and a resolution are different, and under Section 19 of R.A. No. 7160 the local chief executive may exercise eminent domain only pursuant to an **ordinance**.",
+        "legalBasis": "A municipal ordinance is a **law**; a resolution is merely a declaration of the sentiment or opinion of a lawmaking body on a specific matter. (1) An ordinance has a general and permanent character; a resolution is temporary in nature. (2) They are enacted differently: a third reading is necessary for an ordinance, but not for a resolution unless a majority of all the Sanggunian members decides otherwise. Section 19 of R.A. No. 7160 requires that the chief executive act pursuant to an ordinance.",
+        "application": "A mayor who files a complaint for expropriation on the strength of a resolution alone has not complied with the requirement that the mayor be authorized through an ordinance.",
+        "conclusion": "The argument fails; the terms are not interchangeable. **Bar trap:** the old Local Government Code (B.P. Blg. 337) allowed a mere resolution. R.A. No. 7160 changed the wording to \"ordinance\", so cases under the old law are not in point."
+      },
+      "keyPoints": [
+        "A resolution cannot replace the ordinance required by Section 19",
+        "An ordinance is a law; a resolution is a sentiment or opinion",
+        "An ordinance is general and permanent; a resolution temporary",
+        "Third reading is needed for an ordinance, generally not for a resolution"
+      ],
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (resolution different from an ordinance)",
+        "excerpt": "We are not convinced by petitioner's insistence that the terms \"resolution\" and \"ordinance\" are synonymous. A municipal ordinance is different from a resolution. An ordinance is a law, but a resolution is merely a declaration of the sentiment or opinion of a lawmaking body on a specific matter. An ordinance possesses a general and permanent character, but a resolution is temporary in nature. Additionally, the two are enacted differently — a third reading is necessary for an ordinance, but not for a resolution, unless decided otherwise by a majority of all the Sanggunian members. … If Congress intended to allow LGUs to exercise eminent domain through a mere resolution, it would have simply adopted the language of the previous Local Government Code. But Congress did not. In a clear divergence from the previous Local Government Code, Section 19 of RA 7160 categorically requires that the local chief executive act pursuant to an ordinance."
+      }
+    },
+    {
+      "id": "q-2639",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "**What are the essential requisites that must concur before a local government unit can exercise the power of eminent domain?**",
+      "suggestedAnswer": {
+        "answer": "Four requisites must concur: an ordinance, public use (or purpose or welfare, or the benefit of the poor and the landless), just compensation, and a valid and definite offer that was not accepted.",
+        "legalBasis": "Section 19 of R.A. No. 7160, as applied in Municipality of Parañaque: (1) an **ordinance** is enacted by the local legislative council authorizing the local chief executive, in behalf of the LGU, to exercise eminent domain over a particular private property; (2) the power is exercised for public use, purpose or welfare, or for the benefit of the poor and the landless; (3) there is payment of **just compensation**; and (4) a **valid and definite offer** was previously made to the owner, and it was not accepted.",
+        "application": "Each requisite is separate. An LGU that made an offer and is ready to pay still fails if the authority comes only from a resolution.",
+        "conclusion": "All four must be present. **Bar trap:** the ordinance must authorize expropriation of a **particular** private property; do not list only public use and just compensation."
+      },
+      "keyPoints": [
+        "Ordinance authorizing the chief executive over a particular property",
+        "Public use, purpose or welfare, or benefit of the poor and landless",
+        "Payment of just compensation",
+        "Prior valid and definite offer that was not accepted"
+      ],
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (requisites of eminent domain by a local government unit)",
+        "excerpt": "Thus, the following essential requisites must concur before an LGU can exercise the power of eminent domain: 1. An ordinance is enacted by the local legislative council authorizing the local chief executive, in behalf of the LGU, to exercise the power of eminent domain or pursue expropriation proceedings over a particular private property. 2. The power of eminent domain is exercised for public use, purpose or welfare, or for the benefit of the poor and the landless. 3. There is payment of just compensation, as required under Section 9, Article III of the Constitution, and other pertinent laws. 4. A valid and definite offer has been previously made to the owner of the property sought to be expropriated, but said offer was not accepted."
+      }
+    },
+    {
+      "id": "q-2640",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "The Sangguniang Bayan of the Municipality of San Isidro passed only a resolution authorizing Mayor Lito to expropriate a vacant lot owned by Tessa for a public market. Mayor Lito files the complaint, relying on an implementing rule of the Local Government Code that speaks of a \"resolution of the Sanggunian\". **Should the complaint be dismissed? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The complaint states no cause of action because no ordinance authorized the mayor to expropriate.",
+        "legalBasis": "Section 19 of R.A. No. 7160 requires the chief executive to act pursuant to an ordinance. The law itself prevails over an implementing rule that mentions only a resolution; the clear letter of the law cannot be amended by an administrative rule issued to implement it. The absence of an authorizing ordinance is equivalent to lack of cause of action.",
+        "application": "Tessa's lot is being taken on the strength of a resolution only. The implementing rule cannot save the complaint, and because the defect appears on the face of a complaint based on a mere resolution, dismissal is proper.",
+        "conclusion": "Dismiss, without prejudice to a proper exercise of the power once an ordinance is passed. **Bar trap:** the right answer is not that the municipality has no power of eminent domain; it has a delegated power but did not meet the condition for using it."
+      },
+      "keyPoints": [
+        "Section 19 requires an ordinance",
+        "The Code prevails over the implementing rule",
+        "No ordinance means no cause of action",
+        "The municipality may refile after complying"
+      ],
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (implementing rules versus the Code)",
+        "excerpt": "Petitioner relies on Article 36, Rule VI of the Implementing Rules, which requires only a resolution to authorize an LGU to exercise eminent domain. This is clearly misplaced, because Section 19 of RA 7160, the law itself, surely prevails over said rule which merely seeks to implement it. It is axiomatic that the clear letter of the law is controlling and cannot be amended by a mere administrative rule issued for its implementation. … The fact that there is no cause of action is evident from the face of the Complaint for expropriation which was based on a mere resolution. The absence of an ordinance authorizing the same is equivalent to lack of cause of action."
+      }
+    },
+    {
+      "id": "q-2641",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "In 2019 a city's expropriation case against Rene's land was dismissed with finality because no prior offer had been made. In 2021, after making a valid and definite offer that Rene rejected, and after passing the needed ordinance, the city files a new expropriation case over the same land. Rene moves to dismiss on res judicata. **Rule on the motion.**",
+      "suggestedAnswer": {
+        "answer": "**Deny the motion.** The earlier dismissal does not bar the city from complying with the missing requirement and exercising eminent domain again over the same property.",
+        "legalBasis": "Res judicata applies to specific issues decided in a previous case, but it cannot bar the right of the State or its authorized agent to expropriate. A final judgment dismissing an expropriation suit for lack of a prior offer precludes another suit raising the same issue; it cannot bar the State or its agent from thereafter complying with the requirement and then exercising the power over the same property.",
+        "application": "The 2019 judgment settled that there was then no offer. The 2021 case rests on new compliance (a rejected offer and an ordinance), so it is not the same issue decided before.",
+        "conclusion": "Rene's motion should be denied. **Bar trap:** do not say res judicata never applies to expropriation. It still binds the specific issue decided; it only cannot permanently defeat the power."
+      },
+      "keyPoints": [
+        "Res judicata cannot permanently bar eminent domain",
+        "It still binds specific issues already decided",
+        "The LGU may comply and refile over the same property"
+      ],
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, second issue (res judicata and eminent domain)",
+        "excerpt": "While the principle of res judicata does not denigrate the right of the State to exercise eminent domain, it does apply to specific issues decided in a previous case. For example, a final judgment dismissing an expropriation suit on the ground that there was no prior offer precludes another suit raising the same issue; it cannot, however, bar the State or its agent from thereafter complying with this requirement, as prescribed by law, and subsequently exercising its power of eminent domain over the same property."
+      }
+    },
+    {
+      "id": "q-2642",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "A municipal measure that is merely a declaration of the sentiment or opinion of a lawmaking body on a specific matter, and is temporary in nature, is:",
+      "choices": {
+        "A": "An ordinance",
+        "B": "A resolution",
+        "C": "An executive order",
+        "D": "A proclamation"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court distinguished a resolution, a declaration of sentiment or opinion of a temporary nature, from an ordinance, which is a law of general and permanent character. A is the opposite. C and D are acts the decision does not discuss.\n\n**Bar trap:** \"specific matter\" and \"temporary\" point to a resolution.",
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (ordinance and resolution)",
+        "excerpt": "We are not convinced by petitioner's insistence that the terms \"resolution\" and \"ordinance\" are synonymous. A municipal ordinance is different from a resolution. An ordinance is a law, but a resolution is merely a declaration of the sentiment or opinion of a lawmaking body on a specific matter. An ordinance possesses a general and permanent character, but a resolution is temporary in nature. Additionally, the two are enacted differently — a third reading is necessary for an ordinance, but not for a resolution, unless decided otherwise by a majority of all the Sanggunian members."
+      }
+    },
+    {
+      "id": "q-2643",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "Under Section 19 of R.A. No. 7160, a local chief executive may exercise the power of eminent domain only:",
+      "choices": {
+        "A": "Upon a resolution approved by the sanggunian",
+        "B": "Acting pursuant to an ordinance",
+        "C": "On the mayor's own authority",
+        "D": "Upon approval of the Court of Appeals"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Code requires the chief executive to act pursuant to an ordinance. A was enough under the old Code (B.P. Blg. 337) but not under R.A. No. 7160. C and D are not the rule.\n\n**Bar trap:** choice A is the old rule.",
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (requirement of an ordinance)",
+        "excerpt": "Sec. 19. Eminent Domain. A local government unit may, through its chief executive and acting pursuant to an ordinance, exercise the power of eminent domain for public use, or purpose, or welfare for the benefit of the poor and the landless, … In contrast, RA 7160, the present Local Government Code which was already in force when the Complaint for expropriation was filed, explicitly required an ordinance for this purpose."
+      }
+    },
+    {
+      "id": "q-2644",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Ordinance and Resolution",
+      "prompt": "Why did the Court say that the eminent domain delegated to a local government unit is strictly an \"inferior\" domain?",
+      "choices": {
+        "A": "Because only the courts may initiate expropriation",
+        "B": "Because it must conform to the limits imposed by the delegation",
+        "C": "Because it can never be used for socialized housing",
+        "D": "Because it applies only to personal property"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A local government unit is created by law and its powers come from it; the delegated power must conform to the limits of the delegation, so it is only a share in eminent domain. A, C and D are not what the Court said.\n\n**Bar trap:** local autonomy does not let an LGU go beyond the law that gave the power.",
+      "caseIds": [
+        "case-0316"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Parañaque v. V.M. Realty Corporation",
+        "grNumber": "G.R. No. 127820",
+        "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
+        "part": "Ruling, first issue (delegated power)",
+        "excerpt": "We stress that an LGU is created by law and all its powers and rights are sourced therefrom. It has therefore no power to amend or act beyond the authority given and the limitations imposed on it by law. Strictly speaking, the power of eminent domain delegated to an LGU is in reality not eminent but \"inferior\" domain, since it must conform to the limits imposed by the delegation, and thus partakes only of a share in eminent domain."
       }
     }
   ]
