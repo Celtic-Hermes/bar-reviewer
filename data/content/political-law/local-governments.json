@@ -1426,6 +1426,21 @@
       "ruling": "The petition was **dismissed**; there was no grave abuse of discretion. The law was **clear** and applied as written, without reading in a turnout factor. One sentence of the Decision refers to registered voters \"who actually voted\", but the statute it quotes speaks of registered voters and the turnout-based claim was rejected.",
       "keyDoctrine": "For succession, ranking in the sanggunian follows the statutory proportion of votes to registered voters in the district; courts apply a clear statute as written.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html"
+    },
+    {
+      "id": "case-0289",
+      "status": "draft",
+      "name": "Recabo v. Commission on Elections",
+      "grNumber": "G.R. No. 134293",
+      "year": 1999,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "facts": "In 1998, Francisco Reyes filed as the party's official candidate for vice mayor of Mainit, Surigao del Norte. Candelaria Recabo had earlier filed and then withdrew; her son Kaiser Recabo filed on April 2 as her substitute, with a nomination certificate signed by only one of two authorized party officers. The Commission on Elections cancelled his certificate. He claimed a larger vote; Reyes asked to be proclaimed if he was disqualified.",
+      "issue": "Was the cancellation of Recabo's certificate valid, and who fills the post if Recabo had won?",
+      "ruling": "The petition was **dismissed**. There was **no vacancy** to substitute for once the party had its official candidate; the nomination needed joint signatures; as an independent he was **late**. His certificate of votes did not prove the result, and the **second placer** could not be proclaimed; any vacancy follows **Section 44 succession**. **Later change:** Mangudadatu (2025) also rejects proclaiming the second placer.",
+      "keyDoctrine": "A party may field one candidate per position; a substitute needs a real vacancy and a valid nomination; a disqualified winner's seat is filled by succession, not by the runner-up.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html"
     }
   ],
   "questions": [
@@ -20662,6 +20677,207 @@
         "url": "https://lawphil.net/judjuris/juri1994/jan1994/gr_109005_1994.html",
         "part": "Why the vice-governor's post was vacant",
         "excerpt": "Due to the suspension of Governor Romeo Salalima of the Province of Albay, Vice-Governor Danilo Azana automatically assumed the powers and functions of the governor, leaving vacant his post as vice-governor."
+      }
+    },
+    {
+      "id": "q-2449",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A party's official candidate for vice mayor had filed. Later, another person filed as a **substitute** for a relative who had filed and **withdrawn**. May the substitute run? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** When the substitute filed, the party **already had** its official candidate, so there was **no vacancy** to substitute for.",
+        "legalBasis": "**Recabo v. COMELEC:** one party should field **one candidate per position**; allowing multiple candidates from one party would put the election process in **mockery**. The Commission also found the nomination certificate invalid because the party's **two authorized officers** had to **sign jointly**.",
+        "application": "The party's seat on the ballot was already taken.",
+        "conclusion": "The certificate was properly cancelled.\n\n**Bar trap:** assuming any filing within the substitution period is valid."
+      },
+      "keyPoints": [
+        "One candidate per party per post",
+        "No vacancy to fill",
+        "Joint signature required"
+      ],
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Substitution when the party already has a candidate",
+        "excerpt": "Assuming all three candidates were fielded-in by the same political party, at the petitioner Recabo, Jr. filed his certificate of candidacy there was no more void to fill in as respondent Reyes, Jr. has already filed his certificate of candidacy as official candidate of LAKAS NUCD-UMDP. Verily, there was no more vacancy to be substituted for. Disunity and discord amongst members of a political party should not be allowed to create a mockery of our electoral process, which envisions one candidate from a political party for each position."
+      }
+    },
+    {
+      "id": "q-2450",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "If the nomination was invalid, could the candidate simply be treated as an **independent** candidate instead? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** An independent certificate filed on the date in question was **out of time**; a late certificate is **not valid**.",
+        "legalBasis": "**Recabo v. COMELEC:** the filing period for municipal certificates ended at midnight of March 27, 1998; the substitute's filing on April 2 was within the substitution period but far beyond it for independents.",
+        "application": "Different deadlines apply to substitutes and independents.",
+        "conclusion": "The candidate could not be saved that way.\n\n**Bar trap:** mixing the two filing periods."
+      },
+      "keyPoints": [
+        "Independent deadline passed",
+        "Late certificate invalid",
+        "Substitute period differs"
+      ],
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Treating the candidate as independent",
+        "excerpt": "Petitioner filed his certificate of candidacy on April 2, 1998, well within the prescriptive period for filing a substitute certificate of candidacy, but way beyond the period for filing an independent certificate of candidacy. Section 4 of COMELEC Resolution No. 2977 requires that \"the certificate of candidacy for municipal positions in areas other than the ARMM should be filed starting January 11, 1998 to midnight of March 27, 1998. On the other hand, Section 11 thereof provides that \"the substitute candidate nominated by the political party concerned may file his certificate of candidacy as herein provided for the office affected not lather than mid-day of the day of the election."
+      }
+    },
+    {
+      "id": "q-2451",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A candidate offers a **certified list of votes** to show he won and says the people's will should prevail over a defect. Is that proof of the true result? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Only **election returns** and a **certificate of canvass** properly establish results; a certificate of votes is only evidence of tampering and was defective here.",
+        "legalBasis": "**Recabo v. COMELEC**, following **Garay**: the document lacked the details and signatures required by Section 16 of R.A. No. 6646, so the doctrine against defeating the people's will by technicality did not apply.",
+        "application": "The results were not duly established.",
+        "conclusion": "The argument fails.\n\n**Bar trap:** treating any list of votes as proof of results."
+      },
+      "keyPoints": [
+        "Returns and canvass prove results",
+        "Certificate defective",
+        "Will-of-people doctrine needs proven result"
+      ],
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Certificate of votes",
+        "excerpt": "In like manner, neither is the certified list of winning candidates signed by the said Election Officer II and OIC sufficient evidence of the real results of the election. Moreover, we final that the certificate of votes does not conform with Section 16 of R.A. 6646"
+      }
+    },
+    {
+      "id": "q-2452",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "The party's official candidate asks to be **proclaimed** vice mayor after the other's certificate is cancelled, based on a certificate of votes. What did the Court say?",
+      "suggestedAnswer": {
+        "answer": "The request fails: a certificate of votes cannot prove who is second, and disqualification of a winner does **not** justify proclaiming the **second placer**; the vacancy is filled by **succession**.",
+        "legalBasis": "**Recabo v. COMELEC**, citing **Reyes v. COMELEC:** the second placer is just that, he lost and was repudiated; he cannot be considered the first among qualified candidates.\n\n**Later change:** **Mangudadatu v. COMELEC** (2025, in this app) abandoned proclaiming the next in rank and applies succession whatever the proceeding.",
+        "application": "Succession under Section 44.",
+        "conclusion": "No proclamation of the second placer.\n\n**Bar trap:** proclaiming the runner-up on a document that is not a canvass."
+      },
+      "keyPoints": [
+        "No second-placer proclamation",
+        "Certificate of votes insufficient",
+        "Section 44 succession"
+      ],
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Second placer",
+        "excerpt": "Finally, private respondent Reyes, Jr. has filed a motion in this Court to the effect that in the event this Court affirms the non-qualification of petitioner Recabo Jr., he should be proclaimed the winner and assume the position of vice mayor of the municipality of Mainit, Surigao del Norte. Apparently, respondent Reyes, Jr. is counting on the certificate of votes to establish that he is the second highest winning candidate."
+      }
+    },
+    {
+      "id": "q-2453",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "What was the central question in this certiorari petition against the Commission?",
+      "choices": {
+        "A": "Whether it acted without jurisdiction or with grave abuse of discretion",
+        "B": "Whether the Court agreed with the Commission's reading of the facts",
+        "C": "Whether the party had approved the substitute's nomination in writing",
+        "D": "Whether the winning candidate had spent more than the law allows"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** In certiorari the main issue is **lack of jurisdiction or grave abuse of discretion**; the Commission's findings had documentary support. B, C and D are not the test.\n\n**Bar trap:** treating certiorari as a review of facts.",
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Certiorari standard",
+        "excerpt": "Preliminary, it must be stated that in special civil actions for certiorari, the main issue is one of jurisdiction — lack of jurisdiction or grave abuse discretion amounting to excess of jurisdiction. In the case at bar, we find that the findings and conclusions reached by the respondent Commission were not whimsical nor capricious. The respondent Commission acted within its powers and jurisdiction in canceling the certificate of candidacy of petitioner and there is no justification for this Court to interfere with the actions taken by the Comelec. The findings of the respondent Commission are supported by documentary evidence."
+      }
+    },
+    {
+      "id": "q-2454",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Under the Commission's rule quoted in Recabo, who must sign and attest a certificate of nomination of a party's candidate?",
+      "choices": {
+        "A": "The party president, chairman, secretary-general or other duly authorized officer",
+        "B": "The candidate's closest relative within the same political party",
+        "C": "Any member of the party present at the last party convention",
+        "D": "The Commission's election officer assigned to that municipality"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It must be **duly signed and attested under oath** by the party president, chairman, secretary-general or an officer **authorized in writing**. B, C and D are not the signers.\n\n**Bar trap:** ignoring who the party authorized in writing.",
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Who nominates a party's candidates",
+        "excerpt": "Sec. 5. Certificate of nomination of official candidates by political party. . . . — The certificate of nomination by registered political parties, organizations or coalitions of their official candidates shall be filed with the certificates of candidacy not lather than the last day for filing of certificates of candidacy as specified in Section 4 hereof, duly signed and attested under oath by the party president, chairman, secretary-general or any other party officer duly authorized in writing to do so."
+      }
+    },
+    {
+      "id": "q-2455",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "What was the sequence of filings that led the Court to hold there was no vacancy for the substitute?",
+      "choices": {
+        "A": "The mother filed, then the party's official candidate filed, then the mother withdrew and the son filed",
+        "B": "The party's official candidate filed first and the mother never filed at all",
+        "C": "The son filed first and the mother later withdrew in favor of the other",
+        "D": "The mother filed after the substitute and the election followed that day"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The mother filed March 25, the official candidate filed **March 27**, the mother withdrew March 31, and the son filed April 2; by then **the party already had its candidate**. B, C and D misstate it.\n\n**Bar trap:** looking only at the withdrawal and not at the other filing.",
+      "caseIds": [
+        "case-0289"
+      ],
+      "source": {
+        "caseTitle": "Recabo v. Commission on Elections",
+        "grNumber": "G.R. No. 134293",
+        "url": "https://lawphil.net/judjuris/juri1999/jun1999/gr_134293_1999.html",
+        "part": "Mother's withdrawal",
+        "excerpt": "It will be recalled that the mother of herein petitioner filed her certificate of candidacy on March 25, 1998 and later withdrew the same on March 31, 1998. In the meantime, private respondent Reyes, Jr. filed his certificate of candidacy on March 27, 1998. Thereafter, herein petitioner Recabo, Jr. filed his certificate of candidacy of April 2, 1998, in substitution of his mother who had withdrawn earlier."
       }
     }
   ]
