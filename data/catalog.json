@@ -24,7 +24,7 @@
         {"name": "Temporary Vacancies", "rule": null, "essay": ["q-2484", "q-2485", "q-2486", "q-2487", "q-2491", "q-2492", "q-2493", "q-2494", "q-2498", "q-2499", "q-2500", "q-2501", "q-2505", "q-2506", "q-2507", "q-2508"], "mcq": ["q-2488", "q-2489", "q-2490", "q-2495", "q-2496", "q-2497", "q-2502", "q-2503", "q-2504", "q-2509", "q-2510", "q-2511"], "fillblank": []},
         {"name": "Disciplinary Actions", "rule": null, "essay": ["q-2512", "q-2513", "q-2514", "q-2515", "q-2519", "q-2520", "q-2521", "q-2522", "q-2526", "q-2527", "q-2528", "q-2529", "q-2533", "q-2534", "q-2535", "q-2536", "q-2540", "q-2541", "q-2542", "q-2543", "q-2547", "q-2548", "q-2549", "q-2550"], "mcq": ["q-2516", "q-2517", "q-2518", "q-2523", "q-2524", "q-2525", "q-2530", "q-2531", "q-2532", "q-2537", "q-2538", "q-2539", "q-2544", "q-2545", "q-2546", "q-2551", "q-2552", "q-2553"], "fillblank": []},
         {"name": "Condonation Doctrine", "rule": null, "essay": ["q-2554", "q-2555", "q-2556", "q-2557", "q-2561", "q-2562", "q-2563", "q-2564", "q-2568", "q-2569", "q-2570", "q-2571", "q-2575", "q-2576", "q-2577", "q-2578"], "mcq": ["q-2558", "q-2559", "q-2560", "q-2565", "q-2566", "q-2567", "q-2572", "q-2573", "q-2574", "q-2579", "q-2580", "q-2581"], "fillblank": []},
-        {"name": "Other Disciplinary Cases", "rule": "G.R. No. L-24649", "essay": ["q-2582", "q-2583", "q-2584", "q-2585"], "mcq": ["q-2586", "q-2587", "q-2588"], "fillblank": []}
+        {"name": "Other Disciplinary Cases", "rule": null, "essay": ["q-2582", "q-2583", "q-2584", "q-2585", "q-2589", "q-2590", "q-2591", "q-2592"], "mcq": ["q-2586", "q-2587", "q-2588", "q-2593", "q-2594", "q-2595"], "fillblank": []}
       ]
     },
     {
@@ -446,7 +446,8 @@
     {"id": "case-0305", "name": "Carpio Morales v. Court of Appeals", "grNumber": "G.R. Nos. 217126-27", "year": 2015, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Condonation Doctrine", "status": "draft", "questions": ["q-2561", "q-2562", "q-2563", "q-2564", "q-2565", "q-2566", "q-2567"]},
     {"id": "case-0306", "name": "Giron v. Ochoa", "grNumber": "G.R. No. 218463", "year": 2017, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Condonation Doctrine", "status": "draft", "questions": ["q-2568", "q-2569", "q-2570", "q-2571", "q-2572", "q-2573", "q-2574"]},
     {"id": "case-0307", "name": "Madreo v. Bayron", "grNumber": "G.R. No. 237330", "year": 2020, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Condonation Doctrine", "status": "draft", "questions": ["q-2575", "q-2576", "q-2577", "q-2578", "q-2579", "q-2580", "q-2581"]},
-    {"id": "case-0308", "name": "Castillo v. Villarama", "grNumber": "G.R. No. L-24649", "year": 1965, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Other Disciplinary Cases", "status": "draft", "questions": ["q-2582", "q-2583", "q-2584", "q-2585", "q-2586", "q-2587", "q-2588"]}
+    {"id": "case-0308", "name": "Castillo v. Villarama", "grNumber": "G.R. No. L-24649", "year": 1965, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Other Disciplinary Cases", "status": "draft", "questions": ["q-2582", "q-2583", "q-2584", "q-2585", "q-2586", "q-2587", "q-2588"]},
+    {"id": "case-0309", "name": "Malinao v. Reyes", "grNumber": "G.R. No. 117618", "year": 1996, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Other Disciplinary Cases", "status": "draft", "questions": ["q-2589", "q-2590", "q-2591", "q-2592", "q-2593", "q-2594", "q-2595"]}
   ],
   "rules": [
     {"id": "rule-0001", "title": "The Rule on the Writ of Amparo", "number": "A.M. No. 07-9-12-SC", "status": "draft", "subject": "Remedial Law", "topic": "Special Proceedings"},

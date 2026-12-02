@@ -1726,6 +1726,21 @@
       "ruling": "The writ of prohibition was **granted** and the injunction made permanent. The Governor's presence was **not indispensable**: three members formed a quorum, and the investigation and decision of the case is not an executive power but belongs to the Board as a body. Reinstatement followed from the exoneration and from the expiry of the thirty-day limit on the preventive suspension.",
       "keyDoctrine": "The power to hear and decide administrative cases against municipal officials belongs to the Provincial Board as a body and cannot be frustrated by the Governor's absence (under the old law).",
       "sourceUrl": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html"
+    },
+    {
+      "id": "case-0309",
+      "status": "draft",
+      "name": "Malinao v. Reyes",
+      "grNumber": "G.R. No. 117618",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "Virginia Malinao, a Human Resource Manager, filed an administrative case against Mayor Wilfredo Red of Sta. Cruz, Marinduque, for abuse of authority and denial of due process. The Sangguniang Panlalawigan voted 5 to 3 to find him guilty and suspend him for a month, and a committee member signed a draft decision alone. The Governor refused to implement it, and the Sanggunian later voted 7 to 2 to acquit the mayor in a written decision signed by those voting.",
+      "issue": "Which was the Sanggunian's decision, and was certiorari and mandamus the proper remedy?",
+      "ruling": "The petition was **dismissed**. The vote in executive session and the draft signed by one member were not a decision; the written decision of October 21, 1994 was. Certiorari was improper as she could have appealed to the Office of the President, and the case was moot because the mayor's term ended and he was re-elected, which, under the doctrine then prevailing, abated the proceeding.",
+      "keyDoctrine": "A sanggunian's decision must be in writing, with facts and reasons, signed by the majority; a bare vote is not a decision.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html"
     }
   ],
   "questions": [
@@ -24999,6 +25014,209 @@
         "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
         "part": "Preventive suspension period",
         "excerpt": "that the preventive suspension shall not be for more than thirty days; that at the expiration of said period the suspended official shall be reinstated in office without prejudice to the continuation of the proceeding against him, unless the delay in the decision of the case is due to the fault, neglect or request of the accused"
+      }
+    },
+    {
+      "id": "q-2589",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The Sangguniang Panlalawigan takes a **vote** in executive session, **5 to 3**, finding a mayor guilty. A member later prepares a **draft \"decision\"** and signs it alone, as chairman of a committee, because other members were reluctant to sign. Is there a **decision** of the Sanggunian? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** A decision in an administrative case against an elective local official must be **in writing, stating clearly and distinctly the facts and the reasons** for the decision (Section 66(a) of the Local Government Code). A mere **vote** is not a decision. A decision exists only when the vote is **embodied in an opinion concurred in by the majority**; until signed and promulgated, members are free to change their votes.",
+        "legalBasis": "**Malinao v. Reyes:** the Court drew an analogy to the Supreme Court's procedure; the draft signed only by one member as committee chairman, with no space for the others' signatures, was at most a **report and recommendation**.",
+        "application": "The later written decision of October 21, 1994, signed by the members who voted, was the Sanggunian's decision.",
+        "conclusion": "There was no decision on the first date.\n\n**Bar trap:** treating a recorded vote in a session as the decision."
+      },
+      "keyPoints": [
+        "Decision must be in writing",
+        "Must state facts and reasons",
+        "Vote alone is not a decision",
+        "Members may change votes until promulgation"
+      ],
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "When a sanggunian's vote becomes its decision",
+        "excerpt": "Contrary to petitioner's claim, what the minutes only show is that on August 12, 1994 the Sanggunian took a vote on the administrative case of respondent Mayor and not that it then rendered a decision as required by §66 (a) … In order to render a decision in administrative cases involving elective local officials, the decision of the Sanggunian must thus be \"in writing stating clearly and distinctly the facts and the reasons for such decision.\" What the Sanggunian, therefore, did on August 12, 1994 was not to render a decision. Neither may the so-called \"Decision\" prepared by Sanggunian Member Rodrigo V. Sotto on September 5, 1994 be regarded as the decision of the Sanggunian for lack of the signatures of the requisite majority. Like the procedure in the Supreme Court, the voting following the deliberation of the members of the Sanggunian did not necessarily constitute their decision unless this was embodied in an opinion prepared by one of them and concurred in by the others, in the same way that the voting following the deliberation on a case in the Supreme Court becomes its decision only after the opinion prepared by a Justice is concurred in by others composing the majority. Until they have signed the opinion and the decision is promulgated, the Justices are free to change their votes."
+      }
+    },
+    {
+      "id": "q-2590",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A complainant, relying on a first vote, went to the Supreme Court on **certiorari and mandamus** against the Sanggunian. (a) Was this the proper remedy? (b) The respondent mayor was meanwhile **re-elected**. What is the effect on the case, under the ruling in this decision?",
+      "suggestedAnswer": {
+        "answer": "(a) **No.** A prime requirement of certiorari is that there be **no appeal or other plain, speedy and adequate remedy**; she could have **appealed to the Office of the President** under Section 67(b) of the Local Government Code. (b) The case became **moot and academic** upon the end of the term in which the act complained of was committed, and **re-election** abated the disciplinary proceeding because it operated as **condonation** of the misconduct in the previous term.",
+        "legalBasis": "**Malinao v. Reyes**, applying *Aguinaldo v. Santos* and other cases; and noting that under Section 66(b) the penalty of suspension cannot exceed the unexpired term or six months for each administrative offense.",
+        "application": "Both the wrong remedy and the mootness defeated the petition.",
+        "conclusion": "The petition was dismissed.\n\n**Bar trap:** this was the then-prevailing condonation doctrine, which has since been **abandoned prospectively**; see *Carpio Morales v. Court of Appeals* and *Madreo v. Bayron* in this topic."
+      },
+      "keyPoints": [
+        "Certiorari needs no other remedy",
+        "Appeal to the OP under Section 67(b)",
+        "Term expired and re-election abated the case",
+        "Condonation later abandoned"
+      ],
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "Wrong remedy, and effect of re-election",
+        "excerpt": "II. Petitioner brought this case by way of petition for certiorari and mandamus. A prime specification of the writ of certiorari, however, is that there is no appeal nor any plain, speedy and adequate remedy in the ordinary course of law available to petitioner. But, in the case at bar, petitioner could have appealed the decision of the Sanggunian to the Office of the President as provided in §67(b) of the Local Government Code. … III. At all events, this case is now moot and academic as a result of the expiration of respondent's term during which the act complained of was allegedly committed, and further proceedings against respondent Mayor are barred by his reelection on May 8, 1995. Pursuant to §66(b) of the Code, the penalty of suspension cannot exceed the unexpired term of the respondent or a period of six (6) months for every administrative offense. On the other hand, any administrative disciplinary proceeding against respondent is abated if in the meantime he is reelected, because his reelection results in a condonation of whatever misconduct he might have committed during his previous term."
+      }
+    },
+    {
+      "id": "q-2591",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "After a long hearing, the **Sangguniang Panlalawigan** votes **6 to 3** in a session that a mayor should be **suspended**. The chairman of its committee writes a **draft decision** and signs it alone, noting that three of the six majority members \"have not yet signed.\" The Governor refuses to implement it. Is the Governor justified? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The vote alone is not the decision. The Sanggunian must render a decision **in writing, stating the facts and reasons**, signed by the members concurring; a draft signed by one member is merely a **recommendation**, and \"the members are free to change their votes\" until the decision is promulgated.",
+        "legalBasis": "**Malinao v. Reyes**, applying Section 66(a) of the Local Government Code.",
+        "application": "The draft lacked the requisite majority signatures and was not promulgated.",
+        "conclusion": "The Governor was justified in declining to implement it.\n\n**Bar trap:** counting votes as the decision."
+      },
+      "keyPoints": [
+        "No decision without signatures",
+        "Draft is only a recommendation",
+        "Section 66(a) written decision"
+      ],
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "Hypothetical: the signature gap",
+        "excerpt": "Neither may the so-called \"Decision\" prepared by Sanggunian Member Rodrigo V. Sotto on September 5, 1994 be regarded as the decision of the Sanggunian for lack of the signatures of the requisite majority. … Indeed, in his comment in this case, Member Sotto admits that the draft decision he prepared had only his signature \"due to the reluctance of some Kagawads to affix their signatures.\" Consequently the draft never became a decision. It is noteworthy that the draft was signed by Member Sotto in his capacity as \"Presiding Chairman of the Blue Ribbon Committee of the Sangguniang Panlalawigan\" and that it did not provide spaces for the signatures of other members of the Sanggunian had it been intended that it be signed by them. This fact led the DILG to conclude that the draft was simply the report and recommendation of the Blue Ribbon Committee to the Sanggunian."
+      }
+    },
+    {
+      "id": "q-2592",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A **mayor** has **five months** left in his term. The Sanggunian finds him guilty of **one** administrative offense and imposes an **eight-month suspension**. Is the penalty valid? Does the complainant have to be **notified** of the Sanggunian's internal **deliberation**? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**No**, as to the length: under Section 66(b), suspension cannot exceed the **unexpired term** of the respondent or a period of **six months for every administrative offense**, so it cannot go beyond **five months** here. As to notice: **none is required**; the Sanggunian's **deliberation is an internal matter**.",
+        "legalBasis": "**Malinao v. Reyes**, applying Section 66(b) of the Local Government Code.",
+        "application": "The eight-month penalty exceeds both limits, and the complainant was not entitled to notice of the deliberation.",
+        "conclusion": "The penalty must be reduced; no notice of the deliberation is needed.\n\n**Bar trap:** forgetting the unexpired-term cap; and treating an internal deliberation as a hearing that requires notice."
+      },
+      "keyPoints": [
+        "Cannot exceed unexpired term",
+        "Six months per offense",
+        "No notice of deliberation"
+      ],
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "Hypothetical: limits on a suspension",
+        "excerpt": "Petitioner complains that no notice of the session by the Sanggunian on October 21, 1994 was given to her. None was really required to be given to her. The deliberation of the Sanggunian was an internal matter. … Pursuant to §66(b) of the Code, the penalty of suspension cannot exceed the unexpired term of the respondent or a period of six (6) months for every administrative offense."
+      }
+    },
+    {
+      "id": "q-2593",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What does Section 66(a) of the Local Government Code require of a sanggunian's decision in an administrative case against an elective official?",
+      "choices": {
+        "A": "It must be announced orally in open session",
+        "B": "It must be signed by the Governor and countersigned by the mayor",
+        "C": "It must be approved by the Department of the Interior and Local Government",
+        "D": "It must be in writing, stating clearly the facts and the reasons"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The decision must be **in writing, stating clearly and distinctly the facts and the reasons**. A, B and C are not required.\n\n**Bar trap:** treating an oral vote as a decision.",
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "What §66(a) requires",
+        "excerpt": "In order to render a decision in administrative cases involving elective local officials, the decision of the Sanggunian must thus be \"in writing stating clearly and distinctly the facts and the reasons for such decision.\""
+      }
+    },
+    {
+      "id": "q-2594",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Was the complainant entitled to notice of the Sanggunian's session of October 21, 1994?",
+      "choices": {
+        "A": "Yes, because any session on a pending case needs notice to both sides",
+        "B": "No, because the deliberation of the Sanggunian was an internal matter",
+        "C": "Yes, because the complainant was a party to the case",
+        "D": "No, because only the respondent was entitled to notice of sessions"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** None was required: \"the deliberation of the Sanggunian was an internal matter.\" A, C and D are wrong.\n\n**Bar trap:** equating the deliberation with the hearing.",
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "Notice of deliberation",
+        "excerpt": "None was really required to be given to her. The deliberation of the Sanggunian was an internal matter."
+      }
+    },
+    {
+      "id": "q-2595",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "On what ground did the Court declare the case moot and academic?",
+      "choices": {
+        "A": "Because the Sanggunian had the case dismissed by agreement",
+        "B": "Because the complainant had withdrawn her complaint",
+        "C": "The term of the respondent mayor, and his re-election, abated the case",
+        "D": "Because the Governor had declined to implement the first decision"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The term in which the act was allegedly committed had expired, and his **re-election** abated the proceeding (condonation, the doctrine then prevailing). A, B and D are wrong.\n\n**Bar trap:** the condonation doctrine has since been abandoned prospectively.",
+      "caseIds": [
+        "case-0309"
+      ],
+      "source": {
+        "caseTitle": "Malinao v. Reyes",
+        "grNumber": "G.R. No. 117618",
+        "url": "https://lawphil.net/judjuris/juri1996/mar1996/gr_117618_1996.html",
+        "part": "Why the case was moot",
+        "excerpt": "III. At all events, this case is now moot and academic as a result of the expiration of respondent's term during which the act complained of was allegedly committed, and further proceedings against respondent Mayor are barred by his reelection on May 8, 1995."
       }
     }
   ]
