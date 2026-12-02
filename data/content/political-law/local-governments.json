@@ -2026,6 +2026,21 @@
       "ruling": "No. \"Regular local election\" refers to an election where the office of the official sought to be recalled is contested and filled; counting the SK election would render recall inutile. Still, because the next barangay election was only seven months away, recall was no longer possible, so the petition was dismissed as moot and the restraining order made permanent.",
       "keyDoctrine": "The one-year ban before a regular local election refers to an election for the same office as the official sought to be recalled.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html"
+    },
+    {
+      "id": "case-0329",
+      "status": "draft",
+      "name": "Claudio v. Commission on Elections",
+      "grNumber": "G.R. Nos. 140560 and 140714",
+      "year": 2000,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "facts": "Claudio assumed office as mayor of Pasay City on July 1, 1998. Barangay chairs began organizing in May 1999 and the Preparatory Recall Assembly adopted a recall resolution on May 29, 1999; the petition was filed on July 2, 1999 and the COMELEC set the recall election for April 15, 2000. Claudio challenged the proceedings; the assembly's chair sought to compel a date.",
+      "issue": "(1) Does \"recall\" in the one-year limitation include convening the assembly and its resolution? (2) Does \"regular local election\" include the election period? (3) Was the resolution validly signed and verified?",
+      "ruling": "(1) No: it refers to the recall election. (2) No: it refers to the election itself. (3) The new factual objections had no basis and were not raised before the COMELEC. Claudio's petition was dismissed for lack of merit and the mandamus petition as moot. (Three members dissented.)",
+      "keyDoctrine": "The one-year limits in Section 74(b) apply to the recall election, not to the steps that initiate it, and the year before a regular election is counted from the election itself.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html"
     }
   ],
   "questions": [
@@ -29365,6 +29380,208 @@
         "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
         "part": "Ruling (disposition)",
         "excerpt": "ACCORDINGLY, the petition is hereby dismissed for having become moot and academic. The temporary restraining order issued by the Court on January 12, 1996, enjoining the recall election should be as it is hereby made permanent."
+      }
+    },
+    {
+      "id": "q-2729",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "A recall process against a mayor was started (assembly convened and resolution adopted) eleven months after the mayor assumed office, but the recall election is set long after the first year. The mayor says Section 74(b) bars the process. **Is the mayor correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** \"Recall\" in paragraph (b) refers to the **recall election** itself, not the preliminary steps to initiate it.",
+        "legalBasis": "Claudio: recall as a whole is a process, but the limitation applies only to the exercise of the power vested in the voters, which is the election. Three reasons: (1) Section 69 gives the power of recall to the registered voters, exercised in an election; (2) the purpose is to give a basis for judging performance, and judgment is made only at the election; (3) including the initiation would curtail freedom of speech and assembly.\n\n**Note:** R.A. No. 9244 (2004) later eliminated the Preparatory Recall Assembly as a mode of initiating recall. Check the current text.",
+        "application": "As long as the election is held outside the first year, preliminary proceedings may be held even before it ends.",
+        "conclusion": "The initiation is valid. **Bar trap:** do not count the one year from the first meeting or the filing of the petition."
+      },
+      "keyPoints": [
+        "Recall in (b) means the election",
+        "Power of recall belongs to voters",
+        "Purpose: basis for judging performance",
+        "Freedom of speech and assembly"
+      ],
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (1): meaning of \"recall\" in Section 74(b)",
+        "excerpt": "We can agree that recall is a process which begins with the convening of the preparatory recall assembly or the gathering of the signatures at least 25% of the registered voters of a local government unit, and then proceeds to the filing of a recall resolution or petition with the COMELEC, the verification of such resolution or petition, the fixing of the date of the recall election, and the holding of the election on the scheduled date. … However, as used in paragraph (b) of §74, \"recall\" refers to the election itself by means of which voters decide whether they should retain their local official or elect his replacement. … The purpose of the first limitation is to provide a reasonable basis for judging the performance of an elective local official. … Hence, in this case, as long as the election is held outside the one-year period, the preliminary proceedings to initiate a recall can be held even before the end of the first year in office of a local official. … Third, to construe the term \"recall\" in paragraph (b) as including the convening of the PRA for the purpose of discussing the performance in office of elective local officials would be to unduly restrict the constitutional right of speech and of assembly of its members."
+      }
+    },
+    {
+      "id": "q-2730",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "The next regular local election is in May of next year. A mayor argues no recall election may be held after late March of that year because the ban covers the whole election period. **Is the argument tenable? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The ban counts one year immediately preceding the **election** itself, not the election or campaign period.",
+        "legalBasis": "Claudio: had Congress meant the campaign period, it would have said so; the election period and campaign period differ; and reading the period in would further shorten the already short window for recall, devitalizing a right designed to make local governments more responsive and accountable.",
+        "application": "The date of the regular election, not the period before it, is the reference point.",
+        "conclusion": "The recall date is not barred by the election period. **Bar trap:** do not add the election period to the one-year ban."
+      },
+      "keyPoints": [
+        "Refers to the election itself",
+        "Campaign and election periods differ",
+        "Contrary reading would shrink the recall window"
+      ],
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (2): \"regular local election\" and the election period",
+        "excerpt": "The law is unambiguous in providing that \"[n]o recall shall take place within . . . one (1) year immediately preceding a regular local election.\" Had Congress intended this limitation to refer to the campaign period, which period is defined in the Omnibus Election Code, it could have expressly said so. … Indeed, there is a distinction between election period and campaign period. Under the Omnibus Election Code, unless otherwise fixed by the COMELEC, the election period commences ninety (90) days before the day of the election and ends thirty (30) days thereafter. Thus, to follow petitioner's interpretation that the second limitation in paragraph (b) includes the \"election period\" would emasculate even more a vital right of the people."
+      }
+    },
+    {
+      "id": "q-2731",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "**State the three limitations that Section 74 imposes on recall elections.**",
+      "suggestedAnswer": {
+        "answer": "(1) Not more than **once** during the official's term; (2) not within **one year from assumption** of office; (3) not within **one year immediately preceding** a regular local election.",
+        "legalBasis": "Claudio's recapitulation of Section 74(a) and (b), citing Paras that paragraph (b) with (a) merely designates when an official may be subject to a recall election (the second year of office).",
+        "application": "The limitations concern the holding of the election.",
+        "conclusion": "All three apply to the recall election. **Bar trap:** these are limits on the election, not on discussing or initiating recall."
+      },
+      "keyPoints": [
+        "Once per term",
+        "Not in first year from assumption",
+        "Not in year before regular election"
+      ],
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (summary of limitations)",
+        "excerpt": "To recapitulate the discussion in parts 1 and 2, §74 imposes limitations on the holding of recall elections. First, paragraph (a) prohibits the holding of such election more than once during the term of office of an elective local official. Second, paragraph (b) prohibits the holding of such election within one year from the date the official assumed office. And third, paragraph (b) prohibits the holding of a recall election within one year immediately preceding a regular local election."
+      }
+    },
+    {
+      "id": "q-2732",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "An official challenging a recall resolution claims for the first time in the Supreme Court that many signatories signed only for attendance, an issue not raised before the COMELEC. **How should the claim be treated?**",
+      "suggestedAnswer": {
+        "answer": "It has no basis and, being raised for the first time, was not part of the issues before the COMELEC; the Court also rejected it on its face.",
+        "legalBasis": "Claudio: the claim was not raised before the COMELEC and the order defining the issues did not include it; and the \"Attendance\" heading had been written by mistake and crossed out.",
+        "application": "A party must raise factual objections in the proper forum.",
+        "conclusion": "The claim fails. **Bar trap:** the same was said of the late objection to the notary's commission."
+      },
+      "keyPoints": [
+        "Not raised before COMELEC",
+        "Outside defined issues",
+        "Rejected on its face too"
+      ],
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (3): issues raised late",
+        "excerpt": "This contention has no basis. To be sure, this claim is being raised for the first time in this case. It was not raised before the COMELEC, … The other point raised by petitioner is that the recall petition filed in the COMELEC was not duly verified, because Atty. Nelson Ng, who notarized it, is not commissioned as notary public for Pasay City but for Makati City. As in the case of the first claim, this issue was not raised before the COMELEC itself. It cannot, therefore, be raised now."
+      }
+    },
+    {
+      "id": "q-2733",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "How many times may preparatory recall assemblies be held or petitions for recall filed under the reasoning in Claudio?",
+      "choices": {
+        "A": "Only once during the official's whole term of office",
+        "B": "There was no legal limit, as they are merely preliminary steps",
+        "C": "Not more than twice in any single calendar year",
+        "D": "Only after the COMELEC grants a written permit"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The limit of one recall applies to the recall election, not to the preliminary steps, which had no legal limit. A confuses the two; C and D are invented.\n\n**Note:** R.A. No. 9244 (2004) later eliminated the Preparatory Recall Assembly as a mode of initiating recall. Check the current text.\n\n**Bar trap:** once-per-term limits the election.",
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (1): preliminary steps",
+        "excerpt": "Thus, there may be several PRAs held (as in the case of Bataan Province in 1993) or petitions for recall filed with the COMELEC — there is no legal limit on the number of times such processes may be resorted to. These are merely preliminary steps for the purpose of initiating a recall."
+      }
+    },
+    {
+      "id": "q-2734",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "The purpose of the ban on recall within one year from assumption of office is to:",
+      "choices": {
+        "A": "Give the official a political honeymoon free from all criticism",
+        "B": "Provide a reasonable basis for judging the official's performance",
+        "C": "Allow the COMELEC time to budget for the next election",
+        "D": "Prevent the losing candidate from ever filing a petition"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The limitation is only intended to provide a sufficient basis for evaluating the performance of the official. A is the period of repose view the Court rejected; C and D are not stated.\n\n**Bar trap:** the dissent argued repose; the majority rejected it.",
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (1): purpose of the first limitation",
+        "excerpt": "The purpose of the first limitation is to provide a reasonable basis for judging the performance of an elective local official."
+      }
+    },
+    {
+      "id": "q-2735",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "What happened to the petition for mandamus asking the COMELEC to fix a recall election date?",
+      "choices": {
+        "A": "Granted, and the Court set the date itself",
+        "B": "Dismissed as moot, since the COMELEC had already set the date",
+        "C": "Dismissed because mandamus never lies against the COMELEC",
+        "D": "Remanded to the preparatory recall assembly"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The COMELEC had set the recall election for April 15, 2000, so the mandamus petition became moot. A, C and D are wrong.\n\n**Bar trap:** only the certiorari petition remained to be decided on the merits.",
+      "caseIds": [
+        "case-0329"
+      ],
+      "source": {
+        "caseTitle": "Claudio v. Commission on Elections",
+        "grNumber": "G.R. Nos. 140560 and 140714",
+        "url": "https://lawphil.net/judjuris/juri2000/may2000/gr_140560_2000.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "In its Resolution No. 3121, dated March 9, 2000, the COMELEC set the date of the recall elections in Pasay City on April 15, 2000. Consequently, the petition for mandamus in G.R. No. 140714 to compel the COMELEC to fix a date for the recall elections in Pasay City is no longer tenable."
       }
     }
   ]
