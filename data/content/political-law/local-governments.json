@@ -2011,6 +2011,21 @@
       "ruling": "(1) No: the one-year bar applies only when the office of the official to be recalled is to be contested. (2) No: the Local Government Code required a petition of at least 25% of the registered voters, whose names must appear even if signing follows; the one-person procedure was void. The petition was granted and the restraining order made permanent.",
       "keyDoctrine": "A recall must be initiated by the people in the number the law requires, not by one person. (R.A. No. 9244 later amended the provisions on initiating recall.)",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/mar1997/gr_126571_1997.html"
+    },
+    {
+      "id": "case-0328",
+      "status": "draft",
+      "name": "Paras v. Commission on Elections",
+      "grNumber": "G.R. No. 123169",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "facts": "A recall petition against Punong Barangay Paras, signed by more than 25% of voters, was approved and the recall election was repeatedly reset. Paras argued that the coming Sangguniang Kabataan election made the recall barred under the one-year rule of Section 74(b).",
+      "issue": "Is the Sangguniang Kabataan election a \"regular local election\" that bars the recall of a punong barangay?",
+      "ruling": "No. \"Regular local election\" refers to an election where the office of the official sought to be recalled is contested and filled; counting the SK election would render recall inutile. Still, because the next barangay election was only seven months away, recall was no longer possible, so the petition was dismissed as moot and the restraining order made permanent.",
+      "keyDoctrine": "The one-year ban before a regular local election refers to an election for the same office as the official sought to be recalled.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html"
     }
   ],
   "questions": [
@@ -29149,6 +29164,207 @@
         "url": "https://lawphil.net/judjuris/juri1997/mar1997/gr_126571_1997.html",
         "part": "Ruling (disposition)",
         "excerpt": "WHEREFORE, premises considered, the PETITION FOR CERTIORARI is hereby GRANTED. COMELEC Resolution No. 96-2951 is hereby DECLARED NULL and VOID and accordingly SET ASIDE. The RESTRAINING ORDER heretofore issued is hereby made permanent."
+      }
+    },
+    {
+      "id": "q-2722",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "**What does \"regular local election\" mean in the one-year ban on recall under Section 74(b) of the Local Government Code, and why?**",
+      "suggestedAnswer": {
+        "answer": "It means an election where **the office held by the official sought to be recalled** will be contested and filled by the electorate.",
+        "legalBasis": "Paras: recall is disruptive and costly, so it is barred close to the next regular election for the same office, where voters can choose a replacement with a longer tenure than a recall successor. Statutes are read with context, to be effective and in harmony with the constitutional mandate of effective recall.",
+        "application": "Counting every local election would defeat the recall provisions.",
+        "conclusion": "The same-office reading applies. **Bar trap:** the Sangguniang Kabataan election does not bar the recall of a punong barangay."
+      },
+      "keyPoints": [
+        "Election for the same office",
+        "Reason: disruption and replacement soon available",
+        "Read statute as effective and consistent with the Constitution"
+      ],
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (meaning of \"regular local election\")",
+        "excerpt": "Finally, recall election is potentially disruptive of the normal working of the local government unit necessitating additional expenses, hence the prohibition against the conduct of recall election one year immediately preceding the regular local election. The proscription is due to the proximity of the next regular election for the office of the local elective official concerned. The electorate could choose the official's replacement in the said election who certainly has a longer tenure in office than a successor elected through a recall election. … It would, therefore, be more in keeping with the intent of the recall provision of the Code to construe regular local election as one referring to an election where the office held by the local elective official sought to be recalled will be contested and be filled by the electorate."
+      }
+    },
+    {
+      "id": "q-2723",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "A punong barangay argues that no recall can be held because the Sangguniang Kabataan election is only four months away and is a regular local election. **Rule on the argument.**",
+      "suggestedAnswer": {
+        "answer": "It must be **rejected**. Treating the SK election as within the ban would, because it is held at short intervals, unduly curtail recall and render the provisions inutile.",
+        "legalBasis": "Paras: Section 74(b) read with (a) merely designates when an official may be recalled; the legislature is presumed not to have done a vain thing; a too-literal reading is disfavored because the spirit of the law governs.",
+        "application": "If the SK election counted, an SK election every three years could swallow the recall period.",
+        "conclusion": "The argument fails. **Bar trap:** literalism that makes a statute useless is rejected."
+      },
+      "keyPoints": [
+        "SK election not the regular election meant",
+        "Literal reading would nullify recall",
+        "Spirit over letter"
+      ],
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (Sangguniang Kabataan election)",
+        "excerpt": "The evident intent of Section 74 is to subject an elective local official to recall election once during his term of office. Paragraph (b) construed together with paragraph (a) merely designates the period when such elective local official may be subject of a recall election, that is, during the second year of his term of office. … Thus, subscribing to petitioner's interpretation of the phrase regular local election to include the SK election will unduly circumscribe the novel provision of the Local Government Code on recall, a mode of removal of public officers by initiation of the people before the end of his term. And if the SK election which is set by R.A No. 7808 to be held every three years from May 1996 were to be deemed within the purview of the phrase \"regular local election\", as erroneously insisted by petitioner, then no recall election can be conducted rendering inutile the recall provision of the Local Government Code. … In the interpretation of a statute, the Court should start with the assumption that the legislature intended to enact an effective law, and the legislature is not presumed to have done a vain thing in the enactment of a statute. … The spirit, rather than the letter of a law determines its construction; hence, a statute, as in this case, must be read according to its spirit and intent."
+      }
+    },
+    {
+      "id": "q-2724",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "**State the limitations on recall under Section 74 of the Local Government Code, as quoted in Paras, and apply them to an official who has already been subjected once to a recall election in the term.**",
+      "suggestedAnswer": {
+        "answer": "(a) Recall may happen only **once** during the term for loss of confidence; (b) no recall within **one year** from assumption to office or **one year immediately preceding** a regular local election. A second recall in the same term is barred.",
+        "legalBasis": "Section 74 of R.A. No. 7160, as quoted in the resolution; paragraph (b) construed with (a) designates the period when the official may be recalled, namely the second year of the term as then structured.",
+        "application": "An official already subjected to a recall election cannot be recalled again that term.",
+        "conclusion": "The second attempt is barred. **Bar trap:** the two time bars and the once-per-term rule are separate; check all three."
+      },
+      "keyPoints": [
+        "Only once per term",
+        "Not within one year from assumption",
+        "Not within one year before a regular local election"
+      ],
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (limitations on recall)",
+        "excerpt": "Sec. 74. Limitations on Recall. — (a) Any elective local official may be the subject of a recall election only once during his term of office for loss of confidence. (b) No recall shall take place within one (1) year from the date of the official's assumption to office or one (1) year immediately preceding a regular local election. … The evident intent of Section 74 is to subject an elective local official to recall election once during his term of office. Paragraph (b) construed together with paragraph (a) merely designates the period when such elective local official may be subject of a recall election, that is, during the second year of his term of office."
+      }
+    },
+    {
+      "id": "q-2725",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "A recall election was enjoined while the case was pending, and by the time of decision the next regular election for the same office is only months away. **May the recall still be held? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Recall at that stage is no longer possible because of the one-year bar before the regular election for the office; the case may be dismissed as moot.",
+        "legalBasis": "Paras: the next regular election involving the barangay office was only seven months away, so recall was barred under Section 74(b); the petition was dismissed for being moot and the restraining order was made permanent.",
+        "application": "Time itself made the recall unlawful even though the petitioner's legal theory failed.",
+        "conclusion": "No recall. **Bar trap:** winning the interpretation does not mean a recall can still be held if the bar has since set in."
+      },
+      "keyPoints": [
+        "One-year bar had set in",
+        "Petition dismissed as moot",
+        "TRO made permanent"
+      ],
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling, final part (mootness)",
+        "excerpt": "Nevertheless, recall at this time is no longer possible because of the limitation stated under Section 74 (b) of the Code considering that the next regular election involving the barangay office concerned is barely seven (7) months away, the same having been scheduled on May 1997. … ACCORDINGLY, the petition is hereby dismissed for having become moot and academic. The temporary restraining order issued by the Court on January 12, 1996, enjoining the recall election should be as it is hereby made permanent."
+      }
+    },
+    {
+      "id": "q-2726",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Read together with paragraph (a), paragraph (b) of Section 74 was said to merely:",
+      "choices": {
+        "A": "Allow recall any number of times in the same term",
+        "B": "Designate the period when the official may be subject to recall",
+        "C": "Give the COMELEC discretion to ignore the time bars",
+        "D": "Abolish recall for barangay officials"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Paragraph (b) designates the period when the official may be recalled. A contradicts the once-per-term rule; C and D are not in the law.\n\n**Bar trap:** the paragraphs are read together.",
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (purpose of paragraph b)",
+        "excerpt": "The evident intent of Section 74 is to subject an elective local official to recall election once during his term of office. Paragraph (b) construed together with paragraph (a) merely designates the period when such elective local official may be subject of a recall election, that is, during the second year of his term of office."
+      }
+    },
+    {
+      "id": "q-2727",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Which statutory construction idea did Paras rely on in refusing a reading that would render recall useless?",
+      "choices": {
+        "A": "That penal laws are strictly construed against the State",
+        "B": "That the legislature intends an effective law and does no vain thing",
+        "C": "That the last in order of arrangement always prevails",
+        "D": "That mandatory words are always read as directory"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court starts with the assumption that the legislature meant to enact an effective law and is not presumed to have done a vain thing. A, C and D were not applied.\n\n**Bar trap:** harmony with the Constitution was also used.",
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (statutory construction)",
+        "excerpt": "In the interpretation of a statute, the Court should start with the assumption that the legislature intended to enact an effective law, and the legislature is not presumed to have done a vain thing in the enactment of a statute."
+      }
+    },
+    {
+      "id": "q-2728",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "How did the Court dispose of the petition of the punong barangay?",
+      "choices": {
+        "A": "Granted it and cancelled the recall petition for fraud",
+        "B": "Dismissed it as moot, making the restraining order permanent",
+        "C": "Granted it because the signatures were below 25%",
+        "D": "Remanded it to the trial court for contempt proceedings"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The petition was dismissed for having become moot and academic, and the restraining order enjoining the recall election was made permanent. A, C and D are wrong; more than 25% had signed.\n\n**Bar trap:** a dismissal can still leave the recall enjoined.",
+      "caseIds": [
+        "case-0328"
+      ],
+      "source": {
+        "caseTitle": "Paras v. Commission on Elections",
+        "grNumber": "G.R. No. 123169",
+        "url": "https://lawphil.net/judjuris/juri1996/nov1996/gr_123169_1996.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "ACCORDINGLY, the petition is hereby dismissed for having become moot and academic. The temporary restraining order issued by the Court on January 12, 1996, enjoining the recall election should be as it is hereby made permanent."
       }
     }
   ]

@@ -30,7 +30,7 @@
         {"name": "Collateral Attack of Ordinances", "rule": "G.R. Nos. 156697-98", "essay": ["q-2694", "q-2695", "q-2696", "q-2697"], "mcq": ["q-2698", "q-2699", "q-2700"], "fillblank": []},
         {"name": "Presiding Officer", "rule": "G.R. No. 161081", "essay": ["q-2701", "q-2702", "q-2703", "q-2704"], "mcq": ["q-2705", "q-2706", "q-2707"], "fillblank": []},
         {"name": "Internal Rules of Procedure", "rule": "G.R. No. 137718", "essay": ["q-2708", "q-2709", "q-2710", "q-2711"], "mcq": ["q-2712", "q-2713", "q-2714"], "fillblank": []},
-        {"name": "Recall", "rule": "G.R. No. 126576", "essay": ["q-2715", "q-2716", "q-2717", "q-2718"], "mcq": ["q-2719", "q-2720", "q-2721"], "fillblank": []}
+        {"name": "Recall", "rule": null, "essay": ["q-2715", "q-2716", "q-2717", "q-2718", "q-2722", "q-2723", "q-2724", "q-2725"], "mcq": ["q-2719", "q-2720", "q-2721", "q-2726", "q-2727", "q-2728"], "fillblank": []}
       ]
     },
     {
@@ -471,7 +471,8 @@
     {"id": "case-0324", "name": "Mendoza v. De Guzman", "grNumber": "G.R. Nos. 156697-98", "year": 2007, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Collateral Attack of Ordinances", "status": "draft", "questions": ["q-2694", "q-2695", "q-2696", "q-2697", "q-2698", "q-2699", "q-2700"]},
     {"id": "case-0325", "name": "Atienza v. Villarosa", "grNumber": "G.R. No. 161081", "year": 2005, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Presiding Officer", "status": "draft", "questions": ["q-2701", "q-2702", "q-2703", "q-2704", "q-2705", "q-2706", "q-2707"]},
     {"id": "case-0326", "name": "Malonzo v. Zamora (Resolution on reconsideration)", "grNumber": "G.R. No. 137718", "year": 2000, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Internal Rules of Procedure", "status": "draft", "questions": ["q-2708", "q-2709", "q-2710", "q-2711", "q-2712", "q-2713", "q-2714"]},
-    {"id": "case-0327", "name": "Angobung v. Commission on Elections", "grNumber": "G.R. No. 126576", "year": 1997, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Recall", "status": "draft", "questions": ["q-2715", "q-2716", "q-2717", "q-2718", "q-2719", "q-2720", "q-2721"]}
+    {"id": "case-0327", "name": "Angobung v. Commission on Elections", "grNumber": "G.R. No. 126576", "year": 1997, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Recall", "status": "draft", "questions": ["q-2715", "q-2716", "q-2717", "q-2718", "q-2719", "q-2720", "q-2721"]},
+    {"id": "case-0328", "name": "Paras v. Commission on Elections", "grNumber": "G.R. No. 123169", "year": 1996, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Recall", "status": "draft", "questions": ["q-2722", "q-2723", "q-2724", "q-2725", "q-2726", "q-2727", "q-2728"]}
   ],
   "rules": [
     {"id": "rule-0001", "title": "The Rule on the Writ of Amparo", "number": "A.M. No. 07-9-12-SC", "status": "draft", "subject": "Remedial Law", "topic": "Special Proceedings"},
