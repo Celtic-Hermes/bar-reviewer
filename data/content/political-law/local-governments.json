@@ -1801,6 +1801,21 @@
       "ruling": "The petition was **denied**. Under Section 7, Rule III of the Ombudsman's Rules of Procedure, as amended by Administrative Order No. 17, an appeal **does not stop** the Ombudsman's decision from being executory; the Ombudsman has constitutional and statutory power to promulgate and amend its rules.",
       "keyDoctrine": "An appeal from an Ombudsman administrative decision does not stay its execution; if the respondent wins, he is paid as if he had been preventively suspended.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2007/apr2007/gr_175895_2007.html"
+    },
+    {
+      "id": "case-0314",
+      "status": "draft",
+      "name": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+      "grNumber": "G.R. No. 170626",
+      "year": 2008,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "The Sangguniang Barangay of Barangay Don Mariano Marcos, Bayombong, Nueva Vizcaya, filed an administrative complaint against Punong Barangay Severino Martinez with the Sangguniang Bayan for dishonesty and graft. After he was preventively suspended and declared in default, the Sangguniang Bayan ordered his removal from office. The Municipal Mayor implemented it by indefinite suspension. The trial court voided the decision on certiorari.",
+      "issue": "May the Sangguniang Bayan remove an elective barangay official, and could he go straight to court?",
+      "ruling": "The petition was **denied**. Under Section 60 of the Local Government Code, removal of an elective local official belongs exclusively to the **proper court**; the sanggunian's most extreme penalty is suspension, and it may resolve that charges be filed in court. Direct resort to the courts was justified because the order was patently illegal and the issue purely legal. The Court decided the case though moot, as it was capable of repetition yet evading review.",
+      "keyDoctrine": "Only the courts may remove an elective local official; a sanggunian may suspend at most and may have the proper charges filed in court.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html"
     }
   ],
   "questions": [
@@ -26095,6 +26110,210 @@
         "url": "https://lawphil.net/judjuris/juri2007/apr2007/gr_175895_2007.html",
         "part": "Source of the Ombudsman's rule-making",
         "excerpt": "(8) Promulgate its own rules of procedure and exercise such other powers or perform such functions or duties as may be provided by law."
+      }
+    },
+    {
+      "id": "q-2624",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The **Sangguniang Bayan**, after hearing an administrative case, orders the **removal** of an elective **punong barangay**. Is the order valid? What may the Sangguniang Bayan do instead? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Under the last paragraph of **Section 60** of the Local Government Code an elective local official may be removed **by order of the proper court**. The Sangguniang Bayan has the power to hear the case (Section 61) but **cannot order removal**. The **most extreme penalty** it may impose is **suspension**; if it believes **removal** is warranted, it may **resolve that the proper charges be filed in court**.",
+        "legalBasis": "**Sangguniang Barangay v. Martinez**, following **Salalima v. Guingona** and **Pablico v. Villapando**: Article 125(b), Rule XIX of the implementing rules, which let the disciplining authority remove, is void. The Senate deliberations show the intent to confine removal to the courts.",
+        "application": "The Sangguniang Bayan exceeded its jurisdiction in ordering removal.",
+        "conclusion": "The order of removal is void.\n\n**Bar trap:** thinking the sanggunian may decide removal and leave only its implementation to the court."
+      },
+      "keyPoints": [
+        "Section 60: removal by the proper court",
+        "Sanggunian may suspend at most",
+        "Resolve that charges be filed in court",
+        "Implementing rule void"
+      ],
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Removal of a barangay official",
+        "excerpt": "Section 60 of the Local Government Code conferred upon the courts the power to remove elective local officials from office: Section 60. Grounds for Disciplinary Actions.—An elective local official may be disciplined, suspended, or removed from office on any of the following grounds: x x x x. An elective local official may be removed from office on the grounds enumerated above by order of the proper court. (Emphasis provided.) … As the law stands, Section 61 of the Local Government Code provides for the procedure for the filing of an administrative case against an erring elective barangay official before the Sangguniang Panlungsod or Sangguniang Bayan. However, the Sangguniang Panlungsod or Sangguniang Bayan cannot order the removal of an erring elective barangay official from office, as the courts are exclusively vested with this power under Section 60 of the Local Government Code. Thus, if the acts allegedly committed by the barangay official are of a grave nature and, if found guilty, would merit the penalty of removal from office, the case should be filed with the regional trial court. Once the court assumes jurisdiction, it retains jurisdiction over the case even if it would be subsequently apparent during the trial that a penalty less than removal from office is appropriate. On the other hand, the most extreme penalty that the Sangguniang Panlungsod or Sangguniang Bayan may impose on the erring elective barangay official is suspension; if it deems that the removal of the official from service is warranted, then it can resolve that the proper charges be filed in court."
+      }
+    },
+    {
+      "id": "q-2625",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A sangguniang argues that the **court** should only be tasked with **issuing** the order of removal after the sangguniang finds that **removal is warranted**, and that giving courts the power to remove local officials **violates separation of powers**. Rule on the argument. Explain.",
+      "suggestedAnswer": {
+        "answer": "The argument **fails**. Making removal a **judicial prerogative** is a **check against capriciousness or partisan activity** by the disciplining authority; leaving the courts a mandatory duty to implement would not free the case of that partisanship and would turn the courts into an **implementing arm** of the local legislative body, **stripping them of review**. And separation of powers is **not absolute**; it is applied with **checks and balances**, and the 1987 Constitution defines judicial power broadly.",
+        "legalBasis": "**Sangguniang Barangay v. Martinez:** Congress meant removal to follow **a trial before the appropriate court**, where rules of procedure and evidence ensure impartiality. Removal also **deprives the electorate** of the official they voted for. Local governments are not deprived of the power to discipline, only of the **extreme penalty of dismissal**.",
+        "application": "The Court affirmed the trial court's ruling.",
+        "conclusion": "The courts alone may remove.\n\n**Bar trap:** reading judicial removal as a breach of separation of powers."
+      },
+      "keyPoints": [
+        "Check against partisanship",
+        "Courts not an implementing arm",
+        "Separation of powers not absolute",
+        "Trial before the appropriate court"
+      ],
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Separation of powers argument",
+        "excerpt": "The rule which confers to the proper courts the power to remove an elective local official from office is intended as a check against any capriciousness or partisan activity by the disciplining authority. Vesting the local legislative body with the power to decide whether or not a local chief executive may be removed from office, and only relegating to the courts a mandatory duty to implement the decision, would still not free the resolution of the case from the capriciousness or partisanship of the disciplining authority. Thus, the petitioner’s interpretation would defeat the clear intent of the law. Moreover, such an arrangement clearly demotes the courts to nothing more than an implementing arm of the Sangguniang Panlungsod, or Sangguniang Bayan. This would be an unmistakable breach of the doctrine on separation of powers, thus placing the courts under the orders of the legislative bodies of local governments. The courts would be stripped of their power of review, and their discretion in imposing the extreme penalty of removal from office is thus left to be exercised by political factions which stand to benefit from the removal from office of the local elective official concerned, the very evil which Congress sought to avoid when it enacted Section 60 of the Local Government Code. … Congress clearly meant that the removal of an elective local official be done only after a trial before the appropriate court, where court rules of procedure and evidence can ensure impartiality and fairness and protect against political maneuverings. Elevating the removal of an elective local official from office from an administrative case to a court case may be justified by the fact that such removal not only punishes the official concerned but also, in effect, deprives the electorate of the services of the official for whom they voted. … The doctrine of separation of powers is not absolute in its application; rather, it should be applied in accordance with the principle of checks and balances. The removal from office of elective officials must not be tainted with partisan politics and used to defeat the will of the voting public. Congress itself saw it fit to vest that power in a more impartial tribunal, the court. Furthermore, the local government units are not deprived of the right to discipline local elective officials; rather, they are prevented from imposing the extreme penalty of dismissal."
+      }
+    },
+    {
+      "id": "q-2626",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The **Sangguniang Bayan** orders the **removal** of **Barangay Captain Ana**. Instead of appealing to the **Sangguniang Panlalawigan**, she files a **petition in the Regional Trial Court** to annul the order. The sanggunian says she did not **exhaust administrative remedies**. Rule on the objection. Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "The objection **fails**. The doctrine of **exhaustion of administrative remedies** is **not inflexible**. It does not apply where the challenged administrative act is **patently illegal, amounting to lack of jurisdiction**, or where the question raised is **purely legal** and will ultimately be decided by the courts. The Sangguniang Bayan had no power to remove her, and her only issue was its **jurisdiction**.",
+        "legalBasis": "**Sangguniang Barangay v. Martinez:** an appeal to the administrative officer would be \"an exercise in futility\" or circuitous, and \"issues of law cannot be resolved with finality by the administrative officer.\"",
+        "application": "Ana's direct recourse to the regular court was justified.",
+        "conclusion": "The objection is overruled.\n\n**Bar trap:** insisting on an appeal to the Sangguniang Panlalawigan despite a patently void order."
+      },
+      "keyPoints": [
+        "Exhaustion is not inflexible",
+        "Patently illegal act",
+        "Purely legal question",
+        "Appeal would be circuitous"
+      ],
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Hypothetical: going straight to the RTC",
+        "excerpt": "In this case, it is apparent that the Sangguniang Bayan acted beyond its jurisdiction when it issued the assailed Order dated 28 July 2005 removing Martinez from office. Such act was patently illegal and, therefore, Martinez was no longer required to avail himself of an administrative appeal in order to annul the said Order of the Sangguniang Bayan. Thus, his direct recourse to regular courts of justice was justified. … In the present case, Martinez raised before the trial court the sole issue of whether the Sangguniang Bayan has jurisdiction over a case involving the removal of a local elective official from office. In Martinez’s petition before the trial court, only a legal question was raised, one that will ultimately be resolved by the courts. Hence, appeal to the administrative officer concerned would only be circuitous and, therefore, should no longer be required before judicial relief can be sought."
+      }
+    },
+    {
+      "id": "q-2627",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A **Sangguniang Bayan** finds a **barangay captain** guilty of acts so grave that, in its view, they merit **removal**. (a) What is the heaviest penalty it can impose itself? (b) Where must the case be filed if removal is sought? (c) If the court takes the case and then finds that a lighter penalty is appropriate, may it still decide? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "(a) **Suspension**. (b) With the **regional trial court**, which is the proper court. (c) **Yes**: once the court assumes jurisdiction it **retains jurisdiction** even if it later appears during trial that a penalty less than removal is appropriate.",
+        "legalBasis": "**Sangguniang Barangay v. Martinez**, applying Sections 60 and 61 of the Local Government Code.",
+        "application": "The Code splits the roles: the sanggunian may discipline up to suspension; removal needs a court.",
+        "conclusion": "Suspension by the sanggunian; removal only through the court.\n\n**Bar trap:** assuming the court's jurisdiction ends when the penalty turns out to be lighter."
+      },
+      "keyPoints": [
+        "Sanggunian: suspension at most",
+        "File with the regional trial court",
+        "Court retains jurisdiction"
+      ],
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Hypothetical: what the sanggunian may do",
+        "excerpt": "Thus, if the acts allegedly committed by the barangay official are of a grave nature and, if found guilty, would merit the penalty of removal from office, the case should be filed with the regional trial court. Once the court assumes jurisdiction, it retains jurisdiction over the case even if it would be subsequently apparent during the trial that a penalty less than removal from office is appropriate. On the other hand, the most extreme penalty that the Sangguniang Panlungsod or Sangguniang Bayan may impose on the erring elective barangay official is suspension; if it deems that the removal of the official from service is warranted, then it can resolve that the proper charges be filed in court."
+      }
+    },
+    {
+      "id": "q-2628",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Who may remove an elective local official from office under the last paragraph of Section 60 of the Local Government Code?",
+      "choices": {
+        "A": "The sangguniang that hears the administrative case",
+        "B": "The Department of the Interior and Local Government",
+        "C": "The President, upon the recommendation of the sangguniang",
+        "D": "The proper court, by its order"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** An elective local official may be removed **by order of the proper court**. A, B and C do not have that power.\n\n**Bar trap:** mixing up the power to hear with the power to remove.",
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Who may remove",
+        "excerpt": "An elective local official may be removed from office on the grounds enumerated above by order of the proper court."
+      }
+    },
+    {
+      "id": "q-2629",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "According to the Court, what is the most extreme penalty that the Sangguniang Bayan may impose on an erring elective barangay official?",
+      "choices": {
+        "A": "Suspension",
+        "B": "Removal",
+        "C": "Disqualification from office",
+        "D": "Removal subject to court approval"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The most extreme penalty the Sangguniang may impose is **suspension**. B, C and D are wrong.\n\n**Bar trap:** assuming removal subject to court confirmation is allowed.",
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "The most the sanggunian may impose",
+        "excerpt": "On the other hand, the most extreme penalty that the Sangguniang Panlungsod or Sangguniang Bayan may impose on the erring elective barangay official is suspension;"
+      }
+    },
+    {
+      "id": "q-2630",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The barangay official's term had ended. Why did the Court still decide the legal question?",
+      "choices": {
+        "A": "Because the parties both agreed that it should be done",
+        "B": "Because the term had not actually ended by then",
+        "C": "The question was capable of repetition yet evading review",
+        "D": "Because mootness never bars a court from ruling anyway"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court settled a legal question \"capable of repetition yet evading review.\" A, B and D are wrong.\n\n**Bar trap:** treating mootness as always barring a decision.",
+      "caseIds": [
+        "case-0314"
+      ],
+      "source": {
+        "caseTitle": "Sangguniang Barangay of Barangay Don Mariano Marcos v. Martinez",
+        "grNumber": "G.R. No. 170626",
+        "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
+        "part": "Why the Court decided a moot case",
+        "excerpt": "the Court will nevertheless settle a legal question that is capable of repetition yet evading review."
       }
     }
   ]
