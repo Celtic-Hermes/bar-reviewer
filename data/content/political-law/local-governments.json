@@ -1651,6 +1651,21 @@
       "ruling": "The petition was **denied**. The retaking of the oath was a **mere formality**, because his original oath gave full investiture; his re-assumption took effect on **October 28, 1999**, not on the turn-over; his acts were valid and no grave misconduct was committed; and the trial court correctly took cognizance because the issues were purely legal. He was to be paid his salaries for the period of suspension.",
       "keyDoctrine": "A duly sworn official unseated by an execution later annulled need not take another oath, and his re-assumption dates from the time he starts exercising the office despite the rival's defiance.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2003/jul2003/gr_146875_2003.html"
+    },
+    {
+      "id": "case-0304",
+      "status": "draft",
+      "name": "Aguinaldo v. Santos",
+      "grNumber": "G.R. No. 94115",
+      "year": 1992,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "facts": "Rodolfo Aguinaldo, Governor of Cagayan, was charged with disloyalty to the Republic and culpable violation of the Constitution for acts during the December 1989 coup. The Secretary of Local Government suspended and then removed him. While his petition was pending, he was re-elected governor in the May 1992 elections by a landslide.",
+      "issue": "Could the Secretary remove him for acts committed in a prior term, and had the Secretary's power to remove been repealed by the 1987 Constitution?",
+      "ruling": "The petition was **granted** and the removal **reversed**. His re-election made the administrative case moot and operated as a **condonation** of misconduct in a prior term, though it does not apply to criminal cases. The Court added that B.P. Blg. 337 was **not repealed** by the 1987 Constitution, that the vice-governor succeeded by law, and that **substantial evidence** is the required proof in an administrative case.",
+      "keyDoctrine": "Re-election operates as a condonation of administrative misconduct in a prior term (later abandoned prospectively in Carpio Morales v. Court of Appeals), but not of criminal liability.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html"
     }
   ],
   "questions": [
@@ -23908,6 +23923,209 @@
         "url": "https://lawphil.net/judjuris/juri2003/jul2003/gr_146875_2003.html",
         "part": "Meaning of final and executory",
         "excerpt": "These phrases simply mean that the administrative appeals will not prevent the enforcement of the decisions."
+      }
+    },
+    {
+      "id": "q-2554",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "A **governor** is administratively charged with misconduct allegedly committed in his term, but before the case is decided he is **re-elected** to a new term. May he still be **removed** for that misconduct? Does your answer change if the same acts are also being prosecuted as a **criminal offense**? Explain.",
+      "suggestedAnswer": {
+        "answer": "As this case held, **no**: a public official **cannot be removed for administrative misconduct committed during a prior term**, since **re-election operates as a condonation** of the previous misconduct to the extent of cutting off the right to remove him for it. The rule **does not apply to criminal cases** pending against him for the same acts.",
+        "legalBasis": "**Aguinaldo v. Santos** (applying *Pascual v. Provincial Board of Nueva Ecija* and *Lizares v. Hechanova*): each term is separate from other terms; to remove an officer for acts of a prior term would deprive the people of their right to elect their officers, and it must be assumed they elected him with knowledge of his life and character.",
+        "application": "The administrative case became moot and academic and the removal decision was reversed; the criminal case is not affected.",
+        "conclusion": "The administrative removal fails; the criminal case may proceed.\n\n**Bar trap:** extending condonation to criminal liability.\n\n**Later change:** the Court later abandoned the condonation doctrine, prospectively, in *Carpio Morales v. Court of Appeals* (the Binay case, also in this topic); check that case before relying on this rule."
+      },
+      "keyPoints": [
+        "Cannot remove for misconduct in prior term",
+        "Re-election operates as condonation",
+        "Each term is separate",
+        "Rule does not cover criminal cases"
+      ],
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Re-election and earlier misconduct",
+        "excerpt": "The underlying theory is that each term is separate from other terms, and that the reelection to office operates as a condonation of the officer's misconduct to the extent of cutting off the right to remove him therefor. (43 Am. Jur. p. 45, citing Atty. Gen. v. Kasty, 184 Ala. 121, 63 Sec. 599, 50 L.R.A. [NS] 553). As held in Comant v. Bregan [ 1887] 6 N.Y.S.R. 332, cited in 17 A.L.R. 63 Sec. 559, 50 [NE] 553. The Court should ever remove a public officer for acts done prior to his present term of office. To do otherwise would be to deprive the people of their right to elect their officers. When a people have elected a man to office, it must be assumed that they did this with knowledge of his life and character, and that they disregarded or forgave his fault or misconduct, if he had been guilty of any. It is not for the court, by reason of such fault or misconduct, to practically overrule the will of the people. … Clear then, the rule is that a public official can not be removed for administrative misconduct committed during a prior term, since his re-election to office operates as a condonation of the officer's previous misconduct to the extent of cutting off the right to remove him therefor. The foregoing rule, however, finds no application to criminal cases pending against petitioner for acts he may have committed during the failed coup."
+      }
+    },
+    {
+      "id": "q-2555",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Was the power of the **Secretary of Local Government** to suspend or remove local officials under **B.P. Blg. 337** **repealed** by the **1987 Constitution**, so that it now belongs to the courts? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The Secretary's power is anchored on both the **Constitution** and a **statutory grant**. The Constitution gives the President **control over executive departments** and **general supervision over local governments**, and the acts of a department head are presumptively the acts of the President. The 1987 Constitution also authorizes Congress to enact a local government code providing for **removal**, so B.P. Blg. 337 was **not repealed**.",
+        "legalBasis": "**Aguinaldo v. Santos**, citing Articles VII(17) and X(4) and Article X, Section 3 of the 1987 Constitution, and *Bagabuyo v. Davide*: B.P. Blg. 337 remained in force until the Local Government Code of 1991 was approved.",
+        "application": "The old code's grant of power to the Secretary rested on constitutional authority that persisted.",
+        "conclusion": "The power survived.\n\n**Bar trap:** carrying this over to today: under the Local Government Code of 1991 removal of an elective official is for the proper court (*Pablico v. Villapando*, in this topic)."
+      },
+      "keyPoints": [
+        "Constitutional basis: control and general supervision",
+        "Alter ego doctrine",
+        "Congress may enact a code providing for removal",
+        "B.P. Blg. 337 remained in force"
+      ],
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "The Secretary's power to remove local officials",
+        "excerpt": "The power of respondent Secretary to remove local government officials is anchored on both the Constitution and a statutory grant from the legislative branch. The constitutional basis is provided by Articles VII (17) and X (4) of the 1987 Constitution which vest in the President the power of control over all executive departments, bureaus and offices and the power of general supervision over local governments, and by the doctrine that the acts of the department head are presumptively the acts of the President unless expressly rejected by him. … Inasmuch as the power and authority of the legislature to enact a local government code, which provides for the manner of removal of local government officials, is found in the 1973 Constitution as well as in the 1987 Constitution, then it can not be said that BP Blg. 337 was repealed by the effective of the present Constitution."
+      }
+    },
+    {
+      "id": "q-2556",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Under **B.P. Blg. 337**, the **Secretary of Local Government** removes **Governor Ana**. **Vice-Governor Ben** then takes over. Ana says the Secretary had **no power to appoint** Ben. Is she right? Explain briefly, noting what law applies.",
+      "suggestedAnswer": {
+        "answer": "**No.** Ben was not appointed; the **law itself** gives the vice-governor the office in a **permanent vacancy**, including when the governor is **removed** from office. He assumes the office for the **unexpired term**.",
+        "legalBasis": "**Section 48(1) of B.P. Blg. 337**, as applied in **Aguinaldo v. Santos**.",
+        "application": "Succession is by law, so the Secretary's lack of appointing power is irrelevant.",
+        "conclusion": "Ben holds the office by operation of law.\n\n**Bar trap:** reading an assumption of office by succession as an appointment.\n\nNote: this is the old code's rule; the Local Government Code of 1991 has its own succession rules."
+      },
+      "keyPoints": [
+        "Vice-governor succeeds",
+        "Permanent vacancy includes removal",
+        "Unexpired term"
+      ],
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Hypothetical: who takes over",
+        "excerpt": "As to petitioner's argument of the want of authority of respondent Secretary to appoint respondent Melvin Vargas as Governor of Cagayan, We need but point to Section 48 (1) of B.P. Blg 337 to show the fallacy of the same, to writ — In case a permanent vacancy arises when a governor . . . refuses to assume office, fails to quality, dies or is removed from office, voluntarily resigns, or is otherwise permanently incapacitated to discharge the functions of his office, the vice-governor . . . shall assume the office for the unexpired term of the former."
+      }
+    },
+    {
+      "id": "q-2557",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "**Mayor Carla** is charged administratively with acts that, if proved, would also be a crime under the **Revised Penal Code**. (a) What quantum of proof is needed to remove her **administratively**? (b) If her **re-election** is invoked, does it also bar a **criminal prosecution** for those acts? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "(a) Only **substantial evidence**, not proof beyond reasonable doubt, because she is being prosecuted **administratively**, not criminally. (b) **No.** The condonation rule from re-election **does not apply to criminal cases**.",
+        "legalBasis": "**Aguinaldo v. Santos:** the claim that proof beyond reasonable doubt was required because the acts are penal was \"equally without merit\"; the rule on re-election does not reach criminal cases pending against the official.",
+        "application": "The case against Carla is administrative, so the lower standard governs; the criminal case is separate.",
+        "conclusion": "Substantial evidence suffices; the criminal case survives re-election.\n\n**Bar trap:** mixing the two types of liability.\n\n**Later change:** see the later abandonment of condonation in *Carpio Morales v. Court of Appeals* (in this topic)."
+      },
+      "keyPoints": [
+        "Substantial evidence",
+        "Administrative, not criminal",
+        "Condonation does not reach criminal cases"
+      ],
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Hypothetical: quantum of proof",
+        "excerpt": "The foregoing rule, however, finds no application to criminal cases pending against petitioner for acts he may have committed during the failed coup. … Equally without merit is petitioner's claim that before he could be suspended or removed from office, proof beyond reasonable doubt is required inasmuch as he is charged with a penal offense of disloyalty to the Republic which is defined and penalized under Article 137 of the Revised Penal Code. Petitioner is not being prosecuted criminally under the provisions of the Revised Penal Code, but administratively with the end in view of removing petitioner as the duly elected Governor of Cagayan Province for acts of disloyalty to the Republic where the quantum of proof required is only substantial evidence."
+      }
+    },
+    {
+      "id": "q-2558",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "According to the Court, what is the effect of an official's re-election on administrative misconduct committed in a prior term?",
+      "choices": {
+        "A": "It has no effect, as each term merges into the next",
+        "B": "It operates as a condonation, cutting off the right to remove him for it",
+        "C": "It raises the quantum of proof to proof beyond reasonable doubt",
+        "D": "It lets the Secretary remove him only with the people's consent"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Re-election operates as a **condonation** of previous misconduct to the extent of cutting off the right to remove. A, C and D are wrong.\n\n**Bar trap:** this doctrine was later abandoned prospectively (*Carpio Morales v. Court of Appeals*, in this topic).",
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Effect of re-election",
+        "excerpt": "Clear then, the rule is that a public official can not be removed for administrative misconduct committed during a prior term, since his re-election to office operates as a condonation of the officer's previous misconduct to the extent of cutting off the right to remove him therefor."
+      }
+    },
+    {
+      "id": "q-2559",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What quantum of proof did the Court say applies in the administrative case against the governor for disloyalty?",
+      "choices": {
+        "A": "Proof beyond reasonable doubt, as the act is penal",
+        "B": "Clear and convincing evidence",
+        "C": "Substantial evidence",
+        "D": "Mere preponderance of evidence"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The case was administrative, so **substantial evidence** is enough. A, B and D are wrong.\n\n**Bar trap:** importing the criminal standard.",
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Quantum of proof",
+        "excerpt": "administratively with the end in view of removing petitioner as the duly elected Governor of Cagayan Province for acts of disloyalty to the Republic where the quantum of proof required is only substantial evidence."
+      }
+    },
+    {
+      "id": "q-2560",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What constitutional powers of the President did the Court cite as the basis for the Secretary's power to remove local officials?",
+      "choices": {
+        "A": "Control over departments and general supervision of local units",
+        "B": "The power to appoint every local official and to remove any of them",
+        "C": "Control over local units and general supervision of departments",
+        "D": "The commander-in-chief power to call out the armed forces"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court cited the President's **control over all executive departments, bureaus and offices** and **general supervision over local governments**. B, C and D are wrong.\n\n**Bar trap:** reversing control and supervision.",
+      "caseIds": [
+        "case-0304"
+      ],
+      "source": {
+        "caseTitle": "Aguinaldo v. Santos",
+        "grNumber": "G.R. No. 94115",
+        "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
+        "part": "Power over local governments",
+        "excerpt": "which vest in the President the power of control over all executive departments, bureaus and offices and the power of general supervision over local governments"
       }
     }
   ]
