@@ -1666,6 +1666,21 @@
       "ruling": "The petition was **granted** and the removal **reversed**. His re-election made the administrative case moot and operated as a **condonation** of misconduct in a prior term, though it does not apply to criminal cases. The Court added that B.P. Blg. 337 was **not repealed** by the 1987 Constitution, that the vice-governor succeeded by law, and that **substantial evidence** is the required proof in an administrative case.",
       "keyDoctrine": "Re-election operates as a condonation of administrative misconduct in a prior term (later abandoned prospectively in Carpio Morales v. Court of Appeals), but not of criminal liability.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html"
+    },
+    {
+      "id": "case-0305",
+      "status": "draft",
+      "name": "Carpio Morales v. Court of Appeals",
+      "grNumber": "G.R. Nos. 217126-27",
+      "year": 2015,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "facts": "The Ombudsman charged Makati Mayor Jejomar Erwin Binay Jr. and other city officials with administrative and criminal cases over the Makati City Hall Parking Building, and preventively suspended them for six months. Binay Jr. went to the Court of Appeals, which issued a TRO and then a preliminary injunction, citing the condonation doctrine because he had been re-elected. The Ombudsman petitioned the Supreme Court.",
+      "issue": "Did the Court of Appeals have jurisdiction, and could it enjoin the Ombudsman's preventive suspension order? And should the condonation doctrine still be applied?",
+      "ruling": "The petition was **partly granted**. The second paragraph of Section 14 of R.A. No. 6770 is **unconstitutional**; the first paragraph's policy against injunctions is **ineffective** until the Court adopts it as a rule. The condonation doctrine is **abandoned**, but **prospectively**; the Court of Appeals did not gravely abuse its discretion because it followed the doctrine as then settled law.",
+      "keyDoctrine": "Re-election no longer condones an elective official's administrative liability for prior misconduct. The doctrine's abandonment is prospective and does not apply to those who relied on it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html"
     }
   ],
   "questions": [
@@ -24126,6 +24141,211 @@
         "url": "https://lawphil.net/judjuris/juri1992/aug1992/gr_94115_1992.html",
         "part": "Power over local governments",
         "excerpt": "which vest in the President the power of control over all executive departments, bureaus and offices and the power of general supervision over local governments"
+      }
+    },
+    {
+      "id": "q-2561",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What was the **condonation doctrine**, where did it come from, and why did the Court **abandon** it? Explain.",
+      "suggestedAnswer": {
+        "answer": "The doctrine held that **re-election** of an official condoned his **administrative liability** for misconduct in a prior term. It is **not based on statutory law**; it is a jurisprudential creation from **Pascual v. Provincial Board of Nueva Ecija** (1959). The Court **abandoned** it because it has **no legal basis** in the present legal regime and is contrary to **public office as a public trust** and **accountability at all times**; and because **condonation presupposes knowledge**, which the electorate cannot be presumed to have.",
+        "legalBasis": "**Carpio Morales v. Court of Appeals:** election is **not a mode of condoning** an administrative offense; Section 40(b) of the Local Government Code (a removed official cannot be re-elected) and the RRACCS accessory penalty of perpetual disqualification are inconsistent with condonation; only the **President** may grant executive clemency for administrative offenses; the doctrine was adopted from a class of US rulings that rested on their own constitutional or statutory provisions.",
+        "application": "The Court found no authority to sustain the doctrine, and \"it is high time for this Court to abandon\" it.",
+        "conclusion": "The doctrine is abandoned.\n\n**Bar trap:** saying it was abandoned retroactively; the abandonment is prospective (see the next essays)."
+      },
+      "keyPoints": [
+        "Judicial creation from Pascual (1959)",
+        "Not based on statute",
+        "Contrary to public trust and accountability",
+        "Condonation requires knowledge",
+        "Abandoned"
+      ],
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "The condonation doctrine abandoned",
+        "excerpt": "is not based on statutory law. It is a jurisprudential creation that originated from the 1959 case of Pascual v. Hon. Provincial Board of Nueva Ecija, (Pascual), which was therefore decided under the 1935 Constitution. … To begin with, the concept of public office is a public trust and the corollary requirement of accountability to the people at all times, as mandated under the 1987 Constitution, is plainly inconsistent with the idea that an elective local official's administrative liability for a misconduct committed during a prior term can be wiped off by the fact that he was elected to a second term of office, or even another elective post. Election is not a mode of condoning an administrative offense, and there is simply no constitutional or statutory basis in our jurisdiction to support the notion that an official elected for a different term is fully absolved of any administrative liability arising from an offense done during a prior term. … At a conceptual level, condonation presupposes that the condoner has actual knowledge of what is to be condoned. Thus, there could be no condonation of an act that is unknown. … That being said, this Court simply finds no legal authority to sustain the condonation doctrine in this jurisdiction. As can be seen from this discourse, it was a doctrine adopted from one class of US rulings way back in 1959 and thus, out of touch from - and now rendered obsolete by - the current legal regime. In consequence, it is high time for this Court to abandon the condonation doctrine that originated from Pascual, and affirmed in the cases following the same, such as Aguinaldo, Salalima, Mayor Garcia, and Governor Garcia, Jr."
+      }
+    },
+    {
+      "id": "q-2562",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What is the nature of **preventive suspension**, and what **requisites** must be met before the **Ombudsman** may impose it under Section 24 of R.A. No. 6770? Explain.",
+      "suggestedAnswer": {
+        "answer": "A preventive suspension order is **not a penalty** but only a **preventive measure**, a preliminary step in an administrative investigation, to prevent the official from using his position to **influence potential witnesses or tamper with records**. Two conditions: (1) the **evidence of guilt is strong**; and (2) **one of**: (a) the charge involves **dishonesty, oppression, grave misconduct or neglect of duty**; (b) the charge would **warrant removal** from the service; or (c) the respondent's **continued stay in office may prejudice the case**.",
+        "legalBasis": "**Carpio Morales v. Court of Appeals**, quoting *Quimbo v. Acting Ombudsman Gervacio* and Section 24, R.A. No. 6770. The suspension continues until the case is terminated, but **not more than six months, without pay**, except when the delay is due to the respondent.",
+        "application": "Because it is not a penalty, the period under preventive suspension is not credited as part of any suspension penalty later imposed.",
+        "conclusion": "Both the evidence-of-guilt requirement and one of the three circumstances are needed.\n\n**Bar trap:** treating a preventive suspension as a punishment or skipping the strong-evidence requirement."
+      },
+      "keyPoints": [
+        "Not a penalty",
+        "Purpose: prevent influencing witnesses or tampering with records",
+        "Evidence of guilt strong",
+        "One of three circumstances",
+        "Not more than six months"
+      ],
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "Preventive suspension by the Ombudsman",
+        "excerpt": "By nature, a preventive suspension order is not a penalty but only a preventive measure. In Quimbo v. Acting Ombudsman Gervacio, the Court explained the distinction, stating that its purpose is to prevent the official to be suspended from using his position and the powers and prerogatives of his office to influence potential witnesses or tamper with records which may be vital in the prosecution of the case against him: … The requisites for issuing a preventive suspension order are explicitly stated in Section 24, RA 6770: Section 24. Preventive Suspension. - The Ombudsman or his Deputy may preventively suspend any officer or employee under his authority pending an investigation, if in his judgment the evidence of guilt is strong, and (a) the charge against such officer or employee involves dishonesty, oppression or grave misconduct or neglect in the performance of duty; (b) the charges would warrant removal from the service; or (c) the respondent's continued stay in office may prejudice the case filed against him."
+      }
+    },
+    {
+      "id": "q-2563",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "The **Ombudsman** preventively suspends **Mayor Ana** for six months. Ana files a **petition for certiorari** with the **Court of Appeals**, which issues an **injunction**. The Ombudsman says that under the second paragraph of Section 14 of R.A. No. 6770 only the **Supreme Court** may review her decisions or findings, and that no court may enjoin her investigation. Is she right? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**No.** The second paragraph of Section 14 was declared **unconstitutional** (as in *Fabian v. Desierto*) because it effectively **increased the Supreme Court's appellate jurisdiction** without its advice and concurrence. A Rule 65 petition against an **unappealable interlocutory** Ombudsman order, like preventive suspension, is filed with the **Court of Appeals**, which may issue **ancillary** injunctions. The **no-injunction policy** of the first paragraph is **ineffective** until the Court adopts it as part of its procedural rules.",
+        "legalBasis": "**Carpio Morales v. Court of Appeals:** the policy against provisional injunctions by courts other than the Supreme Court encroaches on the Court's rule-making power; the Court of Appeals' writs were ancillary to the certiorari jurisdiction it had already acquired.",
+        "application": "Ana's remedy lies in the Court of Appeals, which could act on her petition.",
+        "conclusion": "The Ombudsman's objection fails.\n\n**Bar trap:** reading Section 14 as barring all lower-court review of the Ombudsman."
+      },
+      "keyPoints": [
+        "Second paragraph unconstitutional",
+        "Certiorari against unappealable orders goes to the CA",
+        "First paragraph ineffective until adopted by the Court"
+      ],
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "Hypothetical: where to challenge the Ombudsman's order",
+        "excerpt": "In Fabian, the Court struck down the fourth paragraph of Section 27, RA 6770 as unconstitutional since it had the effect of increasing the appellate jurisdiction of the Court without its advice and concurrence in violation of Section 30, Article VI of the 1987 Constitution. … In several cases decided after Fabian, the Court has ruled that Rule 65 petitions for certiorari against unappelable issuances of the Ombudsman should be filed before the CA, and not directly before this Court: … Hence, with Congress interfering with matters of procedure (through passing the first paragraph of Section 14, RA 6770) without the Court's consent thereto, it remains that the CA had the authority to issue the questioned injunctive writs enjoining the implementation of the preventive suspension order against Binay, Jr. At the risk of belaboring the point, these issuances were merely ancillary to the exercise of the CA's certiorari jurisdiction conferred to it under Section 9 (1), Chapter I of BP 129, as amended, and which it had already acquired over the main CA-G.R. SP No. 139453 case. … (a) the second paragraph of Section 14 of Republic Act No. 6770 is declared UNCONSTITUTIONAL, while the policy against the issuance of provisional injunctive writs by courts other than the Supreme Court to enjoin an investigation conducted by the Office of the Ombudsman under the first paragraph of the said provision is declaredINEFFECTIVE until the Court adopts the same as part of the rules of procedure through an administrative circular duly issued therefor;"
+      }
+    },
+    {
+      "id": "q-2564",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Before the Court abandoned the condonation doctrine, a **Court of Appeals** enjoined a preventive suspension order on the strength of that doctrine, citing earlier decisions. The Ombudsman says this was **grave abuse of discretion** because the doctrine has since been abandoned. Is she right? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**No.** The abandonment is **prospective**. Judicial decisions applying the law, until reversed, **form part of the legal system**, and the doctrine was **good law** at the time. By **merely following settled precedents**, the court committed no grave abuse of discretion.",
+        "legalBasis": "**Carpio Morales v. Court of Appeals:** when a doctrine is overruled, the new doctrine is applied **prospectively** and should not apply to parties who relied on the old doctrine; the people's reliance must be respected.",
+        "application": "The writs were correctly issued on the strength of the then-prevailing doctrine.",
+        "conclusion": "The Ombudsman's argument fails.\n\n**Bar trap:** applying the new ruling retroactively to an act done under the old doctrine.\n\nNote: the exact cut-off for who may still invoke the doctrine is for later rulings (see *Dimapilis* in this topic)."
+      },
+      "keyPoints": [
+        "Abandonment is prospective",
+        "Decisions form part of the legal system",
+        "Following good law is not grave abuse"
+      ],
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "Hypothetical: reliance on the old doctrine",
+        "excerpt": "It should, however, be clarified that this Court's abandonment of the condonation doctrine should be prospective in application for the reason that judicial decisions applying or interpreting the laws or the Constitution, until reversed, shall form part of the legal system of the Philippines. … Hence, while the future may ultimately uncover a doctrine's error, it should be, as a general rule, recognized as \"good law\" prior to its abandonment. Consequently, the people's reliance thereupon should be respected. … Thus, by merely following settled precedents on the condonation doctrine, which at that time, unwittingly remained \"good law,\" it cannot be concluded that the CA committed a grave abuse of discretion based on its legal attribution above. Accordingly, the WPI against the Ombudsman's preventive suspension order was correctly issued."
+      }
+    },
+    {
+      "id": "q-2565",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What did the Court do with the condonation doctrine?",
+      "choices": {
+        "A": "It upheld it and extended it to every elective official",
+        "B": "It abandoned it, but only as to future cases, not past ones",
+        "C": "It abandoned it, and applied that abandonment retroactively",
+        "D": "It upheld it, but only for officials of cities and municipalities"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The doctrine is **abandoned**, and the abandonment is **prospective** in effect. A, C and D are wrong.\n\n**Bar trap:** missing the prospective application.",
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "What the Court did to the doctrine",
+        "excerpt": "(b) The condonation doctrine is ABANDONED, but the abandonment is PROSPECTIVE in effect;"
+      }
+    },
+    {
+      "id": "q-2566",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What did the Court say is the purpose of preventive suspension?",
+      "choices": {
+        "A": "To punish the official for the charge before the hearing",
+        "B": "To keep the official from influencing witnesses or tampering with records",
+        "C": "To compensate the offended party during the proceedings",
+        "D": "To prevent the official from running for re-election"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It is a preventive measure to stop the official from using his position to **influence potential witnesses or tamper with records**. A, C and D are wrong.\n\n**Bar trap:** calling it a penalty.",
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "Nature of preventive suspension",
+        "excerpt": "The purpose of the suspension order is to prevent the accused from using his position and the powers and prerogatives of his office to influence potential witnesses or tamper with records which may be vital in the prosecution of the case against him."
+      }
+    },
+    {
+      "id": "q-2567",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "How long may the Ombudsman's preventive suspension continue under Section 24 of R.A. No. 6770?",
+      "choices": {
+        "A": "For exactly six months, whether or not the case is finished",
+        "B": "For up to one year, with pay throughout",
+        "C": "Until the case is terminated, but not more than six months, without pay",
+        "D": "Until the court of appeals decides the certiorari petition, with pay"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It continues until the case is terminated, but **not more than six months, without pay**, except for delay caused by the respondent. A, B and D are wrong.\n\n**Bar trap:** forgetting the six-month cap or the exception.",
+      "caseIds": [
+        "case-0305"
+      ],
+      "source": {
+        "caseTitle": "Carpio Morales v. Court of Appeals",
+        "grNumber": "G.R. Nos. 217126-27",
+        "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
+        "part": "Duration of preventive suspension",
+        "excerpt": "The preventive suspension shall continue until the case is terminated by the Office of the Ombudsman but not more than six (6) months, without pay, except when the delay in the disposition of the case by the Office of the Ombudsman is due to the fault, negligence or petition of the respondent, in which case the period of such delay shall not be counted in computing the period of suspension herein provided."
       }
     }
   ]
