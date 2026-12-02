@@ -1711,6 +1711,21 @@
       "ruling": "The petitions were **denied**. The doctrine applies to officials **re-elected before 12 April 2016**, the finality of Carpio Morales, and it covers a **recall election**. The May 2015 recall election mooted the complaint, but the doctrine could not be extended to the May 2016 re-election, after the abandonment.",
       "keyDoctrine": "The condonation defense is available only if the re-election happened before 12 April 2016, including a recall election; it does not cover criminal liability or appointive officials.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html"
+    },
+    {
+      "id": "case-0308",
+      "status": "draft",
+      "name": "Castillo v. Villarama",
+      "grNumber": "G.R. No. L-24649",
+      "year": 1965,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "Governor Jose Villarama of Bulacan filed administrative charges of oppression and mal-administration against Mayor Bienvenido Castillo of Pulilan and suspended him. The Governor and Vice-Governor stayed away from the Provincial Board's meetings, so its three other members heard the case and acquitted the mayor. The Governor refused to recognize the decision and told the Vice-Mayor not to give up the office.",
+      "issue": "May the Provincial Board validly hear and decide the case in the Governor's absence, and may the Governor refuse to recognize its decision?",
+      "ruling": "The writ of prohibition was **granted** and the injunction made permanent. The Governor's presence was **not indispensable**: three members formed a quorum, and the investigation and decision of the case is not an executive power but belongs to the Board as a body. Reinstatement followed from the exoneration and from the expiry of the thirty-day limit on the preventive suspension.",
+      "keyDoctrine": "The power to hear and decide administrative cases against municipal officials belongs to the Provincial Board as a body and cannot be frustrated by the Governor's absence (under the old law).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html"
     }
   ],
   "questions": [
@@ -24781,6 +24796,209 @@
         "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
         "part": "The Ombudsman's circular",
         "excerpt": "The problem with the OMB's position is that it completely obliterated the doctrine as a defense for all cases, even those already pending resolution or appeal at the time of the finality of Carpio-Morales. This is patently violative of the binding rule that \"laws shall only have a prospective effect and must not be applied retroactively in such a way as to apply to pending disputes and cases.\""
+      }
+    },
+    {
+      "id": "q-2582",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Under the law then in force, a **Provincial Governor** filed administrative charges against a **municipal mayor** and suspended him. The Governor and Vice-Governor then deliberately **absented themselves** from the Provincial Board's meetings, and the **three** other members proceeded to hear and decide the case, acquitting the mayor. The Governor says the Board **cannot act without him**. Is he right? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Under Section 5 of R.A. No. 2264, the Governor is the presiding officer, but his presence is **not indispensable**. **Three members** constitute a **quorum**, and in the Governor's absence the **vote of the majority of the members present** is a binding act of the Board. The designation of the Governor as presiding officer applies to meetings where he is present.",
+        "legalBasis": "**Castillo v. Villarama:** the power of investigating and deciding an administrative case against a municipal official is **not executive in nature**; it is lodged in the **Provincial Board as a body**, and the performance of this duty \"cannot be frustrated by the absence, fortuitous or deliberate, of the Provincial Governor.\"",
+        "application": "The Board's decision of acquittal and order of reinstatement were valid, and the Governor had to recognize them.",
+        "conclusion": "The Governor is wrong.\n\n**Bar trap:** reading \"presiding officer\" as meaning no valid meeting without him.\n\nNote: this applied the old law (Revised Administrative Code and R.A. No. 2264), before the Local Government Code of 1991."
+      },
+      "keyPoints": [
+        "Governor is presiding officer",
+        "Presence not indispensable",
+        "Three members form a quorum",
+        "Majority vote of members present binds"
+      ],
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Hearing without the Governor",
+        "excerpt": "It may be noted that although the foregoing provision makes the Provincial Governor the presiding officer of the Board, it does not make his presence indispensable for the valid transaction of business, for it not only considers the presence of three members (out of the entire membership of five) sufficient to constitute a quorum for that purpose, but also anticipates a case when the Governor is absent, in which case \"the vote of a majority of the members present shall constitute a binding act of the board.\" The designation of the Governor as presiding officer is obviously meant to apply to meetings where he is present, as the logic of the situation dictates, he being the Executive and highest officer in attendance. … The power of investigating and deciding an administrative case filed against a municipal official is not executive in nature. It is lodged in the Provincial Board as a body, which is enjoined by law to fix the day, hour and place for the trial of the case and, as thus fixed, \"to hear and investigate the truth or falsity of the charges ...\" The performance of this duty cannot be frustrated by the absence, fortuitous or deliberate, of the Provincial Governor."
+      }
+    },
+    {
+      "id": "q-2583",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What limits did the law then in force place on the **preventive suspension** of an elective municipal official, and what happens if the Board **exonerates** him while he is still suspended? Why did the Court stress **expeditious** resolution?",
+      "suggestedAnswer": {
+        "answer": "The preventive suspension **shall not be for more than thirty days**; at the end of the period the official **shall be reinstated** without prejudice to the continuation of the proceeding, **unless the delay is due to his fault, neglect or request**. The charges must be heard within **ten days** from notice, and trial has **preference** over routine Board business. If the Board's decision is **exoneration**, his reinstatement **follows immediately as a matter of course**.",
+        "legalBasis": "**Castillo v. Villarama**, citing Sections 2189 and 2190 of the Revised Administrative Code: the matter of preventive suspension and investigation of an elective municipal official **involves public interest** and so requires **expeditious resolution**.",
+        "application": "Here the thirty-day limit had expired, so reinstatement was in order in any event.",
+        "conclusion": "The Court granted the writ and made the injunction permanent.\n\n**Bar trap:** forgetting the exception when the delay is due to the official; and applying these old numbers to the present Local Government Code."
+      },
+      "keyPoints": [
+        "Thirty-day limit",
+        "Reinstatement at expiry unless delay is his fault",
+        "Hearing within ten days",
+        "Exoneration means immediate reinstatement"
+      ],
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Preventive suspension limits",
+        "excerpt": "The matter of preventive suspension of an elective municipal official, of his investigation and subsequent dismissal or reinstatement following administrative charges against him, is undoubtedly one which involves public interest and hence requires expeditious resolution. It is for this reason that the law provides that such charges shall be heard by the Provincial Board within ten days from notice; that the preventive suspension shall not be for more than thirty days; that at the expiration of said period the suspended official shall be reinstated in office without prejudice to the continuation of the proceeding against him, unless the delay in the decision of the case is due to the fault, neglect or request of the accused (Sec. 2189, Revised Administrative Code); and that the trial shall be given preference over the current and routine business of the Board (Sec. 2190, id.). If the decision ofthe Board is one of exoneration and the official concerned is still under suspension his reinstatement follows immediately as a matter of course (Sec. 2190, id.). … It need only be added that in any event the thirty-day limit fixed by law for the preventive suspension of a municipal official charged administratively has already expired in the present instance, and hence petitioner's reinstatement is in order."
+      }
+    },
+    {
+      "id": "q-2584",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "After the Board acquits **Mayor Ana** and orders her reinstated, **Governor Ben** instructs the **Vice-Mayor** in writing, \"do not relinquish your position until I lift her suspension.\" Ana's suspension, however, had already lasted **more than thirty days** by the Governor's own order. May the Vice-Mayor lawfully refuse to give up the office? Explain briefly, under the law applied in the decision.",
+      "suggestedAnswer": {
+        "answer": "**No.** The Board's exoneration of the official under suspension means her **reinstatement follows immediately as a matter of course**; and her **thirty-day** limit had in any case expired, so reinstatement was in order. The Governor's instruction had no legal basis.",
+        "legalBasis": "**Castillo v. Villarama**, applying Sections 2189 and 2190 of the Revised Administrative Code; the Court issued a writ of prohibition against enforcing the Governor's instruction.",
+        "application": "The Governor tried to ignore a valid Board decision.",
+        "conclusion": "Ana must be reinstated.\n\n**Bar trap:** treating the Governor's order as controlling the Board's decision."
+      },
+      "keyPoints": [
+        "Reinstatement follows immediately",
+        "Thirty-day limit had expired",
+        "Governor's instruction had no basis"
+      ],
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Hypothetical: the Governor's instruction",
+        "excerpt": "Informed of the decision, respondent Governor chose to ignore it by instructing the Vice-Mayor in writing \"not to relinquish your position to anybody until the suspension of Mayor Bienvenido Castillo be legally lifted by the undersigned.\" … It need only be added that in any event the thirty-day limit fixed by law for the preventive suspension of a municipal official charged administratively has already expired in the present instance, and hence petitioner's reinstatement is in order."
+      }
+    },
+    {
+      "id": "q-2585",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Two **municipal mayors**, **Carla** and **Dino**, are each preventively suspended on the Governor's charges. After **thirty days** no decision has been rendered. Carla was ready for trial, and the Board simply failed to act; Dino repeatedly **asked for postponements**. Under the rule applied in the decision, what is the effect on each? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Carla** must be **reinstated** at the end of the thirty days without prejudice to the continuation of the proceeding. **Dino** cannot claim reinstatement on that basis, because the rule allows continued suspension where **the delay in the decision is due to the fault, neglect or request of the accused**.",
+        "legalBasis": "**Castillo v. Villarama**, citing Section 2189 of the Revised Administrative Code.",
+        "application": "The rule distinguishes delay that is the Board's from delay caused by the accused.",
+        "conclusion": "Carla returns to office; Dino stays suspended.\n\n**Bar trap:** missing the exception for delay due to the accused."
+      },
+      "keyPoints": [
+        "Thirty-day rule",
+        "Reinstatement without prejudice to the proceeding",
+        "Exception: delay caused by the accused"
+      ],
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Hypothetical: delay by the accused",
+        "excerpt": "that the preventive suspension shall not be for more than thirty days; that at the expiration of said period the suspended official shall be reinstated in office without prejudice to the continuation of the proceeding against him, unless the delay in the decision of the case is due to the fault, neglect or request of the accused"
+      }
+    },
+    {
+      "id": "q-2586",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Under Section 5 of R.A. No. 2264, as the Court read it, was the Provincial Governor's presence indispensable for the Board to transact business?",
+      "choices": {
+        "A": "Yes, because he alone is the presiding officer of the Board",
+        "B": "Yes, because the Board is only part of the provincial executive",
+        "C": "No, because three members are a quorum and a majority present binds",
+        "D": "No, because the Vice-Governor may exercise all the Governor's powers"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Three members constitute a **quorum**, and in the Governor's absence a **majority of the members present** is a binding act of the Board. A, B and D are wrong.\n\n**Bar trap:** reading \"presiding officer\" as a requirement.",
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Is the Governor's presence indispensable",
+        "excerpt": "The presence of three members shall constitute a quorum for the transaction of business by the board. In case of a tie on any matter deliberated upon by the board, the side in favor of which the governor has voted, shall prevail. In the absence of the governor, the vote of majority of the members present shall constitute a binding act of the board."
+      }
+    },
+    {
+      "id": "q-2587",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What did the Court say about the nature of the power to investigate and decide an administrative case against a municipal official?",
+      "choices": {
+        "A": "It is executive in nature and belongs to the Governor alone",
+        "B": "It is legislative in nature and belongs to the Governor alone",
+        "C": "It is judicial in nature and belongs to the courts alone",
+        "D": "It is not executive but lodged in the Provincial Board itself"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The power is **not executive** in nature; it is lodged in the **Provincial Board as a body**. A, B and C are wrong.\n\n**Bar trap:** assuming that the Governor, as chief executive of the province, holds the power.",
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Nature of the Board's power",
+        "excerpt": "The power of investigating and deciding an administrative case filed against a municipal official is not executive in nature. It is lodged in the Provincial Board as a body"
+      }
+    },
+    {
+      "id": "q-2588",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Under the law then in force, how long could the preventive suspension of the municipal official continue?",
+      "choices": {
+        "A": "Not more than thirty days, unless the delay was his own fault",
+        "B": "Not more than sixty days, in all cases whatsoever without exception",
+        "C": "Until the Governor lifted it, whenever he himself chose to do so",
+        "D": "Until the Governor and the Vice-Governor both agreed to lift it"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The preventive suspension shall not be for more than **thirty days**, unless the delay is due to the fault, neglect or request of the accused. B, C and D are wrong.\n\n**Bar trap:** applying the sixty-day period of the present Local Government Code.",
+      "caseIds": [
+        "case-0308"
+      ],
+      "source": {
+        "caseTitle": "Castillo v. Villarama",
+        "grNumber": "G.R. No. L-24649",
+        "url": "https://lawphil.net/judjuris/juri1965/sep1965/gr_l-24649_1965.html",
+        "part": "Preventive suspension period",
+        "excerpt": "that the preventive suspension shall not be for more than thirty days; that at the expiration of said period the suspended official shall be reinstated in office without prejudice to the continuation of the proceeding against him, unless the delay in the decision of the case is due to the fault, neglect or request of the accused"
       }
     }
   ]
