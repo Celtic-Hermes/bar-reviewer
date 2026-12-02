@@ -1876,6 +1876,21 @@
       "ruling": "The petitions were denied. The city had authority to legislate for health and met the formal requisites, but: the three-month period was oppressive and impossible to comply with; the total ban and the uniform buffer zone were an invidious classification (underinclusive and overinclusive); the precautionary principle could not justify it without scientific basis; and it was ultra vires because pesticide regulation belongs to the Fertilizer and Pesticide Authority. The buffer zone was not a compensable taking. The ordinance was struck down entirely and its enforcement permanently enjoined.",
       "keyDoctrine": "An ordinance must pass formal and substantive tests. A worthy police power aim cannot justify means that are oppressive, discriminatory, without scientific basis, or contrary to national law; local governments may regulate, not prohibit, in conformity with national policy.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html"
+    },
+    {
+      "id": "case-0319",
+      "status": "draft",
+      "name": "Magtajas v. Pryce Properties Corporation, Inc.",
+      "grNumber": "G.R. No. 111097",
+      "year": 1994,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "PAGCOR leased space in a Pryce Properties building in Cagayan de Oro City to open a casino. The Sangguniang Panlungsod passed Ordinance No. 3353, barring business permits for casino premises, and Ordinance No. 3375-93, prohibiting casino operation, with penalties. The Court of Appeals declared the ordinances invalid.",
+      "issue": "Could the city, under the Local Government Code, prohibit a casino that P.D. No. 1869 authorizes PAGCOR to operate?",
+      "ruling": "No. The petition was denied. Section 458's power to suppress \"gambling and other prohibited games of chance\" covers only illegal gambling. The Code did not repeal P.D. No. 1869 expressly or by implication; the two must be harmonized. The ordinances contravened a statute and its public policy and were ultra vires and void. The morality of gambling is for the political departments.",
+      "keyDoctrine": "An ordinance cannot contravene a statute: local governments exercise only delegated powers. Their power to suppress gambling does not reach gambling authorized by law.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html"
     }
   ],
   "questions": [
@@ -27190,6 +27205,209 @@
         "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_189185_2016.html",
         "part": "Ruling, final part (scope of the judgment)",
         "excerpt": "Finally, the unconstitutionality of the ban renders nugatory Ordinance No. 0309-07 in its entirety. Consequently, any discussion on the lack of the separability clause becomes entirely irrelevant."
+      }
+    },
+    {
+      "id": "q-2659",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**Why must an ordinance not contravene a statute? Explain the relationship between Congress and local government units.**",
+      "suggestedAnswer": {
+        "answer": "Because local governments exercise only **delegated** legislative powers conferred by Congress, and the delegate cannot be superior to the principal or exercise powers higher than those of the latter.",
+        "legalBasis": "Magtajas: municipal governments are only agents of the national government. Municipal corporations owe their origin to, and derive their powers wholly from, the legislature. Constitutional local autonomy has not enfeebled this basic relationship, although Congress's control is significantly reduced (for example, the power to tax is directly conferred).",
+        "application": "A council that bans by ordinance what a statute authorizes is a delegate undoing the act of its principal.",
+        "conclusion": "Such an ordinance is ultra vires and void. **Bar trap:** local autonomy in the 1987 Constitution does not make a local government a co-equal of Congress."
+      },
+      "keyPoints": [
+        "LGU powers are delegated by Congress",
+        "The delegate cannot be superior to the principal",
+        "Local autonomy has not ended that relationship"
+      ],
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (ordinance contravening a statute)",
+        "excerpt": "The rationale of the requirement that the ordinances should not contravene a statute is obvious. Municipal governments are only agents of the national government. Local councils exercise only delegated legislative powers conferred on them by Congress as the national lawmaking body. The delegate cannot be superior to the principal or exercise powers higher than those of the latter. It is a heresy to suggest that the local government units can undo the acts of Congress, from which they have derived their power in the first place, and negate by mere ordinance the mandate of the statute. … Municipal corporations owe their origin to, and derive their powers and rights wholly from the legislature. It breathes into them the breath of life, without which they cannot exist. As it creates, so it may destroy. As it may destroy, it may abridge and control. … This basic relationship between the national legislature and the local government units has not been enfeebled by the new provisions in the Constitution strengthening the policy of local autonomy. Without meaning to detract from that policy, we here confirm that Congress retains control of the local government units although in significantly reduced degree now than under our previous Constitutions."
+      }
+    },
+    {
+      "id": "q-2660",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The Local Government Code authorizes the sangguniang panlungsod to prevent or suppress \"gambling and other prohibited games of chance\". A city argues this lets it ban a casino that a charter law authorizes. **Is the city correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The provision refers only to illegal gambling; games of chance authorized by statute are excepted and cannot be banned by ordinance.",
+        "legalBasis": "Under **noscitur a sociis**, \"gambling\" associated with \"and other prohibited games of chance\" means illegal gambling. Implied repeals are not lightly presumed, and statutes must be harmonized if possible: local units may (and must) suppress all kinds of gambling except those allowed by statutes like P.D. No. 1869, whose exception is read into the Code.",
+        "application": "The charter was not among the laws expressly repealed, and later laws even relied on the corporation's revenues.",
+        "conclusion": "The city cannot ban the authorized casino. **Bar trap:** a general repealing clause is not enough to repeal a specific charter by implication."
+      },
+      "keyPoints": [
+        "Noscitur a sociis: only illegal gambling",
+        "Implied repeal is disfavored",
+        "Harmonize: authorized gambling excepted",
+        "Charter not among the expressly repealed laws"
+      ],
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (harmonizing the Code with P.D. 1869; gambling)",
+        "excerpt": "We begin by observing that under Sec. 458 of the Local Government Code, local government units are authorized to prevent or suppress, among others, \"gambling and other prohibited games of chance.\" Obviously, this provision excludes games of chance which are not prohibited but are in fact permitted by law. The petitioners are less than accurate in claiming that the Code could have excluded such games of chance but did not. In fact it does. The language of the section is clear and unmistakable. Under the rule of noscitur a sociis, a word or phrase should be interpreted in relation to, or given the same meaning of, words with which it is associated. Accordingly, we conclude that since the word \"gambling\" is associated with \"and other prohibited games of chance,\" the word should be read as referring to only illegal gambling which, like the other prohibited games of chance, must be prevented or suppressed. … Furthermore, it is a familiar rule that implied repeals are not lightly presumed in the absence of a clear and unmistakable showing of such intention. … It is a canon of legal hermeneutics that instead of pitting one statute against another in an inevitably destructive confrontation, courts must exert every effort to reconcile them, remembering that both laws deserve a becoming respect as the handiwork of a coordinate branch of the government. On the assumption of a conflict between P.D. 1869 and the Code, the proper action is not to uphold one and annul the other but to give effect to both by harmonizing them if possible. This is possible in the case before us. The proper resolution of the problem at hand is to hold that under the Local Government Code, local government units may (and indeed must) prevent and suppress all kinds of gambling within their territories except only those allowed by statutes like P.D. 1869. The exception reserved in such laws must be read into the Code, to make both the Code and such laws equally effective and mutually complementary."
+      }
+    },
+    {
+      "id": "q-2661",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The Province of Silangan, citing the morals of its people, passes an ordinance forbidding a lottery that a national statute expressly authorizes its operator to conduct anywhere in the country. The ordinance is overwhelmingly popular. **Is it valid? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** However praiseworthy the motive, an ordinance that contravenes a statute and the public policy in it is ultra vires and void.",
+        "legalBasis": "In Magtajas, casino gambling was authorized by P.D. No. 1869, which has the status of a statute that cannot be amended or nullified by a mere ordinance. The morality and wisdom of gambling are for the political departments; the question for the courts is validity by the criteria of law. The Court noted that under the contrary theory a city could ban an authorized lottery or horse races by ordinance.",
+        "application": "Silangan's ordinance tries to nullify a statute. Popularity and morals are for Congress.",
+        "conclusion": "The ordinance is void. **Bar trap:** do not decide the case on whether gambling is immoral; that is not justiciable."
+      },
+      "keyPoints": [
+        "Ordinance cannot amend or nullify a statute",
+        "Morality and wisdom are for the legislature",
+        "Praiseworthy motives do not save it"
+      ],
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling, conclusion (ultra vires despite good motives)",
+        "excerpt": "The morality of gambling is not a justiciable issue. Gambling is not illegal per se. … Casino gambling is authorized by P.D. 1869. This decree has the status of a statute that cannot be amended or nullified by a mere ordinance. Hence, it was not competent for the Sangguniang Panlungsod of Cagayan de Oro City to enact Ordinance No. 3353 prohibiting the use of buildings for the operation of a casino and Ordinance No. 3375-93 prohibiting the operation of casinos. For all their praiseworthy motives, these ordinances are contrary to P.D. 1869 and the public policy announced therein and are therefore ultra vires and void."
+      }
+    },
+    {
+      "id": "q-2662",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A town ordinance prohibits all video-rental shops, a lawful trade that no statute forbids, instead of licensing and setting conditions for them. A shop owner challenges it. **What tests would the court apply, and which one is most directly in issue? Explain.**",
+      "suggestedAnswer": {
+        "answer": "The court would apply the six substantive tests; the one most directly in issue is that an ordinance **must not prohibit but may regulate trade**.",
+        "legalBasis": "Magtajas restates the tests: an ordinance (1) must not contravene the constitution or any statute; (2) must not be unfair or oppressive; (3) must not be partial or discriminatory; (4) must not prohibit but may regulate trade; (5) must be general and consistent with public policy; and (6) must not be unreasonable.",
+        "application": "A flat ban on a lawful trade prohibits rather than regulates.",
+        "conclusion": "The ordinance would fail that test. **Bar trap:** list all six tests even if one is decisive; examiners often ask for the complete set."
+      },
+      "keyPoints": [
+        "Not contrary to Constitution or statute",
+        "Not unfair, oppressive, partial or discriminatory",
+        "Must not prohibit but may regulate trade",
+        "General, consistent with public policy, reasonable"
+      ],
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (substantive tests of a valid ordinance)",
+        "excerpt": "The tests of a valid ordinance are well established. A long line of decisions has held that to be valid, an ordinance must conform to the following substantive requirements: 1) It must not contravene the constitution or any statute. 2) It must not be unfair or oppressive. 3) It must not be partial or discriminatory. 4) It must not prohibit but may regulate trade. 5) It must be general and consistent with public policy. 6) It must not be unreasonable."
+      }
+    },
+    {
+      "id": "q-2663",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Which rule of construction did the Court apply to read \"gambling\" in Section 458 of the Local Government Code as referring only to illegal gambling?",
+      "choices": {
+        "A": "Expressio unius est exclusio alterius",
+        "B": "Noscitur a sociis, reading words with their associates",
+        "C": "Ejusdem generis applied to the repealing clause",
+        "D": "Verba legis, with no regard to the other words"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A word is interpreted in relation to the words with which it is associated; \"gambling\" is joined to \"other prohibited games of chance\". A, C and D are not what the Court used.\n\n**Bar trap:** do not confuse noscitur a sociis with ejusdem generis.",
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (interpretation of \"gambling\")",
+        "excerpt": "We begin by observing that under Sec. 458 of the Local Government Code, local government units are authorized to prevent or suppress, among others, \"gambling and other prohibited games of chance.\" Obviously, this provision excludes games of chance which are not prohibited but are in fact permitted by law. The petitioners are less than accurate in claiming that the Code could have excluded such games of chance but did not. In fact it does. The language of the section is clear and unmistakable. Under the rule of noscitur a sociis, a word or phrase should be interpreted in relation to, or given the same meaning of, words with which it is associated. Accordingly, we conclude that since the word \"gambling\" is associated with \"and other prohibited games of chance,\" the word should be read as referring to only illegal gambling which, like the other prohibited games of chance, must be prevented or suppressed."
+      }
+    },
+    {
+      "id": "q-2664",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Under the repealing clause of the Local Government Code, what was the status of P.D. No. 1869, the PAGCOR charter?",
+      "choices": {
+        "A": "Expressly repealed by name in the Code",
+        "B": "Not repealed or modified as to its power to run casinos",
+        "C": "Repealed because it was not mentioned in the clause",
+        "D": "Suspended until local councils give consent"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** P.D. No. 1869 was not among the laws specifically repealed, and there was no sufficient indication of implied repeal; PAGCOR's power remains unimpaired. A is false; C gets the rule backwards; D is not in the law.\n\n**Bar trap:** a general repealing clause does not show a clear intent to repeal.",
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (implied repeal)",
+        "excerpt": "It is noteworthy that the petitioners have cited only Par. (f) of the repealing clause, conveniently discarding the rest of the provision which painstakingly mentions the specific laws or the parts thereof which are repealed (or modified) by the Code. Significantly, P.D. 1869 is not one of them. … There is no sufficient indication of an implied repeal of P.D. 1869."
+      }
+    },
+    {
+      "id": "q-2665",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Which of the following did the Court cite as a notable innovation of the Constitution that cannot now be withdrawn from local governments by mere statute?",
+      "choices": {
+        "A": "The power of local councils to legalize gambling",
+        "B": "The direct conferment of the power to tax",
+        "C": "The power to repeal decrees by local ordinance",
+        "D": "The power to create and abolish provinces at will"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The power to tax is directly conferred by the Constitution. A, C and D are not local powers recognized in the decision.\n\n**Bar trap:** this exception does not make local units independent of Congress on other matters.",
+      "caseIds": [
+        "case-0319"
+      ],
+      "source": {
+        "caseTitle": "Magtajas v. Pryce Properties Corporation, Inc.",
+        "grNumber": "G.R. No. 111097",
+        "url": "https://lawphil.net/judjuris/juri1994/jul1994/gr_111097_1994.html",
+        "part": "Ruling (local autonomy)",
+        "excerpt": "True, there are certain notable innovations in the Constitution, like the direct conferment on the local government units of the power to tax, which cannot now be withdrawn by mere statute."
       }
     }
   ]
