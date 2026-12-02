@@ -1696,6 +1696,21 @@
       "ruling": "The petition was **denied**. Although the condonation doctrine was abandoned in Carpio Morales v. Court of Appeals, the abandonment is prospective, and the doctrine applied to an official elected to another office, since each term is separate and the same electorate was involved. The decision is without prejudice to any criminal case for theft of electricity.",
       "keyDoctrine": "Under the condonation doctrine (abandoned prospectively), election to another office by the same electorate condoned earlier administrative misconduct; criminal liability is unaffected.",
       "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879"
+    },
+    {
+      "id": "case-0307",
+      "status": "draft",
+      "name": "Madreo v. Bayron",
+      "grNumber": "G.R. No. 237330",
+      "year": 2020,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "facts": "Puerto Princesa City Mayor Lucilo Bayron was charged before the Ombudsman with dishonesty and grave misconduct for entering into a contract of services with his son in July 2013, while declaring no relationship. In May 2015 he won a recall election, and in May 2016 he was re-elected. The Ombudsman dismissed him; the Court of Appeals reversed on the basis of condonation.",
+      "issue": "Does the condonation doctrine still apply to him, given its abandonment in Carpio Morales, and does it cover a recall election?",
+      "ruling": "The petitions were **denied**. The doctrine applies to officials **re-elected before 12 April 2016**, the finality of Carpio Morales, and it covers a **recall election**. The May 2015 recall election mooted the complaint, but the doctrine could not be extended to the May 2016 re-election, after the abandonment.",
+      "keyDoctrine": "The condonation defense is available only if the re-election happened before 12 April 2016, including a recall election; it does not cover criminal liability or appointive officials.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html"
     }
   ],
   "questions": [
@@ -24564,6 +24579,208 @@
         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
         "part": "Prospective application",
         "excerpt": "In the said case, the Court declared the doctrine as unconstitutional, but stressed that its application should only be prospective."
+      }
+    },
+    {
+      "id": "q-2575",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "The condonation doctrine was abandoned in *Carpio Morales v. Court of Appeals*, prospectively. A **mayor** charged with misconduct was **re-elected before** the abandonment became final, but the Ombudsman says that because the case was **still pending** on that date, the defense is no longer available. Is the Ombudsman correct? From what date does the defense end? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The abandonment became final on **12 April 2016**. The doctrine **still applies** to officials **re-elected before** that date, even if their administrative cases were pending; it is **no longer available** if the re-election happens **on or after 12 April 2016**. The relevant event is the **re-election**, not the filing or pendency of the case.",
+        "legalBasis": "**Madreo v. Bayron:** the Ombudsman's circular, which refused to honor condonation in any case still open on that date, \"completely obliterated the doctrine\" even in cases pending at finality, violating the rule that laws apply only prospectively. An official re-elected earlier had a **vested right** not to be removed that a new doctrine cannot divest or impair.",
+        "application": "The Ombudsman's position conflicts with prospectivity.",
+        "conclusion": "The defense remained available to officials re-elected before 12 April 2016.\n\n**Bar trap:** reckoning the cut-off from the date the case was filed or decided rather than from the date of re-election."
+      },
+      "keyPoints": [
+        "Finality on 12 April 2016",
+        "Re-election is the triggering event",
+        "Vested right not to be removed",
+        "Ombudsman's circular rejected"
+      ],
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "Who may still invoke condonation",
+        "excerpt": "The problem with the OMB's position is that it completely obliterated the doctrine as a defense for all cases, even those already pending resolution or appeal at the time of the finality of Carpio-Morales. This is patently violative of the binding rule that \"laws shall only have a prospective effect and must not be applied retroactively in such a way as to apply to pending disputes and cases.\" … Taking into account the above preliminary considerations, when the Court ruled in Carpio-Morales that the abandonment of the doctrine of condonation is applied prospectively, it meant that the said doctrine does not anymore apply to public officials re-elected after its abandonment. Stated differently, the doctrine still applies to those officials who have been re-elected prior to its abandonment. That is because when a public official had already been re-elected prior to the promulgation and finality of Carpio-Morales, he or she has every right to rely on the old doctrine that his or her re-election had already served as a condonation of his previous misconduct, thereby cutting the right to remove him from office, and a new doctrine decreeing otherwise would not be applicable against him or her. More telling, once re-elected, the public official already had the vested right not to be removed from office by reason of the condonation doctrine, which cannot be divested or impaired by a new law or doctrine without violating the Constitution. … Thus, the Court now clarifies in simple and direct terms. The defense of condonation doctrine is no longer available if the public official's re-election happens on or after 12 April 2016. With the abandonment of the condonation doctrine in Carpio-Morales, which became final on 12 April 2016, any re-elections of public officials on said date and onwards no longer have the effect of condoning their previous misconduct."
+      }
+    },
+    {
+      "id": "q-2576",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "An incumbent **city mayor**, charged with misconduct, **wins a recall election** while the case is pending. The Ombudsman argues that a recall election is a **mode of removal**, not a **re-election for a fresh term**, so the **condonation doctrine** does not apply. Is she right? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The doctrine applies through a **recall election** as well as regular elections. The pivotal consideration is the **electorate's act of electing again** an erring official; where the doctrine's rationale does not distinguish, the Court should not (**ubi lex non distinguit, nec nos distinguere debemus**).",
+        "legalBasis": "**Madreo v. Bayron:** a recall election is a mode of removal, but it also operates as a **re-election**: the official is automatically a registered candidate, is voted upon like the others, and if he wins, the people have reaffirmed their trust. The same considerations exist as in regular elections.",
+        "application": "The doctrine, at the time, was good law, so winning the recall election mooted the complaint.",
+        "conclusion": "The Ombudsman's argument fails.\n\n**Bar trap:** reading \"re-election\" narrowly as only a regular election for a fresh term.\n\n**Later change:** the doctrine is now abandoned for re-elections on or after 12 April 2016."
+      },
+      "keyPoints": [
+        "Recall election covered",
+        "Ubi lex non distinguit",
+        "Recall operates as re-election"
+      ],
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "Recall election as re-election",
+        "excerpt": "The condonation doctrine covers re-election through regular and recall elections. It is noteworthy that the rationale behind the doctrine of condonation speaks of \"re-election to public office\" without specifying the type of elections conducted, thereby, signifying that the pivotal consideration in the application of the doctrine is the electorate's act of electing again an erring public official. Thus, the Court applies by analogy the well-established legal maxim \"ubi lex non distinguit, nec nos distinguere debemus.\" When the law, a case law in this instance, does not distinguish, neither should we distinguish. Accordingly, that the manner of re-election was through a regular or recall elections is beside the point for the doctrine of condonation to apply. … While recall election is defined as a mode of removal, the same could also operate as a re-election of the concerned incumbent public official since it resorts to the democratic process of election to achieve its end where the official sought to be recalled shall automatically be considered as duly registered candidate to the pertinent position and, like other candidates, shall be entitled to be voted upon. … Accordingly, there is no persuasive reason to distinguish between re-election by regular or recall elections when applying the condonation doctrine since the controlling elements, i.e., the expression of the sovereign will of the people to elect their officer and to forgive a previous misconduct, are present in both cases."
+      }
+    },
+    {
+      "id": "q-2577",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Mayor **Ana** is charged with misconduct allegedly committed in **2013**. She is re-elected in **May 2015**, and again in **May 2016**. The Ombudsman files the case against her in 2016. (a) Does the 2015 re-election bar the administrative case? (b) Does the 2016 re-election? (c) Mayor **Ben**, charged for misconduct in **2018**, is re-elected in **2019**. Does the 2019 re-election bar his case? Explain briefly. (Take **12 April 2016** as the date the abandonment became final.)",
+      "suggestedAnswer": {
+        "answer": "(a) **Yes.** The 2015 re-election, before 12 April 2016, was when the doctrine was **good law**; she acquired a **vested right** not to be removed, and the case is moot. (b) **No.** The May 2016 re-election was **after** the abandonment; the doctrine **cannot be extended** to it. (c) **No.** A re-election **on or after 12 April 2016** no longer condones prior misconduct.",
+        "legalBasis": "**Madreo v. Bayron:** the mayor's 2015 recall election mooted the complaint, but the doctrine \"cannot be extended\" to his May 2016 re-election.",
+        "application": "What matters is the date of the re-election against the date of the abandonment.",
+        "conclusion": "Ana is protected by the 2015 re-election only; Ben is not protected.\n\n**Bar trap:** assuming a later re-election renews protection once the doctrine has been abandoned."
+      },
+      "keyPoints": [
+        "Re-election before 12 April 2016 triggers condonation",
+        "Later re-election after abandonment does not",
+        "Vested right from the earlier re-election"
+      ],
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "Hypothetical: three re-elections",
+        "excerpt": "In view of the foregoing disquisitions, the Court rules that the doctrine of condonation is applicable to the case of Lucilo by reason of his re-election, as the term is understood in the application of the doctrine, during the recall election on 8 May 2015. It is undisputed that Lucilo's re-election took place prior to the finality of Carpio-Morales, which abandoned the condonation doctrine, on 12 April 2016. Considering that the doctrine of condonation is still a good law at the time of his re-election in 2015, Lucilo can certainly use and rely on the said doctrine as a defense against the charges for prior administrative misconduct on the rationale that his re-election effectively obliterates all of his prior administrative misconduct, if any at all. Further, with his re-election on 8 May 2015, Lucilo already had the vested right, by reason of the doctrine of condonation, not to be removed from his office, which may not be deprived from him or be impaired by the subsequent abandonment in Carpio-Morales of the aforesaid doctrine, or by any new law, doctrine or Court ruling. Accordingly, his re-election on 8 May 2015 rendered moot and academic the administrative complaint filed against him on 22 November 2013 for misconduct allegedly committed on 1 July 2013, hence, must be dismissed. … The doctrine of condonation, however, cannot be extended to Lucilo's re-election during the May 2016 elections. By then, the doctrine had already been abandoned, and his re-election no longer had the effect of condoning his previous misconduct."
+      }
+    },
+    {
+      "id": "q-2578",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "A **city mayor** and a **city administrator** (an **appointive** official) are charged with misconduct, and with a criminal offense, over the same act. Before the abandonment of the doctrine, the mayor was **re-elected**. Does the condonation doctrine protect (a) the mayor's **administrative** liability, (b) the mayor from the **criminal** case, and (c) the administrator? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "(a) **Yes**, if the re-election preceded the abandonment (12 April 2016). (b) **No.** The doctrine **cannot apply to criminal acts**. (c) **No.** It does not apply to **appointive officials**, since there is **no sovereign will to disenfranchise**.",
+        "legalBasis": "**Madreo v. Bayron**, restating the doctrine from *Pascual*, *Aguinaldo* and *Salalima*.",
+        "application": "The doctrine rests on the electorate's will, which exists only for elective officials and does not forgive crimes.",
+        "conclusion": "Only the mayor's administrative liability is protected.\n\n**Bar trap:** extending condonation to crimes or to appointed officials."
+      },
+      "keyPoints": [
+        "Not criminal acts",
+        "Not appointive officials",
+        "Rests on sovereign will of the electorate"
+      ],
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "Hypothetical: criminal liability and appointive officials",
+        "excerpt": "This doctrine of forgiveness or condonation cannot, however, apply to criminal acts which the re-elected official may have committed during his previous term. The Court also clarified that the condonation doctrine would not apply to appointive officials since, as to them, there is no sovereign will to disenfranchise."
+      }
+    },
+    {
+      "id": "q-2579",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "From what date is the condonation defense no longer available, according to this decision?",
+      "choices": {
+        "A": "From the date the administrative case was filed",
+        "B": "From the date the Ombudsman issues its decision",
+        "C": "From 10 November 2015, when Carpio Morales was promulgated",
+        "D": "If the official's re-election happens on or after 12 April 2016"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The defense is no longer available if the **re-election** happens **on or after 12 April 2016**, the date *Carpio Morales* became final. A, B and C are wrong.\n\n**Bar trap:** using the promulgation date or the date of the case.",
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "The cut-off date",
+        "excerpt": "The defense of condonation doctrine is no longer available if the public official's re-election happens on or after 12 April 2016."
+      }
+    },
+    {
+      "id": "q-2580",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "On the doctrine, how did the Court treat an incumbent who wins a recall election?",
+      "choices": {
+        "A": "He is not protected because a recall is merely a mode of removal",
+        "B": "The doctrine applies through the recall as a re-election",
+        "C": "He is protected only if he was charged by an elected official",
+        "D": "He is protected only if the recall was for a fresh term"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The doctrine applies **through a recall election**; where the doctrine does not distinguish, neither does the Court. A, C and D are wrong.\n\n**Bar trap:** reading the doctrine as limited to regular elections.",
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "Recall election",
+        "excerpt": "The foregoing considered, the doctrine of condonation, then, is applicable through a recall election."
+      }
+    },
+    {
+      "id": "q-2581",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Why did the Court reject the Ombudsman's Office Circular No. 17?",
+      "choices": {
+        "A": "It wiped out the defense even in cases already pending then",
+        "B": "It wrongly extended the doctrine to cover criminal cases too",
+        "C": "It wrongly applied the doctrine only to appointive officials",
+        "D": "It wrongly required re-election before any complaint was filed"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The circular \"completely obliterated the doctrine as a defense for all cases,\" even those pending at finality, violating the rule that laws apply prospectively. B, C and D are wrong.\n\n**Bar trap:** equating pending cases with the date of re-election.",
+      "caseIds": [
+        "case-0307"
+      ],
+      "source": {
+        "caseTitle": "Madreo v. Bayron",
+        "grNumber": "G.R. No. 237330",
+        "url": "https://lawphil.net/judjuris/juri2020/nov2020/gr_237330_2020.html",
+        "part": "The Ombudsman's circular",
+        "excerpt": "The problem with the OMB's position is that it completely obliterated the doctrine as a defense for all cases, even those already pending resolution or appeal at the time of the finality of Carpio-Morales. This is patently violative of the binding rule that \"laws shall only have a prospective effect and must not be applied retroactively in such a way as to apply to pending disputes and cases.\""
       }
     }
   ]
