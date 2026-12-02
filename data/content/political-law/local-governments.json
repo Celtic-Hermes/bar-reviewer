@@ -1966,6 +1966,21 @@
       "ruling": "No. In an en banc resolution, the Court affirmed. A municipal ordinance cannot be collaterally attacked, as in defense to a mandamus petition; an ordinance enacted in an unauthorized mode by a municipality with power remains binding until judicially held otherwise. Its alleged falsification must be tried in a separate action, and until then it is presumed valid and the mayor must implement it.",
       "keyDoctrine": "An ordinance cannot be collaterally attacked; it is presumed valid and must be implemented until set aside in a proper direct proceeding.",
       "sourceUrl": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215"
+    },
+    {
+      "id": "case-0325",
+      "status": "draft",
+      "name": "Atienza v. Villarosa",
+      "grNumber": "G.R. No. 161081",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "facts": "The Governor of Occidental Mindoro issued memoranda that he would approve all purchase orders for the supplies of the Sangguniang Panlalawigan, and terminating casual and job order employees the Vice-Governor had hired, allowing him only to recommend replacements. The Vice-Governor sought prohibition. The Court of Appeals dismissed the petition.",
+      "issue": "Who approves the purchase orders of the Sangguniang Panlalawigan, and may the Governor terminate or control its casual and job order appointments?",
+      "ruling": "The petition was granted and the memoranda declared void. The Vice-Governor, presiding officer with administrative control of the sanggunian's funds, approves its vouchers and, by necessary implication, its purchase orders. The Vice-Governor appoints its employees paid from its appropriation; the memorandum prohibiting that power encroached on it. Though partly moot, the issue was capable of repetition yet evading review.",
+      "keyDoctrine": "Under the 1991 Local Government Code, the sanggunian's presiding officer, not the local chief executive, approves its purchases and appoints its employees paid from its appropriation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html"
     }
   ],
   "questions": [
@@ -28497,6 +28512,210 @@
         "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
         "part": "Ruling (disposition)",
         "excerpt": "WHEREFORE, we AFFIRM IN TOTO the June 28, 2002 Decision of the CA."
+      }
+    },
+    {
+      "id": "q-2701",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "The provincial governor issues a memorandum that he alone, as local chief executive, shall approve all purchase orders for the supplies of the Sangguniang Panlalawigan. **Is the memorandum valid? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The **Vice-Governor**, presiding officer of the Sangguniang Panlalawigan, has the authority to approve its purchase orders.",
+        "legalBasis": "The Vice-Governor signs all warrants drawn on the provincial treasury for the sanggunian's expenditures and, having administrative control of its funds, approves its disbursement vouchers. The general clause of Section 344 on approval by the local chief executive cannot prevail over the more specific clause on approval by the head with administrative control. By **necessary implication**, the express powers include approving purchase orders.",
+        "application": "Approving vouchers (payment) is greater than, and includes, approving the purchase orders that cause delivery.",
+        "conclusion": "The memorandum is void on this point. **Bar trap:** \"local chief executive\" in Section 344 does not reach the sanggunian's own funds."
+      },
+      "keyPoints": [
+        "Vice-Governor presides and controls sanggunian funds",
+        "Specific clause of Section 344 prevails",
+        "Doctrine of necessary implication",
+        "Authority over vouchers includes purchase orders"
+      ],
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling, first issue (approval of purchase orders)",
+        "excerpt": "Under Rep. Act No. 7160, local legislative power for the province is exercised by the Sangguniang Panlalawigan and the Vice-Governor is its presiding officer. … This clause cannot prevail over the more specific clause of the same provision which provides that \"vouchers and payrolls shall be certified to and approved by the head of the department or office who has administrative control of the fund concerned.\" The Vice-Governor, as the presiding officer of the Sangguniang Panlalawigan, has administrative control of the funds of the said body. Accordingly, it is the Vice-Governor who has the authority to approve disbursement vouchers for expenditures appropriated for the operation of the Sangguniang Panlalawigan. … While Rep. Act No. 7160 is silent as to the matter, the authority granted to the Vice-Governor to sign all warrants drawn on the provincial treasury for all expenditures appropriated for the operation of the Sangguniang Panlalawigan as well as to approve disbursement vouchers relating thereto necessarily includes the authority to approve purchase orders covering the same applying the doctrine of necessary implication."
+      }
+    },
+    {
+      "id": "q-2702",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "A Vice-Mayor's staff includes (a) a clerk paid from the appropriation for the Sangguniang Panlungsod and (b) a clerk assigned to the Vice-Mayor but paid from the general city funds. **Who has the authority to appoint each? Explain, applying the rule for provinces.**",
+      "suggestedAnswer": {
+        "answer": "(a) The **vice-chief executive** appoints the clerk paid from the sanggunian's appropriation. (b) The **chief executive** retains authority over the clerk charged to general funds, even if assigned to the Vice office.",
+        "legalBasis": "Atienza: the provincial governor appoints officials paid out of provincial funds, but not those of the Sangguniang Panlalawigan, whom the Vice-Governor appoints under Section 466(a)(2), including casual and job order workers; the budget source of the salaries sets them apart.",
+        "application": "The same logic applies by analogy to the city: the source of salary decides.",
+        "conclusion": "Split authority by funding source. **Bar trap:** where the employee sits or to whom he reports is not decisive."
+      },
+      "keyPoints": [
+        "Vice appoints sanggunian employees paid from its appropriation",
+        "Includes casual and job order",
+        "Chief executive keeps those paid from general funds",
+        "Budget source decides"
+      ],
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling, third issue (appointment of sanggunian employees)",
+        "excerpt": "Thus, while the Governor has the authority to appoint officials and employees whose salaries are paid out of the provincial funds, this does not extend to the officials and employees of the Sangguniang Panlalawigan because such authority is lodged with the Vice-Governor. In the same manner, the authority to appoint casual and job order employees of the Sangguniang Panlalawigan belongs to the Vice-Governor. … Accordingly, the appointing power of the Vice-Governor is limited to those employees of the Sangguniang Panlalawigan, as well as those of the Office of the Vice-Governor, whose salaries are paid out of the funds appropriated for the Sangguniang Panlalawigan. As a corollary, if the salary of an employee or official is charged against the provincial funds, even if this employee reports to the Vice-Governor or is assigned to his office, the Governor retains the authority to appoint the said employee pursuant to Section 465(b)(v) of Rep. Act No. 7160."
+      }
+    },
+    {
+      "id": "q-2703",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "A governor's memorandum cancels job orders of a sanggunian. By the time of appeal the affected workers can no longer be reinstated. **May the court still decide the governor's authority? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Courts will decide an otherwise moot question that is **capable of repetition yet evading review**.",
+        "legalBasis": "In Atienza, even if the workers could not be reinstated, similar memoranda might be issued by other local chief executives, so the Court resolved whether the Governor had authority to terminate them.",
+        "application": "The issue recurs and could escape review each time.",
+        "conclusion": "The court may decide. **Bar trap:** mootness is not an automatic bar."
+      },
+      "keyPoints": [
+        "Capable of repetition yet evading review",
+        "Others may issue similar memoranda",
+        "Court resolved the authority question"
+      ],
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling, second issue (moot cases)",
+        "excerpt": "It is recognized that courts will decide a question otherwise moot and academic if it is \"capable of repetition yet evading review.\" … Even if the employees whose contractual or job order employment had been terminated by the implementation of the July 1, 2002 Memorandum may no longer be reinstated, still, similar memoranda may be issued by other local chief executives."
+      }
+    },
+    {
+      "id": "q-2704",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "**How did the 1991 Local Government Code change the relationship between the local chief executive and the sanggunian, and why does it matter to a governor who restricts the vice-governor to recommending sanggunian appointees?**",
+      "suggestedAnswer": {
+        "answer": "It disbanded the union of executive and legislative powers in the chief executive; the vice-governor now presides, so restricting the vice-governor to a recommendatory role encroaches on the vice-governor's appointing power and is undue interference.",
+        "legalBasis": "Under B.P. Blg. 337 the governor presided over the sangguniang panlalawigan; R.A. No. 7160 gave the sanggunian independence to check the executive and made the Vice-Governor its presiding officer with power to appoint its officials and employees (Section 466(a)(2)).",
+        "application": "A memorandum limiting the Vice-Governor to recommendations absolutely prohibits the exercise of that power.",
+        "conclusion": "Such a memorandum is void. **Bar trap:** relying on the old code, where the governor presided, gives the wrong answer."
+      },
+      "keyPoints": [
+        "Union of powers disbanded",
+        "Vice-governor presides",
+        "Restriction to recommendation encroaches",
+        "Independence of the sanggunian"
+      ],
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling (separation of executive and legislative functions)",
+        "excerpt": "Nonetheless, the validity of the said memorandum cannot be upheld because it absolutely prohibited the respondent Vice-Governor from exercising his authority to appoint the employees, whether regular or contractual/job order, of the Sangguniang Panlalawigan and restricted such authority to one of recommendatory nature only. This clearly constituted an encroachment on the appointment power of the respondent Vice- Governor under Section 466(a)(2) of Rep. Act No. 7160. … With Rep. Act No. 7160, the union of legislative and executive powers in the office of the local chief executive under the BP Blg. 337 has been disbanded, so that either department now comprises different and non-intermingling official personalities with the end in view of ensuring a better delivery of public service and provide a system of check and balance between the two."
+      }
+    },
+    {
+      "id": "q-2705",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "By which doctrine did the Court infer the Vice-Governor's authority to approve purchase orders, on which the Code is silent?",
+      "choices": {
+        "A": "The doctrine of qualified political agency",
+        "B": "The doctrine of necessary implication",
+        "C": "The doctrine of hierarchy of courts",
+        "D": "The doctrine of holdover of public officers"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** What is implied in a statute is as much a part of it as what is expressed; every statutory grant of power includes incidental powers. A, C and D were not used.\n\n**Bar trap:** silence of the Code is not the end of the inquiry.",
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling, first issue (doctrine used)",
+        "excerpt": "While Rep. Act No. 7160 is silent as to the matter, the authority granted to the Vice-Governor to sign all warrants drawn on the provincial treasury for all expenditures appropriated for the operation of the Sangguniang Panlalawigan as well as to approve disbursement vouchers relating thereto necessarily includes the authority to approve purchase orders covering the same applying the doctrine of necessary implication. … The doctrine states that what is implied in a statute is as much a part thereof as that which is expressed."
+      }
+    },
+    {
+      "id": "q-2706",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Under B.P. Blg. 337, the Local Government Code before R.A. No. 7160, who presided over the Sangguniang Panlalawigan?",
+      "choices": {
+        "A": "The vice-governor, as under the present Code",
+        "B": "The governor, who voted only in case of a tie",
+        "C": "The most senior board member of the province",
+        "D": "A presidential appointee from the department"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The governor presided and could vote only to break a tie. R.A. No. 7160 moved the chair to the vice-governor. A, C and D are wrong.\n\n**Bar trap:** do not carry the old rule into current problems.",
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling, third issue (legislative history)",
+        "excerpt": "At this juncture, it is well to note that under Batas Pambansa Blg. 337, the Local Government Code prior to Rep. Act No. 7160, the Governor was the presiding officer … (3) The governor, who shall be the presiding officer of the sangguniang panlalawigan, shall not be entitled to vote except in case of a tie."
+      }
+    },
+    {
+      "id": "q-2707",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "What was the final disposition of the governor's memoranda in Atienza?",
+      "choices": {
+        "A": "Upheld only as to the purchase orders of the sanggunian",
+        "B": "Declared null and void in the petition's grant",
+        "C": "Declared moot because the workers were gone",
+        "D": "Referred to the department for a new opinion"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The petition was granted and the memoranda of June 25 and July 1, 2002 were declared null and void. A, C and D are not what the Court did.\n\n**Bar trap:** mootness was rejected.",
+      "caseIds": [
+        "case-0325"
+      ],
+      "source": {
+        "caseTitle": "Atienza v. Villarosa",
+        "grNumber": "G.R. No. 161081",
+        "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "WHEREFORE, the petition is GRANTED. The Memoranda dated June 25, 2002 and July 1, 2002 issued by respondent Governor Jose T. Villarosa are NULL AND VOID."
       }
     }
   ]
