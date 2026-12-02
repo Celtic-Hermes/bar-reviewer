@@ -2086,6 +2086,21 @@
       "ruling": "Yes. The prohibition applies to the individual members of the appointing body; the abstention did not cure the defect, since the father's presence created an impression of influence. The petition was granted and the Civil Service Commission's resolution reinstated.",
       "keyDoctrine": "The rule against nepotism applies to natural persons, including each member of a collegial appointing body; abstaining does not cure it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2014/apr2014/gr_200103_2014.html"
+    },
+    {
+      "id": "case-0333",
+      "status": "draft",
+      "name": "Catu v. Rellosa",
+      "grNumber": "A.C. No. 5738",
+      "year": 2008,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "facts": "Rellosa, a punong barangay, presided over barangay conciliation between Catu's relatives and two occupants. When an ejectment case followed, he appeared for the occupants, for free. Catu filed an administrative complaint; the IBP recommended a one month suspension.",
+      "issue": "May an incumbent punong barangay who is a lawyer appear as counsel, and what rules did Rellosa violate?",
+      "ruling": "Rule 6.03 did not apply because he was still in office, and R.A. No. 7160, Section 90, not R.A. No. 6713, governs elective local officials. A punong barangay is not barred from practice but needs the prior written permission of the department head; appearing without it violated the oath and Canons 1 and 7 and Rule 1.01. He was suspended for six months.",
+      "keyDoctrine": "A punong barangay may practice a profession but, as a civil service officer, needs prior written permission; Section 90 of R.A. No. 7160 governs the practice of profession by elective local officials.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html"
     }
   ],
   "questions": [
@@ -30234,6 +30249,209 @@
         "url": "https://lawphil.net/judjuris/juri2014/apr2014/gr_200103_2014.html",
         "part": "Ruling: disposition",
         "excerpt": "In the present case, respondent Cortes' appointment as IO V in the CHR by the Commission En Banc, where his father is a member, is covered by the prohibition. Commissioner Mallari's abstention from voting did not cure the nepotistic character of the appointment because the evil sought to be avoided by the prohibition still exists. His mere presence during the deliberation for the appointment of IO V created an impression of influence and cast doubt on the impartiality and neutrality of the Commission En Banc."
+      }
+    },
+    {
+      "id": "q-2757",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "A punong barangay who is a lawyer appears for a party in a private ejectment case without asking anyone's permission, and argues that the Local Government Code does not prohibit barangay captains from practicing. **Is the lawyer entirely in the clear? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The punong barangay is not forbidden to practice, but, as a civil service officer, needed the prior written permission of the head of the department (here, the Secretary of Interior and Local Government).",
+        "legalBasis": "Catu: Section 90 of R.A. No. 7160 imposes no ban on the punong barangay, but Section 12, Rule XVIII of the Revised Civil Service Rules requires written permission.\n\n**Note:** the Code of Professional Responsibility applied here was replaced in 2023 by the Code of Professional Responsibility and Accountability. Check the current rules.",
+        "application": "Appearing without permission is unauthorized practice and breaches the lawyer's oath to obey the laws.",
+        "conclusion": "The lawyer may be disciplined. **Bar trap:** \"not prohibited\" is not the same as \"no permission needed\"."
+      },
+      "keyPoints": [
+        "Sec. 90 does not ban the punong barangay",
+        "Civil service rules require written permission",
+        "DILG Secretary here",
+        "Failure violates oath"
+      ],
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: may a punong barangay practice law?",
+        "excerpt": "Accordingly, as punong barangay, respondent was not forbidden to practice his profession. However, he should have procured prior permission or authorization from the head of his Department, as required by civil service regulations. … As punong barangay, respondent should have therefore obtained the prior written permission of the Secretary of Interior and Local Government before he entered his appearance as counsel for Elizabeth and Pastor. This he failed to do. … The failure of respondent to comply with Section 12, Rule XVIII of the Revised Civil Service Rules constitutes a violation of his oath as a lawyer: to obey the laws."
+      }
+    },
+    {
+      "id": "q-2758",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "**Between Section 7(b)(2) of R.A. No. 6713 and Section 90 of R.A. No. 7160, which governs the practice of profession by elective local officials, and why?**",
+      "suggestedAnswer": {
+        "answer": "**Section 90 of R.A. No. 7160.** It is a special law with a definite scope and so an exception to the general law, R.A. No. 6713.",
+        "legalBasis": "Catu, applying lex specialibus derogat generalibus.",
+        "application": "A special provision on practice of profession by elective local officials controls over the general rule for all public officials.",
+        "conclusion": "Apply Section 90. **Bar trap:** do not rely on R.A. No. 6713 alone."
+      },
+      "keyPoints": [
+        "Sec. 90 is special",
+        "RA 6713 is general",
+        "Special law prevails"
+      ],
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: which law governs elective local officials' practice",
+        "excerpt": "This is a special provision that applies specifically to the practice of profession by elective local officials. As a special law with a definite scope (that is, the practice of profession by elective local officials), it constitutes an exception to Section 7(b)(2) of RA 6713, the general law on engaging in the private practice of profession by public officials and employees."
+      }
+    },
+    {
+      "id": "q-2759",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "**Compare the rules on practice of profession for (a) governors and mayors, and (b) sangguniang panlalawigan, panlungsod and bayan members.**",
+      "suggestedAnswer": {
+        "answer": "(a) Governors, city and municipal mayors are **prohibited** from practicing a profession or engaging in another occupation. (b) Sanggunian members **may** practice, work or teach **outside session hours**, without prior permission, subject to the limits on bar members in Section 90(b).",
+        "legalBasis": "Catu: mayors and governors must render full time service; sanggunian members hold regular sessions at least once a week, and the law itself grants the authority.",
+        "application": "The first group has a total ban; the second a partial one.",
+        "conclusion": "The difference follows the full-time duty. **Bar trap:** session hours matter for councilors but do not free mayors."
+      },
+      "keyPoints": [
+        "Mayors and governors: total ban",
+        "Full time service",
+        "Councilors: outside session hours",
+        "No prior permission needed for them"
+      ],
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: the three groups of elective officials",
+        "excerpt": "Of these elective local officials, governors, city mayors and municipal mayors are prohibited from practicing their profession or engaging in any occupation other than the exercise of their functions as local chief executives. This is because they are required to render full time service. They should therefore devote all their time and attention to the performance of their official duties. … On the other hand, members of the sangguniang panlalawigan, sangguniang panlungsod or sangguniang bayan may practice their professions, engage in any occupation, or teach in schools except during session hours. In other words, they may practice their professions, engage in any occupation, or teach in schools outside their session hours. Unlike governors, city mayors and municipal mayors, members of the sangguniang panlalawigan, sangguniang panlungsod or sangguniang bayan are required to hold regular sessions only at least once a week. Since the law itself grants them the authority to practice their professions, engage in any occupation or teach in schools outside session hours, there is no longer any need for them to secure prior permission or authorization from any other person or office for any of these purposes."
+      }
+    },
+    {
+      "id": "q-2760",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "Ben, a lawyer still sitting as punong barangay, appears for a party in a case he heard as head of the Lupon. The complaint charges him under Rule 6.03 on former government lawyers. **May he be held liable under that rule? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Rule 6.03 applies only to a lawyer who has left government service, in connection with a matter he intervened in while there.",
+        "legalBasis": "Catu: Ben, like the respondent there, was still an incumbent official, so was not covered.\n\n**Note:** the Code of Professional Responsibility applied here was replaced in 2023 by the Code of Professional Responsibility and Accountability. Check the current rules.",
+        "application": "Another ground (such as lack of required permission) must be examined instead.",
+        "conclusion": "No liability under Rule 6.03. **Bar trap:** \"former\" is an element."
+      },
+      "keyPoints": [
+        "Applies only after leaving government",
+        "Matter intervened in while in service",
+        "Incumbents not covered"
+      ],
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: a former government lawyer rule",
+        "excerpt": "As worded, that Rule applies only to a lawyer who has left government service and in connection \"with any matter in which he intervened while in said service.\" … Respondent was an incumbent punong barangay at the time he committed the act complained of. Therefore, he was not covered by that provision."
+      }
+    },
+    {
+      "id": "q-2761",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "Why did the Court presume that a punong barangay may practice a profession?",
+      "choices": {
+        "A": "No prohibition is imposed on them, and they do not serve full time",
+        "B": "They hold regular sessions once a week, as councilors do",
+        "C": "The Constitution itself directs them to keep their profession",
+        "D": "They are covered only by the general rule in R.A. No. 6713"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Section 90 names others but not the punong barangay or barangay members (expressio unius), and they are not mandated to serve full time; the sangguniang barangay meets twice a month. B misstates the frequency; C and D are wrong.\n\n**Bar trap:** permission is still needed under civil service rules.",
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: punong barangay and sangguniang barangay",
+        "excerpt": "While, as already discussed, certain local elective officials (like governors, mayors, provincial board members and councilors) are expressly subjected to a total or partial proscription to practice their profession or engage in any occupation, no such interdiction is made on the punong barangay and the members of the sangguniang barangay. Expressio unius est exclusio alterius. Since they are excluded from any prohibition, the presumption is that they are allowed to practice their profession. And this stands to reason because they are not mandated to serve full time. In fact, the sangguniang barangay is supposed to hold regular sessions only twice a month."
+      }
+    },
+    {
+      "id": "q-2762",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "From whom should respondent Rellosa have obtained prior written permission before appearing as counsel?",
+      "choices": {
+        "A": "The Chief Justice of the Supreme Court, as head of the bar",
+        "B": "The Secretary of Interior and Local Government",
+        "C": "The city mayor who exercises general supervision over barangays",
+        "D": "The sangguniang barangay, by a resolution adopted in session"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** As punong barangay he needed the prior written permission of the Secretary of Interior and Local Government. A, C and D are not what the Court held.\n\n**Bar trap:** it is the department head, not the local bodies.",
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: permission",
+        "excerpt": "As punong barangay, respondent should have therefore obtained the prior written permission of the Secretary of Interior and Local Government before he entered his appearance as counsel for Elizabeth and Pastor. This he failed to do."
+      }
+    },
+    {
+      "id": "q-2763",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Human Resources and Development",
+      "prompt": "What penalty did the Court impose on Atty. Rellosa?",
+      "choices": {
+        "A": "Reprimand alone, since he had handled the case for free",
+        "B": "Suspension from practice for one month, as the IBP advised",
+        "C": "Suspension from the practice of law for six months",
+        "D": "Disbarment, since he appeared against his own constituents"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court modified the IBP recommendation and suspended him for six months with a stern warning. A, B and D are wrong; B is the IBP's recommendation.\n\n**Bar trap:** that the service was free was no excuse.",
+      "caseIds": [
+        "case-0333"
+      ],
+      "source": {
+        "caseTitle": "Catu v. Rellosa",
+        "grNumber": "A.C. No. 5738",
+        "url": "https://lawphil.net/judjuris/juri2008/feb2008/ac_5738_2008.html",
+        "part": "Ruling: penalty",
+        "excerpt": "WHEREFORE, respondent Atty. Vicente G. Rellosa is hereby found GUILTY of professional misconduct for violating his oath as a lawyer and Canons 1 and 7 and Rule 1.01 of the Code of Professional Responsibility. He is therefore SUSPENDED from the practice of law for a period of six months effective from his receipt of this resolution. He is sternly WARNED that any repetition of similar acts shall be dealt with more severely."
       }
     }
   ]
