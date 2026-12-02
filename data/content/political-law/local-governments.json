@@ -1486,6 +1486,21 @@
       "ruling": "The petition was **denied** and the Court of Appeals **affirmed**. The appointee must be from the **same party** as the member who caused the vacancy and carry a **nomination and certificate from the party's highest official**; Damasen was **not a bona fide member**, and appointing him would not preserve party representation. Tumamao had the nomination of the party chairman.",
       "keyDoctrine": "Appointments to fill a vacancy by elevation require a bona fide member of the same party with a nomination and certificate from the party's highest official; party membership is the party's own matter.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html"
+    },
+    {
+      "id": "case-0293",
+      "status": "draft",
+      "name": "Diambrang v. Commission on Elections",
+      "grNumber": "G.R. No. 201809",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "facts": "In the 2010 barangay elections in Kaludan, Nunungan, Lanao del Norte, Hamim Patad got 183 votes and Sohria Diambrang 78, but the board of canvassers proclaimed Diambrang because a provincial election supervisor had recommended Patad's disqualification as a fugitive from justice. The Commission on Elections annulled the proclamation and finally ordered the first-ranked kagawad to succeed as punong barangay. Diambrang went to the Supreme Court; a new punong barangay was elected in October 2013.",
+      "issue": "Could the second placer be proclaimed in place of the disqualified top vote-getter?",
+      "ruling": "The petition was **dismissed as moot** because a new punong barangay had been elected. The Court restated that, where the certificate was void from the beginning, the second placer would be the winner. **Later change:** Mangudadatu v. COMELEC (2025) abandoned proclaiming the second placer in favor of succession.",
+      "keyDoctrine": "A board of canvassers cannot disqualify a candidate on a preliminary recommendation; the Court's restatement of the second-placer rule in this case was later abandoned in Mangudadatu (2025).",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html"
     }
   ],
   "questions": [
@@ -21526,6 +21541,207 @@
         "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
         "part": "Court's disposition",
         "excerpt": "WHEREFORE, premises considered, the petition is DENIED. The June 14, 2006 Decision of the Court of Appeals in CA-G.R. SP No. 90882, is AFFIRMED."
+      }
+    },
+    {
+      "id": "q-2477",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A barangay **board of canvassers** proclaimed the candidate with **fewer** votes after assuming the top vote-getter was **disqualified**, relying on a **provincial supervisor's** recommendation that the Commission had not yet ruled on. Was that proper? Explain, from the Commission's ruling the Court recounted.",
+      "suggestedAnswer": {
+        "answer": "**No.** The board **gravely abused its discretion** by proclaiming on a preliminary recommendation **subject to review**; it could not disqualify a candidate itself.",
+        "legalBasis": "**Diambrang v. COMELEC** (reciting the Second Division): the supervisor merely conducted a **preliminary investigation**, and his recommendation was later **overturned** by a Commission division, then later reversed again by the en banc. The Division also ordered a charge against the board for arrogating power to disqualify.",
+        "application": "The board lacked a final ruling.",
+        "conclusion": "The proclamation was annulled by the Commission.\n\n**Bar trap:** treating a staff recommendation as a final disqualification."
+      },
+      "keyPoints": [
+        "Recommendation not final",
+        "Board cannot disqualify",
+        "Commission reviews"
+      ],
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Board of canvassers and disqualification",
+        "excerpt": "In its Resolution promulgated on 11 August 2011, the COMELEC Second Division annulled Diambrang’s proclamation. The COMELEC Second Division ruled that the BBOC of Barangay Kaludan, Nunungan, Lanao del Norte gravely abused its discretion amounting to lack of jurisdiction in proclaiming Diambrang as the duly elected Punong Barangay based solely on the recommendation of the Provincial Election Supervisor. The COMELEC Second Division ruled that the members of the BBOC should have been aware that the Provincial Election Supervisor, Joseph Hamilton M. Cuevas (Cuevas), merely conducted a preliminary investigation of the case and his recommendation was subject to review by the COMELEC. The COMELEC Second Division noted that the recommendation of Cuevas to disqualify Patad was overturned by the COMELEC First Division in its Resolution dated 14 January 2011 in SPA No. 10-144 (BRGY)."
+      }
+    },
+    {
+      "id": "q-2478",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Under the line of cases the Court restated, what is the effect on the votes and on the second placer if a winner's certificate of candidacy was **void ab initio** because of a ground that **existed when he filed**? (Be aware of the later change.)",
+      "suggestedAnswer": {
+        "answer": "The winner is **not considered a candidate from the beginning**; votes for him are **stray**, and the **second placer** (the first among the qualified) was held to be the proper winner, even if the cancellation came after the election.",
+        "legalBasis": "**Diambrang v. COMELEC**, quoting **Jalosjos** and **Maquiling:** a fugitive from justice's certificate was void from the start; his late disqualification ruling did not matter.\n\n**Later change:** **Mangudadatu v. COMELEC** (2025, in this app) abandoned proclaiming the second placer (the rule this decision restated from Jalosjos and Maquiling) and held that **succession** fills the vacancy whatever the proceeding.",
+        "application": "That was the rule restated, applied to a fugitive from justice.",
+        "conclusion": "Under that line, the second placer was the winner.\n\n**Later change:** **Mangudadatu v. COMELEC** (2025, in this app) abandoned proclaiming the second placer (the rule this decision restated from Jalosjos and Maquiling) and held that **succession** fills the vacancy whatever the proceeding.\n\n**Bar trap:** quoting this today without the 2025 change."
+      },
+      "keyPoints": [
+        "Void ab initio: stray votes",
+        "Second placer first among qualified (then)",
+        "Abandoned by Mangudadatu"
+      ],
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Void certificate and the second placer",
+        "excerpt": "Clearly, the prevailing ruling is that if the certificate of candidacy is void ab initio, the candidate is not considered a candidate from the very beginning even if his certificate of candidacy was cancelled after the elections. … Patad's disqualification arose from his being a fugitive from justice. It does not matter that the disqualification case against him was finally decided by the COMELEC En Banc only on 14 November 2011. Patad's certificate of candidacy was void ab initio. As such, Diambrang, being the first-placer among the qualified candidates, should have been proclaimed as the duly"
+      }
+    },
+    {
+      "id": "q-2479",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "If the first placer was entitled to be proclaimed but a **new election** for the office has since been held, what happens to the case? Explain.",
+      "suggestedAnswer": {
+        "answer": "The case becomes **moot and academic** and is dismissed, since the challenger can no longer hold office.",
+        "legalBasis": "**Diambrang v. COMELEC:** the election of a new punong barangay in the October 2013 barangay elections overtook the case.",
+        "application": "Nothing practical remains to decide.",
+        "conclusion": "Dismissed as moot.\n\n**Bar trap:** reading the dismissal as approving the Commission's result."
+      },
+      "keyPoints": [
+        "Supervening election",
+        "No practical relief",
+        "Moot and academic"
+      ],
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Mootness by later election",
+        "excerpt": "This case has been rendered moot by the election of a new Punong Barangay of Barangay Kaludan, Nunungan, Lanao del Norte during the 28 October 2013 Barangay Elections."
+      }
+    },
+    {
+      "id": "q-2480",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "The Commission en banc ruled that, although the winner was disqualified, the **second placer** could not be declared elected and the **first-ranked kagawad** should succeed. Compare this with the Supreme Court's restatement.",
+      "suggestedAnswer": {
+        "answer": "The Commission followed the **succession** approach. The Court restated a **different, earlier line** (the second placer is the winner when the certificate is void ab initio) but dismissed the case as **moot**, so it did not apply it.",
+        "legalBasis": "**Diambrang v. COMELEC**, citing Section 44(b) of the Local Government Code for the Commission's approach.\n\n**Later change:** **Mangudadatu v. COMELEC** (2025, in this app) abandoned proclaiming the second placer (the rule this decision restated from Jalosjos and Maquiling) and held that **succession** fills the vacancy whatever the proceeding.",
+        "application": "The Commission's approach resembles what the Court adopted in 2025.",
+        "conclusion": "The two views differ.\n\n**Bar trap:** assuming the Court approved the Commission's succession ruling here. It did not decide the point."
+      },
+      "keyPoints": [
+        "Commission: succession by kagawad",
+        "Court: restated second-placer rule",
+        "Dismissed as moot"
+      ],
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Commission's treatment of the runner-up",
+        "excerpt": "The COMELEC En Banc ruled that despite Patad’s disqualification, Diambrang, who garnered the next highest number of votes, could not be proclaimed as the elected Punong Barangay. Having lost the elections, Diambrang is not entitled to be declared elected. Instead, the COMELEC En Banc ruled that the vacant position should be filled by the first ranked Kagawad pursuant to Section 44(b) of the Local Government Code."
+      }
+    },
+    {
+      "id": "q-2481",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "On what assumption did the barangay board of canvassers proclaim the candidate with fewer votes?",
+      "choices": {
+        "A": "That the top vote-getter was disqualified as a fugitive from justice",
+        "B": "That the top vote-getter had not filed a certificate of candidacy",
+        "C": "That the top vote-getter had died before the canvass was done",
+        "D": "That the top vote-getter was found to be a permanent resident abroad"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The board assumed the top vote-getter was **disqualified for being a fugitive from justice**, based on a recommendation that was **not yet final**. B, C and D are not the facts.\n\n**Bar trap:** confusing which ground was alleged.",
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Why the board proclaimed the other",
+        "excerpt": "However, the Barangay Board of Canvassers (BBOC) proclaimed Diambrang as the duly elected Punong Barangay based on the assumption that Patad was disqualified for being a fugitive from justice. The BBOC’s assumption was, in turn, based on the recommendation of the Provincial Election Supervisor that was not yet final and executory because the COMELEC had not issued any ruling on the matter."
+      }
+    },
+    {
+      "id": "q-2482",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "What were the vote counts in the barangay election?",
+      "choices": {
+        "A": "183 for the disqualified candidate and 78 for the proclaimed one",
+        "B": "78 for the disqualified candidate and 183 for the proclaimed one",
+        "C": "120 for each of the two candidates after a recount",
+        "D": "It was a tie decided by the drawing of lots"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Patad had **183** votes and Diambrang **78**, yet Diambrang was proclaimed. B, C and D are not the numbers.\n\n**Bar trap:** reversing the counts.",
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Vote counts",
+        "excerpt": "Patad obtained 183 votes while Diambrang obtained 78 votes."
+      }
+    },
+    {
+      "id": "q-2483",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "According to **Aratea**, as stated in this case, does it matter whether the certificate was cancelled **before or after** the elections?",
+      "choices": {
+        "A": "No, because cancellation for ineligibility means he was never a candidate",
+        "B": "Yes, since only cancellation before elections voids the votes",
+        "C": "Yes, since cancellation after elections gives the votes to the runner-up",
+        "D": "No, because the Commission may cancel only after proclamation"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Whether cancelled before or after the elections is **immaterial** where the ground was ineligibility; he was **never a candidate**. B, C and D are wrong.\n\n**Bar trap:** thinking late cancellation saves the votes.",
+      "caseIds": [
+        "case-0293"
+      ],
+      "source": {
+        "caseTitle": "Diambrang v. Commission on Elections",
+        "grNumber": "G.R. No. 201809",
+        "url": "https://lawphil.net/judjuris/juri2016/oct2016/gr_201809_2016.html",
+        "part": "Aratea on timing of cancellation",
+        "excerpt": "In Aratea v. Commission on Elections, we ruled that whether the certificate of candidacy is cancelled before or after the elections is immaterial because a cancellation on the ground that the candidate was ineligible or not qualified to run means he was never a candidate from the very beginning."
       }
     }
   ]
