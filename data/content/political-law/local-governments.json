@@ -1981,6 +1981,21 @@
       "ruling": "The petition was granted and the memoranda declared void. The Vice-Governor, presiding officer with administrative control of the sanggunian's funds, approves its vouchers and, by necessary implication, its purchase orders. The Vice-Governor appoints its employees paid from its appropriation; the memorandum prohibiting that power encroached on it. Though partly moot, the issue was capable of repetition yet evading review.",
       "keyDoctrine": "Under the 1991 Local Government Code, the sanggunian's presiding officer, not the local chief executive, approves its purchases and appoints its employees paid from its appropriation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html"
+    },
+    {
+      "id": "case-0326",
+      "status": "draft",
+      "name": "Malonzo v. Zamora (Resolution on reconsideration)",
+      "grNumber": "G.R. No. 137718",
+      "year": 2000,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "facts": "The Office of the President found Caloocan's mayor, vice-mayor and councilors guilty of misconduct over a 1998 supplemental budget ordinance and suspended them for three months. On July 27, 1999 the Court annulled that decision. The Solicitor General moved for reconsideration, raising the realignment of funds, the adoption of house rules and the passage of the ordinance on three readings in one day.",
+      "issue": "Should the Court reconsider its ruling that the officials acted within legal bounds?",
+      "ruling": "No. The motion was denied with finality. The amount realigned came from a current operating expenditure item distinct from an earlier appropriation, so it could be realigned; the law requires only that the adoption or updating of internal rules be taken up on the first day of session; nothing bars three readings in one day; and the findings of the Office of the President were so unsupported as to be grave abuse of discretion.",
+      "keyDoctrine": "A sanggunian need only take up its internal rules on the first day of session before doing other business; holding the three readings in one day is not prohibited.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html"
     }
   ],
   "questions": [
@@ -28716,6 +28731,207 @@
         "url": "https://lawphil.net/judjuris/juri2005/may2005/gr_161081_2005.html",
         "part": "Ruling (disposition)",
         "excerpt": "WHEREFORE, the petition is GRANTED. The Memoranda dated June 25, 2002 and July 1, 2002 issued by respondent Governor Jose T. Villarosa are NULL AND VOID."
+      }
+    },
+    {
+      "id": "q-2708",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "At its first regular session a new sanggunian takes up the matter of its internal rules by creating a committee to study them, and then, before the rules are adopted, passes a supplemental budget ordinance. **Is the ordinance invalid, or the members guilty of misconduct, for that reason? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The law requires only that the matter of adopting or updating the internal rules be taken up on the first day of session; it does not require completion before other business.",
+        "legalBasis": "Malonzo (resolution on reconsideration), applying Section 50 of the Local Government Code: the succession of events is legally permissible, and it would be inequitable to read more into the requirement and use it as a basis for misconduct, especially for a penalty of three months' suspension.",
+        "application": "The creation of the committee took up the matter; passing the ordinance afterwards was lawful.",
+        "conclusion": "Neither invalid on this ground nor misconduct. **Bar trap:** \"take up\" is not the same as \"finish\"."
+      },
+      "keyPoints": [
+        "Matter taken up on the first day of session",
+        "Completion not required before other business",
+        "Not a basis for misconduct"
+      ],
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, third point (internal rules of procedure)",
+        "excerpt": "The law does not require the completion of the updating or adoption of the internal rules of procedure before the Sanggunian could act on any other matter like the enactment of an ordinance. It simply requires that the matter of adopting or updating the internal rules of procedure be taken up during the first day of session. … It would be inequitable to read something more into the requirement of the law and use it as a basis for finding petitioners guilty of misconduct, especially when the charge is serious enough to warrant a penalty of suspension from office for three (3) months without pay."
+      }
+    },
+    {
+      "id": "q-2709",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "A city council holds all three readings of a supplemental budget ordinance needed to pay city salaries in a single session day. A taxpayer, though no councilor complains, claims undue haste. **Does this alone make the ordinance irregular? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Nothing in the law prohibits the three readings of a proposed ordinance being held in one session day.",
+        "legalBasis": "Malonzo: it is not the Court's function to speculate that councilors were not given ample time; the complaint came from a taxpayer, not the councilors, and the salaries to be funded explained the urgency.",
+        "application": "A one-day passage of a salary-funding budget does not by itself show irregularity.",
+        "conclusion": "The ordinance is not irregular on that ground. **Bar trap:** do not invent a waiting period between readings that the law does not state."
+      },
+      "keyPoints": [
+        "No law bars three readings in one day",
+        "No speculation about lack of reflection",
+        "Urgency of funding salaries"
+      ],
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, fourth point (three readings in one day)",
+        "excerpt": "There is nothing in the law, however, which prohibits that the three readings of a proposed ordinance be held in just one session day. … And it certainly is not the function of this Court to speculate that the councilors were not given ample time for reflection and circumspection before the passage of the proposed ordinance by conducting the three readings in just one day considering that it was a certain Eduardo Tibor, by himself as taxpayer, and not the councilors themselves, who raised such complaint."
+      }
+    },
+    {
+      "id": "q-2710",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "A council realigns part of a lump-sum item classified in the annual budget as \"Current Operating Expenditures\" to fund a supplemental budget. An opponent argues that realignment is forbidden because capital outlays and continuing appropriations cannot be realigned. **Is the argument sound on these facts? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** An item classified neither as capital outlay nor as a continuing appropriation but as current operating expenditure could validly be realigned.",
+        "legalBasis": "In Malonzo, the amount realigned came from the P50 million classified as Current Operating Expenditures, distinct from an earlier appropriation under another ordinance for the expropriation of a particular lot; so the rule against reverting continuing appropriations did not apply.",
+        "application": "The classification of the very amount realigned controls, not a similar figure in an earlier ordinance.",
+        "conclusion": "The realignment was valid. **Bar trap:** do not confuse two amounts with similar figures from different ordinances."
+      },
+      "keyPoints": [
+        "Identify the amount actually realigned",
+        "Current Operating Expenditures may be realigned",
+        "Capital outlay/continuing rule not engaged"
+      ],
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, second point (realignment)",
+        "excerpt": "That what was being realigned was the P50,000,000.00 under \"Current Operating Expenditures\" to fund the P39,343,028.00 expense under Ordinance No. 0254, Series of 1998, … Since the P50,000,000.00 appropriation is classified neither as capital outlay nor as a continuing appropriation but as \"Current Operating Expenditures,\" it could be a valid subject of realignment."
+      }
+    },
+    {
+      "id": "q-2711",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "**When may findings of the Office of the President suspending local officials be corrected by certiorari as grave abuse of discretion, as illustrated in Malonzo?**",
+      "suggestedAnswer": {
+        "answer": "When its findings are totally devoid of support in the record, so that a suspension based on them is an act in excess of jurisdiction.",
+        "legalBasis": "Malonzo: the Executive Secretary's decision suspending the petitioners on unsupported findings constituted grave abuse of discretion; the motion for reconsideration was denied with finality.",
+        "application": "The OP's confusion about the amounts and the rules meant its findings lacked basis.",
+        "conclusion": "Certiorari lies. **Bar trap:** not every error of appreciation is grave abuse; here the findings had no support at all."
+      },
+      "keyPoints": [
+        "Findings devoid of record support",
+        "Excess of jurisdiction",
+        "Certiorari available"
+      ],
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, last point (grave abuse of discretion; certiorari)",
+        "excerpt": "But there was grave abuse of discretion on the part of the OP. Its findings are totally devoid of support in the record. Hence, the Decision of respondent Executive Secretary suspending the petitioners, on the basis of the said findings, constitutes grave abuse of discretion amounting to an act done in excess of jurisdiction."
+      }
+    },
+    {
+      "id": "q-2712",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "What does Section 50 of the Local Government Code, as applied in Malonzo, require regarding internal rules of procedure?",
+      "choices": {
+        "A": "That they be completed before any ordinance is passed",
+        "B": "That the matter be taken up during the first day of session",
+        "C": "That they be approved by the President within a week",
+        "D": "That the old rules lapse and no business be transacted"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It simply requires that adopting or updating the rules be taken up on the first day of session. A, C and D read in requirements that are not there.\n\n**Bar trap:** A was the theory the Court rejected.",
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, third point (internal rules)",
+        "excerpt": "The law does not require the completion of the updating or adoption of the internal rules of procedure before the Sanggunian could act on any other matter like the enactment of an ordinance. It simply requires that the matter of adopting or updating the internal rules of procedure be taken up during the first day of session."
+      }
+    },
+    {
+      "id": "q-2713",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "On holding three readings of a proposed ordinance in one session day, the Court said:",
+      "choices": {
+        "A": "It is expressly prohibited by the Local Government Code",
+        "B": "Nothing in the law prohibits it",
+        "C": "It is allowed only with the mayor's written certification",
+        "D": "It voids the ordinance if any councilor abstains"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Nothing in the law prohibits it. A, C and D are not the rule; in fact abstaining councilors later took advantage of the ordinance's benefits.\n\n**Bar trap:** do not import conditions the ruling did not require.",
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, fourth point (readings)",
+        "excerpt": "There is nothing in the law, however, which prohibits that the three readings of a proposed ordinance be held in just one session day."
+      }
+    },
+    {
+      "id": "q-2714",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Internal Rules of Procedure",
+      "prompt": "What was the result of the Solicitor General's motion for reconsideration?",
+      "choices": {
+        "A": "Granted, and the suspension of the officials was reinstated",
+        "B": "Denied with finality",
+        "C": "Referred to the Department for investigation",
+        "D": "Granted only as to the vice-mayor"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The motion for reconsideration was denied with finality, leaving the decision annulling the suspension. A, C and D are wrong.\n\n**Bar trap:** there were dissents, but the majority denied the motion.",
+      "caseIds": [
+        "case-0326"
+      ],
+      "source": {
+        "caseTitle": "Malonzo v. Zamora (Resolution on reconsideration)",
+        "grNumber": "G.R. No. 137718",
+        "url": "https://lawphil.net/judjuris/juri2000/jan2000/gr_137718_2000.html",
+        "part": "Ruling, final part (result)",
+        "excerpt": "WHEREFORE, the respondents' motion for reconsideration is DENIED with FINALITY."
       }
     }
   ]
