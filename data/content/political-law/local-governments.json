@@ -1456,6 +1456,21 @@
       "ruling": "The dismissal was **affirmed for different reasons**. The **governor** appoints a replacement for a sangguniang bayan, on the **recommendation of the sanggunian where the vacancy occurs**; that recommendation is a **condition sine qua non**, though not binding on whom to choose. Since neither appointee had both, **neither** was entitled to the seat.",
       "keyDoctrine": "A permanent vacancy in a sangguniang bayan from a member without a party is filled by the governor's appointment upon that sanggunian's recommendation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/apr1996/gr_116763_1996.html"
+    },
+    {
+      "id": "case-0291",
+      "status": "draft",
+      "name": "Navarro v. Court of Appeals",
+      "grNumber": "G.R. No. 141307",
+      "year": 2001,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "facts": "After the 1997 elections in Mapandan, Pangasinan, the mayor died; the vice mayor became mayor and the highest-ranking councilor, Danny Tamayo of REFORMA-LM, became vice mayor. The governor appointed Purto Navarro, also of REFORMA-LM, to the vacant council seat. Other councilors sued, and the Court of Appeals reasoned that a chain of promotions made the last vacancy the lowest seat, held by a Lakas member.",
+      "issue": "From which political party must the appointee to the sangguniang bayan come when a councilor is elevated to vice mayor?",
+      "ruling": "The petition was **granted**; the Court of Appeals was **reversed** and Navarro's appointment **upheld**. The appointee must come from the **same party as the elevated member** (REFORMA-LM), to maintain party representation; the \"last vacancy\" is the one created by that elevation. A defective verification did not affect the petition.",
+      "keyDoctrine": "A seat vacated by a councilor elevated to a higher office is filled by a nominee of that councilor's party, preserving the party representation chosen by the voters.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html"
     }
   ],
   "questions": [
@@ -21094,6 +21109,207 @@
         "url": "https://lawphil.net/judjuris/juri1996/apr1996/gr_116763_1996.html",
         "part": "Pari materia",
         "excerpt": "Reference to these provisions is appropriate not for the reason advanced by petitioners, i.e., that the power to appoint implies the power to remove, but because implicit in these provisions is a policy to vest in the President, the governor and the mayor in descending order the exercise of an executive power whether to appoint in order to fill vacancies in local councils or to suspend local officials. These provisions are in pari materia with §45."
+      }
+    },
+    {
+      "id": "q-2463",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "When a mayor dies, the vice mayor becomes mayor and the **highest-ranking councilor** (of Party R) becomes vice mayor, leaving a seat that **chain of promotions** could shift down to the **lowest** seat, held by a councilor of Party L. From which party must the **appointee** to the council come? Explain.",
+      "suggestedAnswer": {
+        "answer": "From **Party R**, the party of the councilor whose **elevation to vice mayor** left the seat vacant.",
+        "legalBasis": "**Navarro v. Court of Appeals:** the party nomination right exists to **maintain party representation** as willed by the electorate. The \"last vacancy\" is the one created by the elevation of the member to the next higher office, not the bottom seat after a chain of shifts.",
+        "application": "Choosing Party L would raise L's seats and lower R's.",
+        "conclusion": "Party R nominates.\n\n**Bar trap:** reading \"last vacancy\" as the last seat in rank."
+      },
+      "keyPoints": [
+        "Maintain party representation",
+        "Last vacancy = created by elevation",
+        "Same party as the elevated member"
+      ],
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Which party fills the 'last vacancy'",
+        "excerpt": "The reason behind the right given to a political party to nominate a replacement where a permanent vacancy occurs in the Sanggunian is to maintain the party representation as willed by the people in the election. … With the elevation of petitioner Tamayo, who belonged to REFORMA-LM, to the position of Vice-Mayor, a vacancy occurred in the Sanggunian that should be filled up with someone who should belong to the political party of petitioner Tamayo. Otherwise, REFORMA-LM’s representation in the Sanggunian would be diminished. To argue that the vacancy created was that formerly held by Rolando Lalas, a LAKAS-NUCD-Kampi member, would result in the increase of that party’s representation in the Sanggunian at the expense of the REFORMA-LM."
+      }
+    },
+    {
+      "id": "q-2464",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Explain the Court's reading of the term **\"last vacancy\"** in Section 45(b).",
+      "suggestedAnswer": {
+        "answer": "It refers to the vacancy created by the **elevation of the member formerly occupying the next higher rank**, which itself became vacant for a listed cause; the term only **distinguishes** it from the earlier vacancy. It does **not** mean the seat at the bottom.",
+        "legalBasis": "**Navarro v. Court of Appeals:** the lower court's reading would lead to **absurdity**.",
+        "application": "The phrase distinguishes the later vacancy from the earlier one.",
+        "conclusion": "The vacancy tied to the elevated member decides the party.\n\n**Bar trap:** counting a vacancy created only by shifting ranks."
+      },
+      "keyPoints": [
+        "Elevation creates the last vacancy",
+        "Distinguishes from earlier vacancy",
+        "Not the eighth seat"
+      ],
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Meaning of 'last vacancy'",
+        "excerpt": "The \"last vacancy\" in the Sanggunian refers to that created by the elevation of the member formerly occupying the next higher in rank which in turn also had become vacant by any of the causes already enumerated. The term \"last vacancy\" is thus used in Sec. 45 (b) to differentiate it from the other vacancy previously created. The term by no means refers to the vacancy in the No. 8 position which occurred with the election of Rolando Lalas to the seventh position in the Sanggunian. Such construction will result in absurdity."
+      }
+    },
+    {
+      "id": "q-2465",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A governor appoints a councilor without a **nomination and certification** from the party of the member who caused the vacancy. What is the effect under the provision quoted?",
+      "suggestedAnswer": {
+        "answer": "The appointment is **null and void ab initio** and is a ground for **administrative action** against the responsible official.",
+        "legalBasis": "**Navarro v. Court of Appeals**, quoting Section 45(b): a nomination and certificate of membership from the party's highest official are **conditions sine qua non**.",
+        "application": "The condition protects party representation.",
+        "conclusion": "The appointment is void.\n\n**Bar trap:** treating the party nomination as a formality."
+      },
+      "keyPoints": [
+        "Nomination and certificate needed",
+        "Void ab initio",
+        "Administrative liability"
+      ],
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Appointment without party nomination",
+        "excerpt": "In the appointment herein mentioned, a nomination and a certificate of membership of the appointee from the highest official of the political party concerned are conditions sine qua non, and any appointment without such nomination and certification shall be null and void ab initio and shall be a ground for administrative action against the official responsible therefor."
+      }
+    },
+    {
+      "id": "q-2466",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A petition's verification said the allegations were true to the affiant's \"knowledge and **information**\" instead of \"knowledge and **belief**\". Should the petition be dismissed? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** Verification is a **formal**, not jurisdictional, requirement; a defective verification does not invalidate the pleading.",
+        "legalBasis": "**Navarro v. Court of Appeals:** verification on the affiant's knowledge and information was **sufficient** under the circumstances.",
+        "application": "The court may still give due course.",
+        "conclusion": "The petition stands.\n\n**Bar trap:** equating a defect in form of the verification with lack of jurisdiction."
+      },
+      "keyPoints": [
+        "Formal requisite",
+        "Not jurisdictional",
+        "Sufficient here"
+      ],
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Defective verification",
+        "excerpt": "The contention is without merit. Verification based on the affiant’s own knowledge and information is sufficient under the circumstances. Verification is merely a formal and not a jurisdictional requisite which does not affect the validity or efficacy of the pleading, or the jurisdiction of the court.4 Therefore, a defective verification, as in the present case, does not render the pleading or the petition invalid and the Court of Appeals did not err in giving due course to the petition."
+      }
+    },
+    {
+      "id": "q-2467",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Under Section 45(a) as quoted, who appoints to fill a permanent vacancy in a **sangguniang bayan** where automatic succession does not apply?",
+      "choices": {
+        "A": "The governor",
+        "B": "The municipal mayor alone",
+        "C": "The President, through the Executive Secretary",
+        "D": "The city mayor of the nearest city"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The **governor** appoints for the **sangguniang panlungsod of component cities and the sangguniang bayan**. B, C and D are the wrong officials for it.\n\n**Bar trap:** applying the President or mayor rule.",
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Who appoints for a sangguniang bayan",
+        "excerpt": "(2) The governor, in the case of the sangguniang panglunsod of component cities and the sanguniang bayan;"
+      }
+    },
+    {
+      "id": "q-2468",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Which is listed among the events that create a **permanent vacancy** under Section 44?",
+      "choices": {
+        "A": "An elective official fills a higher vacant office",
+        "B": "An official goes on a vacation leave of one month",
+        "C": "An official is preventively suspended for sixty days",
+        "D": "An official travels abroad with the sanggunian's consent"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** A vacancy is permanent when an official **fills a higher vacant office**, refuses to assume, fails to qualify, dies, is removed, resigns or is permanently incapacitated. B, C and D are temporary.\n\n**Bar trap:** treating leaves or suspensions as permanent.",
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "What creates a permanent vacancy",
+        "excerpt": "Under Section 44, a permanent vacancy arises when an elective official fills a higher vacant office, refuses to assume office, fails to qualify, dies, is removed from office, voluntarily resigns, or is otherwise permanently incapacitated to discharge the functions of his office."
+      }
+    },
+    {
+      "id": "q-2469",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "What was wrong with the Court of Appeals' chain-of-vacancies theory?",
+      "choices": {
+        "A": "It let the other party raise its representation at the expense of the first",
+        "B": "It required the vice mayor to resign from the sanggunian first",
+        "C": "It ignored that mayors do not belong to any political party",
+        "D": "It allowed the governor to appoint without any recommendation"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It would **increase** one party's representation at the expense of the party the voters elected, contrary to the **letter and spirit** of the law. B, C and D are not the Court's reasons.\n\n**Bar trap:** reading the section to shift seats between parties.",
+      "caseIds": [
+        "case-0291"
+      ],
+      "source": {
+        "caseTitle": "Navarro v. Court of Appeals",
+        "grNumber": "G.R. No. 141307",
+        "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
+        "part": "Appeals court reading",
+        "excerpt": "To argue that the vacancy created was that formerly held by Rolando Lalas, a LAKAS-NUCD-Kampi member, would result in the increase of that party’s representation in the Sanggunian at the expense of the REFORMA-LM."
       }
     }
   ]
