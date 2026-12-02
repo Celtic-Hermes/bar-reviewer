@@ -1951,6 +1951,21 @@
       "ruling": "The ordinance was a valid police power regulation of sidewalk use, but the lower courts erred in applying the 1991 White Plains ruling, modified in 1998: subdivision streets and sidewalks belong to the developer until donated or expropriated. Using local funds on privately owned sidewalks is unlawful under Section 335 of R.A. No. 7160. Because ownership and public access were factual issues, the case was remanded for evidence.",
       "keyDoctrine": "Local funds may be spent only for public purposes, so they may not improve privately owned subdivision sidewalks; ownership passes to the government only by donation or expropriation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html"
+    },
+    {
+      "id": "case-0324",
+      "status": "draft",
+      "name": "Mendoza v. De Guzman",
+      "grNumber": "G.R. Nos. 156697-98",
+      "year": 2007,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "facts": "A supplemental budget ordinance of Naujan, Oriental Mindoro, was enacted in 1998 and the then mayor made appointments under it. The next mayor, petitioner Mendoza, suspended it for alleged irregular passage and had the Civil Service Commission recall the appointments. The appointees sought mandamus to compel implementation. The Court of Appeals ordered the mayor to implement the ordinance.",
+      "issue": "Did the Court of Appeals err in holding the ordinance valid and not open to collateral attack?",
+      "ruling": "No. In an en banc resolution, the Court affirmed. A municipal ordinance cannot be collaterally attacked, as in defense to a mandamus petition; an ordinance enacted in an unauthorized mode by a municipality with power remains binding until judicially held otherwise. Its alleged falsification must be tried in a separate action, and until then it is presumed valid and the mayor must implement it.",
+      "keyDoctrine": "An ordinance cannot be collaterally attacked; it is presumed valid and must be implemented until set aside in a proper direct proceeding.",
+      "sourceUrl": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215"
     }
   ],
   "questions": [
@@ -28280,6 +28295,208 @@
         "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
         "part": "Ruling (disposition)",
         "excerpt": "WHEREFORE, this case is hereby ordered REMANDED to the Regional Trial Court of Marikina City for the reception of evidence to determine (1) whether V.V. Soliven, Inc. has retained ownership of the open spaces and sidewalks of Marikina Greenheights Subdivision or has donated them to the City of Marikina and (2) whether the public has full and unimpeded access to, and use of, the roads and sidewalks of the subdivision."
+      }
+    },
+    {
+      "id": "q-2694",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "A newly elected mayor refuses to pay the salaries of employees appointed under a supplemental budget ordinance, claiming the ordinance was irregularly enacted. They file mandamus. **May the mayor attack the ordinance's validity as a defense? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** A municipal ordinance is not subject to collateral attack, and its validity cannot be questioned collaterally as a matter of defense to an action under it.",
+        "legalBasis": "Mendoza v. De Guzman: public policy forbids collateral impeachment of legislative acts; allowing it would run counter to due process and the presumption in favor of constitutionality. Where a municipal corporation has the power to enact an ordinance but does so in an unauthorized mode, it is still legally binding until judicially held otherwise.",
+        "application": "The mandamus petition concerns the mayor's refusal to perform a ministerial duty; the enactment question is a different issue.",
+        "conclusion": "The mayor must implement the ordinance while it stands. **Bar trap:** an allegation of falsification does not by itself suspend the ordinance; it must be proved in a proper, separate action."
+      },
+      "keyPoints": [
+        "No collateral attack on ordinances",
+        "Cannot be raised as defense in an action under it",
+        "Unauthorized mode: binding until judicially set aside",
+        "Challenge by separate action"
+      ],
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (collateral attack on an ordinance)",
+        "excerpt": "As pointed out by the CA, a municipal ordinance is not subject to collateral attack. The validity of the Ordinance cannot be assailed in the respondents' petition for mandamus as that would be a collateral attack on a law. Public policy forbids collateral impeachment of legislative acts. … To sustain petitioner's claim would run counter to the principles of due process and the presumption in favor of constitutionality. … It has been held that when a municipal corporation has the power to enact an ordinance but does so in an unauthorized mode, the Ordinance is still legally binding until judicially held otherwise. … The validity of the Ordinance cannot be questioned collaterally as a matter of defense to an action under it."
+      }
+    },
+    {
+      "id": "q-2695",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "**If a mayor believes that an ordinance was falsified or irregularly passed, how should its validity be determined, and what is the mayor's duty meanwhile?**",
+      "suggestedAnswer": {
+        "answer": "In a **separate action** where the proper parties can prove its validity; until then the ordinance enjoys a presumption of validity and the incumbent mayor is bound to implement it.",
+        "legalBasis": "Mendoza v. De Guzman: a petition for mandamus is not the proper proceeding to raise the invalidity of the ordinance; the question of falsification must be resolved in an appropriate proceeding.",
+        "application": "The mayor cannot decide alone to suspend it and defend that in the mandamus case.",
+        "conclusion": "Implement first; challenge separately. **Bar trap:** the presumption of validity binds the executive too."
+      },
+      "keyPoints": [
+        "Separate action",
+        "Presumption of validity until resolved",
+        "Incumbent mayor duty-bound to implement"
+      ],
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (proper remedy)",
+        "excerpt": "Whether the Ordinance was indeed a falsified document must be resolved in a separate action. This would afford the proper parties the opportunity to prove the validity of the Ordinance in an appropriate proceeding. Until thus resolved, the Ordinance in question enjoys a presumption of validity, and petitioner as incumbent mayor is duty-bound to implement it."
+      }
+    },
+    {
+      "id": "q-2696",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "In a mandamus case to compel payment of salaries under a municipal ordinance, the trial court lets the defendant mayor present evidence that the ordinance was never validly deliberated. **Was this proper? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** It was erroneous to allow evidence disputing the ordinance when the main controversy was an entirely different issue.",
+        "legalBasis": "Mendoza v. De Guzman: the issue in mandamus is the unjustified refusal to perform a ministerial duty; the ordinance's validity cannot be assailed there because that would be a collateral attack on a law. Mandamus lies when an officer unlawfully neglects a duty enjoined by law or unlawfully excludes another from a right or office, with no other plain, speedy and adequate remedy.",
+        "application": "The trial court in the mandamus case should not have received that evidence.",
+        "conclusion": "The evidence was out of place. **Bar trap:** relevance of the facts to the ordinance does not make them triable in the mandamus case."
+      },
+      "keyPoints": [
+        "Mandamus: ministerial duty",
+        "Validity cannot be assailed there",
+        "Admitting such evidence was error"
+      ],
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (mandamus and admission of evidence)",
+        "excerpt": "The writ of mandamus is available when any tribunal, corporation, board, officer, or person unlawfully neglects the performance of an act which the law specifically enjoins as a duty resulting from an office, trust, or station, or unlawfully excludes another from the use and enjoyment of a right or office to which such other is entitled, and there is no other plain, speedy, and adequate remedy in the ordinary course of law. … It was therefore erroneous for the trial court case to allow petitioner to present evidence disputing the Ordinance when the main controversy pertained to an entirely different issue."
+      }
+    },
+    {
+      "id": "q-2697",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "A municipality has the power to pass a certain ordinance but passes it without following the prescribed mode. A resident argues the ordinance is a nullity that everyone may simply ignore. **Is the resident correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The ordinance is still legally binding until judicially held otherwise.",
+        "legalBasis": "Mendoza v. De Guzman: when a municipal corporation has the power to enact an ordinance but does so in an unauthorized mode, the ordinance is binding until judicially held otherwise, and it cannot be collaterally questioned as a defense to an action under it.",
+        "application": "The defect must be judicially declared; self-help is not allowed.",
+        "conclusion": "The resident may not ignore it. **Bar trap:** distinguish lack of power from a defective mode: the ruling quoted concerns a municipality that has the power."
+      },
+      "keyPoints": [
+        "Power exists but mode unauthorized",
+        "Binding until judicially held otherwise",
+        "No self-declared nullity"
+      ],
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (unauthorized mode of enactment)",
+        "excerpt": "It has been held that when a municipal corporation has the power to enact an ordinance but does so in an unauthorized mode, the Ordinance is still legally binding until judicially held otherwise. … The validity of the Ordinance cannot be questioned collaterally as a matter of defense to an action under it."
+      }
+    },
+    {
+      "id": "q-2698",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "According to the Court, what does public policy forbid with respect to legislative acts?",
+      "choices": {
+        "A": "Their publication before they are signed by the mayor",
+        "B": "Their collateral impeachment in another proceeding",
+        "C": "Their review by the provincial board at any time",
+        "D": "Their amendment within one year of enactment"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Public policy forbids collateral impeachment of legislative acts. A, C and D are not in the resolution.\n\n**Bar trap:** direct challenge in a proper action remains available.",
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (public policy)",
+        "excerpt": "As pointed out by the CA, a municipal ordinance is not subject to collateral attack. The validity of the Ordinance cannot be assailed in the respondents' petition for mandamus as that would be a collateral attack on a law. Public policy forbids collateral impeachment of legislative acts."
+      }
+    },
+    {
+      "id": "q-2699",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "Until the validity of the questioned ordinance is resolved in a proper action, the ordinance:",
+      "choices": {
+        "A": "Is suspended at the discretion of the incumbent mayor",
+        "B": "Enjoys a presumption of validity and must be implemented",
+        "C": "Is void because it was passed under a former mayor",
+        "D": "Binds only the employees who were appointed under it"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It enjoys a presumption of validity and the incumbent mayor is duty-bound to implement it. A, C and D are wrong.\n\n**Bar trap:** a change of administration does not undo an ordinance.",
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (presumption)",
+        "excerpt": "Whether the Ordinance was indeed a falsified document must be resolved in a separate action. This would afford the proper parties the opportunity to prove the validity of the Ordinance in an appropriate proceeding. Until thus resolved, the Ordinance in question enjoys a presumption of validity, and petitioner as incumbent mayor is duty-bound to implement it."
+      }
+    },
+    {
+      "id": "q-2700",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Collateral Attack of Ordinances",
+      "prompt": "What did the Court do with the Court of Appeals decision ordering implementation of the ordinance?",
+      "choices": {
+        "A": "Reversed it and ordered a new election",
+        "B": "Affirmed it in toto",
+        "C": "Modified it to require a new ordinance",
+        "D": "Set it aside for lack of jurisdiction"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court affirmed the decision of the Court of Appeals in toto. A, C and D are not the disposition.\n\n**Bar trap:** note this is an en banc resolution, not a full signed decision.",
+      "caseIds": [
+        "case-0324"
+      ],
+      "source": {
+        "caseTitle": "Mendoza v. De Guzman",
+        "grNumber": "G.R. Nos. 156697-98",
+        "url": "https://chanrobles.com/scresolutions/2007octoberresolutions.php?id=215",
+        "part": "Ruling (disposition)",
+        "excerpt": "WHEREFORE, we AFFIRM IN TOTO the June 28, 2002 Decision of the CA."
       }
     }
   ]
