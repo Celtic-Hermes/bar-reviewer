@@ -1906,6 +1906,21 @@
       "ruling": "The petition was dismissed. The ordinance was a valid exercise of police power meeting the requisites of a valid ordinance; despite poor syntax, its meaning and purpose (avoiding loss by fire) were clear. Non-prosecution of other warehouses did not make it discriminatory, and it placed no undue restraint on trade.",
       "keyDoctrine": "A valid ordinance is within corporate powers, properly passed and meets the substantive principles. Faulty grammar does not void an ordinance with clear intent, and selective non-enforcement does not make the law itself discriminatory.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1992/mar1992/gr_40243_1992.html"
+    },
+    {
+      "id": "case-0321",
+      "status": "draft",
+      "name": "Young v. City of Manila",
+      "grNumber": "G.R. No. 481943",
+      "year": 1941,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "Young owned a Manila subdivision with lots marked as streets and residential lots that health authorities declared a nuisance for being low. He did not dispute the need to fill them but chose, under Section 3 of Act No. 3352, to sell the land to the City at market value instead of paying. The City filled the lots, sold them at auction for the expenses and, with no bidders, took title. Young sued for the value of the lands and a refund of taxes.",
+      "issue": "Must the City buy the street areas and the residential lots under Act No. 3352, and is Young entitled to a tax refund?",
+      "ruling": "The judgment was modified. The City need not buy the street areas, which the owner had withdrawn from commerce, but must buy the residential lots at P5 per square meter with legal interest; the option did not require insolvency. Young remains liable for taxes and, if he keeps the streets, for the filling expenses.",
+      "keyDoctrine": "Street areas set apart in a subdivision plan are withdrawn from the commerce of men. A statutory option to sell to the city when filling costs are high does not require the owner to be insolvent.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html"
     }
   ],
   "questions": [
@@ -27626,6 +27641,208 @@
         "url": "https://lawphil.net/judjuris/juri1992/mar1992/gr_40243_1992.html",
         "part": "Ruling (what the ordinance regulates)",
         "excerpt": "In spite of its fractured syntax, basically, what is regulated by the ordinance is the construction of warehouses wherein inflammable materials are stored where such warehouses are located at a distance of 200 meters from a block of houses and not the construction per se of a warehouse."
+      }
+    },
+    {
+      "id": "q-2673",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**Why may the owner of a subdivision no longer sell the areas marked as streets in the subdivision plan?**",
+      "suggestedAnswer": {
+        "answer": "Because by segregating the streets in the plan the owner represents and promises to every buyer of building lots that those areas are appropriated for street purposes, that is, **withdrawn from the commerce of men**.",
+        "legalBasis": "Young: street areas are set apart for the use of the public in general and the lot buyers in particular; the promise forms part of the consideration of every sale of the residential lots, and the owner adds the cost of the streets to the price of the building lots. Selling or using them otherwise would violate the contract with the buyers.",
+        "application": "Having been paid for the streets through the lot prices, the owner has no legal or moral right to sell them.",
+        "conclusion": "The streets are no longer his to sell. **Bar trap:** the owner may still hold title, but that does not leave the streets free for sale."
+      },
+      "keyPoints": [
+        "Streets set apart for public and lot buyers",
+        "Representation and promise to every buyer",
+        "Cost of streets is in the lot price",
+        "Withdrawn from the commerce of men"
+      ],
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (street areas in a subdivision)",
+        "excerpt": "Street areas are marked and set apart for the use of the public in general and the buyers of the building lots in particular. The owner of a subdivision cannot sell the residential lots unless he provides streets therefor. He adds the cost of the street areas to the price he charges for the residential lots. The segregation of the street from the building lots as shown on the subdivision plan and in the technical description of each of said lots constitutes a representation and promise by the owner of the subdivision to every buyer of the building lots that he (the owner) has set aside and appropriated the said areas for street purposes; or, in other words, that he has withdrawn them from the commerce of men. … That promise forms part of the consideration of every contract of sale which he makes of the residential lots. He cannot sell the streets nor use them for any other purpose without violating his contract with the buyers of the building lots. Indeed, after adding the cost of the streets to the price of the building lots, the owner of the subdivision has no legal nor moral right to sell those street areas."
+      }
+    },
+    {
+      "id": "q-2674",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A statute lets a private owner whose lot-filling cost exceeds half its assessed value either sell the lot to the city at market value or reimburse the cost in installments, and says the city shall purchase if the owner decides to sell \"for inability to pay\". The city argues that Lorna, who is solvent, cannot exercise the option. **Is the city correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** \"Inability to pay\" does not require insolvency; it is tantamount to the owner choosing to sell because he or she does not care to pay the cost.",
+        "legalBasis": "In Young, construing Act No. 3352, the law is presumed to operate equally on all owners regardless of financial condition; insolvency is not the usual condition of property owners, and it is not reasonable to assume the legislature had an exceptional condition in mind.",
+        "application": "Lorna's solvency is irrelevant once the cost exceeds the threshold and she elects to sell lots that are in commerce.",
+        "conclusion": "The city must buy at market value. **Bar trap:** the literal words \"inability to pay\" invite the wrong answer."
+      },
+      "keyPoints": [
+        "Insolvency is not required",
+        "Law operates equally on all owners",
+        "Choice not to pay suffices"
+      ],
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (option to sell; inability to pay)",
+        "excerpt": "Sec. 3. Owner may sell land to city. — Should the cost of filing belonging to a private owner exceed one-half of the assessed value thereof, the owner shall have the option to either sell the property to the city at current market value or reimburse the amount expended for filing in twenty equal anual installments as provided in section five of its Act. … But the phrase \"inability to pay\" cannot be interpreted to mean that the owner must be insolvent in order to entitle him to exercise the option to sell. It is presumed that the legislature to make the law operate equally on all private owners regardless of their financial condition."
+      }
+    },
+    {
+      "id": "q-2675",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Under the same statute, Mario offers to sell to the city both the street areas of his subdivision and some residential lots after the filling cost exceeds the threshold, and stops paying real property taxes on them. **Must the city buy both, and may Mario stop paying taxes?**",
+      "suggestedAnswer": {
+        "answer": "The city need **not** buy the street areas but **must** buy the residential lots at market price; Mario remains liable for taxes while he holds title.",
+        "legalBasis": "In Young, the option refers to land subject to the commerce of men; since the city cannot sell streets, it is not obliged to purchase them. As long as the owner keeps title to the streets he must pay the taxes and reimburse filling expenses; and the offer to sell did not relieve him of taxes on the land.",
+        "application": "The streets were withdrawn from commerce; the residential lots were not.",
+        "conclusion": "Buy the residential lots only; taxes remain due. **Bar trap:** one statute, two kinds of land, two answers."
+      },
+      "keyPoints": [
+        "No duty to buy street areas",
+        "Residential lots must be bought at market price",
+        "Offer to sell does not suspend taxes"
+      ],
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (streets versus residential lots; taxes)",
+        "excerpt": "Since the City cannot sell the streets, it is obvious that it is not under any obligation to purchase the street areas in question. … Neither can he compelled to donate said land and transfer his title to the City so that the latter may build and maintain the streets. But as long as the plaintiff retains the title and ownership of said street areas, he is under obligation to pay to the land taxes thereon as well as to reimburse to the City the expenses of filing the same. … With reference to plaintiff's claim for the refund of the land taxes paid under protest, we find that he is not entitled thereto for the reason that his offer to sell the land in question did not relieve him of the obligation to pay taxes thereon."
+      }
+    },
+    {
+      "id": "q-2676",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**May a subdivision owner be compelled to donate the street areas to the city so it can build and maintain them? What obligations remain if the owner keeps title?**",
+      "suggestedAnswer": {
+        "answer": "**No**, the owner cannot be compelled to donate and transfer title; but while keeping title the owner must pay the land taxes and reimburse the city's expenses of filling the areas.",
+        "legalBasis": "Young held that the owner cannot compel the city to buy the streets, nor be compelled to donate them; ownership carries the tax and the reimbursement obligations.",
+        "application": "Title stays with the owner, with its burdens, though the areas are set apart for street use.",
+        "conclusion": "No compulsory donation. **Bar trap:** being unable to sell the streets to the city does not mean the owner must give them away."
+      },
+      "keyPoints": [
+        "No compulsory donation",
+        "Owner pays land taxes",
+        "Owner reimburses filling expenses"
+      ],
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (owner who keeps the street areas)",
+        "excerpt": "Neither can he compelled to donate said land and transfer his title to the City so that the latter may build and maintain the streets. But as long as the plaintiff retains the title and ownership of said street areas, he is under obligation to pay to the land taxes thereon as well as to reimburse to the City the expenses of filing the same."
+      }
+    },
+    {
+      "id": "q-2677",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "In Young, why was the City of Manila under no obligation to purchase the street areas?",
+      "choices": {
+        "A": "Because the owner was insolvent",
+        "B": "Because the city cannot sell streets, which are outside commerce",
+        "C": "Because the streets had already been filled by a contractor",
+        "D": "Because the statute applies only to public land"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Section 3 refers to land subject to the commerce of men; the city could not dispose of streets at auction. A is wrong (solvency was irrelevant); C and D are not the reason.\n\n**Bar trap:** filling did not decide the point; the nature of the land did.",
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (street areas)",
+        "excerpt": "Since the City cannot sell the streets, it is obvious that it is not under any obligation to purchase the street areas in question."
+      }
+    },
+    {
+      "id": "q-2678",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "As to the residential lots, what did the Court order?",
+      "choices": {
+        "A": "The city to buy them at a price per square meter it fixed, with legal interest",
+        "B": "The owner to donate the residential lots to the city without any payment",
+        "C": "A new trial in the lower court only to find whether the owner was insolvent",
+        "D": "The city to return them upon refund of the taxes"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The city was ordered to purchase and pay for the fifteen residential lots at P5 per square meter, with legal interest from finality. B, C and D are not the disposition.\n\n**Bar trap:** the Court itself fixed the price from the evidence instead of remanding.",
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (residential lots)",
+        "excerpt": "The defendant city of Manila is hereby adjudged and ordered to purchase and pay for the fifteen residential lots described in Exhibit F-1, with an aggregate area of 5,174.30 square meters, at P5 per square meter, with legal interest thereon from the date this judgment becomes final,"
+      }
+    },
+    {
+      "id": "q-2679",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The owner sought refund of land taxes paid under protest after offering the land for sale to the city. The claim was:",
+      "choices": {
+        "A": "Granted, because the offer transferred the duty to pay",
+        "B": "Denied, because the offer to sell did not relieve the owner of taxes",
+        "C": "Granted only for the residential lots",
+        "D": "Denied, because taxes can never be refunded"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The offer to sell did not relieve the owner of the obligation to pay taxes. A and C are wrong; D overstates the ruling.\n\n**Bar trap:** do not generalize into a rule that no tax refund is ever possible.",
+      "caseIds": [
+        "case-0321"
+      ],
+      "source": {
+        "caseTitle": "Young v. City of Manila",
+        "grNumber": "G.R. No. 481943",
+        "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
+        "part": "Ruling (real property taxes)",
+        "excerpt": "With reference to plaintiff's claim for the refund of the land taxes paid under protest, we find that he is not entitled thereto for the reason that his offer to sell the land in question did not relieve him of the obligation to pay taxes thereon."
       }
     }
   ]
