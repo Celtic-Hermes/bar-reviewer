@@ -1471,6 +1471,21 @@
       "ruling": "The petition was **granted**; the Court of Appeals was **reversed** and Navarro's appointment **upheld**. The appointee must come from the **same party as the elevated member** (REFORMA-LM), to maintain party representation; the \"last vacancy\" is the one created by that elevation. A defective verification did not affect the petition.",
       "keyDoctrine": "A seat vacated by a councilor elevated to a higher office is filled by a nominee of that councilor's party, preserving the party representation chosen by the voters.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html"
+    },
+    {
+      "id": "case-0292",
+      "status": "draft",
+      "name": "Damasen v. Tumamao",
+      "grNumber": "G.R. No. 173165",
+      "year": 2010,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "facts": "When the vice mayor of San Isidro, Isabela died, the highest-ranking councilor, Ligaya Alonzo of the LDP, became vice mayor. The mayor recommended Oscar Tumamao (LDP) for the vacant council seat. Atty. Lucky Damasen, a former Lakas member who ran against the LDP mayoral candidate, got a membership certificate and nomination from the LDP provincial chairman and was appointed by the governor. The chairman later revoked the nomination; the party's national office said he was not a member. The trial court favored Damasen; the Court of Appeals reversed.",
+      "issue": "Was Damasen validly appointed under Section 45(b) of the Local Government Code?",
+      "ruling": "The petition was **denied** and the Court of Appeals **affirmed**. The appointee must be from the **same party** as the member who caused the vacancy and carry a **nomination and certificate from the party's highest official**; Damasen was **not a bona fide member**, and appointing him would not preserve party representation. Tumamao had the nomination of the party chairman.",
+      "keyDoctrine": "Appointments to fill a vacancy by elevation require a bona fide member of the same party with a nomination and certificate from the party's highest official; party membership is the party's own matter.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html"
     }
   ],
   "questions": [
@@ -21310,6 +21325,207 @@
         "url": "https://lawphil.net/judjuris/juri2001/mar2001/gr_141307_2001.html",
         "part": "Appeals court reading",
         "excerpt": "To argue that the vacancy created was that formerly held by Rolando Lalas, a LAKAS-NUCD-Kampi member, would result in the increase of that party’s representation in the Sanggunian at the expense of the REFORMA-LM."
+      }
+    },
+    {
+      "id": "q-2470",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "State the **two conditions** for filling a sanggunian vacancy created by a member's elevation, under Section 45(b) of the Local Government Code, as stated in Damasen.",
+      "suggestedAnswer": {
+        "answer": "(1) The appointee must come from the **same political party** as the member who caused the vacancy; and (2) the appointee must have a **nomination and a certificate of membership** from the party's **highest official**.",
+        "legalBasis": "**Damasen v. Tumamao:** an appointment lacking the nomination and certification is **null and void ab initio** and a ground for administrative action. The purpose is to **maintain party representation** as willed by the voters (**Navarro**).",
+        "application": "Both must be met by the appointee.",
+        "conclusion": "Party membership and the highest official's nomination.\n\n**Bar trap:** treating a provincial chairman's nomination as enough."
+      },
+      "keyPoints": [
+        "Same party",
+        "Nomination from highest official",
+        "Certificate of membership"
+      ],
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Two conditions for a party-based appointment",
+        "excerpt": "As can be gleaned from the above provision, the law provides for conditions for the rule of succession to apply: First, the appointee shall come from the same political party as that of the Sanggunian member who caused the vacancy. Second, the appointee must have a nomination and a Certificate of Membership from the highest official of the political party concerned."
+      }
+    },
+    {
+      "id": "q-2471",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A person gets a **certificate of membership** from a provincial party chairman, but the party's national office says his membership was **never endorsed** for approval and he is **not a bona fide member**. Does the certificate decide the question? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The certificate only **started** the process; the party's leadership decides membership, a purely **internal** matter the Court will not meddle in.",
+        "legalBasis": "**Damasen v. Tumamao:** the Court had no reason to doubt the party's letter; he also admitted being a member of another party and not resigning from it, so appointing him would **not preserve** the elected party's representation.",
+        "application": "The party says he is not a member.",
+        "conclusion": "He does not meet the first condition.\n\n**Bar trap:** relying on the paper alone."
+      },
+      "keyPoints": [
+        "Certificate not automatic membership",
+        "Party's internal matter",
+        "Would not preserve representation"
+      ],
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Bona fide party membership",
+        "excerpt": "Like the CA, this Court has no reason to doubt the veracity of the letter coming from the LDP leadership. Quite clearly, from the tenor of the letter, it appears that the membership of Damasen still had to be approved by the LDP National Council. Thus, notwithstanding Damasen’s procurement of a Certificate of Membership from LDP Provincial Chairman Balauag, to this Court’s mind, the same merely started the process of his membership in the LDP, and it did not mean automatic membership thereto. While it may be argued that Damasen was already a member upon receipt of a Certificate of Membership from LDP Provincial Chairman Balauag, this Court cannot impose such view on the LDP. If the LDP leadership says that the membership of Damasen still had to be endorsed to the National Council for approval, then this Court cannot question such requirement in the absence of evidence to the contrary. It is well settled that the discretion of accepting members to a political party is a right and a privilege, a purely internal matter, which this Court cannot meddle in."
+      }
+    },
+    {
+      "id": "q-2472",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A provincial chairman **revoked** her nomination **after** the governor had already **appointed** the nominee. Is the appointment safe because the revocation came **late**? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The timing does not bar a contest; the real question is whether the appointee **complied** with Section 45(b), starting with being a **bona fide member** of the party.",
+        "legalBasis": "**Damasen v. Tumamao:** even though revocation came after the appointment, the very first requirement is that the appointee come from the **same party** as the member who caused the vacancy.",
+        "application": "Late revocation does not cure a missing requirement.",
+        "conclusion": "The appointment can still be challenged.\n\n**Bar trap:** treating the governor's act as final."
+      },
+      "keyPoints": [
+        "Revocation timing not decisive",
+        "Compliance with 45(b) is",
+        "Same party first requirement"
+      ],
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Revocation after appointment",
+        "excerpt": "Likewise, while the revocation of Damasen’s nomination came after the fact of his appointment by Governor Padaca, the same should not serve to bar any contest on said appointment as the primordial issue to be determined is whether or not Damasen has complied with the requirements of Sec. 45 (b) of RA 7160."
+      }
+    },
+    {
+      "id": "q-2473",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "A person claims the council seat and later loses in the appeals court, where the **rival** was the appellant. He says the rival should have filed a **separate quo warranto**. How did the Court answer?",
+      "suggestedAnswer": {
+        "answer": "The objection fails: who is **entitled to the contested seat** is the crux of the case, and a separate action would be a **multiplicity of suits**.",
+        "legalBasis": "**Damasen v. Tumamao.**",
+        "application": "The same question would be tried again.",
+        "conclusion": "The appeal was proper.\n\n**Bar trap:** insisting on a separate case for the same entitlement question."
+      },
+      "keyPoints": [
+        "Same question",
+        "Multiplicity of suits abhorred",
+        "Appeal proper"
+      ],
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Separate action or appeal",
+        "excerpt": "Damasen’s contention that Tumamao should have filed a separate case of quo warranto and not an appeal to the CA does not hold water. The determination of who, between Damasen and Tumamao, is entitled to the contested position is the crux of the controversy in the case at bar. Hence, a separate action would only be tantamount to a multiplicity of suits, which is abhorred by law."
+      }
+    },
+    {
+      "id": "q-2474",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "How did the vacancy in the sangguniang bayan arise in Damasen?",
+      "choices": {
+        "A": "The highest-ranking councilor was elevated to vice mayor on the vice mayor's death",
+        "B": "The mayor resigned and the highest-ranking councilor became mayor",
+        "C": "The vice mayor was removed and the mayor appointed a replacement",
+        "D": "A councilor died and the governor appointed anyone of his choice"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The **vice mayor died**, the **highest-ranking councilor** (a party member) was **elevated**, and the council seat became vacant. B, C and D are not the facts.\n\n**Bar trap:** mixing this with a vacancy by death of a councilor.",
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Why the vacancy arose",
+        "excerpt": "On December 2, 2004, Nelia Tumamao, the Vice-Mayor of San Isidro, Isabela, died. As a result, a permanent vacancy was created in the Office of the Vice-Mayor. Pursuant to Sec. 44 of Republic Act (RA) No. 7160, Ligaya C. Alonzo (Alonzo) was elevated to the position of Vice-Mayor, she being the highest-ranking member of the Sangguniang Bayan, that is, the one who garnered the highest number of votes for that office. As a result, a permanent vacancy was created in the Sangguniang Bayan."
+      }
+    },
+    {
+      "id": "q-2475",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "Which appointee had a nomination from the party's **highest official**?",
+      "choices": {
+        "A": "The councilor recommended by the mayor, nominated by the party chairman",
+        "B": "The lawyer nominated by the provincial chairman",
+        "C": "Neither of them had any nomination from the party",
+        "D": "Both had it, so the governor's choice decided"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The respondent had the nomination of the **party chairman**, the highest official, and was in good standing; the other's nomination came from the **provincial chairman** and was revoked. B, C and D are wrong.\n\n**Bar trap:** equating any party officer with the highest official.",
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Who had the party's highest nomination",
+        "excerpt": "Lastly, the records of the case reveal that Tumamao has the nomination of Senator Edgardo J. Angara, the Party Chairman and, therefore, the highest official of the LDP. In addition, he is a member in good standing of the LDP. Thus, given the foregoing, it is this Court’s view that Tumamao has complied with the requirements of law."
+      }
+    },
+    {
+      "id": "q-2476",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Permanent Vacancies",
+      "prompt": "What was the final disposition of Damasen's petition?",
+      "choices": {
+        "A": "It was denied and the Court of Appeals' decision was affirmed",
+        "B": "It was granted and the lawyer was declared the rightful member",
+        "C": "It was dismissed as moot because the term of office had expired",
+        "D": "It was remanded for the Commission on Elections to decide"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The petition was **denied** and the **Court of Appeals' decision affirmed**. B, C and D are not what happened.\n\n**Bar trap:** assuming the RTC's pro-appointee ruling stood.",
+      "caseIds": [
+        "case-0292"
+      ],
+      "source": {
+        "caseTitle": "Damasen v. Tumamao",
+        "grNumber": "G.R. No. 173165",
+        "url": "https://lawphil.net/judjuris/juri2010/feb2010/gr_173165_2010.html",
+        "part": "Court's disposition",
+        "excerpt": "WHEREFORE, premises considered, the petition is DENIED. The June 14, 2006 Decision of the Court of Appeals in CA-G.R. SP No. 90882, is AFFIRMED."
       }
     }
   ]
