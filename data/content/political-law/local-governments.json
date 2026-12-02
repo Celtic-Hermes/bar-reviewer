@@ -1846,6 +1846,21 @@
       "ruling": "The petition was denied. (1) Section 19 of R.A. No. 7160 requires an **ordinance**. A resolution is not the same as an ordinance, and an implementing rule mentioning a resolution cannot prevail over the Code. The complaint therefore stated no cause of action. (2) Although the requisites of res judicata were present, it cannot bar the State or its agent from exercising eminent domain, though it applies to specific issues already decided. The dismissal was without prejudice to a proper exercise of the power.",
       "keyDoctrine": "A local government unit may expropriate only through its chief executive acting pursuant to an **ordinance**; a resolution will not do. Res judicata cannot permanently bar the exercise of eminent domain.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html"
+    },
+    {
+      "id": "case-0317",
+      "status": "draft",
+      "name": "Legaspi v. City of Cebu",
+      "grNumber": "G.R. No. 159110",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "Cebu City's Ordinance No. 1664 authorized traffic enforcers to clamp the tires of vehicles violating parking rules, with release upon payment of penalties unless certain named officials ordered release. The Jabans and Legaspi, whose cars were clamped, sued. The trial court declared the ordinance unconstitutional and awarded damages; the Court of Appeals reversed.",
+      "issue": "Was Ordinance No. 1664 enacted within the city's legislative powers, and did it meet the requirements for validity, including due process?",
+      "ruling": "The petitions were denied. The city could enact traffic rules under Section 458 and the general welfare clause of the Local Government Code. Illegally parked vehicles fall within \"encroachment\" and \"obstacles\". The ordinance met the substantive tests: it allowed protest and release, clamping applied only when needed, and prior notice, hearing or court intervention was not indispensable. A trial court's contrary ruling in another case did not bind the Court.",
+      "keyDoctrine": "A valid ordinance must be within the LGU's powers, passed by the required procedure, and not contrary to law, unfair, discriminatory, prohibitory of trade, against public policy or unreasonable. Clamping illegally parked vehicles, with a chance to protest, does not violate due process.",
+      "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472"
     }
   ],
   "questions": [
@@ -26751,6 +26766,209 @@
         "url": "https://lawphil.net/judjuris/juri1998/jul1998/gr_127820_1998.html",
         "part": "Ruling, first issue (delegated power)",
         "excerpt": "We stress that an LGU is created by law and all its powers and rights are sourced therefrom. It has therefore no power to amend or act beyond the authority given and the limitations imposed on it by law. Strictly speaking, the power of eminent domain delegated to an LGU is in reality not eminent but \"inferior\" domain, since it must conform to the limits imposed by the delegation, and thus partakes only of a share in eminent domain."
+      }
+    },
+    {
+      "id": "q-2645",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**What are the tests of a valid ordinance? Distinguish the formal from the substantive requirements.**",
+      "suggestedAnswer": {
+        "answer": "An ordinance must be within the corporate powers of the local government unit and passed according to the procedure prescribed by law (formal), and must meet six substantive requirements.",
+        "legalBasis": "As restated in Legaspi from City of Manila v. Laguio, Jr.: the substantive requirements are that the ordinance (1) must not contravene the Constitution or any statute; (2) must not be unfair or oppressive; (3) must not be partial or discriminatory; (4) must not prohibit but may regulate trade; (5) must be general and consistent with public policy; and (6) must not be unreasonable. The **formal** tests ask whether it was enacted within the corporate powers of the LGU and passed in accordance with the procedure prescribed by law. The **substantive** tests involve its inherent merit.",
+        "application": "An examinee should sort each objection into one of the two groups: a complaint about how it was passed or whether the LGU had power is formal; a complaint about fairness, discrimination or reason is substantive.",
+        "conclusion": "Both groups must be satisfied. **Bar trap:** requirement (4) is that the ordinance must not **prohibit** but may regulate trade; reversing the two words makes the answer wrong."
+      },
+      "keyPoints": [
+        "Within corporate powers and passed by the required procedure (formal)",
+        "Not contrary to Constitution or statute; not unfair or oppressive",
+        "Not partial or discriminatory; may regulate but not prohibit trade",
+        "General, consistent with public policy, and not unreasonable"
+      ],
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, A (tests for a valid ordinance)",
+        "excerpt": "The tests of a valid ordinance are well established. A long line of decisions has held that for an ordinance to be valid, it must not only be within the corporate powers of the local government unit to enact and must be passed according to the procedure prescribed by law, it must also conform to the following substantive requirements: (1) must not contravene the Constitution or any statute; (2) must not be unfair or oppressive; (3) must not be partial or discriminatory; (4) must not prohibit but may regulate trade; (5) must be general and consistent with public policy; and (6) must not be unreasonable. … As jurisprudence indicates, the tests are divided into the formal (i.e., whether the ordinance was enacted within the corporate powers of the LGU, and whether it was passed in accordance with the procedure prescribed by law), and the substantive (i.e., involving inherent merit, like the conformity of the ordinance with the limitations under the Constitution and the statutes, as well as with the requirements of fairness and reason, and its consistency with public policy)."
+      }
+    },
+    {
+      "id": "q-2646",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A vehicle owner argues that an ordinance letting traffic enforcers clamp illegally parked cars without a prior court hearing violates procedural due process. **Is the argument tenable? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Prior notice and hearing, and the prior intervention of a court, were not indispensable for clamping illegally parked vehicles whose drivers were not around.",
+        "legalBasis": "Notice and hearing are the essential requirements of procedural due process, but their absence is not always a denial of it (for example, preventive suspension of a civil servant, distraint for tax delinquencies, abatement of a nuisance per se, arrest in flagrante delicto). In Legaspi, clamping was of the same character: the transgressors were not around at the time of apprehension, and a chance to reverse the apprehension through a **timely protest** could equally satisfy the need for a hearing.",
+        "application": "The owner could protest to the officials named in the ordinance, and without clamping the violator could simply drive away and escape liability.",
+        "conclusion": "The ordinance did not violate procedural due process. **Bar trap:** do not answer that notice and hearing are never required. The point is that here they were superfluous or satisfied by an after-the-fact protest."
+      },
+      "keyPoints": [
+        "Notice and hearing have recognized exceptions",
+        "Violators were not around when apprehended",
+        "A timely protest could satisfy the need for a hearing",
+        "Prior court intervention was not indispensable"
+      ],
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, C (procedural due process; clamping)",
+        "excerpt": "Notice and hearing are the essential requirements of procedural due process. Yet, there are many instances under our laws in which the absence of one or both of such requirements is not necessarily a denial or deprivation of due process. Among the instances are the cancellation of the passport of a person being sought for the commission of a crime, the preventive suspension of a civil servant facing administrative charges, the distraint of properties to answer for tax delinquencies, the padlocking of restaurants found to be unsanitary or of theaters showing obscene movies, and the abatement of nuisance per se. … The clamping of the petitioners’ vehicles pursuant to Ordinance No. 1664 (and of the vehicles of others similarly situated) was of the same character as the aforecited established exceptions dispensing with notice and hearing. As already said, the immobilization of illegally parked vehicles by clamping the tires was necessary because the transgressors were not around at the time of apprehension. Under such circumstance, notice and hearing would be superfluous. Nor should the lack of a trial-type hearing prior to the clamping constitute a breach of procedural due process, for giving the transgressors the chance to reverse the apprehensions through a timely protest could equally satisfy the need for a hearing. In other words, the prior intervention of a court of law was not indispensable to ensure a compliance with the guaranty of due process."
+      }
+    },
+    {
+      "id": "q-2647",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The City of Bantay passes an ordinance allowing enforcers to put wheel locks on cars parked on sidewalks. The ordinance lets the owner protest to a named city officer, who may order release even without payment of the fine. Ben, whose unattended car was locked, never protests but sues to void the ordinance as oppressive and arbitrary. **Will Ben's challenge on that ground prosper? Reason.**",
+      "suggestedAnswer": {
+        "answer": "**No**, on these facts. The protest route is an escape clause that supports the fairness and reasonableness of the ordinance, and Ben's failure to use it does not diminish it.",
+        "legalBasis": "In Legaspi, the ordinance was not oppressive or arbitrary: it permitted release upon a protest made directly to named officials, even without payment of the stipulated fine; clamping was unnecessary if the driver was around; and towing was designed to keep the immobilized vehicle from obstructing traffic, not as a summary impounding.",
+        "application": "Bantay's ordinance gives the same kind of protest and release. Ben's car was unattended, and he did not try the remedy.",
+        "conclusion": "The challenge fails. **Bar trap:** the owner's choice not to protest does not make the remedy illusory. Change the facts, for example no way at all to contest the clamping, and the decision would not by itself support upholding it."
+      },
+      "keyPoints": [
+        "A protest and release mechanism supports reasonableness",
+        "Failure to use the remedy does not diminish its fairness",
+        "Towing to clear obstruction is not summary impounding"
+      ],
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, C (reasonableness of the ordinance)",
+        "excerpt": "Firstly, Ordinance No. 1664 was far from oppressive and arbitrary. Any driver or vehicle owner whose vehicle was immobilized by clamping could protest such action of a traffic enforcer or PNP personnel enforcing the ordinance. Section 3 of Ordinance No. 1664, supra, textually afforded an administrative escape in the form of permitting the release of the immobilized vehicle upon a protest directly made to the Chairman of CITOM; or to the Chairman of the Committee on Police, Fire and Penology of the City of Cebu; or to Asst. City Prosecutor Felipe Belciña – officials named in the ordinance itself. The release could be ordered by any of such officials even without the payment of the stipulated fine. … That none of the petitioners, albeit lawyers all, resorted to such recourse did not diminish the fairness and reasonableness of the escape clause written in the ordinance."
+      }
+    },
+    {
+      "id": "q-2648",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A Regional Trial Court declares a town ordinance unconstitutional in a case filed by Carla. In a separate case filed by Dario, which is on appeal, Dario argues that Carla's final judgment binds the town and requires the appellate court to void the same ordinance. **Is Dario correct? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** A declaration of unconstitutionality by an inferior court binds only the parties to that case; it does not control a higher court deciding another appeal.",
+        "legalBasis": "In Legaspi the RTC decision in a separate (Astillero) case was held irrelevant, its connection to the appealed cases not having been shown. A trial court should exercise **becoming modesty** on constitutionality, which the Constitution reserves for a majority vote of the Court en banc to determine; a declaration by an inferior court is binding only on the parties, while a declaration by the Supreme Court is a precedent binding on all.",
+        "application": "Dario was not a party to Carla's case. Her judgment is not a precedent binding on all.",
+        "conclusion": "Dario is wrong. **Bar trap:** finality of a judgment between its parties is not the same as precedent for everyone."
+      },
+      "keyPoints": [
+        "Inferior court declarations bind only the parties",
+        "Only the Supreme Court's declaration is precedent binding on all",
+        "Trial courts should exercise becoming modesty"
+      ],
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, final part (effect of a trial court's declaration of unconstitutionality)",
+        "excerpt": "Such anticipation should have made it refrain from declaring Ordinance No. 1664 unconstitutional, for a lower court like itself, appreciating its position in the “interrelation and operation of the integrated judicial system of the nation,” should have exercised a “becoming modesty” on the issue of the constitutionality of the same ordinance that the Constitution required the majority vote of the Members of the Court sitting en banc to determine. Such “becoming modesty” also forewarned that any declaration of unconstitutionality by an inferior court was binding only on the parties, but that a declaration of unconstitutionality by the Court would be a precedent binding on all."
+      }
+    },
+    {
+      "id": "q-2649",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Which of the following is a substantive requirement of a valid ordinance as to trade?",
+      "choices": {
+        "A": "It may prohibit but must not regulate trade",
+        "B": "It must not prohibit but may regulate trade",
+        "C": "It must not regulate or prohibit trade",
+        "D": "It must tax all trades at one rate"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** An ordinance must not prohibit but may regulate trade. A reverses it. C denies the power to regulate. D is not a test in the decision.\n\n**Bar trap:** A uses the same words in the opposite order.",
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, A (tests for a valid ordinance)",
+        "excerpt": "The tests of a valid ordinance are well established. A long line of decisions has held that for an ordinance to be valid, it must not only be within the corporate powers of the local government unit to enact and must be passed according to the procedure prescribed by law, it must also conform to the following substantive requirements: (1) must not contravene the Constitution or any statute; (2) must not be unfair or oppressive; (3) must not be partial or discriminatory; (4) must not prohibit but may regulate trade; (5) must be general and consistent with public policy; and (6) must not be unreasonable."
+      }
+    },
+    {
+      "id": "q-2650",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "On what basis did the Court find that the City of Cebu could enact traffic rules such as the clamping ordinance?",
+      "choices": {
+        "A": "Only the mayor's power of supervision",
+        "B": "Section 458 of the Local Government Code and the general welfare clause",
+        "C": "A special permit from the national police",
+        "D": "The inherent power of any group of citizens"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The power was expressly vested through Section 458 of the LGC and generally through the general welfare clause in Section 16. A, C and D are not the basis. Police power is lodged primarily in the National Legislature and may be delegated to local lawmaking bodies.\n\n**Bar trap:** D is wrong because police power cannot be exercised by a body without delegated legislative power.",
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, B (formal requirements; source of power)",
+        "excerpt": "The CA opined, and correctly so, that vesting cities like the City of Cebu with the legislative power to enact traffic rules and regulations was expressly done through Section 458 of the LGC, and also generally by virtue of the General Welfare Clause embodied in Section 16 of the LGC."
+      }
+    },
+    {
+      "id": "q-2651",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "The words \"encroachment\" and \"obstacles\" in the traffic powers of the sangguniang panlungsod were held:",
+      "choices": {
+        "A": "Limited to permanent illegal structures",
+        "B": "Broad enough to include illegally parked vehicles",
+        "C": "Applicable only to national roads",
+        "D": "Too vague to be enforced"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The terms were broad enough to include illegally parked vehicles or whatever else obstructed the streets, alleys and sidewalks. A is too narrow; C and D are not the ruling.\n\n**Bar trap:** do not limit \"obstacles\" to buildings or fixtures.",
+      "caseIds": [
+        "case-0317"
+      ],
+      "source": {
+        "caseTitle": "Legaspi v. City of Cebu",
+        "grNumber": "G.R. No. 159110",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56472",
+        "part": "Ruling, C (meaning of encroachment and obstacles)",
+        "excerpt": "To us, the terms encroachment and obstacles used in Section 458 of the LGC, supra, were broad enough to include illegally parked vehicles or whatever else obstructed the streets, alleys and sidewalks,"
       }
     }
   ]
