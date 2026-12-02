@@ -1936,6 +1936,21 @@
       "ruling": "The dismissal was reversed and the case remanded. Public funds may be appropriated only for a public purpose; the validity of the law is judged when it was passed and approved, when the land was private, so the appropriation was void and the later donation did not cure it. Article 1421 is not absolute, taxpayers may assail the spending of public funds, and the petitioner's action was justified.",
       "keyDoctrine": "An appropriation must be for a public purpose, tested at the time of enactment; a later donation of the private land cannot cure it. Taxpayers may challenge unconstitutional disbursements of public funds.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html"
+    },
+    {
+      "id": "case-0323",
+      "status": "draft",
+      "name": "Albon v. Fernando",
+      "grNumber": "G.R. No. 148357",
+      "year": 2006,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "The City of Marikina, under Ordinance No. 59 of 1993, undertook to widen, clear and repair the sidewalks of Marikina Greenheights Subdivision. Albon filed a taxpayer's suit, claiming the sidewalks were private property so public funds could not be used. The trial court and the Court of Appeals upheld the project, relying on the 1991 White Plains ruling that the roads and sidewalks were public.",
+      "issue": "May a local government use public funds to widen, repair and improve the sidewalks of a privately owned subdivision?",
+      "ruling": "The ordinance was a valid police power regulation of sidewalk use, but the lower courts erred in applying the 1991 White Plains ruling, modified in 1998: subdivision streets and sidewalks belong to the developer until donated or expropriated. Using local funds on privately owned sidewalks is unlawful under Section 335 of R.A. No. 7160. Because ownership and public access were factual issues, the case was remanded for evidence.",
+      "keyDoctrine": "Local funds may be spent only for public purposes, so they may not improve privately owned subdivision sidewalks; ownership passes to the government only by donation or expropriation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html"
     }
   ],
   "questions": [
@@ -28062,6 +28077,209 @@
         "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
         "part": "Ruling (disposition)",
         "excerpt": "Wherefore, the decision appealed from is hereby reversed, and the records are remanded to the lower court for further proceedings not inconsistent with this decision,"
+      }
+    },
+    {
+      "id": "q-2687",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**Who owns the sidewalks in a privately developed subdivision, and until when?**",
+      "suggestedAnswer": {
+        "answer": "The subdivision owner or developer owns them until they are transferred to the government by **donation** or acquired through **expropriation**.",
+        "legalBasis": "Albon, applying the 1998 White Plains ruling (which modified the 1991 one and cited Young v. City of Manila): subdivision streets belong to the owner until donated or expropriated with just compensation. A sidewalk is the part of a street set aside for pedestrians, and road lots under subdivision laws include sidewalks. Although such open spaces are for public use and beyond the commerce of man, ownership stays with the developer until transfer.",
+        "application": "Public use of the sidewalks does not by itself make the city their owner.",
+        "conclusion": "Ownership passes only by donation or expropriation. **Bar trap:** do not equate \"for public use\" with ownership by the local government; the 1991 White Plains ruling that did so was modified."
+      },
+      "keyPoints": [
+        "Owner or developer keeps ownership",
+        "Until donation or expropriation",
+        "Sidewalks are part of streets",
+        "1991 White Plains ruling modified in 1998"
+      ],
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (ownership of subdivision sidewalks)",
+        "excerpt": "The ruling in the 1991 White Plains Association decision relied on by both the trial and appellate courts was modified by this Court in 1998 in White Plains Association v. Court of Appeals. Citing Young v. City of Manila, this Court held in its 1998 decision that subdivision streets belonged to the owner until donated to the government or until expropriated upon payment of just compensation. … Ownership of the sidewalks in a private subdivision belongs to the subdivision owner/developer until it is either transferred to the government by way of donation or acquired by the government through expropriation."
+      }
+    },
+    {
+      "id": "q-2688",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A city uses municipal funds to repair the sidewalks of a gated subdivision whose developer has not donated them. A taxpayer sues. **Is the expenditure lawful? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No**, if the developer still owns the sidewalks: it contravenes the rule that no public money or property be applied for private purposes.",
+        "legalBasis": "Section 335 of R.A. No. 7160 forbids appropriating public money for private purposes. Section 17's \"municipal roads and bridges\" and \"similar facilities\" include, by **ejusdem generis**, sidewalks **owned by the LGU**; only facilities owned by the LGU may be bankrolled with local funds. The developer also has the responsibility to maintain road lots before donation.",
+        "application": "The sidewalks are not yet the city's, so its spending benefits private property.",
+        "conclusion": "The expenditure is unlawful. **Bar trap:** police power to regulate the use of sidewalks does not by itself authorize spending public funds on private ones."
+      },
+      "keyPoints": [
+        "No public funds for private purposes",
+        "LGU funds only for LGU-owned facilities",
+        "Ejusdem generis: similar facilities",
+        "Developer must maintain until donation"
+      ],
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (Section 335; ejusdem generis)",
+        "excerpt": "Section 335 of RA 7160 is clear and specific that no public money or property shall be appropriated or applied for private purposes. This is in consonance with the fundamental principle in local fiscal administration that local government funds and monies shall be spent solely for public purposes. … Moreover, the implementing rules of PD 957, as amended by PD 1216, provide that it is the registered owner or developer of a subdivision who has the responsibility for the maintenance, repair and improvement of road lots and open spaces of the subdivision prior to their donation to the concerned LGU. The owner or developer shall be deemed relieved of the responsibility of maintaining the road lots and open space only upon securing a certificate of completion and executing a deed of donation of these road lots and open spaces to the LGU. … Therefore, the use of LGU funds for the widening and improvement of privately-owned sidewalks is unlawful as it directly contravenes Section 335 of RA 7160. … Applying the rules of ejusdem generis, the phrase \"similar facilities\" refers to or includes infrastructure facilities like sidewalks owned by the LGU. Thus, RA 7160 contemplates that only the construction, improvement, repair and maintenance of infrastructure facilities owned by the LGU may be bankrolled with local government funds."
+      }
+    },
+    {
+      "id": "q-2689",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "In a suit questioning a city's spending on subdivision sidewalks, the records do not show whether the developer has donated them or whether the public has free access. **What should the court do?**",
+      "suggestedAnswer": {
+        "answer": "It should receive evidence first, since ownership of the open spaces and the character of the direct object of the expenditure are material to validity.",
+        "legalBasis": "Albon: whether the developer retained ownership or donated the sidewalks, and whether the public has full and unimpeded access, are factual matters that need prior resolution before the validity of the appropriation and disbursement can be determined. The case was remanded for that evidence.",
+        "application": "Without those facts, neither validity nor invalidity can be declared.",
+        "conclusion": "Remand for reception of evidence. **Bar trap:** do not assume the answer from the subdivision's name or the city's ordinance."
+      },
+      "keyPoints": [
+        "Ownership is material",
+        "Character of the direct object matters",
+        "Factual issues require evidence"
+      ],
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (remand; factual questions)",
+        "excerpt": "Clearly, the question of ownership of the open spaces (including the sidewalks) in Marikina Greenheights Subdivision is material to the determination of the validity of the challenged appropriation and disbursement made by the City of Marikina. Similarly significant is the character of the direct object of the expenditure, that is, the sidewalks. … WHEREFORE, this case is hereby ordered REMANDED to the Regional Trial Court of Marikina City for the reception of evidence to determine (1) whether V.V. Soliven, Inc. has retained ownership of the open spaces and sidewalks of Marikina Greenheights Subdivision or has donated them to the City of Marikina and (2) whether the public has full and unimpeded access to, and use of, the roads and sidewalks of the subdivision."
+      }
+    },
+    {
+      "id": "q-2690",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A city ordinance regulates the use of sidewalks, including those in subdivisions. **Does the ordinance's validity settle whether public funds may be spent to widen privately owned sidewalks? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The ordinance may be valid as police power regulation of sidewalk use, while the spending still depends on who owns the sidewalks.",
+        "legalBasis": "In Albon the Court agreed the ordinance was a valid exercise of police power to regulate the use of sidewalks, yet held that local funds may not be used for privately owned sidewalks, under Section 335 of R.A. No. 7160 and the public purpose test of Pascual (the direct object of the expenditure).",
+        "application": "Regulation and appropriation are different questions.",
+        "conclusion": "The ordinance's validity is not enough. **Bar trap:** the lower courts upheld the ordinance and stopped there; the expenditure still had to be justified."
+      },
+      "keyPoints": [
+        "Ordinance valid as regulation",
+        "Spending governed by public purpose",
+        "Depends on ownership"
+      ],
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (police power versus spending power)",
+        "excerpt": "In Pascual v. Secretary of Public Works, the Court laid down the test of validity of a public expenditure: it is the essential character of the direct object of the expenditure which must determine its validity and not the magnitude of the interests to be affected nor the degree to which the general advantage of the community, and thus the public welfare, may be ultimately benefited by their promotion. Incidental advantage to the public or to the State resulting from the promotion of private interests and the prosperity of private enterprises or business does not justify their aid by the use of public money."
+      }
+    },
+    {
+      "id": "q-2691",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "In its correct and ordinary usage, the word \"street\" includes:",
+      "choices": {
+        "A": "Only the roadway used for vehicular traffic",
+        "B": "The roadway and also the portion used for pedestrians",
+        "C": "Only public highways built with national funds",
+        "D": "The adjoining lots up to the first building"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** \"Street\" includes the roadway and the portion used for pedestrian travel; the latter is the sidewalk. A leaves out pedestrians; C and D are not the definition.\n\n**Bar trap:** this is why the subdivision street rule covers sidewalks.",
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (sidewalks defined)",
+        "excerpt": "The word \"street,\" in its correct and ordinary usage, includes not only the roadway used for carriages and vehicular traffic generally but also the portion used for pedestrian travel. The part of the street set aside for the use of pedestrians is known as a sidewalk."
+      }
+    },
+    {
+      "id": "q-2692",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Which fundamental principle of local fiscal administration supports Section 335 of the Local Government Code?",
+      "choices": {
+        "A": "Local funds may be spent on any project that benefits some residents",
+        "B": "Local government funds and monies shall be spent solely for public purposes",
+        "C": "Local funds may be lent to private developers without interest",
+        "D": "Local funds follow the wishes of the barangay majority"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Local government funds shall be spent solely for public purposes. A is the incidental-benefit trap; C and D are not principles in the decision.\n\n**Bar trap:** benefit to some residents is not enough.",
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (fiscal principle)",
+        "excerpt": "Section 335 of RA 7160 is clear and specific that no public money or property shall be appropriated or applied for private purposes. This is in consonance with the fundamental principle in local fiscal administration that local government funds and monies shall be spent solely for public purposes."
+      }
+    },
+    {
+      "id": "q-2693",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "What did the Court finally order in Albon?",
+      "choices": {
+        "A": "A permanent injunction against the whole sidewalk project",
+        "B": "Remand for evidence on ownership and on public access to the sidewalks",
+        "C": "Reimbursement by the mayor of all public funds spent",
+        "D": "Affirmance of the finding that the sidewalks are city property"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The case was remanded to receive evidence on whether the developer retained or donated the open spaces and sidewalks, and whether the public has full and unimpeded access. A, C and D were not ordered, and the Court faulted the automatic application of the 1991 ruling.\n\n**Bar trap:** do not expect a final ruling on validity without the facts.",
+      "caseIds": [
+        "case-0323"
+      ],
+      "source": {
+        "caseTitle": "Albon v. Fernando",
+        "grNumber": "G.R. No. 148357",
+        "url": "https://lawphil.net/judjuris/juri2006/jun2006/gr_148357_2006.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "WHEREFORE, this case is hereby ordered REMANDED to the Regional Trial Court of Marikina City for the reception of evidence to determine (1) whether V.V. Soliven, Inc. has retained ownership of the open spaces and sidewalks of Marikina Greenheights Subdivision or has donated them to the City of Marikina and (2) whether the public has full and unimpeded access to, and use of, the roads and sidewalks of the subdivision."
       }
     }
   ]
