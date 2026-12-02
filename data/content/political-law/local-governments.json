@@ -1816,6 +1816,21 @@
       "ruling": "The petition was **denied**. Under Section 60 of the Local Government Code, removal of an elective local official belongs exclusively to the **proper court**; the sanggunian's most extreme penalty is suspension, and it may resolve that charges be filed in court. Direct resort to the courts was justified because the order was patently illegal and the issue purely legal. The Court decided the case though moot, as it was capable of repetition yet evading review.",
       "keyDoctrine": "Only the courts may remove an elective local official; a sanggunian may suspend at most and may have the proper charges filed in court.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html"
+    },
+    {
+      "id": "case-0315",
+      "status": "draft",
+      "name": "Salumbides v. Office of the Ombudsman",
+      "grNumber": "G.R. No. 180917",
+      "year": 2010,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "Mayor Vicente Salumbides III of Tagkawayan, Quezon, ordered the construction of a school classroom building and fence before any appropriation or public bidding. His appointed municipal legal officer, Atty. Vicente Salumbides Jr., advised using the operating-expense allocation, and the budget officer, Glenda Araña, went along. The Ombudsman found both guilty of simple neglect of duty and the Court of Appeals affirmed. They claimed that the mayor's re-election, which ended the case against him, also condoned their liability.",
+      "issue": "Does the condonation doctrine extend to appointive officials who were charged together with the re-elected appointing authority?",
+      "ruling": "The petition was **denied**, the Court of Appeals' decision **affirmed with modification** to a three-month suspension without pay. The condonation doctrine rests on the sovereign will of the electorate; it does not extend to coterminous appointive officials, and there is no denial of equal protection since elective and appointive officials are substantially different.",
+      "keyDoctrine": "Condonation (since abandoned prospectively) was not extended to appointive officials; elective and appointive officials are substantially different classes.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html"
     }
   ],
   "questions": [
@@ -26314,6 +26329,209 @@
         "url": "https://lawphil.net/judjuris/juri2008/mar2008/gr_170626_2008.html",
         "part": "Why the Court decided a moot case",
         "excerpt": "the Court will nevertheless settle a legal question that is capable of repetition yet evading review."
+      }
+    },
+    {
+      "id": "q-2631",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A **mayor** is re-elected. Administrative charges are pending over acts of the previous term against the mayor and also against his **appointed** municipal legal officer and budget officer, who continue in office. The appointees say the condonation doctrine, which now protects the mayor, must cover them as **coterminous** employees. Is that correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** The condonation doctrine rests on the **sovereign will of the electorate**, expressed through the ballot. For **appointed** officials there is **no sovereign will to speak of**, and the people cannot be presumed to know the life and character of every probable appointee. \"It is the will of the populace, not the whim of one person who happens to be the appointing authority, that could extinguish an administrative liability.\" Extending it would give civil servants **blanket immunity**.",
+        "legalBasis": "**Salumbides v. Office of the Ombudsman**, following *Civil Service Commission v. Sojor* (re-appointment of an appointive official is not condonation). The doctrine comes from *Pascual v. Provincial Board of Nueva Ecija*.",
+        "application": "The appointees hold positions by designation, not by the mandate of voters.",
+        "conclusion": "The doctrine does not protect the appointees.\n\n**Bar trap:** treating the appointing authority's re-election as renewing the appointees.\n\n**Later change:** the doctrine itself has since been **abandoned prospectively** (*Carpio Morales v. Court of Appeals*; see *Madreo v. Bayron*, both in this topic)."
+      },
+      "keyPoints": [
+        "Doctrine rests on electorate's will",
+        "No sovereign will for appointees",
+        "Not extended to coterminous appointees",
+        "Dangerous blanket immunity"
+      ],
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Condonation and appointive officials",
+        "excerpt": "More than 60 years ago, the Court in Pascual v. Hon. Provincial Board of Nueva Ecija issued the landmark ruling that prohibits the disciplining of an elective official for a wrongful act committed during his immediately preceding term of office. The Court explained that \"[t]he underlying theory is that each term is separate from other terms, and that the reelection to office operates as a condonation of the officer's previous misconduct to the extent of cutting off the right to remove him therefor.\" The Court should never remove a public officer for acts done prior to his present term of office. To do otherwise would be to deprive the people of their right to elect their officers. When the people elect[e]d a man to office, it must be assumed that they did this with knowledge of his life and character, and that they disregarded or forgave his faults or misconduct, if he had been guilty of any. It is not for the court, by reason of such faults or misconduct[,] to practically overrule the will of the people. … The electorate's condonation of the previous administrative infractions of the reelected official cannot be extended to that of the reappointed coterminous employees, the underlying basis of the rule being to uphold the will of the people expressed through the ballot. In other words, there is neither subversion of the sovereign will nor disenfranchisement of the electorate to speak of, in the case of reappointed coterminous employees. It is the will of the populace, not the whim of one person who happens to be the appointing authority, that could extinguish an administrative liability. Since petitioners hold appointive positions, they cannot claim the mandate of the electorate. The people cannot be charged with the presumption of full knowledge of the life and character of each and every probable appointee of the elective official ahead of the latter's actual reelection. … Moreover, the unwarranted expansion of the Pascual doctrine would set a dangerous precedent as it would, as respondents posit, provide civil servants, particularly local government employees, with blanket immunity from administrative liability that would spawn and breed abuse in the bureaucracy."
+      }
+    },
+    {
+      "id": "q-2632",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Appointive officials argue that withholding the condonation doctrine from them while granting it to elective officials **denies them equal protection**. Rule on the argument. Explain.",
+      "suggestedAnswer": {
+        "answer": "The argument **fails**. Equal protection requires that all persons in like circumstances be treated alike; it does not bar classification where **substantial distinctions** exist. **Elective** officials hold office by **mandate of the electorate** for a definite term and may be removed only on stringent conditions; **appointive** officials hold office by designation of an appointing authority, some at its pleasure. An election is the purest expression of the people's will, and deference is given to it.",
+        "legalBasis": "**Salumbides v. Office of the Ombudsman**, applying the four-fold test as in *Quinto v. COMELEC* (resign-to-run provision) to the doctrine of condonation.",
+        "application": "The distinctions justify applying the doctrine only to elective officials.",
+        "conclusion": "There is no denial of equal protection.\n\n**Bar trap:** equating appointed with elected officials as one class."
+      },
+      "keyPoints": [
+        "Equal protection requires like treatment of like circumstances",
+        "Substantial distinctions between elective and appointive",
+        "Election embodies popular will"
+      ],
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Equal protection",
+        "excerpt": "Contrary to petitioners' asseveration, the non-application of the condonation doctrine to appointive officials does not violate the right to equal protection of the law. In the recent case of Quinto v. Commission on Elections, the Court applied the four-fold test in an equal protection challenge against the resign-to-run provision, wherein it discussed the material and substantive distinctions between elective and appointive officials that could well apply to the doctrine of condonation: … The equal protection of the law clause is against undue favor and individual or class privilege, as well as hostile discrimination or the oppression of inequality. It is not intended to prohibit legislation which is limited either in the object to which it is directed or by territory within which it is to operate. It does not demand absolute equality among residents; it merely requires that all persons shall be treated alike, under like circumstances and conditions both as to privileges conferred and liabilities enforced. The equal protection clause is not infringed by legislation which applies only to those persons falling within a specified class, if it applies alike to all persons within such class, and reasonable grounds exist for making a distinction between those who fall within such class and those who do not. … Substantial distinctions clearly exist between elective officials and appointive officials. The former occupy their office by virtue of the mandate of the electorate. They are elected to an office for a definite term and may be removed therefrom only upon stringent conditions. On the other hand, appointive officials hold their office by virtue of their designation thereto by an appointing authority. Some appointive officials hold their office in a permanent capacity and are entitled to security of tenure while others serve at the pleasure of the appointing authority."
+      }
+    },
+    {
+      "id": "q-2633",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "The **mayor** wants to build a classroom on an urgent basis. The **municipal legal officer** advises proceeding **without public bidding** and charging the cost to an **operating-expense allocation**; the **budget officer** goes along without any written objection. The project begins without an approved appropriation. Are they **administratively liable**? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Yes**, for **simple neglect of duty**: failing to give proper attention to a task expected of them, through carelessness or indifference. They fell short of the **reasonable diligence** required in ascertaining the **legal requirements and fiscal soundness** of the project. The legal officer is tasked to advise the mayor on matters related to upholding the rule of law; the budget officer **willingly cooperated** instead of registering a **written objection**.",
+        "legalBasis": "**Salumbides v. Office of the Ombudsman:** government funds must be disbursed only in compliance with the requirements of law and the pertinent rules.",
+        "application": "The urgency does not excuse them; the legal officer who gives advice with no legal basis is no different from a layperson.",
+        "conclusion": "Both are liable for simple neglect of duty.\n\n**Bar trap:** treating the mayor's direction or the earlier project as excusing erroneous advice."
+      },
+      "keyPoints": [
+        "Simple neglect defined",
+        "Legal officer's duty to advise on the rule of law",
+        "Budget officer should register written objection"
+      ],
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Hypothetical: advice and funds",
+        "excerpt": "Simple neglect of duty is defined as the failure to give proper attention to a task expected from an employee resulting from either carelessness or indifference. In the present case, petitioners fell short of the reasonable diligence required of them, for failing to exercise due care and prudence in ascertaining the legal requirements and fiscal soundness of the projects before stamping their imprimatur and giving their advice to their superior. … The appellate court correctly ruled that as municipal legal officer, petitioner Salumbides \"failed to uphold the law and provide a sound legal assistance and support to the mayor in carrying out the delivery of basic services and provisions of adequate facilities when he advised [the mayor] to proceed with the construction of the subject projects without prior competitive bidding.\" As pointed out by the Office of the Solicitor General, to absolve Salumbides is tantamount to allowing with impunity the giving of erroneous or illegal advice, when by law he is precisely tasked to advise the mayor on \"matters related to upholding the rule of law.\" Indeed, a legal officer who renders a legal opinion on a course of action without any legal basis becomes no different from a lay person who may approve the same because it appears justified. … As regards petitioner Glenda, the appellate court held that the improper use of government funds upon the direction of the mayor and prior advice by the municipal legal officer did not relieve her of liability for willingly cooperating rather than registering her written objection as municipal budget officer."
+      }
+    },
+    {
+      "id": "q-2634",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Two petitioners file Rule 45 petitions. **Dino's** petition has a **verification** but **no certification against forum shopping**. **Carla's** has a **defective verification**. Under the rules as described in the decision, what is the effect on each? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Dino:** failure to certify against forum shopping is **cause for dismissal without prejudice**, unless otherwise provided, and is **not curable by amendment** of the initiatory pleading. **Carla:** a defective verification is treated as an **unsigned pleading** and produces **no legal effect**, subject to the court's **discretion to allow the deficiency to be remedied**.",
+        "legalBasis": "**Salumbides v. Office of the Ombudsman:** the Court distinguished the effects of non-compliance with verification and with the certification against forum shopping. (The petition was also dismissible on that ground, but the Court denied it on the merits.)",
+        "application": "The two defects have different consequences.",
+        "conclusion": "Dino's petition is dismissible; Carla's may be saved at the court's discretion.\n\n**Bar trap:** treating both defects alike."
+      },
+      "keyPoints": [
+        "Verification defect: unsigned pleading",
+        "Court may allow remedy",
+        "No forum-shopping certification: dismissal without prejudice",
+        "Not curable by amendment"
+      ],
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Hypothetical: the missing certification",
+        "excerpt": "The Court has distinguished the effects of non-compliance with the requirement of verification and that of certification against forum shopping. A defective verification shall be treated as an unsigned pleading and thus produces no legal effect, subject to the discretion of the court to allow the deficiency to be remedied, while the failure to certify against forum shopping shall be cause for dismissal without prejudice, unless otherwise provided, and is not curable by amendment of the initiatory pleading."
+      }
+    },
+    {
+      "id": "q-2635",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "How did the Court define simple neglect of duty?",
+      "choices": {
+        "A": "A deliberate refusal to perform a duty that the law imposes",
+        "B": "Failing to give proper attention to a task, through carelessness",
+        "C": "An act of dishonesty in the use of public funds by an officer",
+        "D": "A conspiracy by two or more officers to commit an offense"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It is the **failure to give proper attention to a task** expected of an employee, resulting from **carelessness or indifference**. A, C and D are wrong.\n\n**Bar trap:** equating it with intentional wrongdoing.",
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Simple neglect of duty",
+        "excerpt": "Simple neglect of duty is defined as the failure to give proper attention to a task expected from an employee resulting from either carelessness or indifference."
+      }
+    },
+    {
+      "id": "q-2636",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What penalty did the Court finally impose on the legal officer and the budget officer?",
+      "choices": {
+        "A": "A fine equivalent to one month's salary",
+        "B": "Dismissal from the service",
+        "C": "Suspension of six months without pay",
+        "D": "Suspension of three months without pay"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Court found suspension of **three months without pay** justified (simple neglect of duty is a less grave offense punishable by suspension of one month and one day to six months). A, B and C are wrong.\n\n**Bar trap:** imposing the maximum when no aggravating circumstance is shown.",
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Penalty imposed",
+        "excerpt": "Simple neglect of duty is classified as a less grave offense punishable by suspension without pay for one month and one day to six months. Finding no alleged or established circumstance to warrant the imposition of the maximum penalty of six months, the Court finds the imposition of suspension without pay for three months justified."
+      }
+    },
+    {
+      "id": "q-2637",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Why did the Court refuse to extend the condonation doctrine to coterminous appointive employees?",
+      "choices": {
+        "A": "It is the electorate's will that condones, not the whim of an appointing authority",
+        "B": "Because employees are always chosen by competitive examination",
+        "C": "Because the mayor's re-election cuts the right to discipline all subordinates",
+        "D": "Because the Ombudsman's decisions are never subject to condonation"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** \"It is the will of the populace, not the whim of one person who happens to be the appointing authority, that could extinguish an administrative liability.\" B, C and D are wrong.\n\n**Bar trap:** this doctrine has been abandoned prospectively.",
+      "caseIds": [
+        "case-0315"
+      ],
+      "source": {
+        "caseTitle": "Salumbides v. Office of the Ombudsman",
+        "grNumber": "G.R. No. 180917",
+        "url": "https://lawphil.net/judjuris/juri2010/apr2010/gr_180917_2010.html",
+        "part": "Why condonation does not reach appointees",
+        "excerpt": "It is the will of the populace, not the whim of one person who happens to be the appointing authority, that could extinguish an administrative liability."
       }
     }
   ]
