@@ -1681,6 +1681,21 @@
       "ruling": "The petition was **partly granted**. The second paragraph of Section 14 of R.A. No. 6770 is **unconstitutional**; the first paragraph's policy against injunctions is **ineffective** until the Court adopts it as a rule. The condonation doctrine is **abandoned**, but **prospectively**; the Court of Appeals did not gravely abuse its discretion because it followed the doctrine as then settled law.",
       "keyDoctrine": "Re-election no longer condones an elective official's administrative liability for prior misconduct. The doctrine's abandonment is prospective and does not apply to those who relied on it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html"
+    },
+    {
+      "id": "case-0306",
+      "status": "draft",
+      "name": "Giron v. Ochoa",
+      "grNumber": "G.R. No. 218463",
+      "year": 2017,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "facts": "Henry Giron and others filed a complaint against Arnaldo Cando, then barangay chairman of Capri, Novaliches, Quezon City, for illegally using electricity in his computer shops. While the case was pending, Cando ran and won as barangay kagawad. The Quezon City Council dismissed the complaint as moot under the condonation doctrine, and the Office of the President affirmed.",
+      "issue": "Does the condonation doctrine still apply, and does it apply to an official elected to a different position?",
+      "ruling": "The petition was **denied**. Although the condonation doctrine was abandoned in Carpio Morales v. Court of Appeals, the abandonment is prospective, and the doctrine applied to an official elected to another office, since each term is separate and the same electorate was involved. The decision is without prejudice to any criminal case for theft of electricity.",
+      "keyDoctrine": "Under the condonation doctrine (abandoned prospectively), election to another office by the same electorate condoned earlier administrative misconduct; criminal liability is unaffected.",
+      "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879"
     }
   ],
   "questions": [
@@ -24346,6 +24361,209 @@
         "url": "https://lawphil.net/judjuris/juri2015/nov2015/gr_217126_2015.html",
         "part": "Duration of preventive suspension",
         "excerpt": "The preventive suspension shall continue until the case is terminated by the Office of the Ombudsman but not more than six (6) months, without pay, except when the delay in the disposition of the case by the Office of the Ombudsman is due to the fault, negligence or petition of the respondent, in which case the period of such delay shall not be counted in computing the period of suspension herein provided."
+      }
+    },
+    {
+      "id": "q-2568",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "A **barangay chairman** is charged administratively with misconduct. Before the case is decided he is elected **barangay kagawad** in a later election. Does the **condonation doctrine** apply even though he was elected to a **different** position? Explain, noting the doctrine's present status.",
+      "suggestedAnswer": {
+        "answer": "In this case the Court held that the doctrine **applies to a public official elected to another office**, because **each term is separate from other terms**. The complaint was properly dismissed as moot. But the doctrine is now **abandoned** (Carpio Morales v. Court of Appeals), with **prospective** effect only.",
+        "legalBasis": "**Giron v. Ochoa:** the basic considerations are: (1) the penalty of removal may not extend beyond the term in which the officer was elected; (2) re-election serves as a condonation; and (3) courts may not deprive the electorate, who are assumed to know the candidate, of their right to elect officers. Here the body politic that elected him to another office was **the same**.",
+        "application": "The Court affirmed the dismissal, without prejudice to any criminal case for theft of electricity.",
+        "conclusion": "The administrative complaint was moot.\n\n**Bar trap:** forgetting that the doctrine is now abandoned; it was applied here only because of the prospective effect of the abandonment."
+      },
+      "keyPoints": [
+        "Applies to election to a different post",
+        "Each term is separate",
+        "Same electorate",
+        "Doctrine now abandoned, prospectively"
+      ],
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Condonation and election to a different post",
+        "excerpt": "On this issue, considering the ratio decidendi behind the doctrine, the Court agrees with the interpretation of the administrative tribunals below that the condonation doctrine applies to a public official elected to another office. The underlying theory is that each term is separate from other terms. Thus, in Carpio-Morales, the basic considerations are the following: first, the penalty of removal may not be extended beyond the term in which the public officer was elected for each term is separate and distinct; second, an elective official's re-election serves as a condonation of previous misconduct, thereby cutting the right to remove him therefor; and third, courts may not deprive the electorate, who are assumed to have known the life and character of candidates, of their right to elect officers. In this case, it is a given fact that the body politic, who elected him to another office, was the same. … It should be stressed, however, that the doctrine is now abandoned. As concluded in the said case, Xxx. In consequence, it is high time for this Court to abandon the condonation doctrine that originated from Pascual, and affirmed in the cases following the same, such as Aguinaldo, Salalima, Mayor Garcia, and Governor Garcia, Jr. which were all relied upon by the CA."
+      }
+    },
+    {
+      "id": "q-2569",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "The petitioner went **straight to the Supreme Court** from a decision of the **Office of the President** without moving for reconsideration and without first going to the **Court of Appeals**. May the Court still take the case? Explain.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** Exhaustion of administrative remedies is the rule, but it may be **excused** where the issue is **purely legal**, among other instances; and direct resort to the Court, though frowned upon, **admits of exceptions**, including where the question is **purely legal** and will ultimately have to be decided by the courts. The Court \"glosses over\" the hierarchy of courts.",
+        "legalBasis": "**Giron v. Ochoa:** the proper remedy from the Office of the President was a **petition for review under Rule 43** with the Court of Appeals.",
+        "application": "The petitioner raised only the question whether the doctrine still applies to a newly elected position.",
+        "conclusion": "The Court took the petition.\n\n**Bar trap:** assuming that a pure question of law always allows skipping the Court of Appeals; the Court overlooked it here for that reason."
+      },
+      "keyPoints": [
+        "Exhaustion is the rule",
+        "Purely legal question excuses it",
+        "Proper remedy: Rule 43",
+        "Exceptions to hierarchy of courts"
+      ],
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Direct resort to the Supreme Court",
+        "excerpt": "Plain is the rule that before a party is allowed to seek intervention of the courts, exhaustion of available administrative remedies, like filing a motion for reconsideration, is a pre-condition. As held in a catena of cases, the courts of justice, for reasons of comity and convenience, will shy away from a dispute until the system of administrative redress has been completed and complied with, so as to give the administrative agency concerned every opportunity to correct its error and dispose of the case. This availment of administrative remedy entails lesser expenses and provides for a speedier disposition of controversies. Generally, absent any finding of waiver or estoppel, the case is susceptible of dismissal for lack of cause of action. In this case, petitioner Giron raises the issue of whether the condonation doctrine still applies if the public official is elected to a new position. As he has raised a pure question of law, his failure to seek further administrative remedy may be excused. It has been held that the requirement of a motion for reconsideration may be dispensed with in the following instances: … As a rule, direct resort to this Court is frowned upon in line with the principle that the Court is the court of last resort, and must remain to be so if it is to satisfactorily perform the functions conferred to it by the Constitution. The rule, however, admits of exceptions, namely: \"(a) where there is estoppel on the part of the party invoking the doctrine; (b) where the challenged administrative act is patently illegal, amounting to lack of jurisdiction; (c) where there is unreasonable delay or official inaction that will irretrievably prejudice the complainant; (d) where the amount involved is relatively so small as to make the rule impractical and oppressive; (e) where the question involved is purely legal and will ultimately have to be decided by the courts of justice; (f) where judicial intervention is urgent; (g) where the application of the doctrine may cause great and irreparable damage; (h) where the controverted acts violate due process; (i) where the issue of non-exhaustion of administrative remedies has been rendered moot; (j) where there is no other plain, speedy and adequate remedy; (k) where strong public interest is involved; and (1) in quo warranto proceedings.\""
+      }
+    },
+    {
+      "id": "q-2570",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "**Ana**, a barangay chairman, is charged administratively with misconduct. Before the case is decided, she is elected **barangay kagawad** by the **same barangay voters**. The complaint is dismissed as moot. Is the dismissal correct? Would your answer change if Ana had been elected to an office chosen by a **different electorate**? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "On the Court's reasoning in this case, **yes**: the condonation doctrine applies to a public official elected to another office, because each term is separate and the **same body politic** elected her. The decision's reasoning **rests on the electorate being the same**, so it does **not decide** the case of a different electorate. The doctrine has also been **abandoned prospectively**.",
+        "legalBasis": "**Giron v. Ochoa:** \"it is a given fact that the body politic, who elected him to another office, was the same.\"",
+        "application": "The same electorate re-elected Ana, which is the situation the Court decided.",
+        "conclusion": "Dismissal is consistent with the ruling; the different-electorate variation is left open by this decision.\n\n**Bar trap:** stretching the ruling to a different electorate, or forgetting that the doctrine is abandoned."
+      },
+      "keyPoints": [
+        "Applies to a different post",
+        "Same electorate was the premise",
+        "Different electorate not decided",
+        "Abandoned prospectively"
+      ],
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Hypothetical: same electorate",
+        "excerpt": "The underlying theory is that each term is separate from other terms. Thus, in Carpio-Morales, the basic considerations are the following: first, the penalty of removal may not be extended beyond the term in which the public officer was elected for each term is separate and distinct; second, an elective official's re-election serves as a condonation of previous misconduct, thereby cutting the right to remove him therefor; and third, courts may not deprive the electorate, who are assumed to have known the life and character of candidates, of their right to elect officers. In this case, it is a given fact that the body politic, who elected him to another office, was the same."
+      }
+    },
+    {
+      "id": "q-2571",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "**Ben**, a barangay chairman, is charged administratively and criminally for **stealing electricity** for his shops. Later he is elected kagawad and the administrative case is dismissed as moot. May the **criminal case** still proceed? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**Yes.** The Court's disposition was **without prejudice to any criminal case** filed or that may be filed. The condonation doctrine concerned **administrative** liability, not criminal liability.",
+        "legalBasis": "**Giron v. Ochoa:** the petition was denied and the dismissal affirmed, \"without prejudice to any criminal case ... for theft of electricity.\"",
+        "application": "The administrative case ended as moot; the criminal case is a separate matter.",
+        "conclusion": "The criminal case may proceed.\n\n**Bar trap:** treating dismissal of the administrative case as ending all liability."
+      },
+      "keyPoints": [
+        "Administrative case moot",
+        "Criminal case unaffected"
+      ],
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Hypothetical: criminal liability is unaffected",
+        "excerpt": "WHEREFORE, the petition is DENIED. The May 13, 2015 Decision of the Office of the President in OP-DC Case No. 15-A-007, adopting the March 13, 2014 Resolution of the City Council of Quezon City is AFFIRMED. This disposition is, however, without prejudice to any criminal case filed, or may be filed, against Arnaldo A. Cando for theft of electricity."
+      }
+    },
+    {
+      "id": "q-2572",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What was the Court's ruling on the petition?",
+      "choices": {
+        "A": "Granted: the condonation doctrine was declared inapplicable",
+        "B": "Granted: the case was returned to the City Council",
+        "C": "Dismissed outright for lack of jurisdiction",
+        "D": "Denied: the Office of the President's decision was affirmed"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The petition was **denied** and the decision of the Office of the President **affirmed**. A, B and C are wrong.\n\n**Bar trap:** assuming that an abandoned doctrine can never be applied.",
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Outcome",
+        "excerpt": "WHEREFORE, the petition is DENIED. The May 13, 2015 Decision of the Office of the President in OP-DC Case No. 15-A-007, adopting the March 13, 2014 Resolution of the City Council of Quezon City is AFFIRMED."
+      }
+    },
+    {
+      "id": "q-2573",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "What reasoning did the Court give for applying the condonation doctrine to a public official elected to a different office?",
+      "choices": {
+        "A": "Each term is separate from other terms",
+        "B": "Every office is a continuation of the previous office",
+        "C": "The electorate's will is not relevant",
+        "D": "The Ombudsman cannot investigate a new officer"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court said \"the underlying theory is that each term is separate from other terms.\" B, C and D are wrong.\n\n**Bar trap:** reading the doctrine as based on the identity of the office.",
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Why the doctrine applied to another post",
+        "excerpt": "The underlying theory is that each term is separate from other terms."
+      }
+    },
+    {
+      "id": "q-2574",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "The Court noted that the condonation doctrine was abandoned in *Carpio Morales*. How was the abandonment made?",
+      "choices": {
+        "A": "Retroactive to all pending cases",
+        "B": "Applicable only to barangay officials",
+        "C": "Prospective in application",
+        "D": "Limited to officials charged by the Ombudsman"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The abandonment is **prospective**, so reliance on the old doctrine is respected. A, B and D are wrong.\n\n**Bar trap:** missing the prospective application.",
+      "caseIds": [
+        "case-0306"
+      ],
+      "source": {
+        "caseTitle": "Giron v. Ochoa",
+        "grNumber": "G.R. No. 218463",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62879",
+        "part": "Prospective application",
+        "excerpt": "In the said case, the Court declared the doctrine as unconstitutional, but stressed that its application should only be prospective."
       }
     }
   ]
