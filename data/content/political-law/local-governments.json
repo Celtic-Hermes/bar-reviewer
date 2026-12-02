@@ -1771,6 +1771,21 @@
       "ruling": "The petition was **denied**. The CSC and the mayor are real parties in interest, the mayor because his power to appoint carries the power to remove and the salaries come from municipal funds. But Dagadag had ceased to be mayor and his successor did not continue the appeal, so he **lost his legal personality** (Section 17, Rule 3).",
       "keyDoctrine": "A mayor, as appointing authority, may appeal a reversal of his disciplinary order, but if he leaves office the appeal continues only if his successor takes it up.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html"
+    },
+    {
+      "id": "case-0312",
+      "status": "draft",
+      "name": "Flores v. Sangguniang Panlalawigan of Pampanga",
+      "grNumber": "G.R. No. 159022",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "facts": "Councilors of Minalin, Pampanga charged Mayor Edgardo Flores with dishonesty and gross misconduct over an overpriced communications equipment purchase made without a sangguniang bayan resolution. The Sangguniang Panlalawigan recommended his 60-day preventive suspension to the Governor. Without moving for reconsideration or awaiting the Governor's action, Flores filed a certiorari petition with the Court of Appeals, which dismissed it.",
+      "issue": "Did the Court of Appeals err in holding that the petition was premature for failure to exhaust administrative remedies?",
+      "ruling": "The petition was **denied**. A **motion for reconsideration** is a condition sine qua non before certiorari, and the mayor should also have waited for the **Governor's action**, since the governor imposes preventive suspension on a municipal official. His claim of procedural irregularity involved facts that should have been raised first in a motion for reconsideration.",
+      "keyDoctrine": "Before going to court against a sanggunian's preventive suspension order, a local official must move for reconsideration and await the action of the authority that imposes the suspension.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html"
     }
   ],
   "questions": [
@@ -25658,6 +25673,210 @@
         "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_161166_2005.html",
         "part": "Power to appoint",
         "excerpt": "His right to appeal flows from the fact that his power to appoint carries with it the power to remove."
+      }
+    },
+    {
+      "id": "q-2610",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "After the **Sangguniang Panlalawigan** recommends a **60-day preventive suspension** of a **municipal mayor**, he goes directly to the **Court of Appeals** on **certiorari** without moving for reconsideration. Is the petition proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "**No.** A **motion for reconsideration** is a **condition sine qua non** before a petition for certiorari under Rule 65, because it is the **\"plain\" and \"adequate\" remedy** referred to in Section 1 of that Rule. The petitioner must also show that **no appeal or other plain, speedy and adequate remedy** exists. He may not decide for himself that a motion is unnecessary; to dispense with it he must show a **concrete, compelling and valid reason**.",
+        "legalBasis": "**Flores v. Sangguniang Panlalawigan of Pampanga:** the administrative complaint against a municipal elective official is filed with the Sangguniang Panlalawigan (Section 61(b), Local Government Code); the motion gives it the **opportunity to correct itself**.",
+        "application": "The mayor offered no compelling reason, so the Court of Appeals correctly held the petition premature.",
+        "conclusion": "The petition was premature.\n\n**Bar trap:** treating certiorari as available at once when the order is allegedly issued with grave abuse."
+      },
+      "keyPoints": [
+        "Motion for reconsideration is condition sine qua non",
+        "Plain and adequate remedy",
+        "Needs concrete compelling reason",
+        "Opportunity to correct itself"
+      ],
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Motion for reconsideration before certiorari",
+        "excerpt": "After receiving the Order of respondent Sangguniang Panlalawigan preventively suspending him from office, petitioner should have filed a motion for reconsideration in order to give the latter the opportunity to correct itself if there was any error on its part. Such motion is a condition sine qua non before filing a petition for certiorari under Rule 65 of the 1997 Rules of Civil Procedure, as amended. Section 1 of the same Rule requires that petitioner must not only show that respondent Sangguniang Panlalawigan, in issuing the questioned Order, \"acted without or in excess of its jurisdiction, or with grave abuse of discretion amounting to lack or excess of jurisdiction,\" but that \"there is no appeal, nor any plain, speedy, and adequate remedy in the ordinary course of law.\" We have held that the \"plain\" and \"adequate remedy\" referred to in Section 1 of Rule 65 is a motion for reconsideration of the assailed Order or Resolution. Petitioner may not arrogate to himself the determination of whether a motion for reconsideration is necessary or not. To dispense with the requirement of filing a motion for reconsideration, petitioner must show a concrete, compelling, and valid reason for doing so. This, petitioner failed to do."
+      }
+    },
+    {
+      "id": "q-2611",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Who has the power to impose **preventive suspension** on an elective official of (a) a **municipality**, (b) a **barangay**, and (c) a **province**, under Section 63 of the Local Government Code? In the case of a municipal mayor, what should he do before going to court if the sanggunian only **recommends** it? Explain.",
+      "suggestedAnswer": {
+        "answer": "(a) The **governor**, if the respondent is an elective official of a **component city or municipality**. (b) The **mayor**, if the respondent is an elective official of the **barangay**. (c) The **President**, if the respondent is an elective official of a **province, a highly urbanized or an independent component city**. A municipal mayor should **wait for the governor's action** on the Sangguniang Panlalawigan's recommendation, and on his own request to the governor, before running to court.",
+        "legalBasis": "**Flores v. Sangguniang Panlalawigan of Pampanga**, quoting Section 63(a): by going to court right away, the mayor \"effectively deprived the Governor of his duty to take appropriate action.\" Where administrative remedies exist, courts may be resorted to only after **exhausting** them.",
+        "application": "The rule rests on the presumption that the body, if given a chance to correct its mistake, may amend its decision, and it also prevents premature resort to court.",
+        "conclusion": "The governor, not the sanggunian, imposes the preventive suspension of a municipal mayor.\n\n**Bar trap:** treating the sanggunian's recommendation as the suspension itself."
+      },
+      "keyPoints": [
+        "Governor for municipal officials",
+        "Mayor for barangay officials",
+        "President for provincial officials",
+        "Wait for governor's action",
+        "Exhaustion of administrative remedies"
+      ],
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Who imposes preventive suspension",
+        "excerpt": "We must add that petitioner, before filing with the Court of Appeals his petition for certiorari, should have waited for respondent Governor Lapid’s action on the recommendation of respondent Sangguniang Panlalawigan that he be preventively suspended from office; and on his letter requesting the Governor to veto the questioned Order, considering that the latter is the one empowered by law to impose preventive suspension upon him. … Section 63 of the Local Government Code of 1991 partly provides: \"SEC 63. Preventive Suspension. – (a) Preventive suspension may be imposed: (1) By the President, if the respondent is an elective official of a province, a highly urbanized or an independent component city; (2) By the governor, if the respondent is an elective official of a component city or municipality; or (3) By the mayor, if the respondent is an elective official of the barangay. … It is a well-settled rule that where, as here, the petitioner has available remedies within the administrative machinery against the action of an administrative board, body, or officer, the intervention of the courts can be resorted to by him only after having exhausted all such remedies. The rationale of this rule rests upon the presumption that the administrative body, if given the chance to correct its mistake or error, may amend its decision on a given matter and decide it properly. The strict application of the doctrine of exhaustion of administrative remedies will also prevent unnecessary and premature resort to the court."
+      }
+    },
+    {
+      "id": "q-2612",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A **sangguniang bayan** recommends the preventive suspension of a **barangay captain**; separately, a **provincial board member** faces a similar charge. Who has the power to impose the preventive suspension in each case? Answer briefly using the provision quoted in the decision.",
+      "suggestedAnswer": {
+        "answer": "For the **barangay** official, the **mayor**; for the **provincial** official, the **President** (the governor acts for elective officials of a component city or municipality).",
+        "legalBasis": "**Flores v. Sangguniang Panlalawigan of Pampanga**, quoting Section 63(a) of the Local Government Code.",
+        "application": "The decision lists who imposes preventive suspension in each class of elective official.",
+        "conclusion": "The mayor suspends the barangay official; the President suspends the provincial official.\n\n**Bar trap:** assuming the same authority applies to all elective officials."
+      },
+      "keyPoints": [
+        "Mayor for barangay",
+        "President for province",
+        "Governor for municipality or component city"
+      ],
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Hypothetical: a barangay official and a provincial official",
+        "excerpt": "(a) Preventive suspension may be imposed: (1) By the President, if the respondent is an elective official of a province, a highly urbanized or an independent component city; (2) By the governor, if the respondent is an elective official of a component city or municipality; or (3) By the mayor, if the respondent is an elective official of the barangay."
+      }
+    },
+    {
+      "id": "q-2613",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "A **municipal mayor** says the **Sangguniang Panlalawigan** acted with **passion and hostility** by issuing a preventive suspension recommendation **without constituting itself into a Committee of the Whole**, as its own rules require, and without a committee report. He raises this for the first time in the Court of Appeals. May he do so? Explain briefly.",
+      "suggestedAnswer": {
+        "answer": "**No.** The issue involves **factual matters** that could properly have been raised in a **motion for reconsideration** before the Sangguniang Panlalawigan, \"the proper forum.\" By not filing the motion, he **forfeited** that important procedural remedy.",
+        "legalBasis": "**Flores v. Sangguniang Panlalawigan of Pampanga:** the Court found the contention untenable for this reason and affirmed the Court of Appeals.",
+        "application": "The mayor skipped the motion for reconsideration and cannot now press the factual claim.",
+        "conclusion": "The mayor's contention is untenable.\n\n**Bar trap:** treating a procedural-irregularity claim as one that may skip the administrative forum."
+      },
+      "keyPoints": [
+        "Factual matters",
+        "Proper forum is the sanggunian",
+        "Forfeited the remedy"
+      ],
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Hypothetical: irregular procedure",
+        "excerpt": "We likewise find untenable petitioner’s contention that respondent Sangguniang Panlalawigan \"acted capriciously and arbitrarily by reason of passion and personal hostility\" when it issued the challenged Order \"without constituting itself into a Committee of the Whole, as required by its rules of procedure, x x x and without a Committee Report having been prepared yet x x x.\" Suffice it to say that this issue involves an examination of factual matters and could have been properly raised by petitioner in a motion for reconsideration of the questioned Order before the Sangguniang Panlalawigan of Pampanga, the proper forum. But he did not do so. He thus forfeited such an important procedural remedy."
+      }
+    },
+    {
+      "id": "q-2614",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What did the Court say about a motion for reconsideration before filing a petition for certiorari under Rule 65?",
+      "choices": {
+        "A": "It is a condition sine qua non",
+        "B": "It is optional in every case",
+        "C": "It is required only for criminal cases",
+        "D": "It is a substitute for the appeal itself"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The motion is a **condition sine qua non** before certiorari. B, C and D are wrong.\n\n**Bar trap:** treating it as optional.",
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Motion for reconsideration",
+        "excerpt": "Such motion is a condition sine qua non before filing a petition for certiorari under Rule 65 of the 1997 Rules of Civil Procedure, as amended."
+      }
+    },
+    {
+      "id": "q-2615",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "Under Section 63 of the Local Government Code, who imposes preventive suspension on an elective official of a municipality?",
+      "choices": {
+        "A": "The sangguniang panlalawigan",
+        "B": "The President",
+        "C": "The municipal sangguniang bayan",
+        "D": "The governor"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The **governor**, if the respondent is an elective official of a component city or municipality. A, B and C are wrong.\n\n**Bar trap:** confusing the recommending body with the imposing authority.",
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Who imposes preventive suspension on a municipal official",
+        "excerpt": "(2) By the governor, if the respondent is an elective official of a component city or municipality;"
+      }
+    },
+    {
+      "id": "q-2616",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Disciplinary Cases",
+      "prompt": "What was the result of the mayor's petition?",
+      "choices": {
+        "A": "It was granted, and the suspension order was annulled",
+        "B": "It was denied, and the Court of Appeals' decision was affirmed",
+        "C": "It was remanded to the sangguniang for a Committee of the Whole hearing",
+        "D": "It was denied, but the Court of Appeals' decision was set aside"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The petition was **denied** and the Court of Appeals' Decision and Resolution **affirmed**. A, C and D are wrong.\n\n**Bar trap:** assuming that the Court reviewed the merits of the suspension.",
+      "caseIds": [
+        "case-0312"
+      ],
+      "source": {
+        "caseTitle": "Flores v. Sangguniang Panlalawigan of Pampanga",
+        "grNumber": "G.R. No. 159022",
+        "url": "https://lawphil.net/judjuris/juri2005/feb2005/gr_159022_2005.html",
+        "part": "Outcome",
+        "excerpt": "WHEREFORE, the petition is DENIED. The appealed Decision dated February 17, 2003 and Resolution dated June 27, 2003 of the Court of Appeals in CA-G.R. SP No. 72958 are AFFIRMED."
       }
     }
   ]
