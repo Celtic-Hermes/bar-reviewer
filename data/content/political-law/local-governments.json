@@ -1921,6 +1921,21 @@
       "ruling": "The judgment was modified. The City need not buy the street areas, which the owner had withdrawn from commerce, but must buy the residential lots at P5 per square meter with legal interest; the option did not require insolvency. Young remains liable for taxes and, if he keeps the streets, for the filling expenses.",
       "keyDoctrine": "Street areas set apart in a subdivision plan are withdrawn from the commerce of men. A statutory option to sell to the city when filling costs are high does not require the owner to be insolvent.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html"
+    },
+    {
+      "id": "case-0322",
+      "status": "draft",
+      "name": "Pascual v. Secretary of Public Works and Communications",
+      "grNumber": "G.R. No. L-10405",
+      "year": 1960,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "facts": "Republic Act No. 920 appropriated P85,000 for feeder roads that were then projected subdivision roads on private land of Senator Jose Zulueta. Zulueta later donated the roads to the government. The Provincial Governor of Rizal sued to void the appropriation and donation. The trial court agreed the purpose was private but dismissed the case because the donation did not directly affect the petitioner.",
+      "issue": "Is the appropriation valid, did the later donation cure it, and may the petitioner question them?",
+      "ruling": "The dismissal was reversed and the case remanded. Public funds may be appropriated only for a public purpose; the validity of the law is judged when it was passed and approved, when the land was private, so the appropriation was void and the later donation did not cure it. Article 1421 is not absolute, taxpayers may assail the spending of public funds, and the petitioner's action was justified.",
+      "keyDoctrine": "An appropriation must be for a public purpose, tested at the time of enactment; a later donation of the private land cannot cure it. Taxpayers may challenge unconstitutional disbursements of public funds.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html"
     }
   ],
   "questions": [
@@ -27843,6 +27858,210 @@
         "url": "https://lawphil.net/judjuris/juri1941/dec1941/gr_481943_1941.html",
         "part": "Ruling (real property taxes)",
         "excerpt": "With reference to plaintiff's claim for the refund of the land taxes paid under protest, we find that he is not entitled thereto for the reason that his offer to sell the land in question did not relieve him of the obligation to pay taxes thereon."
+      }
+    },
+    {
+      "id": "q-2680",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "**What is the rule on the appropriation of public funds, and what is the test of the constitutionality of a statute requiring their use?**",
+      "suggestedAnswer": {
+        "answer": "Public revenue may be appropriated only for a **public purpose**. The test is whether the statute is designed to promote the public interest, as opposed to the furtherance of the advantage of individuals, although an advantage to individuals may incidentally serve the public.",
+        "legalBasis": "Pascual adopted the rule that the legislature is without power to appropriate public revenue for anything but a public purpose; it is the essential character of the direct object of the expenditure that determines validity, not the magnitude of the interest affected or the incidental benefit from promoting private enterprise.",
+        "application": "An appropriation to build roads on private land, which would relieve the owner of the cost and raise the value of the subdivision, is for a private purpose.",
+        "conclusion": "The public must be the direct object. **Bar trap:** an incidental public benefit does not turn a private purpose into a public one."
+      },
+      "keyPoints": [
+        "Only for a public purpose",
+        "Look to the direct object of the expenditure",
+        "Public interest versus individual advantage",
+        "Incidental public benefit is not enough"
+      ],
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (public purpose requirement)",
+        "excerpt": "It is a general rule that the legislature is without power to appropriate public revenue for anything but a public purpose. … It is the essential character of the direct object of the expenditure which must determine its validity as justifying a tax, and not the magnitude of the interest to be affected nor the degree to which the general advantage of the community, and thus the public welfare, may be ultimately benefited by their promotion. Incidental to the public or to the state, which results from the promotion of private interest and the prosperity of private enterprises or business, does not justify their aid by the use public money. … The test of the constitutionality of a statute requiring the use of public funds is whether the statute is designed to promote the public interest, as opposed to the furtherance of the advantage of individuals, although each advantage to individuals might incidentally serve the public."
+      }
+    },
+    {
+      "id": "q-2681",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Congress appropriates money to pave roads that, when the law was approved, were still the private property of a legislator's subdivision. Five months later the owner donates the roads to the government. **Does the donation cure the defect? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** The appropriation was null and void for seeking a private purpose; a later donation did not cure it, and a prior judicial nullification of the donation is not needed to declare the appropriation unconstitutional.",
+        "legalBasis": "The validity of a statute depends on Congress's powers at the time of its passage or approval, not on later events, unless a retroactive constitutional amendment removes the limitation infringed.",
+        "application": "On the date of approval the land was private, so the appropriation was void from then; the donation given afterwards to give a semblance of legality changes nothing.",
+        "conclusion": "No cure. **Bar trap:** do not judge validity as of the date of disbursement challenges or later transfers; ask who owned the land when the law passed and was approved."
+      },
+      "keyPoints": [
+        "Validity judged at passage or approval",
+        "Land then private: private purpose",
+        "Later donation cannot cure",
+        "Donation need not first be nullified"
+      ],
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (later donation cannot cure)",
+        "excerpt": "The validity of a statute depends upon the powers of Congress at the time of its passage or approval, not upon events occurring, or acts performed, subsequently thereto, unless the latter consists of an amendment of the organic law, removing, with retrospective operation, the constitutional limitation infringed by said statute. … Inasmuch as the land on which the projected feeder roads were to be constructed belonged then to respondent Zulueta, the result is that said appropriation sought a private purpose, and hence, was null and void. The donation to the Government, over five (5) months after the approval and effectivity of said Act, made, according to the petition, for the purpose of giving a \"semblance of legality\", or legalizing, the appropriation in question, did not cure its aforementioned basic defect. Consequently, a judicial nullification of said donation need not precede the declaration of unconstitutionality of said appropriation."
+      }
+    },
+    {
+      "id": "q-2682",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "Dina, a taxpayer, sues to stop spending under a law that would use public funds to improve a private compound. The government moves to dismiss because Dina suffers no direct injury different from other citizens. **Will the motion prosper on that ground alone? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No**, taxpayers may challenge laws providing for the disbursement of public funds, on the theory that expending public funds to administer an unconstitutional act is a misapplication that may be enjoined.",
+        "legalBasis": "The general rule is that only one who will sustain a direct injury may contest a statute, yet many decisions nullify such laws at the instance of taxpayers. Pascual held the rule has greater application in the Philippines than the US rule on federal appropriations, and stressed the importance of the issues and, there, the position of the provincial governor of a populous province.",
+        "application": "Dina attacks an appropriation of public money, the kind of act taxpayers have been allowed to assail.",
+        "conclusion": "The motion fails on that ground. **Bar trap:** do not answer that only a directly affected person may ever sue; the expenditure of public funds is the recognized exception."
+      },
+      "keyPoints": [
+        "General rule: direct injury",
+        "Taxpayers may attack disbursement of public funds",
+        "Misapplication may be enjoined",
+        "Importance of issues"
+      ],
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (taxpayer standing)",
+        "excerpt": "Again, it is well-stated that the validity of a statute may be contested only by one who will sustain a direct injury in consequence of its enforcement. Yet, there are many decisions nullifying, at the instance of taxpayers, laws providing for the disbursement of public funds, upon the theory that \"the expenditure of public funds by an officer of the State for the purpose of administering an unconstitutional act constitutes a misapplication of such funds,\" which may be enjoined at the request of a taxpayer. … Moreover, the reason that impelled this Court to take such position in said two (2) cases — the importance of the issues therein raised — is present in the case at bar."
+      }
+    },
+    {
+      "id": "q-2683",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "A court refused to let a provincial official question a donation tied to an illegal appropriation because the donation did not directly affect the official, citing the Civil Code rule on who may attack an illegal contract. **Is that rule absolute? Explain.**",
+      "suggestedAnswer": {
+        "answer": "**No.** Article 1421, like many other statutory enactments, is subject to exceptions.",
+        "legalBasis": "Pascual gave as an example that creditors of a party to an illegal contract may, under the conditions of Article 1177, exercise the party's rights and actions, including the right to annul the contract, though only indirectly affected. It then held that the circumstances justified the governor's action contesting the appropriation and donation.",
+        "application": "The lower court treated direct effect as indispensable; the Court disagreed.",
+        "conclusion": "The rule is not absolute. **Bar trap:** the Court did not void Article 1421; it recognized exceptions to it."
+      },
+      "keyPoints": [
+        "Article 1421 is not absolute",
+        "Creditors example under Article 1177",
+        "Circumstances justified the suit"
+      ],
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (exceptions to Article 1421; contesting a void contract)",
+        "excerpt": "Again, Article 1421 of our Civil Code, like many other statutory enactments, is subject to exceptions. For instance, the creditors of a party to an illegal contract may, under the conditions set forth in Article 1177 of said Code, exercise the rights and actions of the latter, except only those which are inherent in his person, … Hence, it is our considered opinion that the circumstances surrounding this case sufficiently justify petitioners action in contesting the appropriation and donation in question; that this action should not have been dismissed by the lower court; and that the writ of preliminary injunction should have been maintained."
+      }
+    },
+    {
+      "id": "q-2684",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "In Pascual, the appropriation for the projected feeder roads was null and void because, when Republic Act No. 920 was passed and approved, the land:",
+      "choices": {
+        "A": "Already belonged to the province",
+        "B": "Belonged to a private owner, so the purpose was private",
+        "C": "Was forest land that could not be improved",
+        "D": "Had been expropriated but not paid for"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The land belonged to respondent Zulueta, so the appropriation sought a private purpose. A, C and D are not the facts.\n\n**Bar trap:** the roads' future use by the public did not matter.",
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (nullity of the appropriation)",
+        "excerpt": "Inasmuch as the land on which the projected feeder roads were to be constructed belonged then to respondent Zulueta, the result is that said appropriation sought a private purpose, and hence, was null and void."
+      }
+    },
+    {
+      "id": "q-2685",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "To the claim that a law passed by Congress and approved by the President can never be illegal, the Court:",
+      "choices": {
+        "A": "Agreed, since Congress is the source of all laws",
+        "B": "Rejected it as inconsistent with checks and balances",
+        "C": "Held it applies only to appropriation laws",
+        "D": "Said only the President may question a law"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The proposition was rejected as inconsistent with the nature of government under the Constitution and its system of checks and balances. A, C and D are wrong.\n\n**Bar trap:** approval by both political branches does not shield a law from judicial review.",
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (assertion that Congress cannot act illegally)",
+        "excerpt": "The first proposition must be rejected most emphatically, it being inconsistent with the nature of the Government established under the Constitution of the Republic of the Philippines and the system of checks and balances underlying our political structure."
+      }
+    },
+    {
+      "id": "q-2686",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Requisites for Validity of Ordinances",
+      "prompt": "What did the Supreme Court do with the decision of the trial court that had dismissed the case?",
+      "choices": {
+        "A": "Affirmed it, because the donation cured the defect",
+        "B": "Reversed it and remanded the case for further proceedings",
+        "C": "Dismissed the appeal as moot and academic",
+        "D": "Ordered the donor to return the public money at once"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The decision was reversed and the records remanded, with the writ of preliminary injunction that should have been maintained. A, C and D are not the disposition.\n\n**Bar trap:** the Court did not itself render final judgment on all reliefs.",
+      "caseIds": [
+        "case-0322"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Secretary of Public Works and Communications",
+        "grNumber": "G.R. No. L-10405",
+        "url": "https://lawphil.net/judjuris/juri1960/dec1960/gr_l-10405_1960.html",
+        "part": "Ruling (disposition)",
+        "excerpt": "Wherefore, the decision appealed from is hereby reversed, and the records are remanded to the lower court for further proceedings not inconsistent with this decision,"
       }
     }
   ]
