@@ -2296,6 +2296,21 @@
       "ruling": "The COMELEC gravely abused its discretion by preparing a referendum for what was an initiative. The earlier Garcia case was no bar. Whether the proposal exceeded municipal power was premature before the Court; the COMELEC should first rule on it. The resolution was annulled and the matter remanded.",
       "keyDoctrine": "Initiative is law-making by the people; referendum is their vote on what the legislative body enacted. The COMELEC supervises the process and may pass on a proposal's form, language and patent excess of power, but not rewrite its substance.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html"
+    },
+    {
+      "id": "case-0347",
+      "status": "draft",
+      "name": "Marmeto v. COMELEC",
+      "grNumber": "G.R. No. 213953",
+      "year": 2017,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "facts": "Marmeto petitioned for a Muntinlupa City initiative to enact an ordinance creating a 12-member sectoral council that could also legislate, and appropriating P200 million for livelihood projects under guidelines his group would later write. After the first petition was set aside, the COMELEC dismissed the second for lack of budgetary allocation.",
+      "issue": "May the COMELEC dismiss the petition for lack of funds, and were the propositions within the sanggunian's power?",
+      "ruling": "Lack of funds was not a valid ground, since the elections budget covers initiatives. But the COMELEC may determine whether propositions are within the sanggunian's power, and these were not: no separate legislative body may be created, and public funds may not be handed to a private group's discretion. The petition was dismissed.",
+      "keyDoctrine": "The COMELEC cannot defeat an initiative for lack of a specific budget item, but may reject propositions that are beyond the sanggunian's power.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html"
     }
   ],
   "questions": [
@@ -33266,6 +33281,207 @@
         "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
         "part": "Construction of the provisions",
         "excerpt": "Indeed we recognize that \"(p)rovisions for initiative and referendum are liberally construed to effectuate their purposes, to facilitate and not to hamper the exercise by the voters of the rights granted thereby."
+      }
+    },
+    {
+      "id": "q-2855",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "May the COMELEC refuse to conduct a local initiative on the ground that its budget has no specific item for initiatives? Explain.",
+      "suggestedAnswer": {
+        "answer": "No, where its budget has a line item for the conduct and supervision of elections and other electoral exercises, which covers initiative.",
+        "legalBasis": "Marmeto v. COMELEC (2017), extending Goh v. Bayron on recall: \"election\" is comprehensive enough to include initiative; the Constitution has funds for initiatives released automatically once approved; the Chairman may augment the item from savings. Refusing for lack of funds was grave abuse of discretion.",
+        "application": "The people's original legislative power cannot be defeated by the claim that no separate item was written for it.",
+        "conclusion": "The COMELEC may not refuse on that ground. **Bar trap:** do not stop here. The petition can still be dismissed for another reason, as happened in Marmeto."
+      },
+      "keyPoints": [
+        "Elections line item covers initiative",
+        "Augmentation from savings",
+        "Refusal for lack of funds is grave abuse"
+      ],
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Lack of a specific appropriation",
+        "excerpt": "Thus, as in Goh , the COMELEC was provided with budgetary allocation for the conduct of initiative elections. The COMELEC, therefore, committed grave abuse of discretion in dismissing Marmeto' s second initiative petition on the ground that there were no funds allocated for the purpose."
+      }
+    },
+    {
+      "id": "q-2856",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Residents file an initiative petition proposing an ordinance that would create a \"sectoral council\" of twelve members to propose, enact, approve or reject city ordinances. The COMELEC dismisses it before any vote. Was the dismissal proper? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The proposal is beyond the power of the sangguniang panlungsod, and the COMELEC may say so before the vote.",
+        "legalBasis": "Sec. 124(b) of the Local Government Code limits initiative to matters within the sanggunian's power. Marmeto v. COMELEC: nothing in the Code allows the creation of another local legislative body; the sanggunian is made up of elected district and sectoral representatives, the latter limited to three. The COMELEC may determine whether propositions are within the sanggunian's power.",
+        "application": "A sanggunian cannot create a rival lawmaking body, so the voters cannot do so by local initiative either.",
+        "conclusion": "Dismissal was proper. **Bar trap:** direct democracy is still bounded: the people through local initiative can enact only what the sanggunian could."
+      },
+      "keyPoints": [
+        "Initiative limited to the sanggunian's powers",
+        "No power to create a separate legislative body",
+        "COMELEC may review before the vote"
+      ],
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Initiative creating a second council",
+        "excerpt": "Significantly, nothing in the LGC allows the creation of another local legislative body that will enact, approve, or reject local laws either through the regular legislative process or through initiative or referendum."
+      }
+    },
+    {
+      "id": "q-2857",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Distinguish the roles of the COMELEC and the courts in reviewing whether a local initiative proposition is within the power of the sanggunian.",
+      "suggestedAnswer": {
+        "answer": "Before the vote, the COMELEC determines whether the propositions are within the sanggunian's power. The courts' power under Sec. 127 to nullify propositions as ultra vires applies to those already approved.",
+        "legalBasis": "Marmeto v. COMELEC, citing Subic Bay Metropolitan Authority v. COMELEC; Sec. 127 of the Local Government Code; Sec. 12 of R.A. No. 6735 gives the Supreme Court appellate review of the COMELEC's findings on sufficiency of petitions.",
+        "application": "A court reviewing an unvoted proposal would have no actual controversy.",
+        "conclusion": "COMELEC first; courts after approval, or on review of the COMELEC's finding. **Bar trap:** \"only courts decide ultra vires\" is wrong at the petition stage."
+      },
+      "keyPoints": [
+        "COMELEC reviews the petition",
+        "Courts void approved propositions",
+        "Premature for courts to review unvoted proposals"
+      ],
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Who reviews an unvoted proposition",
+        "excerpt": "Significantly, the power of the courts to nullify propositions for being ultra vires extends only to those already approved, i.e. those which have been approved by a majority of the votes cast in the initiative election called for the purpose. In other words, the courts can review the terms only of an approved ordinance. It will be premature for the courts to review the propositions contained in an initiative petition that has yet to be voted for by the people because at that point, there is no actual controversy that the courts may adjudicate."
+      }
+    },
+    {
+      "id": "q-2858",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "An initiative would appropriate P50 million of city funds for livelihood projects, to be spent under guidelines that a private association will write after the vote. The association says the money will benefit the public. Is the proposition valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Marmeto v. COMELEC: money is paid out of the local treasury only under an appropriations ordinance or law and spent solely for public purposes; leaving the guidelines for later denies voters the chance to scrutinize use of the funds and gives the group almost complete discretion; a private organization's members are not public officers accountable for public funds.",
+        "application": "The proposal hands public funds to private persons outside the accountability measures of law.",
+        "conclusion": "The proposition contravenes existing law. **Bar trap:** an eventual public benefit does not by itself justify turning public funds over to a private group."
+      },
+      "keyPoints": [
+        "Public funds only for public purposes",
+        "Guidelines drafted later avoid scrutiny",
+        "Private persons are not accountable officers"
+      ],
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Public money handled by a private group",
+        "excerpt": "That these guidelines will be drafted and implemented subsequent to the initiative elections denies the Muntinlupa residents of the opportunity to assess and scrutinize the utilization of local funds, and gives Marmeto and his organization an almost complete discretion in determining the allocation and disbursement of the funds."
+      }
+    },
+    {
+      "id": "q-2859",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Direct legislation by the people through initiative is an exercise of",
+      "choices": {
+        "A": "delegated legislative power.",
+        "B": "original legislative power.",
+        "C": "quasi-legislative power of an administrative agency.",
+        "D": "the veto power of the local chief executive."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The people who legislate exercise original power; Congress and local bodies exercise derivative power, which is subordinate. C and D are unrelated.",
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Nature of initiative",
+        "excerpt": "As it is the citizens themselves who legislate the laws, direct legislation through initiative (along with referendum) is considered as an exercise of original legislative power, as opposed to that of derivative legislative power which has been delegated by the sovereign people to legislative bodies such as the Congress."
+      }
+    },
+    {
+      "id": "q-2860",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "As stated in Marmeto v. COMELEC, the sectoral representatives in a sangguniang panlungsod are",
+      "choices": {
+        "A": "unlimited, as the voters may add sectors by initiative.",
+        "B": "twelve, appointed by the mayor.",
+        "C": "limited to three, from the identified sectors, and elected.",
+        "D": "two, chosen by the liga ng mga barangay."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Code limits them to three from identified sectors, as members chosen by election. The others contradict that.",
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Sectoral representatives",
+        "excerpt": "Under the LGC, local legislative power within the city is to be exercised by the Sangguniang Panlungsod, which shall be comprised of elected district and sectoral representatives. The sectoral representatives, moreover, shall be limited to three members, coming from enumerated/identified sectors."
+      }
+    },
+    {
+      "id": "q-2861",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "What was the outcome of Marmeto's petition?",
+      "choices": {
+        "A": "It was granted and the COMELEC was ordered to hold the initiative.",
+        "B": "It was granted in part and the initiative was limited to the P200 million.",
+        "C": "It was dismissed as moot because the city enacted the ordinance.",
+        "D": "It was dismissed, although the lack-of-funds ground was held wrong."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The COMELEC erred on the funding ground, but the propositions were beyond the sanggunian's power or contrary to law, so it could not be ordered to hold the initiative. A, B and C did not happen.",
+      "caseIds": [
+        "case-0347"
+      ],
+      "source": {
+        "caseTitle": "Marmeto v. COMELEC",
+        "grNumber": "G.R. No. 213953",
+        "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
+        "part": "Result of the case",
+        "excerpt": "In as much as a sanggu,nian does not have the power to create a separate local legislative body and that other propositions in Marmeto's initiative petition clearly contravene the existing laws, the COMELEC did not commit grave abuse of discretion amounting to lack or excess of jurisdiction in dismissing the petition and cannot be ordered to conduct and supervise the procedure for the conduct of initiative elections."
       }
     }
   ]
