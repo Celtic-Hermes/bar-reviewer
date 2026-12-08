@@ -2416,6 +2416,21 @@
       "ruling": "No. There was no actual controversy or constitutional issue properly raised, a bill is not reviewable, petitioners lacked standing, SK membership is not a property right, and the COMELEC did not gravely abuse its discretion. The petition was dismissed.",
       "keyDoctrine": "Membership in the Sangguniang Kabataan is a statutory right that Congress may change, and courts cannot restrain or dictate legislation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/jul2002/gr_152295_2002.html"
+    },
+    {
+      "id": "case-0355",
+      "status": "draft",
+      "name": "Uy v. Contreras",
+      "grNumber": "G.R. Nos. 111416-17",
+      "year": 1994,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "After a scuffle over a subleased space, Atayde and Javier complained to the barangay captain, did not appear at the first confrontation, and before the reset date two informations for slight physical injuries were filed against Uy. The trial court refused to dismiss, citing waiver and looming prescription.",
+      "issue": "Should the criminal cases have been dismissed for failure to undergo barangay conciliation?",
+      "ruling": "Yes. The filing was premature under Sec. 412(a) of the Local Government Code. Prescription was suspended by the barangay complaint, Uy did not waive conciliation, and the complainants could not disavow the lupon they had invoked.",
+      "keyDoctrine": "Barangay conciliation is a pre-condition to filing in court; non-compliance, though not jurisdictional, warrants dismissal when seasonably raised.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html"
     }
   ],
   "questions": [
@@ -34987,6 +35002,208 @@
         "url": "https://lawphil.net/judjuris/juri2002/jul2002/gr_152295_2002.html",
         "part": "Grave abuse of discretion",
         "excerpt": "The presumption remains that the decision of the Comelec to recommend to Congress the postponement of the elections was made in good faith in the regular course of its official duties."
+      }
+    },
+    {
+      "id": "q-2911",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Enumerate the instances when parties to a dispute within the authority of the lupon may go directly to court without barangay conciliation.",
+      "suggestedAnswer": {
+        "answer": "They may go directly to court when (1) the accused is under detention; (2) a person has otherwise been deprived of personal liberty calling for habeas corpus proceedings; (3) the action is coupled with provisional remedies such as preliminary injunction, attachment, delivery of personal property and support pendente lite; and (4) the action may otherwise be barred by the statute of limitations.",
+        "legalBasis": "Sec. 412(b), Local Government Code, quoted in Uy v. Contreras (1994).",
+        "application": "These are exceptions to the rule in Sec. 412(a) that confrontation before the lupon chairman or pangkat comes first.",
+        "conclusion": "List all four. **Bar trap:** nearness to prescription must be measured after counting the suspension of the period under Sec. 410(c).\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties."
+      },
+      "keyPoints": [
+        "Detention",
+        "Habeas corpus situations",
+        "Provisional remedies",
+        "Prescription"
+      ],
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "When parties may go directly to court",
+        "excerpt": "(b) Where parties may go directly to court. — The parties may go directly to court in the following instances: (1) Where the accused is under detention; (2) Where a person has otherwise been deprived of personal liberty calling for habeas corpus proceedings; (3) Where actions are coupled with provisional remedies such as preliminary injunction, attachment, delivery of personal property, and support pendente lite; and (4) Where the action may otherwise be barred by the statute of limitations."
+      }
+    },
+    {
+      "id": "q-2912",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana files a complaint with her punong barangay against Ben for a minor injury inflicted three weeks earlier. Ana does not appear at the first mediation, which is reset. Before the new date, Ana's complaint is filed in court as a criminal case, on the claim that the offense is about to prescribe. Ben promptly moves to dismiss. Should the motion be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The filing is premature.",
+        "legalBasis": "Uy v. Contreras: no case could be validly filed before the reset confrontation; the filing of the barangay complaint automatically suspends prescription for up to sixty days, so the prescription exception had no basis; and one who invoked the lupon's authority is estopped from disavowing it.",
+        "application": "The two-month period was interrupted when Ana went to the barangay, and Ana's own absence cannot justify skipping conciliation.",
+        "conclusion": "Dismiss for non-compliance with Sec. 412(a). **Bar trap:** count the sixty-day suspension before accepting \"about to prescribe\".\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties."
+      },
+      "keyPoints": [
+        "Prematurity",
+        "Prescription suspended up to sixty days",
+        "Estoppel against the complainant"
+      ],
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Filing before the second hearing",
+        "excerpt": "In view of the private respondents' failure to appear at the first scheduled mediation on 28 April 1993 for which the mediation was reset to 26 May 1993, no complaint for slight physical injuries could be validly filed with the MTC of Makati at any time before such date. The filing then of Criminal Cases Nos. 145233 and 145234 with the said court on 11 May 1993 was premature and, pursuant to paragraph (a), Section 412 of the Local Government Code, respondent Judge Contreras should have granted the motion to dismiss the criminal cases. He cannot justify its denial by taking refuge under Section 6 of P.D. No. 1508 (more properly, Section 412(b)(4) of the Local Government Code of 1991) which states that the parties may go directly to court where the action is about to prescribe. This is because, as earlier stated, pursuant to paragraph (c), Section 410 of the Code, the prescriptive period was automatically suspended for a maximum period of sixty days from 23 April 1993 when the private respondents filed their complaints with the lupon of Valenzuela Makati."
+      }
+    },
+    {
+      "id": "q-2913",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A creditor sues a neighbor in the same barangay without going to the lupon. The neighbor files an answer, goes through trial without mentioning it, loses, and on appeal argues that the court never acquired jurisdiction. Is the argument correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Uy v. Contreras, quoting Garces v. Court of Appeals: prior conciliation is not a jurisdictional requirement; failure to comply makes the complaint premature and vulnerable to a motion to dismiss when seasonably raised, and failure to raise it in time operates as a waiver.",
+        "application": "The neighbor kept silent until after losing.",
+        "conclusion": "The objection was waived. **Bar trap:** a condition precedent is not the same as jurisdiction.\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties."
+      },
+      "keyPoints": [
+        "Not jurisdictional",
+        "Prematurity if seasonably raised",
+        "Waiver by silence"
+      ],
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Failure to refer: jurisdiction or prematurity",
+        "excerpt": "Such non-compliance is not, however, jurisdictional. This Court said so in Garces vs. Court of Appeals: In fine, we have held in the past that prior recourse to the conciliation procedure required under P.D. 1508 is not a jurisdictional requirement, non-compliance with which would deprive a court of its jurisdiction either over the subject matter or over the person of the defendant. Where, however, the fact of non-compliance with and non-observance of such procedure has been seasonably raised as an issue before the court first taking cognizance of the complaint, dismissal of the action is proper. … There were, of course, cases where this Court ruled that the failure of the defendant to seasonably invoke non-referral to the appropriate lupon operated as a waiver thereof."
+      }
+    },
+    {
+      "id": "q-2914",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Two employees of the same factory, living in different barangays of one city, quarrel at work. (a) Where should the complaint be brought for amicable settlement? (b) What happens to the prescriptive period once it is filed there?",
+      "suggestedAnswer": {
+        "answer": "(a) In the barangay where the workplace is located. (b) It is interrupted upon filing and resumes upon the complainant's receipt of the certificate of repudiation or certification to file action, but the interruption cannot exceed sixty days.",
+        "legalBasis": "Secs. 409(d) and 410(c), Local Government Code, and the implementing rules, as discussed in Uy v. Contreras.",
+        "application": "The workplace venue controls over the residence rules for disputes arising there.",
+        "conclusion": "Answer both parts. **Bar trap:** the suspension is capped at sixty days however long conciliation lasts.\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties."
+      },
+      "keyPoints": [
+        "Barangay of the workplace",
+        "Interruption on filing",
+        "Sixty-day cap"
+      ],
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Workplace disputes and prescription",
+        "excerpt": "2. As to venue, it provides that disputes arising at the workplace where the contending parties are employed or at the institution where such parties are enrolled for study, shall be brought in the barangay where such workplace or institution is located. … 3. It provides for the suspension of the prescriptive periods of offenses during the pendency of the mediation, conciliation, or arbitration process."
+      }
+    },
+    {
+      "id": "q-2915",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In katarungang pambarangay proceedings, the parties",
+      "choices": {
+        "A": "must appear in person without counsel or representative, except minors and incompetents assisted by next-of-kin who are not lawyers.",
+        "B": "may appear through counsel if the other party agrees.",
+        "C": "may send an attorney-in-fact in all cases.",
+        "D": "must be represented by lawyers when the claim is large."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Sec. 415 requires personal appearance. The Code allows no counsel or representative apart from the stated exception.\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties.",
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Appearance before the lupon",
+        "excerpt": "Sec. 415. Appearance of Parties in Person. — In all katarungang pambarangay proceedings, the parties must appear in person without the assistance of counsel or representative, except for minors and incompetents who may be assisted by their next-of-kin who are not lawyers."
+      }
+    },
+    {
+      "id": "q-2916",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Which dispute is excluded from the authority of the lupon under Sec. 408?",
+      "choices": {
+        "A": "A debt between two residents of the same barangay.",
+        "B": "A boundary quarrel over land within one barangay between its residents.",
+        "C": "A dispute where one party is the government or its instrumentality.",
+        "D": "A quarrel between classmates living in one city."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Disputes where one party is the government are excepted. The others are among residents of the same city or municipality and fall within the lupon's authority.\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties.",
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Dispute outside the lupon",
+        "excerpt": "Sec. 408. Subject Matter for Amicable Settlement; Exception Thereto. — The luppon of each barangay shall have authority to bring together the parties actually residing in the same city or municipality for amicable settlement of all disputes except: (a) Where one party is the government or any subdivision or instrumentality thereof;"
+      }
+    },
+    {
+      "id": "q-2917",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "An objection to the venue of a barangay complaint that is not raised in the mediation proceedings before the punong barangay is",
+      "choices": {
+        "A": "still available at any stage of a later court case.",
+        "B": "deemed waived.",
+        "C": "automatically referred to the Supreme Court.",
+        "D": "a ground to void any settlement."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 409 says objections to venue not raised in the mediation are deemed waived. The others contradict that rule.\n\n**Note:** the case applies the Local Government Code of 1991 and the rules of procedure then in force. Check the current rules on summary and expedited procedure and the current penalties.",
+      "caseIds": [
+        "case-0355"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Contreras",
+        "grNumber": "G.R. Nos. 111416-17",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
+        "part": "Objections to venue",
+        "excerpt": "Objections to venue shall be raised in the mediation proceedings before the punong barangay; otherwise, the same shall be deemed waived."
       }
     }
   ]
