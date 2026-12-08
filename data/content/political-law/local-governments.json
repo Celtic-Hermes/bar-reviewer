@@ -2326,6 +2326,21 @@
       "ruling": "No to both. Section 99 applies to appointments by the education department; Malaya's posting was a reassignment of a presidential appointee. Osea held only a temporary designation and had no appointment, so no vested right.",
       "keyDoctrine": "The consultation requirement with local school boards applies to appointments by the education department, not to reassignments of presidential appointees.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html"
+    },
+    {
+      "id": "case-0349",
+      "status": "draft",
+      "name": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+      "grNumber": "G.R. No. 141386",
+      "year": 2001,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "facts": "The Cebu provincial school board, chaired by the governor, appointed teachers for extension classes and charged their salaries, along with college scholarship grants, to the Special Education Fund. The auditor suspended the disbursements, and the province sought declaratory relief.",
+      "issue": "May teachers' salaries for extension classes and college scholarship grants be charged to the Special Education Fund?",
+      "ruling": "Salaries and personnel-related benefits of teachers appointed for extension classes are chargeable to the fund. College scholarship grants are not, since the Local Government Code omitted them; they may be charged to the General Funds.",
+      "keyDoctrine": "The Special Education Fund may pay teachers appointed by the local school board for extension classes, but not college scholarships.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html"
     }
   ],
   "questions": [
@@ -33697,6 +33712,206 @@
         "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
         "part": "Nature of the movement",
         "excerpt": "On the other hand, a reassignment is merely a movement of an employee from one organizational unit to another in the same department or agency which does not involve a reduction in rank, status or salary and does not require the issuance of an appointment."
+      }
+    },
+    {
+      "id": "q-2869",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "May the salaries of teachers appointed by a local school board to handle extension classes be charged to the Special Education Fund? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Commission on Audit of the Province of Cebu v. Province of Cebu (2001): the legislative deliberations show that the Special Education Fund was meant to answer for such compensation; the parts of R.A. No. 5447 allocating funds for teachers' salaries, not being inconsistent with Secs. 100(c) and 272 of the Local Government Code, remain in force; and by necessary implication, maintaining extension classes includes paying the teachers.",
+        "application": "Extension classes cannot exist without teachers who must be paid.",
+        "conclusion": "The salaries are chargeable to the fund. **Bar trap:** this covers only teachers appointed for extension classes, not every personnel benefit of public school teachers."
+      },
+      "keyPoints": [
+        "Legislative intent",
+        "R.A. No. 5447 salary provisions not repealed",
+        "Necessary implication",
+        "Limited to extension-class teachers"
+      ],
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Teachers' salaries for extension classes",
+        "excerpt": "Even under the doctrine of necessary implication, the allocation of the SEF for the establishment and maintenance of extension classes logically implies the hiring of teachers who should, as a matter of course be compensated for their services. … Thus, it should be made clear that not every kind of personnel-related benefits of public school teachers may be charged to the SEF. The SEF may be expended only for the salaries and personnel-related benefits of teachers appointed by the local school boards in connection with the establishment and maintenance of extension classes."
+      }
+    },
+    {
+      "id": "q-2870",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "A province charges college scholarship grants for poor but deserving students to its Special Education Fund, arguing that the purpose is noble and that an older law allowed it. The auditor disallows the charge. Who is correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "The auditor.",
+        "legalBasis": "Commission on Audit v. Province of Cebu: scholarships were listed in R.A. No. 5447 but omitted from Secs. 100(c) and 272 of the Local Government Code; a thing omitted from an enumeration is held to be omitted intentionally; necessary implication does not apply because scholarships are neither necessary nor indispensable to operating and maintaining public schools.",
+        "application": "The grants may be charged to the province's General Funds instead.",
+        "conclusion": "Not chargeable to the fund. **Bar trap:** the good purpose does not let a court supply what the legislature left out."
+      },
+      "keyPoints": [
+        "Omitted in the Local Government Code",
+        "Casus omissus",
+        "Charge to General Funds"
+      ],
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "College scholarships",
+        "excerpt": "Casus omissus pro omisso habendus est. A person, object, or thing omitted from an enumeration in a statute must be held to have been omitted intentionally. It is not for this Court to supply such grant of scholarship where the legislature has omitted it. … Instead, such scholarship grants may be charged to the General Funds of the province."
+      }
+    },
+    {
+      "id": "q-2871",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "A later code expressly repeals only certain subsections of an older education fund law. Its other provisions are not mentioned and can be applied together with the new code. A treasurer insists the whole older law is gone. Is the treasurer right? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The unrepealed, consistent provisions remain in force.",
+        "legalBasis": "Commission on Audit v. Province of Cebu: the legislature is presumed to know existing laws and repeals specific provisions expressly; failure to mention a statute indicates no intent to repeal it unless there is an irreconcilable inconsistency.",
+        "application": "Only the listed provisions were repealed, and the rest do not conflict with the new code.",
+        "conclusion": "The rest survives. **Bar trap:** implied repeal is not favored; point to an irreconcilable conflict or the old provision stands."
+      },
+      "keyPoints": [
+        "Express repeal of specific provisions",
+        "No implied repeal without irreconcilable inconsistency"
+      ],
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Implied repeal",
+        "excerpt": "The legislature is presumed to know the existing laws, such that whenever it intends to repeal a particular or specific provision of law, it does so expressly. The failure to add a specific repealing clause particularly mentioning the statute to be repealed indicates that the intent was not to repeal any existing law on the matter, unless an irreconcilable inconsistency and repugnancy exists in the terms of the new and the old laws."
+      }
+    },
+    {
+      "id": "q-2872",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "After the auditor issues notices of suspension, a province files declaratory relief to settle whether future expenses of the same kind may be charged to the Special Education Fund. The government says declaratory relief is barred because a breach already occurred. Rule.",
+      "suggestedAnswer": {
+        "answer": "The action may proceed.",
+        "legalBasis": "Commission on Audit v. Province of Cebu, citing Shell v. Municipality of Sipocot: the action prospers despite a breach because the applicability of the law to future transactions remains to be resolved.",
+        "application": "Without a ruling, doubt about the use of the fund would persist for later years.",
+        "conclusion": "Give due course. **Bar trap:** the usual rule is that declaratory relief comes before breach; here the continuing future application was the reason to allow it."
+      },
+      "keyPoints": [
+        "Usual rule: before breach",
+        "Future transactions still unsettled"
+      ],
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Declaratory relief after notices of suspension",
+        "excerpt": "We are not convinced. As held in Shell Company of the Philippines, Ltd. v. Municipality of Sipocot, my breach of the statute subject of the controversy will not affect the case; the action for declaratory relief will prosper because the applicability of the statute in question to future transactions still remains to be resolved."
+      }
+    },
+    {
+      "id": "q-2873",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "Under Section 235 of the Local Government Code, the Special Education Fund comes from",
+      "choices": {
+        "A": "a share of the national internal revenue taxes.",
+        "B": "an additional annual tax of one percent on the assessed value of real property.",
+        "C": "fines collected under local ordinances.",
+        "D": "a surcharge on business permit fees."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It is the additional one percent levy on real property. The other sources are not in Section 235.",
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Source of the fund",
+        "excerpt": "A province or city or a municipality within the Metropolitan Manila Area, may levy and collect an annual tax of one percent (1%) on the assessed value of real property which shall be in addition to the basic real property tax. The proceeds thereof shall exclusively accrue to the Special Education Fund (SEF)."
+      }
+    },
+    {
+      "id": "q-2874",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "In provinces, the proceeds of the additional one percent tax are",
+      "choices": {
+        "A": "kept wholly by the provincial school board.",
+        "B": "released wholly to the education department in Manila.",
+        "C": "divided equally between the provincial and municipal school boards.",
+        "D": "given wholly to the barangay school committees."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Section 272 divides them equally between the provincial and municipal school boards. The others contradict it.",
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Division of proceeds in provinces",
+        "excerpt": "The proceeds from the additional one percent (1%) tax on real properly accruing to the SEF shall be automatically released to the local school boards: Provided, That, in case of provinces, the proceeds shall be divided equally between the provincial and municipal school boards"
+      }
+    },
+    {
+      "id": "q-2875",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "As used in the case, \"extension classes\" are",
+      "choices": {
+        "A": "after-school tutorials for students who failed a subject.",
+        "B": "college courses offered by the province.",
+        "C": "night classes for provincial employees.",
+        "D": "additional classes needed to accommodate all children of school age desiring to enter public schools for basic education."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** That is the meaning the Court gave. The others describe different programs.",
+      "caseIds": [
+        "case-0349"
+      ],
+      "source": {
+        "caseTitle": "Commission on Audit of the Province of Cebu v. Province of Cebu",
+        "grNumber": "G.R. No. 141386",
+        "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
+        "part": "Meaning of extension classes",
+        "excerpt": "Extension classes as referred to mean additional classes needed to accommodate all children of school age desiring to enter in public schools to acquire basic education."
       }
     }
   ]
