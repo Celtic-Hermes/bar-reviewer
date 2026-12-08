@@ -2476,6 +2476,21 @@
       "ruling": "No. The application was an afterthought, and attachment was not available for unliquidated damages. The complaint was dismissed without prejudice.",
       "keyDoctrine": "A provisional remedy sought only to circumvent barangay conciliation does not allow a party to go directly to court.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html"
+    },
+    {
+      "id": "case-0359",
+      "status": "draft",
+      "name": "Vidal v. Escueta",
+      "grNumber": "G.R. No. 156228",
+      "year": 2003,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Escueta and her sub-lessees settled before the Lupon in May 1999 that they would vacate by December 1999. Some stayed on. In May 2000 Escueta, who had meanwhile sold the property, filed a motion for execution directly in the Metropolitan Trial Court.",
+      "issue": "How and when may the barangay settlement be enforced, and may Escueta enforce it?",
+      "ruling": "The six months for execution by the Lupon run from when the obligation becomes due, so the motion in court was the wrong remedy; but to avoid an idle remand the Court resolved the dispute, held Escueta a real party in interest and ordered the occupants to vacate.",
+      "keyDoctrine": "The six-month period to execute a barangay settlement through the Lupon is counted from the date the obligation becomes due and demandable if later than the settlement.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html"
     }
   ],
   "questions": [
@@ -35849,6 +35864,207 @@
         "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
         "part": "What the complaint was silent about",
         "excerpt": "It is not surprising then that the Complaint is silent regarding compliance with the mandatory requirement, nor does it allege that the dispute falls within the excepted cases."
+      }
+    },
+    {
+      "id": "q-2939",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "How may an amicable settlement reached before the Lupon be enforced? Distinguish the two modes.",
+      "suggestedAnswer": {
+        "answer": "(a) By execution through the Punong Barangay, which is quasi-judicial and summary, on mere motion; and (b) by an action in regular form in the proper city or municipal court, which is judicial and has the settlement itself as the cause of action.",
+        "legalBasis": "Sec. 417, Local Government Code, as explained in Vidal v. Escueta (2003).",
+        "application": "The first is available within the six-month period; the second after it lapses.",
+        "conclusion": "Name both, the forum and the nature of each. **Bar trap:** a motion for execution filed in court within the six months is the wrong remedy.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure."
+      },
+      "keyPoints": [
+        "Execution by the Lupon on motion",
+        "Action in the city or municipal court",
+        "Six-month line"
+      ],
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Two ways to enforce a settlement",
+        "excerpt": "Section 417 of the Local Government Code provides a mechanism for the enforcement of a settlement of the parties before the Lupon. It provides for a two-tiered mode of enforcement of an amicable settlement executed by the parties before the Lupon, namely, (a) by execution of the Punong Barangay which is quasi­-judicial and summary in nature on mere motion of the party/parties entitled thereto; and (b) by an action in regular form, which remedy is judicial."
+      }
+    },
+    {
+      "id": "q-2940",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A barangay settlement signed in January obliges Ben to vacate Ana's house on September 30. Ben stays. Ana asks the Punong Barangay in October to execute the settlement. Ben says the six months from signing expired in July. Is Ben correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Vidal v. Escueta: if the obligation is due and demandable on the date of the settlement, the six months are counted from that date; otherwise they are counted from the date the obligation becomes due and demandable.",
+        "application": "Ana could not have enforced anything before September 30, so the period starts then.",
+        "conclusion": "The Punong Barangay may still execute. **Bar trap:** the literal words \"from the date of the settlement\" are not applied when the duty is not yet due.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure."
+      },
+      "keyPoints": [
+        "Count from demandability",
+        "Purpose of Sec. 417",
+        "Literal reading would be unjust"
+      ],
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Obligation falling due later",
+        "excerpt": "In light of the foregoing considerations, the time line in Section 417 should be construed to mean that if the obligation in the settlement to be enforced is due and demandable on the date of the settlement, the six-month period should be counted from the date of the settlement; otherwise, if the obligation to be enforced is due and demandable on a date other than the date of the settlement, the six-month period should be counted from the date the obligation becomes due and demandable."
+      }
+    },
+    {
+      "id": "q-2941",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Tenants sign a barangay settlement that waives rent and gives them months to leave. They do not repudiate it, enjoy the free stay and ask for extensions. When execution is sought, they claim for the first time that they were deceived. Will the claim prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Vidal v. Escueta: parties who failed to repudiate the settlement within the period and who benefited from it are estopped from assailing it for deceit and fraud. An unrepudiated settlement has the force of a final judgment after ten days (Sec. 416).",
+        "application": "The tenants had both the time to repudiate and the benefits of the bargain.",
+        "conclusion": "They are estopped. **Bar trap:** the remedy of repudiation has its own short period.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure."
+      },
+      "keyPoints": [
+        "No timely repudiation",
+        "Benefits accepted",
+        "Estoppel"
+      ],
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Attacking the settlement after benefiting from it",
+        "excerpt": "The petitioners are estopped from assailing the amicable settlement on the ground of deceit and fraud. First. The petitioners failed to repudiate the settlement within the period therefor. Second. The petitioners were benefited by the amicable settlement. They were allowed to remain in the property without any rentals therefor until December 1998. They were even granted extensions to continue in possession of the property. It was only when the respondent filed the motion for execution that the petitioners alleged for the first time that the respondents deceived them into executing the amicable settlement."
+      }
+    },
+    {
+      "id": "q-2942",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana signs a barangay settlement requiring the occupants of a house to leave. She then sells the house, but part of the price is payable only when the occupants are out. May Ana still enforce the settlement? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Vidal v. Escueta: in an action upon a contract the real parties in interest are the parties to it; the seller who signed the settlement and stands to be paid only when the occupants leave has a material interest.",
+        "application": "Ana is both a party to the settlement and affected by its enforcement.",
+        "conclusion": "She is the real party in interest. **Bar trap:** loss of title does not by itself end the interest of a party to the settlement.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure."
+      },
+      "keyPoints": [
+        "Party to the settlement",
+        "Material interest",
+        "Balance of price depends on vacating"
+      ],
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "A seller who has transferred title",
+        "excerpt": "Since a contract may be violated only by the parties thereto as against each other, in an action upon that contract, the real parties-in-interest, either as plaintiff or as defendant, must be parties to the said contract. The action must be brought by the person who, by substantive law, possesses the right sought to be enforced. In this case, the respondent was the party in the amicable settlement. She is the real party-in-interest to enforce the terms of the settlement because unless the petitioners vacate the property, the respondent and the other vendors should not be paid the balance of P1,000,000.00 of the purchase price of the property under the Deed of Conditional Sale."
+      }
+    },
+    {
+      "id": "q-2943",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A barangay amicable settlement that is not repudiated or challenged has the force and effect of a final court judgment",
+      "choices": {
+        "A": "upon signing.",
+        "B": "after six months.",
+        "C": "upon the expiration of ten days from its date.",
+        "D": "only after a judge approves it."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Sec. 416 gives it that effect after ten days. Six months is the period for execution by the Lupon.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure.",
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Force of an unrepudiated settlement",
+        "excerpt": "We agree with the contention of the petitioners that under Section 416 of the LGC, the amicable settlement executed by the parties before the Lupon on the arbitration award has the force and effect of a final judgment of a court upon the expiration of ten (10) days from the date thereof, unless the settlement is repudiated within the period therefor, where the consent is vitiated by force, violence or intimidation, or a petition to nullify the award is filed before the proper city or municipal court."
+      }
+    },
+    {
+      "id": "q-2944",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "After the period for execution by the Lupon has lapsed, an action to enforce the settlement is filed in",
+      "choices": {
+        "A": "the proper city or municipal court, whatever the nature of the original complaint.",
+        "B": "the Regional Trial Court if real property is involved.",
+        "C": "the Court of Appeals.",
+        "D": "the sanggunian of the city."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Sec. 417 names the city or municipal court regardless of the nature of the complaint before the Lupon.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure.",
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Where to sue on the settlement",
+        "excerpt": "By express provision of Section 417 of the LGC, an action for the enforcement of the settlement should be instituted in the proper municipal or city court. This is regardless of the nature of the complaint before the Lupon, and the relief prayed for therein."
+      }
+    },
+    {
+      "id": "q-2945",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "At the hearing on execution before the Punong Barangay, the matter to be determined is",
+      "choices": {
+        "A": "who owns the property.",
+        "B": "whether the settlement was a good bargain.",
+        "C": "the damages for the entire dispute.",
+        "D": "solely the fact of non-compliance with the settlement."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Punong Barangay determines non-compliance and gives the defaulting party another chance to comply voluntarily.\n\n**Note:** the case discusses procedural rules and fee exemptions as they stood in 2003. Check the current rules of procedure.",
+      "caseIds": [
+        "case-0359"
+      ],
+      "source": {
+        "caseTitle": "Vidal v. Escueta",
+        "grNumber": "G.R. No. 156228",
+        "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
+        "part": "Role of the Punong Barangay in execution",
+        "excerpt": "The Punong Barangay is called upon during the hearing to determine solely the fact of non-compliance of the terms of the settlement and to give the defaulting party another chance at voluntarily complying with his obligation under the settlement."
       }
     }
   ]
