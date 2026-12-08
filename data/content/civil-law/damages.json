@@ -916,6 +916,21 @@
       "ruling": "The dismissal was illegal: no deliberate falsification was proved, the practice was tolerated, and there was no opportunity to be heard. Separation pay, backwages and attorney's fees stayed, but moral and exemplary damages were deleted because there was no bad faith, fraud, oppression or wanton conduct.",
       "keyDoctrine": "In illegal dismissal, moral and exemplary damages need more than illegality: bad faith, fraud or oppression for moral damages, and wanton, oppressive or malevolent conduct for exemplary damages.",
       "sourceUrl": "https://www.digest.ph/decisions/permex-vs-nlrc"
+    },
+    {
+      "id": "case-0384",
+      "status": "draft",
+      "name": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+      "grNumber": "G.R. No. 226286",
+      "year": 2023,
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "facts": "Almendral, a former PHILPHOS sales officer, set up MBC with Trijo and imported gypsum that competed with PHILPHOS. PHILPHOS told government agencies the shipment was hazardous and later filed a complaint that led to a criminal case for unfair competition. The gypsum was found not hazardous, Almendral and Trijo were acquitted, and MBC lost its sale. The trial court and the Court of Appeals dismissed their suit for damages.",
+      "issue": "Whether the respondents are liable for damages for malicious prosecution.",
+      "ruling": "Yes. All the elements were present: the complaints had no basis and were meant to destroy a competitor. The Court awarded temperate, moral and exemplary damages and attorney's fees, and held the respondents solidarily liable as joint tort-feasors. This is a Notice resolution.",
+      "keyDoctrine": "Mere resort to the authorities is not malicious prosecution, but a systematic use of baseless complaints to destroy a competitor is actionable, and those who take part or acquiesce are solidarily liable.",
+      "sourceUrl": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp"
     }
   ],
   "questions": [
@@ -19119,6 +19134,214 @@
         "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
         "part": "Ruling, requisites of a valid dismissal and the tolerated practice",
         "excerpt": "Moreover, as early as Tide Water Associated Oil Co. v. Victory Employees and Laborers' Association, 85 Phil. 166 (1949), we ruled that, where a violation of company policy or breach of company rules and regulations was found to have been tolerated by management, then the same could not serve as a basis for termination."
+      }
+    },
+    {
+      "id": "q-3114",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "What must a plaintiff prove to recover damages for malicious prosecution? Is the action limited to unfounded criminal cases?",
+      "suggestedAnswer": {
+        "answer": "Four elements: (1) the prosecution occurred, and the defendant was the prosecutor or instigated it; (2) the criminal action finally ended with an acquittal; (3) the prosecutor acted without probable cause; and (4) the prosecution was impelled by legal malice. It is not limited to criminal cases.",
+        "legalBasis": "MBC Trade v. PHILPHOS, quoting Magbanua v. Junsay; Articles 19, 20, 21, 2217 and 2219(8) of the Civil Code are among the statutory bases.",
+        "application": "The Court said the term has been expanded to unfounded civil suits and other legal proceedings instituted maliciously, and it counted administrative investigations instigated by the respondents.",
+        "conclusion": "All four must concur. **Bar trap:** treating an acquittal alone, or the mere filing of a complaint, as enough."
+      },
+      "keyPoints": [
+        "Defendant prosecuted or instigated",
+        "Ended in acquittal",
+        "No probable cause",
+        "Legal malice",
+        "Covers other legal proceedings too"
+      ],
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, elements of malicious prosecution",
+        "excerpt": "Therefore, for a malicious prosecution suit to prosper, the plaintiff must prove the following: (1) the prosecution did occur, and the defendant was himself the prosecutor or that he instigated its commencement; (2) the criminal action finally ended with an Acquittal; (3) in bringing the action, the prosecutor acted without probable cause; and (4) the prosecution was impelled by legal malice — an improper or a sinister motive. The gravamen of malicious prosecution is not the filing of a Complaint based on the wrong provision of law, but the deliberate initiation of an action with the knowledge that the charges were false and groundless."
+      }
+    },
+    {
+      "id": "q-3115",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "Rico's bakery supplies finds that a former employee, Lani, now sells cheaper imported flour to Rico's customers. Knowing it has no basis, Rico writes several agencies that Lani's flour is toxic, then files a baseless criminal complaint. The flour is cleared, Lani is acquitted, and her buyer has cancelled the order. Rico says he only exercised the right to complain. Is Rico liable?",
+      "suggestedAnswer": {
+        "answer": "Yes, on these facts Rico is liable for damages.",
+        "legalBasis": "The mere submission of a complaint to the authorities does not make one liable, but a right that is abused to prejudice another is no longer a right (Arts. 19, 20 and 21). Art. 28 gives a right of action for unfair competition through deceit, machination or other unjust, oppressive or highhanded methods.",
+        "application": "Rico did not merely submit a grievance: knowing the charges had no basis, Rico used them to drive out a competitor, and Lani was cleared and lost the sale.",
+        "conclusion": "Rico is liable. **Bar trap:** stopping at the rule that filing a complaint is not by itself malicious; the totality of the conduct decides."
+      },
+      "keyPoints": [
+        "Mere filing is not enough",
+        "Totality showing a plan to defeat a competitor",
+        "Arts. 19, 20, 21",
+        "Art. 28 unfair competition",
+        "Clearance and acquittal"
+      ],
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, unfair competition and the kinds of damages awarded",
+        "excerpt": "We agree with the CA that evident bad faith and malice cannot be deduced from the \"mere submission\" of the letters to the different government agencies. However, respondents did not \"merely\" submit letters. Rather, the totality of the foregoing circumstances demonstrated a systematic attempt by respondents to ensure that petitioners' venture as PHILPHOS' business competitor fails. … Art. 28. Unfair Competition in agricultural, commercial or industrial enterprises or in labor through the use of force, intimidation, deceit, machination or any other unjust, oppressive or highhanded method shall give rise to a right of action by the person who thereby suffers damage."
+      }
+    },
+    {
+      "id": "q-3116",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "A small trader proves that a rival's malicious complaints cost it customers and goodwill, but it cannot prove the exact amount lost. What damages for the loss itself may the court award, and may moral and exemplary damages also be given?",
+      "suggestedAnswer": {
+        "answer": "Temperate damages may be awarded for the loss. Moral damages and exemplary damages may also be awarded on the proper basis.",
+        "legalBasis": "Art. 2224 allows temperate damages when some pecuniary loss was suffered but its amount cannot, from the nature of the case, be proved with certainty. Moral damages may be recovered for acts under Articles 21 and 28 (Art. 2219(10)). Exemplary damages are given by way of example or correction for the public good (Art. 2229).",
+        "application": "Loss of goodwill and of customers who shifted to competitors is a recognized subject of temperate damages.",
+        "conclusion": "Award temperate damages, with moral and exemplary damages where the oppressive conduct is shown. **Bar trap:** denying all recovery for the business loss because actual damages were not proved to the peso."
+      },
+      "keyPoints": [
+        "Art. 2224 temperate damages",
+        "Goodwill and lost customers",
+        "Art. 2219(10) moral damages",
+        "Art. 2229 exemplary damages"
+      ],
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, unfair competition and the kinds of damages awarded",
+        "excerpt": "Compensatory damages may be awarded in the concept of Temperate damages for injury to business reputation or business standing, loss of goodwill, and loss of customers who shifted their patronage to competitors. … With regard to Moral damages, x x x [this] finds legal basis under Article 2219 (10) of the Civil Code, which states that Moral damages may be recovered in acts and actions referred to in Articles 21 and 28. x x x Exemplary damages are awarded under Article 2229 of the Civil Code by way of example or correction for the public good."
+      }
+    },
+    {
+      "id": "q-3117",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "A corporation files malicious complaints against Dan. Its officers knew of them, never objected, and the corporation stood to benefit. One officer says her part was small and asks to pay only a proportionate share. Rule on her argument.",
+      "suggestedAnswer": {
+        "answer": "Her argument fails. On these facts she is solidarily liable for the whole.",
+        "legalBasis": "A director or officer may be personally liable if guilty of bad faith or gross negligence in directing corporate affairs. Joint tort-feasors include those who approve of a tort done for their benefit; they are solidarily liable (Art. 2194) and are not liable pro rata.",
+        "application": "In MBC, officers who knew of the complaints and at least acquiesced in them were treated as joint tort-feasors.",
+        "conclusion": "She may be made to pay the whole amount, without prejudice to apportionment among the wrongdoers themselves. **Bar trap:** limiting liability to the corporation, or splitting it according to degree of participation."
+      },
+      "keyPoints": [
+        "Bad faith or gross negligence pierces to officers",
+        "Acquiescence with knowledge",
+        "Art. 2194 solidary liability",
+        "No pro rata shares",
+        "Small participation is no excuse"
+      ],
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, liability of directors and officers as joint tort-feasors",
+        "excerpt": "Generally, it should only be the Corporation that could properly be held liable. However, circumstances may warrant the inclusion of the personal liability of a corporate director, trustee, or officer, if the said individual is found guilty of bad faith or gross Negligence in directing corporate affairs. … Joint tort-feasors are each liable as principals, to the same extent and in the same manner as if they had performed the wrongful act themselves. It is likewise not an excuse for any of the joint tort-feasors that individual participation in the tort was insignificant as compared to that of the other. To stress, joint tort-feasors are not liable pro rata. The damages cannot be apportioned among them, except by themselves. They cannot insist upon an apportionment, for the purpose of each paying an aliquot part. They are jointly and severally liable for the whole amount."
+      }
+    },
+    {
+      "id": "q-3118",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "The gravamen of malicious prosecution is:",
+      "choices": {
+        "A": "The filing of a complaint under the wrong provision of law",
+        "B": "Losing a case that one has filed",
+        "C": "Deliberately starting an action knowing the charges are false and groundless",
+        "D": "Submitting any matter to the authorities"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court so stated. A is expressly rejected; B and D would punish honest resort to legal processes.",
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, elements of malicious prosecution",
+        "excerpt": "The gravamen of malicious prosecution is not the filing of a Complaint based on the wrong provision of law, but the deliberate initiation of an action with the knowledge that the charges were false and groundless."
+      }
+    },
+    {
+      "id": "q-3119",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "Which amounts did the Court award in MBC Trade v. PHILPHOS besides attorney's fees?",
+      "choices": {
+        "A": "Actual damages of P32,580,288.00 only",
+        "B": "Temperate P5,000,000.00, moral P3,000,000.00 and exemplary P1,000,000.00",
+        "C": "Nominal damages of P1,000,000.00 only",
+        "D": "Moral and exemplary damages but no damages for pecuniary loss"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Attorney's fees of 25% of the total award and 6% interest from finality were also ordered. A was only what the complaint claimed; C and D are wrong.",
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, unfair competition and the kinds of damages awarded",
+        "excerpt": "1. P5,000,000.00 by way of Temperate damages; 2. P3,000,000.00 by way of Moral damages; 3. P1,000,000.00 by way of Exemplary damages"
+      }
+    },
+    {
+      "id": "q-3120",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "Under Article 2194 of the Civil Code as applied in this case, joint tort-feasors are:",
+      "choices": {
+        "A": "Liable only in proportion to their participation",
+        "B": "Subsidiarily liable after the corporation",
+        "C": "Not liable if they did not sign the complaint",
+        "D": "Solidarily liable for the resulting damage"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** They are each liable as principals for the whole. A and B contradict solidary liability; C ignores that approval or acquiescence can be enough.",
+      "caseIds": [
+        "case-0384"
+      ],
+      "source": {
+        "caseTitle": "MBC Trade and Transport, Inc. v. Philippine Phosphate Fertilizer Corporation",
+        "grNumber": "G.R. No. 226286",
+        "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
+        "part": "Ruling, liability of directors and officers as joint tort-feasors",
+        "excerpt": "Under Article 2194 of the Civil Code, joint tort-feasors are solidarily liable for the resulting damage."
       }
     }
   ]
