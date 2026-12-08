@@ -2536,6 +2536,21 @@
       "ruling": "No writ may issue because the object cannot be identified with certainty, but the settlement is a valid contract whose defect may be corrected by reformation. The petition was denied without prejudice to such an action.",
       "keyDoctrine": "A barangay settlement is a contract; an insufficient description calls for reformation, and execution may be withheld despite finality.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html"
+    },
+    {
+      "id": "case-0363",
+      "status": "draft",
+      "name": "Zamora v. Heirs of Izquierdo",
+      "grNumber": "G.R. No. 146195",
+      "year": 2004,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Lessees complained to the barangay about a water line consent; nine confrontations also covered the lease and rent. No settlement was reached, no Pangkat was formed, and the heirs of the lessor filed unlawful detainer with a certification titled for the water issue.",
+      "issue": "Was there compliance with barangay conciliation despite the absence of a Pangkat and the title of the certification?",
+      "ruling": "Yes. Conciliation before the Lupon Chairman sufficed, there was substantial compliance, and the motion to dismiss lacked merit.",
+      "keyDoctrine": "Confrontation before the Lupon Chairman satisfies Sec. 412(a); substantial compliance may suffice even without a Pangkat.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html"
     }
   ],
   "questions": [
@@ -36711,6 +36726,207 @@
         "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
         "part": "What reformation does",
         "excerpt": "In granting reformation, the remedy in equity is not making a new contract for the parties, but establishing and perpetuating the real contract between the parties which, under the technical rules of law, could not be enforced but for such reformation."
+      }
+    },
+    {
+      "id": "q-2967",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "What is the primordial objective of the katarungang pambarangay law, and how does the Local Government Code attain it?",
+      "suggestedAnswer": {
+        "answer": "To reduce court litigation and prevent the deterioration of the quality of justice from indiscriminate filing of cases. Sec. 412(a) requires conciliation before the Lupon Chairman or the Pangkat as a precondition to filing in court.",
+        "legalBasis": "Zamora v. Heirs of Izquierdo (2004).",
+        "application": "A confrontation and a certification of failure of settlement come first.",
+        "conclusion": "Give the objective and the mechanism. **Bar trap:** the confrontation may be before the Lupon Chairman or the Pangkat.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Reduce litigation",
+        "Quality of justice",
+        "Precondition under Sec. 412(a)"
+      ],
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "Objective of barangay conciliation",
+        "excerpt": "The primordial objective of Presidential Decree No. 1508 (the Katarungang Pambarangay Law), now included under R.A. No. 7160 (the Local Government Code of 1991), is to reduce the number of court litigations and prevent the deterioration of the quality of justice which has been brought about by the indiscriminate filing of cases in the courts. To attain this objective, Section 412(a) of R.A. No. 7160 requires the parties to undergo a conciliation process before the Lupon Chairman or the Pangkat as a precondition to filing a complaint in court"
+      }
+    },
+    {
+      "id": "q-2968",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana and Ben meet nine times before the punong barangay without settling. No Pangkat is formed, and a certification to file action is issued. Ben moves to dismiss Ana's ejectment case for that reason. Decide.",
+      "suggestedAnswer": {
+        "answer": "Deny the motion.",
+        "legalBasis": "Zamora v. Heirs of Izquierdo: Sec. 412(a) allows conciliation before the Lupon Chairman or the Pangkat; Sec. 410(b) is read together with it and the circumstances, and there was substantial compliance.",
+        "application": "Nine meetings show that conciliation was seriously attempted.",
+        "conclusion": "The case may proceed. **Bar trap:** the missing Pangkat is not automatically fatal; look at what actually happened.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Lupon Chairman conciliation suffices",
+        "Substantial compliance",
+        "Read Secs. 410(b) and 412(a) together"
+      ],
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "No Pangkat constituted",
+        "excerpt": "We cannot sustain petitioners' contention that the Lupon conciliation alone, without the proceeding before the Pangkat ng Tagapagkasundo, contravenes the law on Katarungang Pambarangay. Section 412(a) of R.A. No. 7160, quoted earlier, clearly provides that, as a precondition to filing a complaint in court, the parties shall go through the conciliation process either before the Lupon Chairman (as what happened in the present case), or the Pangkat."
+      }
+    },
+    {
+      "id": "q-2969",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A tenant complains to the barangay about a landlord's refusal to consent to a water line. Over several meetings the parties also discuss the rent and the lease terms. The certification to file action bears only the title of the water complaint. May the landlord rely on it for an ejectment suit? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Zamora v. Heirs of Izquierdo: the title of the certification does not prevail over the issues actually discussed; requiring another confrontation would serve no useful purpose where no new issues would be raised.",
+        "application": "The lease dispute was in fact conciliated.",
+        "conclusion": "The certification suffices. **Bar trap:** also note that it did not matter that the tenant, not the landlord, started the barangay case.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Substance over title",
+        "Lease issues discussed",
+        "No need to repeat conciliation"
+      ],
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "A certification titled for another issue",
+        "excerpt": "Contrary to petitioners' contention, the complaint does not only allege, as a cause of action, the refusal of respondents' attorney-in-fact to give her consent to the installation of water facilities in the premises, but also petitioners' violation of the terms of the lease, specifically their use of a portion therein for their photocopying business and their failure to pay the increased rental."
+      }
+    },
+    {
+      "id": "q-2970",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In a case governed by the 1991 Revised Rule on Summary Procedure, on what grounds was a motion to dismiss the complaint allowed?",
+      "suggestedAnswer": {
+        "answer": "Only lack of jurisdiction over the subject matter, or failure to refer the matter to the Lupon for conciliation before filing.",
+        "legalBasis": "Secs. 18 and 19(a) of the 1991 Revised Rule on Summary Procedure, as discussed in Zamora v. Heirs of Izquierdo.",
+        "application": "A case dismissed for non-referral is dismissed without prejudice and may be revived after compliance.",
+        "conclusion": "Name both grounds. **Bar trap:** other grounds belong in the answer under that Rule.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Lack of jurisdiction over subject matter",
+        "Non-referral to the Lupon",
+        "Dismissal without prejudice"
+      ],
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "Motion to dismiss in summary procedure",
+        "excerpt": "Section 19(a) permits the filing of such pleading only when the ground for dismissal of the complaint is anchored on lack of jurisdiction over the subject matter, or failure by the complainant to refer the subject matter of his/her complaint \"to the Lupon for conciliation\" prior to its filing with the court."
+      }
+    },
+    {
+      "id": "q-2971",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Sec. 410(b), the lupon chairman who fails in mediation shall set a date for the constitution of the pangkat after",
+      "choices": {
+        "A": "five days from filing.",
+        "B": "sixty days from filing.",
+        "C": "fifteen days from the first meeting of the parties.",
+        "D": "one year from the dispute."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Code gives fifteen days from the first meeting.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "Mediation period",
+        "excerpt": "Upon receipt of the complaint, the lupon chairman shall, within the next working day, summon the respondent(s), with notice to the complainant(s) for them and their witnesses to appear before him for a mediation of their conflicting interests. If he fails in his mediation effort within fifteen (15) days from the first meeting of the parties before him, he shall forthwith set a date for the constitution of the pangkat in accordance with the provisions of this Chapter."
+      }
+    },
+    {
+      "id": "q-2972",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Zamora, conciliation without a Pangkat was treated as",
+      "choices": {
+        "A": "a jurisdictional defect.",
+        "B": "substantial compliance with the law.",
+        "C": "a waiver by the plaintiff of the claim.",
+        "D": "a ground to void the lease."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The law did not require strict adherence on those facts.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "Substantial compliance",
+        "excerpt": "It is thus manifest that there was substantial compliance with the law which does not require strict adherence thereto."
+      }
+    },
+    {
+      "id": "q-2973",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Sec. 18 of the 1991 Revised Rule on Summary Procedure, a case requiring referral where there is no showing of compliance is",
+      "choices": {
+        "A": "dismissed without prejudice and may be revived after compliance.",
+        "B": "dismissed with prejudice.",
+        "C": "decided on the merits first.",
+        "D": "transferred to the Regional Trial Court."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Rule provides for dismissal without prejudice.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0363"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Heirs of Izquierdo",
+        "grNumber": "G.R. No. 146195",
+        "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
+        "part": "Dismissal for non-referral",
+        "excerpt": "Cases requiring referral to the Lupon for conciliation under the provisions of Presidential Decree No. 1508 where there is no showing of compliance with such requirement, shall be dismissed without prejudice, and may be revived only after such requirement shall have been complied with."
       }
     }
   ]
