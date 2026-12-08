@@ -2146,6 +2146,21 @@
       "ruling": "No. A majority of all members elected and qualified is needed, and a member on leave is still counted. The member's being abroad was not proven. Acts without a quorum are void. Resolution 05 also lacked enough votes; Resolution 07 relied on a vote cast by the acting presiding officer, who may vote only to break a tie, and it needed eight votes, a majority of all members, because it authorized a contract creating liability.",
       "keyDoctrine": "The quorum of a sanggunian is a majority of all members elected and qualified, including those on leave. A temporary presiding officer votes only to break a tie. Authorizing a contract that creates liability needs a majority of all members.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html"
+    },
+    {
+      "id": "case-0337",
+      "status": "draft",
+      "name": "La Carlota City v. Rojo",
+      "grNumber": "G.R. No. 181367",
+      "year": 2012,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "facts": "Rex Rojo, a member of the Sangguniang Panlungsod of La Carlota City, presented his irrevocable resignation at a March 17, 2004 session where the vice-mayor and six members were present. The next day the vice-mayor appointed him sanggunian secretary. The new city officials argued that without counting the vice-mayor there was no quorum, so Rojo was still a councilor when appointed.",
+      "issue": "Is the vice-mayor, as presiding officer, counted for quorum, and was the appointment valid?",
+      "ruling": "Yes to both. The sangguniang panlungsod had thirteen members including the vice-mayor, so seven made a quorum, and the resignation was accepted. The appointment was made before the election ban, Rojo was qualified, and the requirements were substantially complied with.",
+      "keyDoctrine": "The vice-mayor, as presiding officer, is a member of the sanggunian and is counted in determining a quorum.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html"
     }
   ],
   "questions": [
@@ -31101,6 +31116,207 @@
         "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
         "part": "Effect of lack of quorum",
         "excerpt": "Board Member Sotto is then deemed not resigned because there was no quorum when her letter of irrevocable resignation was noted by the Sanggunian. For the same reason, Resolution Nos. 05 and 07 are of no legal effect."
+      }
+    },
+    {
+      "id": "q-2785",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Is a city vice-mayor, as presiding officer, counted in determining whether the sangguniang panlungsod has a quorum? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The vice-mayor is a member of the sanggunian and is counted both in the total membership and among those present.",
+        "legalBasis": "La Carlota City v. Rojo (2012). Under Section 457 of the Local Government Code the sangguniang panlungsod is composed of the city vice-mayor as presiding officer and the other officials listed, as members; under Section 49 the presiding officer votes to break a tie. Section 53 requires a majority of all members elected and qualified.",
+        "application": "A body \"composed of\" the vice-mayor and the others includes the vice-mayor. It would be absurd if the officer who casts the tie-breaking vote were not considered a member.",
+        "conclusion": "The vice-mayor is counted. **Bar trap:** \"votes only to break a tie\" limits when the presiding officer votes. It does not remove the officer from the membership."
+      },
+      "keyPoints": [
+        "Section 457: composed of the vice-mayor and others as members",
+        "The tie-breaking vote shows membership",
+        "Counted in determining quorum"
+      ],
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Vice-mayor as a member for quorum purposes",
+        "excerpt": "RA 7160 clearly states that the Sangguniang Panlungsod \"shall be composed of the city vice-mayor as presiding officer, the regular sanggunian members, the president of the city chapter of the liga ng mga barangay, the president of the panlungsod na pederasyon ng mga sangguniang kabataan, and the sectoral representatives, as members.\" Black’s Law Dictionary defines \"composed of\" as \"formed of\" or \"consisting of.\" As the presiding officer, the vice-mayor can vote only to break a tie. In effect, the presiding officer votes when it matters the most, that is, to break a deadlock in the votes. Clearly, the vice-mayor, as presiding officer, is a \"member\" of the Sangguniang Panlungsod considering that he is mandated under Section 49 of RA 7160 to vote to break a tie. To construe otherwise would create an anomalous and absurd situation where the presiding officer who votes to break a tie during a Sanggunian session is not considered a \"member\" of the Sanggunian."
+      }
+    },
+    {
+      "id": "q-2786",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "The sangguniang panlungsod of a city is composed of the vice-mayor, ten regular members and two ex officio members. At a regular open session, the vice-mayor and six members are present, and member Carlo presents his irrevocable resignation, which is entered in the records. The next day Carlo is appointed to a city position. An opponent argues that without the vice-mayor there was no quorum, so Carlo was still a councilor when appointed. Rule on the argument.",
+      "suggestedAnswer": {
+        "answer": "The argument fails. There was a quorum, and Carlo had ceased to be a councilor when appointed.",
+        "legalBasis": "La Carlota City v. Rojo: the total membership includes the presiding officer; at least seven of thirteen make a quorum. Under Section 82(d) of the Local Government Code, an irrevocable resignation of a sanggunian member is deemed accepted upon presentation before an open session and entry in its records (subject to the provision's exceptions).",
+        "application": "Seven of the thirteen were present, counting the vice-mayor. The resignation was presented in open session and entered in the records, so it was accepted that day, before the appointment.",
+        "conclusion": "Carlo's resignation was effective when he was appointed. **Bar trap:** counting 6 present out of 12 by leaving out the presiding officer is the error. Count the officer on both sides: 7 out of 13."
+      },
+      "keyPoints": [
+        "Seven of thirteen is a quorum",
+        "The presiding officer is included",
+        "Irrevocable resignation deemed accepted on presentation in open session"
+      ],
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Quorum computation; irrevocable resignation",
+        "excerpt": "In the same manner, a quorum of the Sangguniang Panlungsod should be computed based on the total composition of the Sangguniang Panlungsod. In this case, the Sangguniang Panlungsod of La Carlota City, Negros Occidental is composed of the presiding officer, ten (10) regular members, and two (2) ex-officio members, or a total of thirteen (13) members. A majority of the 13 \"members\" of the Sangguniang Panlungsod, or at least seven (7) members, is needed to constitute a quorum to transact official business. Since seven (7) members (including the presiding officer) were present on the 17 March 2004 regular session of the Sangguniang Panlungsod, clearly there was a quorum such that the irrevocable resignation of respondent was validly accepted."
+      }
+    },
+    {
+      "id": "q-2787",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A municipal mayor insists on being counted in determining the quorum of the sangguniang bayan, saying mayors have always been part of their councils. The sanggunian counts only the vice-mayor and the members listed in the Local Government Code. Who is correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "The sanggunian is correct. Under the Local Government Code of 1991 the mayor is no longer a member of the sangguniang bayan; the vice-mayor is.",
+        "legalBasis": "La Carlota City v. Rojo, relying on the deliberations on the Local Government Code: governors and mayors, who were previously presiding officers of their sanggunians, are no longer such, and so ceased to be members; the vice-governor and vice-mayors, as presiding officers, are members. The Code determines the functions of local officials (Art. X, Sec. 3 of the Constitution).",
+        "application": "The mayor's claim rests on the former set-up. The present law places the vice-mayor in the chair and in the membership.",
+        "conclusion": "The mayor is not counted. **Bar trap:** old rules and old cases decided before the 1991 Code do not control who belongs to the sanggunian now."
+      },
+      "keyPoints": [
+        "The Local Government Code determines membership",
+        "Local chief executives ceased to be members",
+        "Vice-governor and vice-mayors are members"
+      ],
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Local chief executive no longer a member of the sanggunian",
+        "excerpt": "During the deliberations, Senator Pimentel, the principal author of the the Local Government Code of 1991, clearly agrees with Senator Gonzales that the provincial governor, the city mayor, and the municipal mayor who were previously the presiding officers of their respective sanggunian are no longer the presiding officers under the proposed Local Government Code, and thus, they ceased to be members of their respective sanggunian. In the same manner that under the Local Government Code of 1991, the vice-governor, the city vice-mayor, and the municipal vice-mayor, as presiding officers of the Sangguniang Panlalawigan, Sangguniang Panlungsod, Sangguniang Bayan, respectively, are members of their respective sanggunian."
+      }
+    },
+    {
+      "id": "q-2788",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A vice-mayor appoints Mina as sanggunian secretary on a date before the election ban begins. The position was published, the personnel selection board deliberated, and the funds were certified. The city's human resource officer, without good reason, does not sign the certification on the appointment paper. The ban starts a week later. The new city leadership says the appointment is void for lack of that signature and for violating the ban. Is it correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The appointment is valid and took effect on the date it was issued.",
+        "legalBasis": "La Carlota City v. Rojo: despite the lack of the human resource officer's signature and certification, the appointment was deemed effective on its date because there was substantial compliance with the appointment requirements; an appointment validly issued before the ban period does not violate it.",
+        "application": "Publication, board deliberation and certification of funds show substantial compliance. Mina was appointed before the ban began.",
+        "conclusion": "Both objections fail. **Bar trap:** the date that matters for the ban is the date the appointment was validly issued, not the later date when a challenge or the paperwork is dealt with."
+      },
+      "keyPoints": [
+        "Substantial compliance with appointment requirements",
+        "Missing signature did not defeat the appointment",
+        "Issued before the election ban"
+      ],
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Appointment despite a missing signature; election ban",
+        "excerpt": "On the issue that respondent’s appointment was issued during the effectivity of the election ban, the Court agrees with the finding of the Court of Appeals and the Civil Service Commission that since the respondent’s appointment was validly issued on 18 March 2004, then the appointment did not violate the election ban period which was from 26 March to 9 May 2004. Indeed, the Civil Service Commission found that despite the lack of signature and certification of the Human Resource Management Officer of La Carlota City on respondent’s appointment papers, respondent’s appointment is deemed effective as of 18 March 2004 considering that there was substantial compliance with the appointment requirements"
+      }
+    },
+    {
+      "id": "q-2789",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A sangguniang panlungsod is composed of the vice-mayor as presiding officer, ten regular members and two ex officio members. The minimum number present for a quorum is",
+      "choices": {
+        "A": "six, being half of the twelve members other than the presiding officer.",
+        "B": "seven, counting the presiding officer among those present.",
+        "C": "seven, none of whom may be the presiding officer.",
+        "D": "nine, being two thirds of the thirteen members."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The total is thirteen and a majority is at least seven, the presiding officer included. A uses half of a total that wrongly leaves out the vice-mayor. C counts the vice-mayor out of those present, the petitioners' rejected theory. D applies a two-thirds rule that Section 53 does not use.",
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Composition and quorum",
+        "excerpt": "In this case, the Sangguniang Panlungsod of La Carlota City, Negros Occidental is composed of the presiding officer, ten (10) regular members, and two (2) ex-officio members, or a total of thirteen (13) members. A majority of the 13 \"members\" of the Sangguniang Panlungsod, or at least seven (7) members, is needed to constitute a quorum to transact official business."
+      }
+    },
+    {
+      "id": "q-2790",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Under Section 82(d) of the Local Government Code, quoted in La Carlota City v. Rojo, an irrevocable resignation of a sanggunian member (not subject to recall and with no other law prescribing the manner of acting on it) is deemed accepted",
+      "choices": {
+        "A": "only upon the written approval of the local chief executive.",
+        "B": "only if the sanggunian fails to act on it within fifteen working days.",
+        "C": "upon presentation before an open session of the sanggunian and entry in its records.",
+        "D": "upon filing with the Department of the Interior and Local Government."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** That is the text of Section 82(d). A applies the mayor's acceptance, which the provision gives for barangay officials. B is the general fifteen-day rule of Section 82(c), not the special rule on irrevocable resignations. D confuses the furnishing of copies to the DILG with acceptance.",
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Irrevocable resignation of a sanggunian member",
+        "excerpt": "(d) Irrevocable resignations by sanggunian members shall be deemed accepted upon presentation before an open session of the sanggunian concerned and duly entered in its records"
+      }
+    },
+    {
+      "id": "q-2791",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A party cites a 1969 ruling that a city vice-mayor was not a constituent member of the municipal board. How did La Carlota City v. Rojo treat that ruling?",
+      "choices": {
+        "A": "It followed the ruling and excluded the vice-mayor from the quorum.",
+        "B": "It held the ruling still controls in all chartered cities.",
+        "C": "It applied the ruling to ordinances but not to resignations.",
+        "D": "It held the ruling inapplicable because the laws it relied on no longer govern."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The 1969 Perez case relied on a city charter and an old law that were silent on whether the presiding officer could vote; they are no longer the applicable laws. A, B and C all give the old ruling an effect the Court denied it.",
+      "caseIds": [
+        "case-0337"
+      ],
+      "source": {
+        "caseTitle": "La Carlota City v. Rojo",
+        "grNumber": "G.R. No. 181367",
+        "url": "https://lawphil.net/judjuris/juri2012/apr2012/gr_181367_2012.html",
+        "part": "Older case on the vice-mayor",
+        "excerpt": "The Perez case cited in the Dissenting Opinion was decided in 1969 prior to the 1987 Constitution, and prior to the enactment of RA 7160 or the Local Government Code of 1991. In fact, the Perez case was decided even prior to the old Local Government Code which was enacted in 1983. In ruling that the vice-mayor is not a constituent member of the municipal board, the Court in the Perez case relied mainly on the provisions of Republic Act No. 305 (RA 305) creating the City of Naga and the amendatory provisions of Republic Act No. 2259 (RA 2259) making the vice-mayor the presiding officer of the municipal board. Under RA 2259, the vice-mayor was the presiding officer of the City Council or Municipal Board in chartered cities. However, RA 305 and 2259 were silent on whether as presiding officer the vice-mayor could vote. Thus, the applicable laws in Perez are no longer the applicable laws in the present case."
       }
     }
   ]
