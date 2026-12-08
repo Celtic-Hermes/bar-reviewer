@@ -1291,6 +1291,21 @@
       "ruling": "The petition was denied. (1) The parties were clear from the caption; the defect was not fatal. (2) Negligence may give rise to culpa aquiliana (between persons not bound by another obligation, Art. 2176) or culpa contractual (incident to performing an existing obligation, Arts. 1170 to 1174). A contract does not rule out a tort: an act that breaks a contract may also be a tort if it would be actionable even without the contract, or under Article 21 for bad faith. But the duty to investigate and report was not in the Trucking Service Agreement; it arose when Keihin-Everett asked Orient Freight to investigate, so it existed before the negligent act. The negligence did not create the legal tie and depended on that obligation; no conscious act to harm, fraud or bad faith was shown. Articles 1170, 1172 and 1173 therefore apply, not Article 2176. (3) With no diligence set by law or contract, that of a good father of a family applies. Orient Freight had about two days and clear warning signs but did not investigate properly or report in time. It could reasonably be foreseen that failing to disclose the facts would destroy trust, so it was liable for the lost profit from Matsushita's termination. The amount, supported by documents, is a factual matter not reviewable under Rule 45.",
       "keyDoctrine": "Negligence incident to performing an existing obligation is culpa contractual, governed by Articles 1170 to 1174; Article 2176 applies only where the negligent act could be the basis of an independent action had the parties not been bound. An existing contract does not bar a tort that is actionable independently of it (or a bad-faith act under Article 21). In culpa contractual, negligence is presumed once breach is proved; in quasi-delict, the claimant must prove it. Without a stipulated or legal standard, the diligence of a good father of a family applies, and an obligor in good faith answers for the natural, probable and foreseeable consequences of the breach, including lost profits.",
       "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503"
+    },
+    {
+      "id": "case-0381",
+      "status": "draft",
+      "name": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+      "grNumber": "G.R. No. 225975",
+      "year": 2021,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "facts": "Rizzie Asuncion, 17, travelled alone from Manila to Zamboanga City on WG&A's Super Ferry 1 and never disembarked to meet her siblings. The crew repeatedly refused her family access to search the vessel. Her body was later found in Cotabato City; she had been raped and shot. Her parents sued for breach of contract of carriage.",
+      "issue": "Whether WG&A was liable for damages arising from breach of the contract of carriage.",
+      "ruling": "Yes. WG&A was presumed negligent and failed to rebut the presumption: it had no procedure for vulnerable passengers, no records to show who disembarked, relied on lack of knowledge, and did not search or assist. The Court raised moral and exemplary damages to P3,000,000.00 each, kept civil indemnity, temperate damages and attorney's fees, and imposed 6% interest from finality. This is a Notice resolution.",
+      "keyDoctrine": "A carrier cannot rebut the presumption of negligence by claiming not to know what befell a passenger; its extraordinary diligence continues through the voyage and includes investigating and assisting.",
+      "sourceUrl": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion"
     }
   ],
   "questions": [
@@ -19234,6 +19249,211 @@
         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63503",
         "part": "Part I of the decision, on the form of the petition",
         "excerpt": "The names of the parties are readily discernable from the caption of the petition, clearly showing the appealing party as the petitioner and the adverse party as the respondent."
+      }
+    },
+    {
+      "id": "q-3093",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A 16-year-old travelling alone on an inter-island ferry never meets the relatives waiting at the port. She is later found dead. The shipping line argues that there is no proof she was harmed on board or by its crew, and that no incident was reported during the voyage. Is the carrier liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The carrier is presumed negligent and cannot overcome the presumption by pleading that it does not know what happened.",
+        "legalBasis": "Common carriers must carry passengers with the utmost diligence of very cautious persons. In case of death of or injuries to passengers, they are presumed at fault unless they prove extraordinary diligence (Art. 1756), and they are liable for the negligence or willful acts of their employees (Art. 1759). The presumption is not disproved by a convenient claim of lack of knowledge but by accounting for all significant events in the voyage.",
+        "application": "The line must show what it did to protect a vulnerable passenger and what happened on board. A bare statement that nothing was reported shows no diligence and may itself suggest negligence.",
+        "conclusion": "The carrier is liable. **Bar trap:** putting on the heirs the burden of proving the crime happened on board. The presumption is against the carrier."
+      },
+      "keyPoints": [
+        "Art. 1756 presumption of negligence",
+        "Extraordinary diligence must be proved by the carrier",
+        "Lack of knowledge does not rebut it",
+        "Vulnerable passengers need extra care"
+      ],
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the presumption of negligence and extraordinary diligence",
+        "excerpt": "Third, WG&A relies on its self-serving allegation that no untoward incident was reported to its officers during the voyage. The CA correctly pronounced that \"the statutory presumption of Negligence is not disproved be a convenient claim of lack of knowledge of what transpired on the vessel, or of what befell a passenger, but by being able to account for all significant events on the vessel in the course of the voyage. On the contrary, such lack of awareness of what is happening on board may itself suggest negligent conduct."
+      }
+    },
+    {
+      "id": "q-3094",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Does a common carrier's duty of extraordinary diligence end once it has put preventive security measures in place? A bus or ship passenger is reported missing mid-trip and the carrier tells the family to come back the next day.",
+      "suggestedAnswer": {
+        "answer": "No. The duty continues for the whole voyage and includes reactive measures.",
+        "legalBasis": "Beyond preventive measures, carriers, especially where a passenger's injury or death is involved, are duty-bound to thoroughly investigate and give sufficient assistance to passengers and concerned parties so that no further harm is caused.",
+        "application": "Brushing the family aside, refusing a search and starting no timely investigation breaches this duty.",
+        "conclusion": "The carrier fell short. **Bar trap:** listing guards and house rules as if they were the whole of extraordinary diligence."
+      },
+      "keyPoints": [
+        "Duty covers the whole voyage",
+        "Reactive measures are included",
+        "Investigate and assist",
+        "Indifference is a breach"
+      ],
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the presumption of negligence and extraordinary diligence",
+        "excerpt": "The mandate and duty of common carriers to exercise extraordinary diligence in the transportation of its passengers does not end with the implementation of safety and security-related preventive measures. This duty continues for the whole voyage and includes also reactive measures taken, especially in cases involving passengers' injury or death. In such cases, common carriers are duty-bound to thoroughly investigate and provide sufficient assistance to passengers and other concerned parties to ensure that no further harm or injury is caused."
+      }
+    },
+    {
+      "id": "q-3095",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "The heirs of a passenger who died did not appeal the amounts awarded to them. May the Supreme Court still increase the damages on the carrier's own appeal?",
+      "suggestedAnswer": {
+        "answer": "Yes, as an exception, where substantial justice compels it.",
+        "legalBasis": "The general rule is that a party who has not appealed cannot get affirmative relief beyond what the lower court granted. The Court may relax the rule in its equity jurisdiction to serve substantial justice, in keeping with Art. 24 of the Civil Code.",
+        "application": "In WG&A the amounts were severely inadequate and incommensurate to the loss, so the Court increased moral and exemplary damages to P3,000,000.00 each.",
+        "conclusion": "The Court may increase them. **Bar trap:** answering only with the general rule. State the rule, then the exception and why it applied."
+      },
+      "keyPoints": [
+        "General rule: no affirmative relief to a non-appellant",
+        "Exception in equity for substantial justice",
+        "Art. 24 vigilance",
+        "Moral and exemplary damages increased"
+      ],
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the increased award of damages",
+        "excerpt": "Although the general rule is that a party who has not appealed cannot obtain from the appellate court any affirmative relief other than those granted in the decision of the court below, this is not without exception. It is well-settled that the Court may relax the strict application of the rules in the exercise of its equity Jurisdiction to serve the broader interests of substantial justice."
+      }
+    },
+    {
+      "id": "q-3096",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A passenger died because a shipping line breached the contract of carriage. May the parents recover moral damages? State the legal basis and the standard for fixing the amount.",
+      "suggestedAnswer": {
+        "answer": "Yes. The parents, as ascendants, may recover moral damages for mental anguish.",
+        "legalBasis": "Art. 1764, in relation to Art. 2206(3) of the Civil Code, allows moral damages for the death of a passenger caused by breach of the contract of carriage. The amount should reasonably approximate the injury and be proportional to the wrong; it is not meant to penalize or enrich.",
+        "application": "The parents' anguish was aggravated by the carrier's failure to help them, which supported a larger award.",
+        "conclusion": "Moral damages are recoverable. **Bar trap:** applying the general rule that breach of contract needs bad faith for moral damages, and forgetting that death of a passenger is covered by Arts. 1764 and 2206(3)."
+      },
+      "keyPoints": [
+        "Arts. 1764 and 2206(3)",
+        "Spouse, descendants and ascendants may claim",
+        "Proportional to the injury and wrong",
+        "Aggravated suffering considered"
+      ],
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the increased award of damages",
+        "excerpt": "Article 1764 in relation to Article 2206 (3) of the Civil Code allows the grant of Moral damages in cases of death of a passenger caused by a breach of contract of carriage."
+      }
+    },
+    {
+      "id": "q-3097",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Under Art. 1759, is a common carrier relieved of liability for a passenger's death caused by its employee if it proves diligence in selecting and supervising the employee?",
+      "choices": {
+        "A": "No; that proof does not end its liability",
+        "B": "Yes; this is a complete defense",
+        "C": "Yes, if the employee acted beyond authority",
+        "D": "Yes, if the employee violated orders"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Art. 1759 says the liability does not cease upon such proof, even if the employee acted beyond authority or against orders. B, C and D contradict the article.",
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the presumption of negligence and extraordinary diligence",
+        "excerpt": "Article 1759. Common carriers are liable for the death of or injuries to passengers through the Negligence or wilful acts of the former's employees, although such employees may have acted beyond the scope of their authority or in violation of the orders of the common carriers. This liability of the common carriers does not cease upon proof that they exercised all the diligence of a good father of a family in the selection and supervision of their employees."
+      }
+    },
+    {
+      "id": "q-3098",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Which damages did the Court grant in lieu of actual damages for the wake and burial, whose amount was not proved with certainty?",
+      "choices": {
+        "A": "Nominal damages",
+        "B": "Liquidated damages",
+        "C": "Exemplary damages",
+        "D": "Temperate damages"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Art. 2224 allows temperate damages when some pecuniary loss was suffered but cannot be proved with certainty. A, B and C serve other purposes.",
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the increased award of damages",
+        "excerpt": "Article 2224 of the Civil Code allows the grant of Temperate damages in cases when the court finds that some pecuniary loss has been suffered but cannot be proved with certainty. In lieu of Actual damages suffered by respondents, for the wake, burial, and other expenses, the Court affirms the grant of Temperate damages in the amount of P500,000.00."
+      }
+    },
+    {
+      "id": "q-3099",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "In contracts and quasi-contracts, when may exemplary damages be awarded?",
+      "choices": {
+        "A": "Whenever actual damages are proved",
+        "B": "When the defendant acted in a wanton, fraudulent, reckless, oppressive or malevolent manner",
+        "C": "Only if stipulated by the parties",
+        "D": "As a matter of right to the winning party"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** That is the standard the Court stated; the award is discretionary. A is not enough, C is not required, and D is expressly wrong.",
+      "caseIds": [
+        "case-0381"
+      ],
+      "source": {
+        "caseTitle": "WG&A Shipping Lines, Inc. v. Spouses Asuncion",
+        "grNumber": "G.R. No. 225975",
+        "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
+        "part": "Ruling, the increased award of damages",
+        "excerpt": "In contracts and quasi-contracts, Exemplary damages may be granted in cases where the defendant acted in a wanton, fraudulent, reckless, oppressive, or malevolent manner. This cannot be recovered as a matter of right and is left to judicial discretion."
       }
     }
   ]
