@@ -2491,6 +2491,21 @@
       "ruling": "The six months for execution by the Lupon run from when the obligation becomes due, so the motion in court was the wrong remedy; but to avoid an idle remand the Court resolved the dispute, held Escueta a real party in interest and ordered the occupants to vacate.",
       "keyDoctrine": "The six-month period to execute a barangay settlement through the Lupon is counted from the date the obligation becomes due and demandable if later than the settlement.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html"
+    },
+    {
+      "id": "case-0360",
+      "status": "draft",
+      "name": "Philippine Veterans Bank v. Intermediate Appellate Court",
+      "grNumber": "G.R. No. 73162",
+      "year": 1989,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Doblon won a money judgment against Philippine Veterans Bank. After it became final, the Monetary Board placed the bank under receivership and then ordered its liquidation, but an alias writ was issued and the bank's properties were sold at auction.",
+      "issue": "May a final judgment be executed against a bank under receivership or liquidation?",
+      "ruling": "No. The receivership is a supervening event; the assets are in custodia legis and exempt from execution. The sales were void and the claim had to be filed in the liquidation. (The decision does not discuss barangay conciliation.)",
+      "keyDoctrine": "A final judgment cannot be enforced by execution against a bank under receivership or liquidation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html"
     }
   ],
   "questions": [
@@ -36065,6 +36080,206 @@
         "url": "https://lawphil.net/judjuris/juri2003/dec2003/gr_156228_2003.html",
         "part": "Role of the Punong Barangay in execution",
         "excerpt": "The Punong Barangay is called upon during the hearing to determine solely the fact of non-compliance of the terms of the settlement and to give the defaulting party another chance at voluntarily complying with his obligation under the settlement."
+      }
+    },
+    {
+      "id": "q-2946",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "It is the ministerial duty of a court to execute a final judgment. What are the exceptions?",
+      "suggestedAnswer": {
+        "answer": "Execution may be suspended in cases of a special and exceptional nature where the higher interest of justice requires it, whenever necessary to accomplish the aims of justice, or when facts and circumstances after finality would render execution unjust.",
+        "legalBasis": "Philippine Veterans Bank v. IAC (1989), citing Lipana v. Development Bank of Rizal.",
+        "application": "A bank's receivership after judgment is such a supervening event.",
+        "conclusion": "State the rule and then the exceptions. **Bar trap:** finality does not make execution unstoppable.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws."
+      },
+      "keyPoints": [
+        "Higher interest of justice",
+        "Aims of justice",
+        "Supervening events"
+      ],
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Final judgments and supervening events",
+        "excerpt": "The rule that once a decision has become final and executory, it is the ministerial duty of the court to order its execution, admits of certain exceptions as in cases of special and exceptional nature where it becomes imperative in the higher interest of justice to direct the suspension of its execution; or whenever it is necessary to accomplish the aims of justice; or when certain facts and circumstances transpired after the judgment became final which would render the execution of the judgment unjust"
+      }
+    },
+    {
+      "id": "q-2947",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana holds a final money judgment against a bank. Before any levy, the Monetary Board places the bank under receivership and later orders its liquidation. The sheriff still sells the bank's land at auction for Ana. Is the sale valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. It is void.",
+        "legalBasis": "Philippine Veterans Bank v. IAC: assets of a bank under receivership or liquidation are in custodia legis and exempt from garnishment, levy, attachment or execution; the trial court loses authority to enforce its judgment against them.",
+        "application": "Ana must file the judgment claim in the liquidation proceedings.",
+        "conclusion": "Void sale; claim in liquidation. **Bar trap:** a final judgment fixes the amount of the debt but gives no priority.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws."
+      },
+      "keyPoints": [
+        "Custodia legis",
+        "Exempt from execution",
+        "File claim in liquidation"
+      ],
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Levy on a bank in liquidation",
+        "excerpt": "This has the effect of placing the bank's properties under the custody and jurisdiction of the Monetary Board, thereby removing it from the jurisdiction and authority of the trial court to enforce its judgment. Evidently, the sale at public auction of the properties of petitioner conducted by respondent sheriff on July 8 and 9, 1985, while it is in the process of liquidation, is not authorized under the law."
+      }
+    },
+    {
+      "id": "q-2948",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ben sued a bank two years before it was placed under receivership and won. Ben argues that because the suit was filed while the bank was healthy, execution may proceed. Is Ben correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Philippine Veterans Bank v. IAC, quoting Lipana: the time of filing the complaint is immaterial; it is the execution that would prejudice the other depositors and creditors.",
+        "application": "Ben stands with the other creditors.",
+        "conclusion": "The execution is stayed. **Bar trap:** the date of the suit does not rank the claim.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws."
+      },
+      "keyPoints": [
+        "Filing date immaterial",
+        "No priority over other creditors"
+      ],
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "A complaint filed before the receivership",
+        "excerpt": "This contention is untenable. The time of the filing of the complaint is immaterial. It is the execution that will obviously prejudice the other depositors and creditors. Moreover, as stated in the said Morfe case, the effect of the judgment is only to fix the amount of the debt, and not give priority over other depositors and creditors."
+      }
+    },
+    {
+      "id": "q-2949",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Explain why a judgment creditor cannot execute against a bank that has been declared insolvent and ordered to cease operations.",
+      "suggestedAnswer": {
+        "answer": "Because the Monetary Board becomes trustee of the assets for the equal benefit of all depositors and creditors, and execution would deplete the assets to the prejudice of the others.",
+        "legalBasis": "Philippine Veterans Bank v. IAC, following Central Bank v. Morfe.",
+        "application": "After insolvency, no creditor may gain an advantage or preference by attachment, execution or otherwise.",
+        "conclusion": "Give the trusteeship and the equality reasons. **Bar trap:** diligence in winning a judgment first does not create a preference.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws."
+      },
+      "keyPoints": [
+        "Trusteeship",
+        "Equal benefit of creditors",
+        "No preference after insolvency"
+      ],
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Why execution is stayed",
+        "excerpt": "To execute the judgment would unduly deplete the assets of respondent bank to the obvious prejudice of other creditors. After the Monetary Board has declared that a bank is insolvent and has ordered it to cease operations, the Board becomes the trustee of its assets for the equal benefit of all the depositors and creditors. After its insolvency, one creditor cannot obtain an advantage or preference over another by an attachment, execution or otherwise."
+      }
+    },
+    {
+      "id": "q-2950",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The assets of a bank under receivership or liquidation are deemed",
+      "choices": {
+        "A": "the property of the first judgment creditor.",
+        "B": "free for levy by any creditor.",
+        "C": "in custodia legis in the hands of the receiver or liquidator.",
+        "D": "owned by the sheriff pending sale."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** They are in custodia legis and exempt from execution from the moment of receivership or liquidation.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws.",
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Status of assets",
+        "excerpt": "The assets of an institution under receivership or liquidation shall be deemed in custodia legis in the hands of the receiver or liquidator and shall, from the moment of such receivership or liquidation be exempt from any order of garnishment, levy, attachment, or execution."
+      }
+    },
+    {
+      "id": "q-2951",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Against a bank placed under receivership, the effect of a creditor's judgment is only to",
+      "choices": {
+        "A": "create a lien superior to deposits.",
+        "B": "fix the amount of the debt.",
+        "C": "dissolve the receivership.",
+        "D": "transfer title to the bank's land."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The judgment fixes the amount and gives no priority.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws.",
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Effect of the judgment",
+        "excerpt": "Moreover, as stated in the said Morfe case, the effect of the judgment is only to fix the amount of the debt, and not give priority over other depositors and creditors."
+      }
+    },
+    {
+      "id": "q-2952",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Philippine Veterans Bank v. IAC, the judgment creditor was ordered to",
+      "choices": {
+        "A": "file the judgment claim in the liquidation proceedings.",
+        "B": "keep the properties bought at auction.",
+        "C": "file a new action for damages.",
+        "D": "wait for the bank to resume business before claiming."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The auction sales were declared void and the claim was to be filed in the liquidation.\n\n**Note:** this decision does not discuss barangay conciliation, although it is listed under Katarungang Pambarangay. It was decided under the old Central Bank Act (R.A. No. 265); check the current banking laws.",
+      "caseIds": [
+        "case-0360"
+      ],
+      "source": {
+        "caseTitle": "Philippine Veterans Bank v. Intermediate Appellate Court",
+        "grNumber": "G.R. No. 73162",
+        "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
+        "part": "Disposition",
+        "excerpt": "The private respondent Emiliana Doblon is ordered to file her judgment claim in the liquidation proceedings in the lower court."
       }
     }
   ]
