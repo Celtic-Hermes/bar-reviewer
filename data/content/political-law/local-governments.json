@@ -2791,6 +2791,21 @@
       "ruling": "No. The petition was denied for procedural defects, for raising facts, and for showing no reversible error. The vice mayor has administrative control over sanggunian funds, the mayor's approval of travel orders charged to them is only ministerial, and no dishonesty or grave misconduct was shown. This is a Notice resolution. Compare Galano v. Martires (2021), which held that the power to authorize official trips outside the municipality belongs to the mayor.",
       "keyDoctrine": "The vice mayor, as presiding officer, has administrative control of the Sangguniang Bayan's funds; the mayor's approval of travel charged to them is ministerial.",
       "sourceUrl": "https://www.digest.ph/decisions/maulana-v-pangansayan"
+    },
+    {
+      "id": "case-0380",
+      "status": "draft",
+      "name": "Javarez v. Commission on Elections",
+      "grNumber": "G.R. No. 217620",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "facts": "Voters of Puerto Princesa City claimed their signatures on a petition to recall Mayor Bayron were forged and asked to have them excluded. The election officer denied their objections and the COMELEC En Banc affirmed. The recall election was held on May 8, 2015 and Bayron won.",
+      "issue": "Whether mandamus should order the COMELEC to exclude the petitioners from the recall petition.",
+      "ruling": "The petition was dismissed as moot and academic: the recall election had been concluded and a winner proclaimed, so a ruling would have no practical value. This is a Notice resolution.",
+      "keyDoctrine": "A petition about signatures in a recall petition becomes moot once the recall election has been concluded.",
+      "sourceUrl": "https://www.digest.ph/decisions/javarez-v-commission-on-elections"
     }
   ],
   "questions": [
@@ -40406,6 +40421,211 @@
         "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
         "part": "Resolution, who has administrative control of the Sangguniang Bayan funds",
         "excerpt": "Section 344 of the Local Government Code (LGC) states that \"[v]ouchers and payrolls shall be certified to and approved by the head of the department or office who has administrative control of the fund concerned.\""
+      }
+    },
+    {
+      "id": "q-3086",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Several voters say their signatures on a recall petition against their city mayor were forged. After the COMELEC refuses to strike them out, they file a petition for mandamus in the Supreme Court. While it is pending, the recall election is held and the mayor wins. What should the Court do?",
+      "suggestedAnswer": {
+        "answer": "Dismiss the petition for being moot and academic.",
+        "legalBasis": "A moot and academic case ceases to present a justiciable controversy because of supervening events, so that a declaration would be of no practical value; courts as a rule decline jurisdiction over it or dismiss it.",
+        "application": "The recall election has been concluded and a winner proclaimed. Excluding the signatures now would change nothing.",
+        "conclusion": "The petition is dismissed. **Note:** recall petitions are now also governed by R.A. No. 9244 (2004), which amended the Local Government Code; this resolution did not discuss it. **Bar trap:** deciding the forgery issue anyway. The resolution did not rule on whether the signatures were forged."
+      },
+      "keyPoints": [
+        "Supervening event: the recall election",
+        "No justiciable controversy remains",
+        "No practical value in a ruling",
+        "Dismissal"
+      ],
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, mootness of the petition after the recall election",
+        "excerpt": "As the recall election had already been concluded, the OSG moved for the dismissal of the Petition for Mandamus, as it has been rendered moot and academic. We agree with the OSG. As the recall election had already been concluded, this Petition for Mandamus has been rendered moot and academic by the said supervening event."
+      }
+    },
+    {
+      "id": "q-3087",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Define a moot and academic case and state what courts ordinarily do with it.",
+      "suggestedAnswer": {
+        "answer": "It is one that ceases to present a justiciable controversy by virtue of supervening events, so that a declaration thereon would be of no practical value. As a rule, courts decline jurisdiction over it or dismiss it on the ground of mootness.",
+        "legalBasis": "Gunsi, Sr. v. Commission on Elections, as applied in Javarez v. COMELEC.",
+        "application": "The test is whether a ruling would still have a practical effect.",
+        "conclusion": "Courts dismiss it as a rule. **Bar trap:** saying courts can never decide a moot case. The resolution states only the general rule."
+      },
+      "keyPoints": [
+        "Supervening events",
+        "No justiciable controversy",
+        "No practical value",
+        "Courts decline or dismiss, as a rule"
+      ],
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, mootness of the petition after the recall election",
+        "excerpt": "this Court has defined a moot and academic case as \"one that ceases to present a justiciable controversy by virtue of supervening events, so that a declaration thereon would be of no practical value. As a rule, courts decline Jurisdiction over such case, or dismiss it on the ground of mootness.\""
+      }
+    },
+    {
+      "id": "q-3088",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "A group asks the court to order the election officer to remove their names from a recall petition. The election has not yet been held. A classmate says the Javarez ruling requires dismissal. Is the classmate correct?",
+      "suggestedAnswer": {
+        "answer": "No. Javarez does not require dismissal when the election has not been held.",
+        "legalBasis": "The petition there was dismissed because the recall election had already been concluded and a winner proclaimed, leaving no practical value in a ruling.",
+        "application": "Before the election, the supervening event that made the case moot has not happened. Whether the petition succeeds is a separate question the resolution did not decide.",
+        "conclusion": "Javarez is not a ground to dismiss yet. **Bar trap:** reading a mootness ruling as a ruling on the merits."
+      },
+      "keyPoints": [
+        "The ruling rests on the concluded election",
+        "No supervening event yet",
+        "The merits were not decided",
+        "Mootness is not a ruling on the merits"
+      ],
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, mootness of the petition after the recall election",
+        "excerpt": "there would be no practical value in resolving the Petition for Mandamus to order the COMELEC to exclude the petitioners as supporting petitioners from the Petition for Recall as the said recall election had already been concluded, and a winner had already been proclaimed."
+      }
+    },
+    {
+      "id": "q-3089",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "What did the petitioners in Javarez ask for, on what allegation, and what happened before the case reached the Supreme Court?",
+      "suggestedAnswer": {
+        "answer": "They asked by mandamus that their signatures be excluded from the petition for recall of the Mayor of Puerto Princesa City, alleging that they did not sign it and that their signatures and thumbmarks were forged. The election officer denied their objections, and the COMELEC En Banc affirmed.",
+        "legalBasis": "The antecedents stated in the resolution of October 11, 2016.",
+        "application": "They had objected during the verification of signatures before going to the Court.",
+        "conclusion": "The Court never reached the forgery claim. **Bar trap:** reporting that the Court found the signatures genuine."
+      },
+      "keyPoints": [
+        "Mandamus to exclude signatures",
+        "Alleged forgery",
+        "Election officer denied the objections",
+        "COMELEC En Banc affirmed"
+      ],
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, antecedents of the petition for mandamus",
+        "excerpt": "On 20 February 2015, petitioners filed a Manifestation with Opposition, stating that they did not actually sign or place their thumbmarks in the Petition for Recall. They alleged that their signatures and thumbmarks have been forged or falsified … On 30 March 2015, the COMELEC En Banc issued a Resolution affirming the findings of the EO."
+      }
+    },
+    {
+      "id": "q-3090",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "What made the petition for mandamus in Javarez moot?",
+      "choices": {
+        "A": "The withdrawal of the recall petition",
+        "B": "The conclusion of the recall election",
+        "C": "The death of the mayor",
+        "D": "The expiration of the rules on recall"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The recall election had been held and a winner proclaimed. A, C and D did not happen in the case.",
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, mootness of the petition after the recall election",
+        "excerpt": "As the recall election had already been concluded, the OSG moved for the dismissal of the Petition for Mandamus, as it has been rendered moot and academic. We agree with the OSG. As the recall election had already been concluded, this Petition for Mandamus has been rendered moot and academic by the said supervening event."
+      }
+    },
+    {
+      "id": "q-3091",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Which remedy did the petitioners use in the Supreme Court?",
+      "choices": {
+        "A": "Certiorari under Rule 64",
+        "B": "Quo warranto",
+        "C": "Mandamus under Rule 65",
+        "D": "Declaratory relief"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** They filed a petition for mandamus under Sec. 3, Rule 65. A, B and D were not the remedy filed; whether another remedy was proper was not decided.",
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, antecedents of the petition for mandamus",
+        "excerpt": "petitioners filed a Petition for Mandamus under Section 3, Rule 65 of the 1997 Rules of Civil Procedure."
+      }
+    },
+    {
+      "id": "q-3092",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Recall",
+      "prompt": "Who won the recall election that was held while the case was pending?",
+      "choices": {
+        "A": "The recall petitioner",
+        "B": "The vice mayor",
+        "C": "No one; the election was cancelled",
+        "D": "The incumbent mayor, Bayron"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Mayor Bayron emerged as the winner with 53% of the votes. A, B and C are contrary to the facts stated.",
+      "caseIds": [
+        "case-0380"
+      ],
+      "source": {
+        "caseTitle": "Javarez v. Commission on Elections",
+        "grNumber": "G.R. No. 217620",
+        "url": "https://www.digest.ph/decisions/javarez-v-commission-on-elections",
+        "part": "Resolution, mootness of the petition after the recall election",
+        "excerpt": "the recall election subject of E.M. No. 15-002 (RCL)-A had already proceeded on 8 May 2015 where Mayor Bayron emerged as the winner, garnering 53% of the votes."
       }
     }
   ]
