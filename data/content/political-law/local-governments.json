@@ -2551,6 +2551,21 @@
       "ruling": "Yes. Conciliation before the Lupon Chairman sufficed, there was substantial compliance, and the motion to dismiss lacked merit.",
       "keyDoctrine": "Confrontation before the Lupon Chairman satisfies Sec. 412(a); substantial compliance may suffice even without a Pangkat.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html"
+    },
+    {
+      "id": "case-0364",
+      "status": "draft",
+      "name": "Magno v. Velasco-Jacoba",
+      "grNumber": "A.C. No. 6296",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "In a barangay confrontation over a landscaping contract, Atty. Velasco-Jacoba appeared for one party under a special power of attorney and kept appearing despite the other party's objection. She was charged administratively.",
+      "issue": "Did the lawyer violate the rule on personal appearance in barangay conciliation?",
+      "ruling": "Yes. Section 415 bars counsel and representatives in all katarungang pambarangay proceedings, including those before the punong barangay. She was fined and warned.",
+      "keyDoctrine": "A lawyer may not appear for a party in barangay conciliation, even as attorney-in-fact.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html"
     }
   ],
   "questions": [
@@ -36927,6 +36942,206 @@
         "url": "https://lawphil.net/judjuris/juri2004/nov2004/gr_146195_2004.html",
         "part": "Dismissal for non-referral",
         "excerpt": "Cases requiring referral to the Lupon for conciliation under the provisions of Presidential Decree No. 1508 where there is no showing of compliance with such requirement, shall be dismissed without prejudice, and may be revived only after such requirement shall have been complied with."
+      }
+    },
+    {
+      "id": "q-2974",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Why does Section 415 of the Local Government Code require parties to appear in barangay conciliation without counsel or representative?",
+      "suggestedAnswer": {
+        "answer": "To let the lupon get first-hand and direct information on the facts and issues. Laymen of goodwill can settle between themselves, while lawyers may confuse issues and prolong rather than expedite settlement. Only minors and incompetents may be assisted, by next of kin who are not lawyers.",
+        "legalBasis": "Magno v. Velasco-Jacoba (2005).",
+        "application": "Personal appearance is mandatory in all katarungang pambarangay proceedings.",
+        "conclusion": "Give the rationale and the exception. **Bar trap:** next of kin who is a lawyer does not qualify.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct."
+      },
+      "keyPoints": [
+        "First-hand information",
+        "Lawyers may prolong the case",
+        "Exception for minors and incompetents"
+      ],
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Why lawyers are kept out",
+        "excerpt": "The above-quoted provision clearly requires the personal appearance of the parties in katarungan pambarangay conciliation proceedings, unassisted by counsel or representative. The rationale behind the personal appearance requirement is to enable the lupon to secure first hand and direct information about the facts and issues, the exception being in cases where minors or incompetents are parties. There can be no quibbling that laymen of goodwill can easily agree to conciliate and settle their disputes between themselves without what sometimes is the unsettling assistance of lawyers whose presence could sometimes obfuscate and confuse issues. Worse still, the participation of lawyers with their penchant to use their analytical skills and legal knowledge tend to prolong instead of expedite settlement of the case."
+      }
+    },
+    {
+      "id": "q-2975",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Atty. Cruz attends a barangay confrontation for Ben, who is of age and competent, holding a special power of attorney. Atty. Cruz says the appearance is only as attorney-in-fact, not as counsel, and keeps appearing despite objection. Is the lawyer administratively liable? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Magno v. Velasco-Jacoba: Sec. 415 bars the assistance of counsel or representative; a lawyer who appeared under a special power of attorney and ignored protests willfully violated it and was fined with a warning.",
+        "application": "A power of attorney makes the lawyer a representative, which the law also forbids.",
+        "conclusion": "The lawyer may be sanctioned. **Bar trap:** changing the label from counsel to attorney-in-fact does not help, since representatives are barred too.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct."
+      },
+      "keyPoints": [
+        "Counsel and representative both barred",
+        "Willful violation",
+        "Undermines barangay justice"
+      ],
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Appearing as attorney-in-fact",
+        "excerpt": "Given the above perspective, we join the IBP Commission on Bar Discipline in its determination that respondent transgressed the prohibition prescribed in Section 415 of the LGC. However, its recommended penalty of mere admonition must have to be modified. Doubtless, respondent’s conduct tended to undermine the laudable purpose of the katarungan pambarangay system. What compounded matters was when respondent repeatedly ignored complainant’s protestation against her continued appearance in the barangay conciliation proceedings."
+      }
+    },
+    {
+      "id": "q-2976",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A lawyer assists a client at a hearing conducted by the punong barangay alone, and argues that the ban on lawyers applies only before the full Lupon or a pangkat. Is the lawyer correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Magno v. Velasco-Jacoba: the punong barangay chairs the Lupong Tagapamayapa, conciliation may be before the lupon chairman or the pangkat (Sec. 412(a)), and the prohibition applies to all katarungang pambarangay proceedings.",
+        "application": "The mediation before the chairman is itself such a proceeding.",
+        "conclusion": "The defense is specious. **Bar trap:** the first stage of mediation is covered, not only the pangkat stage.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct."
+      },
+      "keyPoints": [
+        "Punong barangay chairs the lupon",
+        "All proceedings covered",
+        "Sec. 412(a)"
+      ],
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Hearing before the punong barangay alone",
+        "excerpt": "Her defense that the aforequoted Section 415 of the LGC does not apply since complainant addressed her Sumbong to the barangay captain of Brgy. San Pascual who thereafter proceeded to hear the same is specious at best. In this regard, suffice it to state that complainant wrote her Sumbong with the end in view of availing herself of the benefits of barangay justice. That she addressed her Sumbong to the barangay captain is really of little moment since the latter chairs the Lupong Tagapamayapa."
+      }
+    },
+    {
+      "id": "q-2977",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana, a lawyer, sends a written complaint about a private contract to the barangay captain to avail of barangay justice. May the other party bring a lawyer on the ground that Ana is one?",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Sec. 415 as applied in Magno v. Velasco-Jacoba: the parties must appear in person without counsel or representative; the only exception is for minors and incompetents.",
+        "application": "Ana appears as a party, not as anyone's counsel, and her profession adds no exception.",
+        "conclusion": "The other party appears alone. **Bar trap:** equality of legal knowledge is not a statutory exception.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct."
+      },
+      "keyPoints": [
+        "Parties in person",
+        "No exception for a lawyer-opponent"
+      ],
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Complaint addressed to the barangay captain",
+        "excerpt": "Section 415. Appearance of Parties in Person. - In all katarungang pambarangay proceedings, the parties must appear in person without the assistance of the counsel or representative, except for minors and incompetents who may be assisted by their next of kin who are not lawyers."
+      }
+    },
+    {
+      "id": "q-2978",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Magno, the Court penalized the respondent lawyer with",
+      "choices": {
+        "A": "disbarment.",
+        "B": "a fine of five thousand pesos with a warning.",
+        "C": "a one-year suspension.",
+        "D": "an admonition only."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court modified the recommended admonition to a fine of P5,000 with a warning.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct.",
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Penalty imposed",
+        "excerpt": "WHEREFORE, Atty. Olivia Velasco-Jacoba is hereby FINED in the amount of Five Thousand Pesos (₱5,000.00) for willful violation of Section 415 of the Local Government Code of 1991 with WARNING that commission of similar acts of impropriety on her part in the future will be dealt with more severely."
+      }
+    },
+    {
+      "id": "q-2979",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Section 412(a) as discussed in Magno, the parties may go through conciliation before",
+      "choices": {
+        "A": "only the full Lupon.",
+        "B": "only the pangkat.",
+        "C": "a municipal judge.",
+        "D": "the lupon chairman or the lupon or pangkat."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The chairman's proceedings count.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct.",
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Where conciliation may take place",
+        "excerpt": "Section 412(a) the LGC of 1991 clearly provides that, as a precondition to filing a complaint in court, the parties shall go through the conciliation process either before the lupon chairman or the lupon or pangkat."
+      }
+    },
+    {
+      "id": "q-2980",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The respondent's conduct was found to have",
+      "choices": {
+        "A": "tended to undermine the laudable purpose of the katarungang pambarangay system.",
+        "B": "had no effect because no settlement was reached.",
+        "C": "been justified by the client's wishes.",
+        "D": "been excused by the opponent being a lawyer."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Her repeated appearance despite protest compounded the violation.\n\n**Note:** the case was decided in 2005, when the Code of Professional Responsibility was in force. Check the current rules on lawyers' conduct.",
+      "caseIds": [
+        "case-0364"
+      ],
+      "source": {
+        "caseTitle": "Magno v. Velasco-Jacoba",
+        "grNumber": "A.C. No. 6296",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
+        "part": "Purpose undermined",
+        "excerpt": "Doubtless, respondent’s conduct tended to undermine the laudable purpose of the katarungan pambarangay system."
       }
     }
   ]
