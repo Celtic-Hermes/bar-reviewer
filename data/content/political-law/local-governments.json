@@ -2701,6 +2701,21 @@
       "ruling": "The petition was denied. The action was a real action and the complaint did not allege the assessed value, which later filings could not cure. The complaint against Tse was properly dismissed because it did not state that it was an excepted case, allege conciliation, or carry a certification to file action. This is a Notice resolution.",
       "keyDoctrine": "Barangay conciliation is a precondition: a complaint that neither alleges conciliation, nor attaches the certification, nor states an exception should be dismissed.",
       "sourceUrl": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros"
+    },
+    {
+      "id": "case-0374",
+      "status": "draft",
+      "name": "Cabbigat v. Dumulag",
+      "grNumber": "G.R. No. 219645",
+      "year": 2016,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "A pangkat ng tagapagkasundo issued an arbitration award declaring Dumulag owner of a parcel in Hungduan, Ifugao. Cabbigat filed a sworn repudiation with the pangkat but no petition to nullify in court. Later Dumulag asked the court to execute the award; Cabbigat relied on a forcible entry judgment in her favor against Dumulag's buyers.",
+      "issue": "Whether the arbitration award became final despite the repudiation, and whether the forcible entry judgment barred its execution.",
+      "ruling": "The motion for reconsideration was denied. Repudiation applies to an amicable settlement or an agreement to arbitrate, not to an arbitration award, which must be challenged by a petition to nullify in the proper trial court within ten days from receipt. The award became final and immutable. The forcible entry case decided only possession. Since six months had passed, execution was properly sought in court. This is a Notice resolution.",
+      "keyDoctrine": "A barangay arbitration award can only be attacked by a petition to nullify within ten days from receipt; a sworn repudiation does not stop it from becoming a final judgment.",
+      "sourceUrl": "https://www.digest.ph/decisions/cabbigat-v-dumulag"
     }
   ],
   "questions": [
@@ -39086,6 +39101,211 @@
         "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
         "part": "Ruling, jurisdiction over the case",
         "excerpt": "Jurisdiction over the subject matter of a case is conferred by law and is determined by the allegations in the Complaint and the character of the relief sought, whether or not, said party is entitled to all or some of the claims asserted. It does not depend upon the defenses set up in the answer, in a Motion to dismiss or in a Motion for reconsideration."
+      }
+    },
+    {
+      "id": "q-3044",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "R and S agree in writing to abide by the arbitration of the pangkat. The pangkat issues an award for R. Believing the award is wrong on the merits, S files with the lupon chairman a sworn statement of repudiation on the 8th day after receiving it and files nothing in court. Does the repudiation prevent the award from becoming final?",
+      "suggestedAnswer": {
+        "answer": "No. The award became final; repudiation does not apply to an arbitration award.",
+        "legalBasis": "What may be repudiated are (1) an amicable settlement (Secs. 416 and 418) and (2) an agreement to arbitrate (Sec. 413, within five days from its date). An arbitration award can be challenged only by a petition to nullify filed before the proper trial court within ten days from receipt, otherwise it has the force and effect of a final judgment of a court.",
+        "application": "S attacked the award itself, not the agreement to arbitrate, and used a sworn repudiation instead of a petition in court. The ten days ran out without such a petition.",
+        "conclusion": "The award is final and may be executed. **Bar trap:** applying the ten-day repudiation rule for settlements to an arbitration award."
+      },
+      "keyPoints": [
+        "Repudiation applies to a settlement or an agreement to arbitrate",
+        "An award is attacked by a petition to nullify in court",
+        "Ten days from receipt of the award",
+        "Without it, the award is final"
+      ],
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution on the motion for reconsideration, repudiation versus nullification of an arbitration award",
+        "excerpt": "We find though that repudiation has no application at all in this case. What may be repudiated under the Local Government Code of 1991, as amended, are: (1) an amicable settlement, as provided under Sections 416 and 418; and (2) an agreement to arbitrate, per Section 413, in relation to Section 418, of the Local Government Code of 1991, as amended. … We stress that what is involved herein is an Arbitration Award by the Pangkat ng Tagapagkasundo (not an amicable settlement), which can only be challenged by a party by the filing of a petition to nullify before the appropriate trial court within 10 days from receipt of notice of such Award."
+      }
+    },
+    {
+      "id": "q-3045",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A barangay arbitration award became final without any petition to nullify it. Two years later the losing party asks the Municipal Circuit Trial Court to re-examine who really owns the land before enforcing it. How should the court act? State the exceptions to the rule you apply.",
+      "suggestedAnswer": {
+        "answer": "The court should enforce the award without re-examining ownership.",
+        "legalBasis": "A final judgment is immutable and unalterable, and its execution is ministerial. The exceptions are: (1) correction of clerical errors (nunc pro tunc entries) which prejudice no party; (2) void judgments; and (3) circumstances transpiring after finality that make execution unjust and inequitable.",
+        "application": "The losing party only repeats the merits of the ownership claim, which was the very subject of the award. None of the exceptions is shown.",
+        "conclusion": "Execution must proceed. **Bar trap:** reopening the merits because the decision came from the barangay and not from a judge; it has the force of a final court judgment."
+      },
+      "keyPoints": [
+        "The award has the force of a final judgment",
+        "Execution is ministerial",
+        "Three exceptions: clerical errors, void judgments, supervening circumstances",
+        "Repeating the merits is no ground"
+      ],
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution, immutability of the final arbitration award and its exceptions",
+        "excerpt": "In the Petition at bar, the Arbitration Award dated August 16, 2009 of the Pangkat ng Tagapagkasundo acquired the force and effect of a final judgment on September 9, 2009, thus, said Award became immutable and unalterable. It was merely ministerial for the MCTC to enforce or execute the Arbitration Award. … We are aware that the doctrine of finality of judgment admits of several exceptions, to wit: (1) the correction of clerical errors, the so-called Nunc Pro Tunc entries which cause no prejudice to any party, (2) void judgments, and (3) whenever circumstances transpire after the finality of the decision rendering its Execution unjust and inequitable."
+      }
+    },
+    {
+      "id": "q-3046",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A pangkat arbitration award in favor of T became final on January 20. T did nothing until October of the following year. May T still enforce it, and how?",
+      "suggestedAnswer": {
+        "answer": "Yes. T may still enforce it, but by an action in the appropriate city or municipal court and no longer through the lupon.",
+        "legalBasis": "Under Sec. 417, the amicable settlement or arbitration award may be enforced by execution by the lupon within six months from the date of the settlement; after that, it may be enforced by action in the appropriate city or municipal court.",
+        "application": "More than six months have passed, so the lupon can no longer execute it. T should file in the city or municipal court.",
+        "conclusion": "File the action in the proper first-level court. **Bar trap:** saying the award lapses after six months. Only the lupon's power to execute it ends."
+      },
+      "keyPoints": [
+        "Lupon execution within six months",
+        "After that, action in the city or municipal court",
+        "The award does not become useless",
+        "T files in court"
+      ],
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution, how a final barangay award is enforced",
+        "excerpt": "Sec. 417. Execution. — The amicable settlement or arbitration award may be enforced by Execution by the lupon within six (6) months from the date of the settlement. After the lapse of such time, the settlement may be enforced by action in the appropriate city or municipal court."
+      }
+    },
+    {
+      "id": "q-3047",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "U won a forcible entry case against the buyers of a lot from V, with the court saying U owns the lot. V had earlier won a barangay arbitration award declaring V the owner. U argues that the ejectment judgment now bars V from enforcing the award. Is U correct?",
+      "suggestedAnswer": {
+        "answer": "No. U is not correct.",
+        "legalBasis": "In ejectment, the only question is physical or material possession. A finding on ownership is merely provisional and does not bar an action between the same parties involving title.",
+        "application": "The forcible entry case settled possession only. The award, which settled ownership and became final earlier, is not defeated by it.",
+        "conclusion": "V may enforce the award. **Bar trap:** treating a statement on ownership in an ejectment decision as final on title."
+      },
+      "keyPoints": [
+        "Ejectment decides possession only",
+        "Ownership findings there are provisional",
+        "No res judicata on title",
+        "The earlier final award stands"
+      ],
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution, a forcible entry judgment is not res judicata on ownership",
+        "excerpt": "Furthermore, the forcible entry case only settled the issue of possession of the subject property, not ownership, and for this reason, the Court of Appeals correctly ruled that the judgment in the forcible entry case would not constitute Res Judicata in the present case."
+      }
+    },
+    {
+      "id": "q-3048",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Within what period may a party repudiate an AGREEMENT TO ARBITRATE before the barangay?",
+      "choices": {
+        "A": "Ten days from the date of the award",
+        "B": "Six months from the date of the agreement",
+        "C": "Fifteen days from receipt of the award",
+        "D": "Five days from the date of the agreement"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Sec. 413 allows repudiation of the agreement to arbitrate within five days from its date, on the same grounds (fraud, violence or intimidation). A is the period tied to challenging the award or repudiating a settlement. B is the lupon's execution period. C is not provided.",
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution on the motion for reconsideration, repudiation versus nullification of an arbitration award",
+        "excerpt": "Sec. 413. Arbitration. — (a) The parties may, at any stage of the proceedings, agree in writing that they shall abide by the arbitration award of the lupon chairman or the pangkat. Such agreement to arbitrate may be repudiated within five (5) days from the date thereof for the same grounds and in accordance with the procedure hereinafter prescribed."
+      }
+    },
+    {
+      "id": "q-3049",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "When does an amicable settlement or arbitration award acquire the force and effect of a final judgment of a court?",
+      "choices": {
+        "A": "Upon approval by the municipal court",
+        "B": "Upon expiration of ten days, unless repudiated (settlement) or a petition to nullify is filed (award)",
+        "C": "Upon signing by the punong barangay",
+        "D": "Upon the lapse of six months"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 416 gives it that effect after ten days unless the settlement is repudiated or a petition to nullify the award is filed. A applies to court cases referred to the lupon, not to ordinary barangay settlements. C is not enough. D is the period for lupon execution.",
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution, effect of amicable settlement and arbitration award",
+        "excerpt": "Sec. 416. Effect of Amicable Settlement and Arbitration Award. — The amicable settlement and arbitration award shall have the force and effect of a final judgment of a court upon the expiration of ten (10) days from the date thereof, unless repudiation of the settlement has been made or a petition to nullify the award has been filed before the proper city or municipal court."
+      }
+    },
+    {
+      "id": "q-3050",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Where is a sworn repudiation of an amicable settlement filed, and on what grounds?",
+      "choices": {
+        "A": "With the lupon chairman, where consent is vitiated by fraud, violence or intimidation",
+        "B": "With the Regional Trial Court, on any ground",
+        "C": "With the sangguniang barangay, for being unfair",
+        "D": "With the mayor, where the party changed their mind"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Sec. 418 requires a sworn statement filed with the lupon chairman on grounds of vitiated consent. B, C and D name the wrong office or a ground the law does not give.",
+      "caseIds": [
+        "case-0374"
+      ],
+      "source": {
+        "caseTitle": "Cabbigat v. Dumulag",
+        "grNumber": "G.R. No. 219645",
+        "url": "https://www.digest.ph/decisions/cabbigat-v-dumulag",
+        "part": "Resolution on the motion for reconsideration, repudiation versus nullification of an arbitration award",
+        "excerpt": "Sec. 418. Repudiation. — Any party to the dispute may, within ten (10) days from the date of settlement, repudiate the same by filling with the lupon chairman a statement to that effect sworn to before him, where the consent is vitiated by Fraud, violence, or intimidation."
       }
     }
   ]
