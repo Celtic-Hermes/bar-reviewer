@@ -2251,6 +2251,21 @@
       "ruling": "Yes. As long as it has not been repealed or annulled, enforcing it is the mayor's ministerial duty. The ratified agreement had already lapsed. The Court directed immediate enforcement. (The controversy continued after this Decision.)",
       "keyDoctrine": "A local chief executive has a ministerial duty, enforceable by mandamus, to enforce an ordinance that has not been repealed or annulled.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2007/mar2007/gr_156052_2007.html"
+    },
+    {
+      "id": "case-0344",
+      "status": "draft",
+      "name": "Ongsuco v. Malones",
+      "grNumber": "G.R. No. 182065",
+      "year": 2009,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "facts": "Maasin, Iloilo passed a revenue code imposing higher rentals and goodwill fees on public market stalls. Stall holders had been given only five days' notice of the meeting held before passage; another hearing came after passage. The mayor treated their stalls as vacant. The lower courts dismissed their petition, partly for failure to appeal to the Secretary of Justice.",
+      "issue": "Did the stall holders have to exhaust administrative remedies, and was the ordinance valid?",
+      "ruling": "No exhaustion was needed because the issue was purely legal, and prohibition was proper. The ordinance was void: rentals and goodwill fees are charges requiring a prior public hearing duly noticed at least ten days ahead, and a later hearing did not cure the defect. The mayor was ordered to stop enforcing it.",
+      "keyDoctrine": "An ordinance imposing charges, including market rentals and goodwill fees, is void without a prior public hearing conducted as the rules require.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html"
     }
   ],
   "questions": [
@@ -32615,6 +32630,208 @@
         "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_156052_2007.html",
         "part": "Relief granted",
         "excerpt": "WHEREFORE, the petition is hereby GRANTED. Respondent Hon. Jose L. Atienza, Jr., as mayor of the City of Manila, is directed to immediately enforce Ordinance No. 8027."
+      }
+    },
+    {
+      "id": "q-2834",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "What does the law require before a local government may enact an ordinance imposing fees or charges, such as rentals and goodwill fees for public market stalls?",
+      "suggestedAnswer": {
+        "answer": "A prior public hearing conducted in the manner the Implementing Rules provide, including written notice to affected parties and a hearing held not earlier than ten days from the sending of notices, last publication or posting, whichever is later.",
+        "legalBasis": "Section 186 of the Local Government Code and Article 277 of its Implementing Rules, applied in Ongsuco v. Malones (2009). Charges are pecuniary liabilities such as rents or fees, so market rentals and goodwill fees are covered.",
+        "application": "The requirement is part of the valid enactment itself; without a duly conducted hearing no tax ordinance or revenue measure may be enacted or approved.",
+        "conclusion": "A prior, properly noticed public hearing is mandatory. **Bar trap:** calling the exaction \"rent\" or the income of an economic enterprise does not take it out of the rule."
+      },
+      "keyPoints": [
+        "Prior public hearing",
+        "Written notice with a copy of the proposed ordinance",
+        "Not earlier than ten days from notice",
+        "Rentals and goodwill fees are charges"
+      ],
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Public hearing before an ordinance imposing charges",
+        "excerpt": "Evidently, the revenues of a local government unit do not consist of taxes alone, but also other fees and charges. And rentals and goodwill fees, imposed by Municipal Ordinance No. 98-01 for the occupancy of the stalls at the municipal public market, fall under the definition of charges. … It is categorical, therefore, that a public hearing be held prior to the enactment of an ordinance levying taxes, fees, or charges; and that such public hearing be conducted as provided under Section 277 of the Implementing Rules and Regulations of the Local Government Code."
+      }
+    },
+    {
+      "id": "q-2835",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Market vendors get letters on March 1 about a meeting on March 6 to discuss new stall fees. The sangguniang bayan passes the fee ordinance on March 12. After complaints, another hearing is held in August. Is the ordinance valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. It is void.",
+        "legalBasis": "Ongsuco v. Malones: a hearing held only five days after notice violates the ten-day rule, and a hearing held after the ordinance was passed does not cure the defect, because Section 186 requires the hearing prior to enactment.",
+        "application": "The March 6 meeting came too soon after the notice, and the August hearing came too late.",
+        "conclusion": "The ordinance cannot be given any effect. **Bar trap:** a later hearing never repairs a missing prior hearing."
+      },
+      "keyPoints": [
+        "Ten-day minimum was not met",
+        "Later hearing does not cure",
+        "Ordinance is void"
+      ],
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Five days' notice and a later hearing",
+        "excerpt": "The defect in the enactment of Municipal Ordinance No. 98 was not cured when another public hearing was held on 22 January 1999, after the questioned ordinance was passed by the Sangguniang Bayan and approved by respondent on 17 August 1998. Section 186 of the Local Government Code prescribes that the public hearing be held prior to the enactment by a local government unit of an ordinance levying taxes, fees, and charges. … Since no public hearing had been duly conducted prior to the enactment of Municipal Ordinance No. 98-01, said ordinance is void and cannot be given any effect."
+      }
+    },
+    {
+      "id": "q-2836",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Vendors sue directly in the Regional Trial Court to stop a revenue ordinance, raising only whether it is void for lack of the required prior public hearing. No fact is in dispute. The mayor moves to dismiss because they did not first appeal to the Secretary of Justice. Rule on the motion.",
+      "suggestedAnswer": {
+        "answer": "Deny it.",
+        "legalBasis": "Ongsuco v. Malones: although Section 187 of the Local Government Code provides an appeal to the Secretary of Justice, exhaustion of administrative remedies has exceptions; where the issue is purely legal and within the court's competence, exhaustion is not required. The Regional Trial Court may resolve the validity of ordinances in the first instance.",
+        "application": "The sole question is one of law on undisputed facts.",
+        "conclusion": "The case may proceed. **Bar trap:** the thirty-day appeal to the Secretary of Justice is the general rule; look for the pure question of law that excepts the case."
+      },
+      "keyPoints": [
+        "Section 187 appeal is the general rule",
+        "Exception: purely legal question",
+        "RTC may rule on validity of ordinances"
+      ],
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Exhaustion of administrative remedies",
+        "excerpt": "In this case, the parties are not disputing any factual matter on which they still need to present evidence. The sole issue petitioners raised before the RTC in Civil Case No. 25843 was whether Municipal Ordinance No. 98-01 was valid and enforceable despite the absence, prior to its enactment, of a public hearing held in accordance with Article 276 of the Implementing Rules and Regulations of the Local Government Code. This is undoubtedly a pure question of law, within the competence and jurisdiction of the RTC to resolve."
+      }
+    },
+    {
+      "id": "q-2837",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Stall holders want a court to stop the mayor from collecting new fees under an ordinance and from treating their stalls as vacant. Is the proper writ mandamus or prohibition? Explain.",
+      "suggestedAnswer": {
+        "answer": "Prohibition.",
+        "legalBasis": "Ongsuco v. Malones: prohibition commands desistance; mandamus compels performance of a ministerial duty. Prohibition lies against an officer exercising even a ministerial function when there is no plain, speedy and adequate remedy. A mayor collecting charges fixed by an ordinance performs a ministerial function.",
+        "application": "The vendors want the mayor to stop. The ordinance leaves the mayor no discretion on collection or amount, and the loss of their stalls would take away their livelihood.",
+        "conclusion": "File for prohibition. **Bar trap:** prohibition is not limited to judicial or quasi-judicial acts; Rule 65 includes ministerial functions."
+      },
+      "keyPoints": [
+        "Prohibition commands desistance",
+        "Mandamus compels performance",
+        "Collection under an ordinance is ministerial"
+      ],
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Prohibition versus mandamus",
+        "excerpt": "In this case, petitioners’ primary intention is to prevent respondent from implementing Municipal Ordinance No. 98-01, i.e., by collecting the goodwill fees from petitioners and barring them from occupying the stalls at the municipal public market. Obviously, the writ petitioners seek is more in the nature of prohibition (commanding desistance), rather than mandamus (compelling performance). … The Court holds that respondent herein is performing a ministerial function."
+      }
+    },
+    {
+      "id": "q-2838",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "For an ordinance levying taxes, fees or charges, the initial public hearing shall be held not earlier than",
+      "choices": {
+        "A": "three days from the sending of notices, last publication or posting.",
+        "B": "five days from the sending of notices, last publication or posting.",
+        "C": "ten days from the sending of notices, last publication or posting.",
+        "D": "thirty days from the sending of notices, last publication or posting."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Implementing Rules require at least ten days, counted from whichever is later. Five days was what happened in the case and was held insufficient. The others are not the period.",
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Notice period",
+        "excerpt": "The initial public hearing shall be held not earlier than ten (10) days from the sending out of the notice or notices, or the last day of publication, or date of posting thereof, whichever is later"
+      }
+    },
+    {
+      "id": "q-2839",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Under Section 187 of the Local Government Code, a question on the legality of a tax ordinance or revenue measure may be appealed to the Secretary of Justice within",
+      "choices": {
+        "A": "thirty days from its effectivity, without suspending the ordinance.",
+        "B": "sixty days from its approval, which suspends the ordinance.",
+        "C": "fifteen days from its publication, which suspends collection.",
+        "D": "one year from the first collection, without suspending the ordinance."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The appeal is taken within thirty days from effectivity and does not suspend the ordinance or the accrual and payment of the charge. Sixty days is the Secretary's time to decide. The others misstate the period or the effect.",
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Appeal on a tax ordinance",
+        "excerpt": "That any question on the constitutionality or legality of tax ordinances or revenue measures may be raised on appeal within thirty (30) days from the effectivity thereof to the Secretary of Justice who shall render a decision within sixty (60) days from the date of receipt of the appeal: Provided, however, That such appeal shall not have the effect of suspending the effectivity of the ordinance and the accrual and payment of the tax, fee, or charge levied therein"
+      }
+    },
+    {
+      "id": "q-2840",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Before an ordinance imposing market fees is declared void, the municipal mayor",
+      "choices": {
+        "A": "may suspend collection whenever vendors object to the amount.",
+        "B": "has the duty to carry it out, since it enjoys the presumption of validity.",
+        "C": "must first obtain a court ruling that the ordinance is valid.",
+        "D": "may change the amounts fixed by the ordinance after consulting vendors."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The ordinance is presumed valid and Section 444 makes the mayor enforce it, with no discretion on the amounts. A, C and D give the mayor discretion or add steps that the law does not.",
+      "caseIds": [
+        "case-0344"
+      ],
+      "source": {
+        "caseTitle": "Ongsuco v. Malones",
+        "grNumber": "G.R. No. 182065",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
+        "part": "Presumption of validity and the mayor",
+        "excerpt": "It bears to emphasize that Municipal Ordinance No. 98-01 enjoys the presumption of validity, unless declared otherwise. Respondent has the duty to carry out the provisions of the ordinance under Section 444 of the Local Government Code"
       }
     }
   ]
