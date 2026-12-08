@@ -901,6 +901,21 @@
       "ruling": "The judgment was reversed and the damage suit set aside. Under Article 1249, payment by check is effective only when the check is cashed or credited; there was no proof it cleared by February 12, so the account was technically unpaid and the suit was not substantially unfounded. Waiting for the check to clear would have been better, but the lack of advice to the lawyer did not make the suit clearly unfounded. Nor was it malicious: malicious prosecution requires both malice and want of probable cause, with proof that the suit was prompted by a sinister design to vex and humiliate and was deliberately initiated knowing it was false and groundless; the rule is the same for criminal and civil suits. Malice cannot be inferred from want of probable cause alone. The mere filing of a suit does not make one liable if one loses; the law could not have meant to penalize the right to litigate, and persons must have free resort to the courts without fear of standing trial for damages. The Court reminded trial courts to guard against exorbitant damages out of proportion to the circumstances; judicial discretion in assessing damages must be exercised with balanced restraint and measured objectivity.",
       "keyDoctrine": "An unsuccessful suit is not by itself a ground for damages: the law does not penalize the right to litigate, and the expenses and annoyance of litigation are part of the social burden of living in a society governed by law. Malicious prosecution, in civil as in criminal cases, requires both malice (a sinister design to vex and humiliate, deliberately initiated knowing the charge false and groundless) and want of probable cause; malice cannot be inferred from want of probable cause. Payment by check is effective only when the check is cashed or credited (Art. 1249). Courts must assess damages with balanced restraint and measured objectivity and guard against exorbitant awards out of proportion to the circumstances.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1983/may1983/gr_l-52358_1983.html"
+    },
+    {
+      "id": "case-0383",
+      "status": "draft",
+      "name": "Permex, Inc. v. National Labor Relations Commission",
+      "grNumber": "G.R. No. 125031",
+      "year": 2000,
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "facts": "Filoteo, a water treatment operator, wrote his expected time-out when timing in, a practice management tolerated. The night shift was cancelled, Filoteo left with permission and forgot to correct the entry, and was dismissed for falsifying the time record without a formal investigation. The NLRC found illegal dismissal and awarded moral and exemplary damages.",
+      "issue": "Whether Filoteo was illegally dismissed, and whether the damages were proper.",
+      "ruling": "The dismissal was illegal: no deliberate falsification was proved, the practice was tolerated, and there was no opportunity to be heard. Separation pay, backwages and attorney's fees stayed, but moral and exemplary damages were deleted because there was no bad faith, fraud, oppression or wanton conduct.",
+      "keyDoctrine": "In illegal dismissal, moral and exemplary damages need more than illegality: bad faith, fraud or oppression for moral damages, and wanton, oppressive or malevolent conduct for exemplary damages.",
+      "sourceUrl": "https://www.digest.ph/decisions/permex-vs-nlrc"
     }
   ],
   "questions": [
@@ -18899,6 +18914,211 @@
         "url": "https://lawphil.net/judjuris/juri1991/jul1991/gr_82808_1991.html",
         "part": "Decision, discussion of the employee's day in court and the disposition",
         "excerpt": "There is merit in petitioner's contention that he was deprived of his day in court in the damage suit filed by Espiritu, due to the gross ignorance, negligence, and dereliction of duty of Attorney Manuel Querubin whom his employer had hired to act as counsel for him and the St. Joseph Lumber. However, Attorney Querubin neglected to defend Lao. He concentrated on the defense of the company and completely forgot his duty to defend Lao as well. He never informed Lao about the pre-trial conferences. … In view of the foregoing circumstances, the judgment against Lao was a nullity and should be set aside. Its execution against the petitioner cannot be allowed to proceed."
+      }
+    },
+    {
+      "id": "q-3107",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "An employee is dismissed without just cause and without a hearing. The labor tribunal finds the dismissal illegal and awards moral and exemplary damages on that ground alone. There is no finding of bad faith, fraud, oppression, or wanton conduct. Should the damages stand?",
+      "suggestedAnswer": {
+        "answer": "No. The awards of moral and exemplary damages should be deleted, although the dismissal remains illegal.",
+        "legalBasis": "Moral damages are recoverable only where the dismissal was tainted by bad faith or fraud, or was an act oppressive to labor, done in a manner contrary to morals, good customs or public policy. Exemplary damages may be awarded only if the dismissal was done in a wanton, oppressive or malevolent manner.",
+        "application": "Illegality alone is none of these circumstances.",
+        "conclusion": "Delete both awards and keep the relief for illegal dismissal. **Bar trap:** assuming that every illegal dismissal carries moral and exemplary damages."
+      },
+      "keyPoints": [
+        "Moral damages: bad faith, fraud or oppression",
+        "Exemplary damages: wanton, oppressive or malevolent manner",
+        "Illegality alone is not enough",
+        "Other relief for illegal dismissal stands"
+      ],
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, moral and exemplary damages in illegal dismissal",
+        "excerpt": "Moral damages are recoverable only where the dismissal of the employee was tainted by bad faith or Fraud, or where it constituted an act oppressive to labor, and done in a manner contrary to morals, good customs, or public policy. Exemplary damages may be awarded only if the dismissal was done in a wanton, oppressive, or malevolent manner. None of these circumstances exist in the present case."
+      }
+    },
+    {
+      "id": "q-3108",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "Night-shift workers habitually write their expected time-out when they time in, and management has long allowed it. One night the shift is cancelled, and a worker who leaves early with permission forgets to correct the entry. The worker is dismissed for falsification. Is the dismissal valid?",
+      "suggestedAnswer": {
+        "answer": "No. The dismissal is not valid.",
+        "legalBasis": "A violation of company rules that management has tolerated cannot serve as a basis for termination. The employer bears the burden of proving a just cause with clear and convincing evidence.",
+        "application": "The entry came from a tolerated habit, nothing shows an intent to deceive, and co-workers did the same.",
+        "conclusion": "The dismissal is illegal. **Note:** the Labor Code articles cited in this 2000 decision have since been renumbered; check the current numbers. **Bar trap:** looking only at the false entry and ignoring tolerance and intent."
+      },
+      "keyPoints": [
+        "Tolerated violation is no ground to terminate",
+        "No deliberate falsification shown",
+        "Employer bears the burden",
+        "Penalty too harsh for an unintentional first offense"
+      ],
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, requisites of a valid dismissal and the tolerated practice",
+        "excerpt": "Moreover, as early as Tide Water Associated Oil Co. v. Victory Employees and Laborers' Association, 85 Phil. 166 (1949), we ruled that, where a violation of company policy or breach of company rules and regulations was found to have been tolerated by management, then the same could not serve as a basis for termination."
+      }
+    },
+    {
+      "id": "q-3109",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "State the two requisites of a valid dismissal and who must prove that the termination was for a valid cause.",
+      "suggestedAnswer": {
+        "answer": "(a) The dismissal must be for a cause provided by the Labor Code, and (b) the employee must be given an opportunity to be heard and to defend himself or herself. The employer bears the burden of proof.",
+        "legalBasis": "Arts. 282 and 277(b) of the Labor Code as cited in Permex.",
+        "application": "Procedurally, the employee must get notice and an adequate opportunity to be heard before being told of the dismissal.",
+        "conclusion": "Both substance and procedure must be satisfied. **Note:** the Labor Code articles cited in this 2000 decision have since been renumbered; check the current numbers. **Bar trap:** putting the burden on the employee to show that there was no cause."
+      },
+      "keyPoints": [
+        "Just or authorized cause",
+        "Opportunity to be heard",
+        "Burden on the employer",
+        "Clear and convincing evidence"
+      ],
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, requisites of a valid dismissal and the tolerated practice",
+        "excerpt": "To constitute a valid dismissal from employment, two requisites must concur: (a) the dismissal must be for any of the causes provided for in Article 282 of the Labor Code; and (b) the employee must be afforded an opportunity to be heard and defend himself. This means that an employer can terminate the services of an employee for just and valid causes, which must be supported by clear and convincing Evidence. It also means that, procedurally, the employee must be given notice, with adequate opportunity to be heard, before he is notified of his actual dismissal for cause."
+      }
+    },
+    {
+      "id": "q-3110",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "An employer, out of spite, fabricates a charge against an employee to dismiss the employee and announces it in a humiliating way. What damages beyond the usual relief for illegal dismissal may be recovered, applying the standards in Permex?",
+      "suggestedAnswer": {
+        "answer": "Moral damages and, if the manner was wanton, oppressive or malevolent, exemplary damages.",
+        "legalBasis": "Moral damages lie where the dismissal is tainted by bad faith or fraud or is oppressive to labor and contrary to morals, good customs or public policy; exemplary damages where it was done in a wanton, oppressive or malevolent manner.",
+        "application": "A fabricated charge points to bad faith, and a spiteful, humiliating manner may meet the standard for exemplary damages, if proved.",
+        "conclusion": "Both may be awarded on proof. **Bar trap:** this is the mirror image of Permex itself, where the circumstances were absent and the damages were deleted."
+      },
+      "keyPoints": [
+        "Bad faith or fraud supports moral damages",
+        "Wanton or malevolent manner supports exemplary damages",
+        "These must be shown",
+        "Permex deleted them for lack of such facts"
+      ],
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, moral and exemplary damages in illegal dismissal",
+        "excerpt": "Moral damages are recoverable only where the dismissal of the employee was tainted by bad faith or Fraud, or where it constituted an act oppressive to labor, and done in a manner contrary to morals, good customs, or public policy. Exemplary damages may be awarded only if the dismissal was done in a wanton, oppressive, or malevolent manner."
+      }
+    },
+    {
+      "id": "q-3111",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "When may moral damages be recovered by a dismissed employee?",
+      "choices": {
+        "A": "Whenever the dismissal is declared illegal",
+        "B": "When the dismissal was tainted by bad faith or fraud, or was oppressive to labor",
+        "C": "Only when no separation pay is given",
+        "D": "Whenever there was no hearing"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** That is the standard stated. A and D make illegality or a due process lapse enough by itself, which Permex did not. C is irrelevant.",
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, moral and exemplary damages in illegal dismissal",
+        "excerpt": "Moral damages are recoverable only where the dismissal of the employee was tainted by bad faith or Fraud, or where it constituted an act oppressive to labor, and done in a manner contrary to morals, good customs, or public policy."
+      }
+    },
+    {
+      "id": "q-3112",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "What did the Court do with the moral and exemplary damages awarded by the NLRC?",
+      "choices": {
+        "A": "Doubled them",
+        "B": "Affirmed them",
+        "C": "Deleted them",
+        "D": "Replaced them with nominal damages"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The finding of illegal dismissal was affirmed but moral and exemplary damages were deleted. A, B and D did not happen.",
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, moral and exemplary damages in illegal dismissal",
+        "excerpt": "The award of moral and Exemplary damages, however, is DELETED."
+      }
+    },
+    {
+      "id": "q-3113",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Moral Damages",
+      "prompt": "Management has tolerated a breach of a company rule by many workers. May it dismiss one of them for that breach?",
+      "choices": {
+        "A": "No; a tolerated violation cannot serve as a basis for termination",
+        "B": "Yes, if the rule is written",
+        "C": "Yes, if the worker has served less than five years",
+        "D": "Yes, after paying nominal damages"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court applied the rule that a tolerated violation cannot be a basis for termination. B, C and D are not exceptions the Court recognized.",
+      "caseIds": [
+        "case-0383"
+      ],
+      "source": {
+        "caseTitle": "Permex, Inc. v. National Labor Relations Commission",
+        "grNumber": "G.R. No. 125031",
+        "url": "https://www.digest.ph/decisions/permex-vs-nlrc",
+        "part": "Ruling, requisites of a valid dismissal and the tolerated practice",
+        "excerpt": "Moreover, as early as Tide Water Associated Oil Co. v. Victory Employees and Laborers' Association, 85 Phil. 166 (1949), we ruled that, where a violation of company policy or breach of company rules and regulations was found to have been tolerated by management, then the same could not serve as a basis for termination."
       }
     }
   ]
