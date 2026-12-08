@@ -2116,6 +2116,21 @@
       "ruling": "No. Those powers are judicial in nature and cannot be implied from delegated legislative power; no law granted them. The inquiry into franchise compliance was also beyond the council's jurisdiction. The subpoena and order were void.",
       "keyDoctrine": "Local legislative bodies have no implied subpoena or contempt power; they may investigate in aid of ordinances only by inviting willing resource persons.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1987/nov1987/gr_l-72492_1987.html"
+    },
+    {
+      "id": "case-0335",
+      "status": "draft",
+      "name": "Santiago v. Guingona",
+      "grNumber": "G.R. No. 134577",
+      "year": 1998,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "facts": "At the opening of the Senate in July 1998, Senator Fernan was elected Senate President by a vote of 20 to 2 over Senator Tatad. Senator Tatad then claimed to be minority leader, saying only those who voted for him were the minority. The seven Lakas-NUCD-UMDP senators chose Senator Guingona, and after debates and a caucus the Senate President recognized Guingona. Senators Santiago and Tatad filed quo warranto in the Supreme Court.",
+      "issue": "Did the Court have jurisdiction, and was there a violation of the Constitution, usurpation of office or grave abuse of discretion in recognizing Senator Guingona as minority leader?",
+      "ruling": "The Court had jurisdiction but dismissed the petition. \"Majority\" in the vote for Senate President means more than half and does not define who forms the minority. The Constitution, the laws and the Senate Rules did not say how a minority leader is chosen, so that is for the Senate. Petitioners showed no clear right to the post, and the Senate President did not gravely abuse his discretion.",
+      "keyDoctrine": "A majority is more than half of the total. How a legislative body chooses officers for which no constitutional, legal or internal rule exists is its own internal matter; courts intervene only for a violation or grave abuse of discretion.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html"
     }
   ],
   "questions": [
@@ -30670,6 +30685,206 @@
         "url": "https://lawphil.net/judjuris/juri1987/nov1987/gr_l-72492_1987.html",
         "part": "Ruling: disposition",
         "excerpt": "WHEREFORE, the subpoena dated October 25, 1985 requiring the attendance and testimony of the petitioners at an investigation by the respondent Ad-Hoc Committee, and the Order issued by the latter on October 29, 1985 directing herein petitioners to show cause why they should not be punished for legislative contempt for their disobedience of said subpoena, is declared null and void for being ultra vires."
+      }
+    },
+    {
+      "id": "q-2771",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "The rule of a deliberative body requires that its presiding officer be elected \"by majority vote of all its Members.\" After the election, the losing nominee claims that everyone who voted for the winner is the \"majority,\" and that only those who voted against form the \"minority\" with the sole right to name a minority leader. Is the claim correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The phrase only fixes how many votes the winner needs. It does not say who belongs to the majority or the minority afterward.",
+        "legalBasis": "In Santiago v. Guingona (1998), the Court held that \"majority\" out of a total simply means more than half. The clause on electing the Senate President by majority vote of all members does not delineate who comprise the majority or the minority, and no law or regulation makes the defeated candidate the minority leader.",
+        "application": "The winner had to obtain the votes of more than one half of all the members. Nothing in that rule turns the members who did not vote for the winner into the only minority, or gives the losing nominee any post.",
+        "conclusion": "The claim fails. **Bar trap:** do not read a vote requirement as a rule on party membership. It answers \"how many votes,\" not \"who is the opposition.\""
+      },
+      "keyPoints": [
+        "Majority means more than half of the total",
+        "The vote requirement does not define the minority",
+        "The losing candidate does not automatically become minority leader"
+      ],
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Second issue, meaning of majority",
+        "excerpt": "The term \"majority\" has been judicially defined a number of times. When referring to a certain number out of a total or aggregate, it simply \"means the number greater than half or more than half of any total.\" The plain and unambiguous words of the subject constitutional clause simply mean that the Senate President must obtain the votes of more than one half of all the senators. Not by any construal does it thereby delineate who comprise the \"majority,\" much less the \"minority,\" in the said body. And there is no showing that the framers of our Constitution had in mind other than the usual meanings of these terms. In effect, while the Constitution mandates that the President of the Senate must be elected by a number constituting more than one half of all the members thereof, it does not provide that the members who will not vote for him shall ipso facto constitute the \"minority,\" who could thereby elect the minority leader."
+      }
+    },
+    {
+      "id": "q-2772",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Distinguish between a court's power to take cognizance of a petition that questions how a legislative chamber chose one of its officers, and its power to overturn that choice.",
+      "suggestedAnswer": {
+        "answer": "The Court may take the case if the petition alleges a violation of the Constitution or grave abuse of discretion. It will overturn the choice only if such a violation or abuse is actually shown.",
+        "legalBasis": "Santiago v. Guingona: jurisdiction over the subject matter is determined by the allegations, whether or not the petitioner is entitled to relief, and Art. VIII, Sec. 1 gives the courts the duty to determine grave abuse of discretion. But where no specific constitutional, statutory or internal rule governs the matter, courts may not intervene in the internal affairs of the legislature.",
+        "application": "The allegation that the Constitution was not observed was enough for the Court to hear the case. On the merits, neither the Constitution, the laws nor the Senate Rules said how a minority leader is chosen, so the Court had no basis to undo the Senate's act.",
+        "conclusion": "Having jurisdiction is not the same as granting relief. **Bar trap:** answering \"it is a political question, so the Court has no jurisdiction\" is wrong here. The Court assumed jurisdiction and then dismissed the petition on the merits."
+      },
+      "keyPoints": [
+        "Jurisdiction is determined by the allegations",
+        "Courts have the duty to look for grave abuse of discretion",
+        "Without a violated norm, courts do not intervene in internal legislative affairs"
+      ],
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "First issue, jurisdiction; internal rules of the legislature",
+        "excerpt": "Well-settled is the doctrine, however, that jurisdiction over the subject matter of a case is determined by the allegations of the complaint or petition, regardless of whether the plaintiff or petitioner is entitled to the relief asserted. In light of the aforesaid allegations of petitioners, it is clear that this Court has jurisdiction over the petition. … in the absence of constitutional or statutory guidelines or specific rules, this Court is devoid of any basis upon which to determine the legality of the acts of the Senate relative thereto. On grounds of respect for the basic concept of separation of powers, courts may not intervene in the internal affairs of the legislature"
+      }
+    },
+    {
+      "id": "q-2773",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A legislative body has an unwritten practice of having a \"floor coordinator,\" but no charter, law or internal rule says how the post is filled. Ramon, who says he should have been the coordinator, files quo warranto against Liza, whom the presiding officer recognized after her party's members chose her. Will the petition prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Ramon has not shown a clear right to the post, and without any standard on how it is filled there is no basis to say that Liza usurped it.",
+        "legalBasis": "Santiago v. Guingona: quo warranto succeeds only if the person suing shows a clear right to the contested office. Where no norms or standards determine who may lawfully occupy the position, no illegality or irregularity can be said to taint the respondent's assumption.",
+        "application": "No charter, law or rule gives Ramon the post or says Liza could not hold it. His own belief that he is entitled to it is not a clear and indubitable right.",
+        "conclusion": "The petition should be dismissed. **Bar trap:** pointing to a weakness in Liza's title is not enough. The petitioner in quo warranto must first show his or her own clear right."
+      },
+      "keyPoints": [
+        "Quo warranto needs a clear right of the petitioner",
+        "No standard means no usurpation was shown"
+      ],
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Third issue, quo warranto",
+        "excerpt": "In order for a quo warranto proceeding to be successful, the person suing must show that he or she has a clear right to the contested office or to use or exercise the functions of the office allegedly usurped or unlawfully held by the respondent. In this case, petitioners present no sufficient proof of a clear and indubitable franchise to the office of the Senate minority leader. As discussed earlier, the specific norms or standards that may be used in determining who may lawfully occupy the disputed position has not been laid down by the Constitution, the statutes, or the Senate itself in which the power has been vested. Absent any clear-cut guideline, in no way can it be said that illegality or irregularity tainted Respondent Guingona's assumption and exercise of the powers of the office of Senate minority leader."
+      }
+    },
+    {
+      "id": "q-2774",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Members of a legislature belong to several parties. The members of one party that is smaller than the ruling group send a signed letter naming Noel as minority leader. The presiding officer recognizes Noel only after two session days of debate and a caucus where all sides spoke. Ester, who wanted the post, says the recognition was a grave abuse of discretion although she cannot point to any provision or rule that was broken. Decide.",
+      "suggestedAnswer": {
+        "answer": "There is no grave abuse of discretion.",
+        "legalBasis": "Santiago v. Guingona: grave abuse of discretion is a capricious or whimsical exercise of judgment equivalent to lack of jurisdiction, patent and gross. Where no provision of the Constitution, the laws or the chamber's rules is clearly shown to have been violated, it cannot be imputed to officials for acts within their authority.",
+        "application": "The presiding officer acted on the written choice of the members of a minority party and only after both sides were heard. That is neither arbitrary nor moved by passion or hostility, and no rule was broken.",
+        "conclusion": "Ester's charge fails. **Bar trap:** disagreement with the result is not grave abuse. Look for a violated norm or an arbitrary, despotic way of acting."
+      },
+      "keyPoints": [
+        "Definition of grave abuse of discretion",
+        "No violated provision or rule",
+        "The chosen member was recognized after both sides were heard"
+      ],
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Fourth issue, grave abuse of discretion",
+        "excerpt": "By grave abuse of discretion is meant such capricious or whimsical exercise of judgment as is equivalent to lack of jurisdiction. The abuse of discretion must be patent and gross as to amount to an evasion of positive duty or a virtual refusal to perform a duty enjoined by law, or to act at all in contemplation of law as where the power is exercised in an arbitrary and despotic manner by reason of passion and hostility. … Where no provision of the Constitution, the laws or even the rules of the Senate has been clearly shown to have been violated, disregarded or overlooked, grave abuse of discretion cannot be imputed to Senate officials for acts done within their competence and authority."
+      }
+    },
+    {
+      "id": "q-2775",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "When a provision requires the vote of a \"majority\" of all the members of a body, \"majority\" in that sense means",
+      "choices": {
+        "A": "the number greater than half of the total.",
+        "B": "the largest bloc of votes, even if it is below half of the total.",
+        "C": "two thirds of the members who are present at the session.",
+        "D": "all the members who belong to the party of the presiding officer."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court gave the usual meaning: the number greater than half of any total. B describes a plurality, which \"majority\" may mean in another sense (the larger group), but not in a vote of all members. C is a different threshold. D confuses a number with party membership.",
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Second issue, meaning of majority",
+        "excerpt": "The term \"majority\" has been judicially defined a number of times. When referring to a certain number out of a total or aggregate, it simply \"means the number greater than half or more than half of any total.\" The plain and unambiguous words of the subject constitutional clause simply mean that the Senate President must obtain the votes of more than one half of all the senators."
+      }
+    },
+    {
+      "id": "q-2776",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "The Constitution says that each House chooses its President or Speaker by majority vote, and \"such other officers as it may deem necessary.\" Who prescribes how those other officers are chosen?",
+      "choices": {
+        "A": "The Supreme Court, by applying the rule used for electing the Senate President.",
+        "B": "The Commission on Elections, which identifies the dominant minority party.",
+        "C": "The House concerned, because the Constitution is silent on the method.",
+        "D": "The losing candidate for Senate President, together with those who voted for that candidate."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The method is a derivative of the House's own prerogative to choose such officers, so the House prescribes it. A would be judicial legislation. B confuses a Comelec identification made for elections. D was the petitioners' theory, which was rejected.",
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Second issue, other officers of Congress",
+        "excerpt": "While the Constitution is explicit on the manner of electing a Senate President and a House Speaker, it is, however, dead silent on the manner of selecting the other officers in both chambers of Congress. All that the Charter says is that \"[e]ach House shall choose such other officers as it may deem necessary.\" To our mind, the method of choosing who will be such other officers is merely a derivative of the exercise of the prerogative conferred by the aforequoted constitutional provision. Therefore, such method must be prescribed by the Senate itself, not by this Court."
+      }
+    },
+    {
+      "id": "q-2777",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Which statement about the internal rules of procedure of a legislative chamber is consistent with Santiago v. Guingona?",
+      "choices": {
+        "A": "They are as permanent as statutes and bind the body until Congress amends them by law.",
+        "B": "They may be changed only with the approval of the courts that interpret them.",
+        "C": "They may be waived only by the unanimous vote of every member of the chamber.",
+        "D": "They may be revoked, modified or waived at the pleasure of the body that adopted them."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Legislative rules, unlike statutes, lack permanence and may be revoked, modified or waived by the body, upon the concurrence of a majority. A treats them as statutes. B gives courts a power they do not have over them. C requires unanimity, which the decision does not.",
+      "caseIds": [
+        "case-0335"
+      ],
+      "source": {
+        "caseTitle": "Santiago v. Guingona",
+        "grNumber": "G.R. No. 134577",
+        "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
+        "part": "Second issue, nature of legislative rules",
+        "excerpt": "Needless to state, legislative rules, unlike statutory laws, do not have the imprints of permanence and obligatoriness during their effectivity. In fact, they \"are subject to revocation, modification or waiver at the pleasure of the body adopting them.\" Being merely matters of procedure, their observance are of no concern to the courts, for said rules may be waived or disregarded by the legislative body at will, upon the concurrence of a majority."
       }
     }
   ]
