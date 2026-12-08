@@ -2311,6 +2311,21 @@
       "ruling": "Lack of funds was not a valid ground, since the elections budget covers initiatives. But the COMELEC may determine whether propositions are within the sanggunian's power, and these were not: no separate legislative body may be created, and public funds may not be handed to a private group's discretion. The petition was dismissed.",
       "keyDoctrine": "The COMELEC cannot defeat an initiative for lack of a specific budget item, but may reject propositions that are beyond the sanggunian's power.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html"
+    },
+    {
+      "id": "case-0348",
+      "status": "draft",
+      "name": "Osea v. Malaya",
+      "grNumber": "G.R. No. 139821",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "facts": "Dr. Malaya, appointed by the President as schools division superintendent without a specific division, was assigned by the education secretary to Camarines Sur, and Dr. Osea, an endorsed officer-in-charge, to Iriga City. Osea protested that Malaya's appointment was void for lack of consultation with the provincial school board.",
+      "issue": "Was prior consultation with the local school board required, and did Osea have a right to the position?",
+      "ruling": "No to both. Section 99 applies to appointments by the education department; Malaya's posting was a reassignment of a presidential appointee. Osea held only a temporary designation and had no appointment, so no vested right.",
+      "keyDoctrine": "The consultation requirement with local school boards applies to appointments by the education department, not to reassignments of presidential appointees.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html"
     }
   ],
   "questions": [
@@ -33482,6 +33497,206 @@
         "url": "https://lawphil.net/judjuris/juri2017/sep2017/gr_213953_2017.html",
         "part": "Result of the case",
         "excerpt": "In as much as a sanggu,nian does not have the power to create a separate local legislative body and that other propositions in Marmeto's initiative petition clearly contravene the existing laws, the COMELEC did not commit grave abuse of discretion amounting to lack or excess of jurisdiction in dismissing the petition and cannot be ordered to conduct and supervise the procedure for the conduct of initiative elections."
+      }
+    },
+    {
+      "id": "q-2862",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "Distinguish appointment, reassignment and designation.",
+      "suggestedAnswer": {
+        "answer": "An appointment is the selection, by the authority with the power, of an individual to exercise the functions of an office; once completed it usually gives security of tenure. A reassignment is a movement of an employee from one organizational unit to another in the same department or agency, without reduction in rank, status or salary and without a new appointment. A designation merely imposes additional duties on an incumbent official.",
+        "legalBasis": "Osea v. Malaya (2002).",
+        "application": "Because only an appointment places a person in the office, rules that apply to appointments do not automatically apply to reassignments or designations.",
+        "conclusion": "The three differ in what they confer. **Bar trap:** calling a movement a \"designation\" or \"reassignment\" matters, because tenure and consultation rules turn on it."
+      },
+      "keyPoints": [
+        "Appointment: selection to an office, with tenure",
+        "Reassignment: movement without new appointment",
+        "Designation: additional duties"
+      ],
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Appointment, reassignment and designation",
+        "excerpt": "An appointment may be defined as the selection, by the authority vested with the power, of an individual who is to exercise the functions of a given office. When completed, usually with its confirmation, the appointment results in security of tenure for the person chosen unless he is replaceable at pleasure because of the nature of his office. On the other hand, a reassignment is merely a movement of an employee from one organizational unit to another in the same department or agency which does not involve a reduction in rank, status or salary and does not require the issuance of an appointment. In the same vein, a designation connotes merely the imposition of additional duties on an incumbent official."
+      }
+    },
+    {
+      "id": "q-2863",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "The President appoints Dr. Reyes as schools division superintendent without naming a division. The education secretary then assigns Reyes to a province. The provincial school board complains that it was not consulted under Section 99 of the Local Government Code. Is the complaint meritorious? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Osea v. Malaya: the consultation required by Section 99 applies to appointments made by the education department. The posting of a presidential appointee to a station is in the nature of a reassignment, not an appointment, so prior consultation does not apply.",
+        "application": "Dr. Reyes was appointed by the President, and the secretary only fixed the station.",
+        "conclusion": "The assignment is valid without consultation. **Bar trap:** Section 99 was written when the department itself appointed superintendents; apply its plain words to appointments by the department only."
+      },
+      "keyPoints": [
+        "Section 99 covers appointments by the department",
+        "Assignment of a station is a reassignment",
+        "Plain meaning rule"
+      ],
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Consultation with the local school board",
+        "excerpt": "We agree with the Civil Service Commission and the Court of Appeals that, under the circumstances, the designation of respondent as Schools Division Superintendent of Camarines Sur was not a case of appointment. Her designation partook of the nature of a reassignment from Iriga City, where she previously exercised her functions as Officer-in-Charge-Schools Division Superintendent, to Camarines Sur. Clearly, therefore, the requirement in Section 99 of the Local Government Code of 1991 of prior consultation with the local school board, does not apply. It only refers to appointments made by the Department of Education, Culture and Sports. Such is the plain meaning of the said law."
+      }
+    },
+    {
+      "id": "q-2864",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "Lito serves as officer-in-charge of a school position, subject to further advice from the department. The local school board endorses him and the secretary recommends him to the President, who never acts. Lito is moved elsewhere and claims a vested right to the post. Decide.",
+      "suggestedAnswer": {
+        "answer": "Lito has no vested right.",
+        "legalBasis": "Osea v. Malaya: without an appointment, an essential ingredient is missing; a designation made subject to further advice is temporary, and one who holds a position only temporarily may be transferred without violating security of tenure.",
+        "application": "Endorsement and recommendation are not appointment, and the President did not act on them.",
+        "conclusion": "His claim fails. **Bar trap:** no amount of endorsement substitutes for an appointment."
+      },
+      "keyPoints": [
+        "No appointment",
+        "Temporary designation",
+        "No security of tenure to that post"
+      ],
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Claim of a vested right from endorsement",
+        "excerpt": "Petitioner asserts a vested right to the position of Schools Division Superintendent of Camarines Sur, citing her endorsement by the Provincial School Board. Her qualification to the office, however, lacks one essential ingredient, i.e., her appointment thereto. While she was recommended by Secretary Gloria to President Ramos for appointment to the position of Schools Division Superintendent of Camarines Sur, the recommendation was not acted upon by the President. Petitioner's designation as Officer-in-Charge, Assistant Schools Division Superintendent, was expressly made subject to further advice from the Department of Education, Culture and Sports. Thus, her designation was temporary. In fact, there was a need to recommend her to the President for appointment in a permanent capacity. Inasmuch as she occupied her position only temporarily, petitioner can be transferred or reassigned to other positions without violating her right to security of tenure."
+      }
+    },
+    {
+      "id": "q-2865",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "State the plain meaning rule (verba legis) and show how it was applied to Section 99 of the Local Government Code on consultation with local school boards.",
+      "suggestedAnswer": {
+        "answer": "Where the words of a statute are clear, plain and free from ambiguity, they are given their literal meaning and applied without attempted interpretation. Section 99 speaks of appointments by the education department, so it was not extended to a reassignment of a presidential appointee.",
+        "legalBasis": "Osea v. Malaya.",
+        "application": "The text names the department and speaks of appointments.",
+        "conclusion": "The rule keeps the consultation requirement within its words. **Bar trap:** a purpose of local participation does not justify adding acts the text does not mention."
+      },
+      "keyPoints": [
+        "Clear words given literal meaning",
+        "Applies to department appointments only"
+      ],
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Plain meaning rule",
+        "excerpt": "The \"plain meaning rule\" or verba legis in statutory construction is thus applicable in this case. Where the words of a statute are clear, plain and free from ambiguity, it must be given its literal meaning and applied without attempted interpretation."
+      }
+    },
+    {
+      "id": "q-2866",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "Under the portion of Section 99 of the Local Government Code quoted in Osea v. Malaya, who must be consulted on the appointment of division superintendents, district supervisors and school principals?",
+      "choices": {
+        "A": "The local development councils",
+        "B": "The local school boards",
+        "C": "The sangguniang panlalawigan",
+        "D": "The Civil Service Commission"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The department shall consult the local school boards. The other bodies are not named.",
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Body to be consulted",
+        "excerpt": "The Department of Education, Culture and Sports shall consult the local school boards on the appointment of division superintendents, district supervisors, school principals, and other school officials."
+      }
+    },
+    {
+      "id": "q-2867",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "Why was prior consultation not required for the President's appointment structure described in Osea?",
+      "choices": {
+        "A": "The Local Government Code was repealed in 1994.",
+        "B": "School boards had been abolished by the career service rules.",
+        "C": "Superintendent positions were placed in the career executive service, moving the appointing power to the President.",
+        "D": "The superintendent positions became elective offices."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Once placed in the career executive service, appointment moved from the department to the President, while the department fixed the stations. The other statements are false.",
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Transfer of the appointing power",
+        "excerpt": "In 1994, the Career Executive Service Board issued Memorandum Circular No. 21, Series of 1994, placing the positions of schools division superintendent and assistant schools division superintendent within the career executive service. Consequently, the power to appoint persons to career executive service positions was transferred from the Department of Education, Culture and Sports to the President."
+      }
+    },
+    {
+      "id": "q-2868",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Mandated Local Agencies",
+      "prompt": "A movement of an employee from one organizational unit to another in the same agency, with no reduction in rank, status or salary and no new appointment, is a",
+      "choices": {
+        "A": "promotion.",
+        "B": "designation.",
+        "C": "new appointment.",
+        "D": "reassignment."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** That is the definition of reassignment. A designation adds duties to an incumbent; a promotion raises rank; a new appointment would need appointment papers.",
+      "caseIds": [
+        "case-0348"
+      ],
+      "source": {
+        "caseTitle": "Osea v. Malaya",
+        "grNumber": "G.R. No. 139821",
+        "url": "https://lawphil.net/judjuris/juri2002/jan2002/gr_139821_2002.html",
+        "part": "Nature of the movement",
+        "excerpt": "On the other hand, a reassignment is merely a movement of an employee from one organizational unit to another in the same department or agency which does not involve a reduction in rank, status or salary and does not require the issuance of an appointment."
       }
     }
   ]
