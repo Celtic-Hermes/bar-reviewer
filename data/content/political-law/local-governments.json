@@ -2266,6 +2266,21 @@
       "ruling": "No exhaustion was needed because the issue was purely legal, and prohibition was proper. The ordinance was void: rentals and goodwill fees are charges requiring a prior public hearing duly noticed at least ten days ahead, and a later hearing did not cure the defect. The mayor was ordered to stop enforcing it.",
       "keyDoctrine": "An ordinance imposing charges, including market rentals and goodwill fees, is void without a prior public hearing conducted as the rules require.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html"
+    },
+    {
+      "id": "case-0345",
+      "status": "draft",
+      "name": "Garcia v. COMELEC",
+      "grNumber": "G.R. No. 111230",
+      "year": 1994,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "facts": "The Sangguniang Bayan of Morong, Bataan resolved to include the town in the Subic Special Economic Zone. Residents who wanted conditions began a local initiative to annul the resolution. At the vice-mayor's request, and without hearing them, the COMELEC denied the petition on the ground that a resolution, not an ordinance, was involved.",
+      "issue": "May a sangguniang bayan resolution be the subject of a local initiative?",
+      "ruling": "Yes. The Constitution, R.A. No. 6735 and the Local Government Code cover resolutions, especially one with a lasting effect on the people like this. The proponents were also denied due process. The COMELEC resolutions were annulled.",
+      "keyDoctrine": "Resolutions within the sanggunian's power may be the subject of local initiative; what matters is the measure's effect, not its form.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html"
     }
   ],
   "questions": [
@@ -32832,6 +32847,208 @@
         "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_182065_2009.html",
         "part": "Presumption of validity and the mayor",
         "excerpt": "It bears to emphasize that Municipal Ordinance No. 98-01 enjoys the presumption of validity, unless declared otherwise. Respondent has the duty to carry out the provisions of the ordinance under Section 444 of the Local Government Code"
+      }
+    },
+    {
+      "id": "q-2841",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "May a resolution of a sangguniang bayan, and not only an ordinance, be the subject of a local initiative? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Garcia v. COMELEC (1994): Art. VI, Sec. 32 of the Constitution covers any act of a local legislative body, which includes a resolution; R.A. No. 6735, Sec. 3(a) expressly includes resolutions; and Sec. 124 of the Local Government Code extends initiative to all subjects within the sanggunian's power to enact. Sec. 120, which speaks of ordinances, only defines the concept.",
+        "application": "A literal reading of Sec. 120 would collide with the Constitution and defeat the lawmakers' intent.",
+        "conclusion": "A resolution may be the subject of initiative. **Bar trap:** do not stop at the definition in Sec. 120; read it with the Constitution, R.A. No. 6735 and Sec. 124."
+      },
+      "keyPoints": [
+        "Constitution: any act of a local legislative body",
+        "R.A. No. 6735 includes resolutions",
+        "Sec. 124: matters within the sanggunian's power",
+        "Sec. 120 only defines"
+      ],
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Resolutions as subjects of local initiative",
+        "excerpt": "The Constitution clearly includes not only ordinances but resolutions as appropriate subjects of a local initiative. Section 32 of Article VI provides in luminous language: \"The Congress shall, as early as possible, provide for a system of initiative and referendum, and the exceptions therefrom, whereby the people can directly propose and enact laws or approve or reject any act or law or part thereof passed by the Congress, or local legislative body . . .\" An act includes a resolution. … This provision clearly does not limit the application of local initiatives to ordinances, but to all \"subjects or matters which are within the legal powers of the Sanggunians to enact,\" which undoubtedly includes resolutions."
+      }
+    },
+    {
+      "id": "q-2842",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "A sangguniang bayan passes a resolution agreeing that the town will become part of a special economic zone whose authority will prevail over the town in many matters. Residents begin an initiative to withdraw that consent. The election officer refuses, saying a resolution only expresses a temporary opinion. Is the refusal correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Garcia v. COMELEC: although resolutions are not normally subject to referendum because they usually have only temporary effect, a resolution that directs a permanent rule of conduct or government, with lasting changes in the people's social, political and economic life, may be taken to the people by initiative. What matters is the enduring effect, not the form.",
+        "application": "Joining the zone permanently affects how the town is governed.",
+        "conclusion": "The initiative should proceed. **Bar trap:** do not decide by the label \"resolution\"; ask what the measure does and for how long."
+      },
+      "keyPoints": [
+        "Ordinance versus resolution distinction",
+        "Enduring effect matters, not form",
+        "Initiative proper"
+      ],
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Resolution with lasting effect",
+        "excerpt": "Considering the lasting changes that will be wrought in the social, political, and economic existence of the people of Morong by the inclusion of their municipality in the Subic Special Economic Zone, it is but logical to hear their voice on the matter via an initiative. It is not material that the decision of the municipality of Morong for the inclusion came in the form of a resolution for what matters is its enduring effect on the welfare of the people of Morong."
+      }
+    },
+    {
+      "id": "q-2843",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "While residents are gathering signatures, the vice-mayor writes to the COMELEC asking it to stop the initiative. Without giving the proponents a copy or a chance to answer, the COMELEC denies their petition and holds the signature authentication. What is the remedy and result?",
+      "suggestedAnswer": {
+        "answer": "The proponents may have the resolutions annulled; they were denied due process.",
+        "legalBasis": "Garcia v. COMELEC: failure to furnish the proponents a copy of the opposing letter-petition and to give them a fair opportunity to oppose it was a fatal lapse, since what is at stake is the people's original power to legislate.",
+        "application": "The proponents were neither informed nor heard.",
+        "conclusion": "The COMELEC action should be set aside. **Bar trap:** the due process violation is a separate ground, apart from whether resolutions may be initiated."
+      },
+      "keyPoints": [
+        "No copy furnished",
+        "No opportunity to oppose",
+        "Fatal lapse; sovereignty at stake"
+      ],
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Ex parte denial of an initiative petition",
+        "excerpt": "Finally, it cannot be gained that petitioners were denied due process. They were not furnished a copy of the letter-petition of Vice Mayor Edilberto M. de Leon to the respondent COMELEC praying for denial of their petition for a local initiative on Pambayang Kapasyahan Blg. 10, Serye 1993. Worse, respondent COMELEC granted the petition without affording petitioners any fair opportunity to oppose it. This procedural lapse is fatal for at stake is not an ordinary right but the sanctity of the sovereignty of the people, their original power to legislate through the process of initiative."
+      }
+    },
+    {
+      "id": "q-2844",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Distinguish original legislative power from derivative legislative power, and relate initiative to them.",
+      "suggestedAnswer": {
+        "answer": "Original legislative power is possessed by the sovereign people. Derivative legislative power is delegated by the people to legislative bodies and is subordinate to the original power. Initiative is the people's direct exercise of the power they reserved.",
+        "legalBasis": "Garcia v. COMELEC, quoting Fr. Bernas; Art. VI, Secs. 1 and 32 of the Constitution reserve to the people initiative and referendum.",
+        "application": "Through initiative the people may propose and enact, or approve or reject, acts of Congress or a local legislative body without going through their representatives.",
+        "conclusion": "Initiative is original legislative power in action. **Bar trap:** local councils do not outrank the voters who delegated power to them."
+      },
+      "keyPoints": [
+        "Original power belongs to the people",
+        "Derivative power is delegated and subordinate",
+        "Initiative is reserved to the people"
+      ],
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Original and derivative legislative power",
+        "excerpt": "Father Bernas explains that \"in republican systems, there are generally two kinds of legislative power, original and derivative. Original legislative power is possessed by the sovereign people. Derivative legislative power is that which has been delegated by the sovereign people to legislative bodies and is subordinate to the original power of the people."
+      }
+    },
+    {
+      "id": "q-2845",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Under Section 124(a) of the Local Government Code, the power of local initiative shall not be exercised",
+      "choices": {
+        "A": "more than once every five years.",
+        "B": "more than once a year.",
+        "C": "within one year after a regular election.",
+        "D": "more than once during a term of office."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 124(a) limits it to once a year. The five-year limit mentioned in the decision concerns initiative to amend the Constitution. C and D are not the rule.",
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Frequency",
+        "excerpt": "(a) The power of local initiative shall not be exercised more than once a year."
+      }
+    },
+    {
+      "id": "q-2846",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "A proposition approved through initiative and referendum may not be repealed, modified or amended by the sanggunian concerned within",
+      "choices": {
+        "A": "thirty days from approval.",
+        "B": "one year from approval.",
+        "C": "six months from the date of its approval.",
+        "D": "the remaining term of its members."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Sec. 125, quoted in the decision, bars it for six months. The other periods are not in the provision as quoted.",
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Protection of a measure approved by initiative",
+        "excerpt": "Any proposition or ordinance approved through the system of initiative and referendum as herein provided shall not be repealed, modified or amended by the sanggunian concerned within six (6) months from the date of the approval thereof"
+      }
+    },
+    {
+      "id": "q-2847",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Local initiative extends to",
+      "choices": {
+        "A": "only tax ordinances and appropriation ordinances.",
+        "B": "only measures that carry penal sanctions.",
+        "C": "any matter, even one beyond the power of the sanggunian.",
+        "D": "subjects or matters within the legal powers of the sanggunians to enact."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Sec. 124(b) limits initiative to matters within the sanggunian's power. A and B are too narrow, and C ignores the limit.",
+      "caseIds": [
+        "case-0345"
+      ],
+      "source": {
+        "caseTitle": "Garcia v. COMELEC",
+        "grNumber": "G.R. No. 111230",
+        "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
+        "part": "Scope of subjects",
+        "excerpt": "(b) Initiative shall extend only to subjects or matters which are within the legal powers of the Sanggunians to enact."
       }
     }
   ]
