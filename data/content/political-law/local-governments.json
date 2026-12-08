@@ -2446,6 +2446,21 @@
       "ruling": "Yes. The lupon's authority covers all disputes between residents of the same city or municipality except those excluded by law. The case had to be dismissed.",
       "keyDoctrine": "Barangay conciliation is compulsory not only for first-level court cases but also for actions cognizable by the Regional Trial Courts.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html"
+    },
+    {
+      "id": "case-0357",
+      "status": "draft",
+      "name": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+      "grNumber": "G.R. No. 128574",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Teves bought a titled lot and let a sugar milling company use it. Its successor, URSUMCO, took over and refused to return the lot, claiming a right through the first company. Teves sued, and URSUMCO argued among other things that there had been no barangay conciliation.",
+      "issue": "Was Teves' title good against URSUMCO, and should the complaint have been dismissed for lack of barangay conciliation?",
+      "ruling": "The sale to Teves was valid, URSUMCO was not an innocent purchaser, and as a corporation it could not be a party to barangay conciliation. The petition was denied.",
+      "keyDoctrine": "Only individuals may be parties to barangay conciliation; complaints by or against corporations and other juridical entities are not covered.",
+      "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415"
     }
   ],
   "questions": [
@@ -35418,6 +35433,206 @@
         "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
         "part": "The circular of the Chief Justice",
         "excerpt": "It is significant that the above-quoted circular embodying the directive \"to desist from receiving complaints, petitions, actions and proceedings in cases falling within the authority of said Lupons,\" has been addressed not only to judges of city and municipal courts, but also to all the judges of the courts of first instance, circuit criminal courts, juvenile and domestic courts and courts of agrarian relations, now known as regional trial courts under B.P. No. 129."
+      }
+    },
+    {
+      "id": "q-2925",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "May a corporation be made a party to barangay conciliation proceedings? Is a complaint against a corporation dismissible for lack of such conciliation?",
+      "suggestedAnswer": {
+        "answer": "No to both. Only individuals may be parties to katarungang pambarangay proceedings.",
+        "legalBasis": "Section 1, Rule VI of the Katarungang Pambarangay Rules, applied in Universal Robina Sugar Milling Corp. v. Heirs of Angel Teves (2002): no complaint by or against corporations, partnerships or other juridical entities shall be filed, received or acted upon.",
+        "application": "Since the corporation could not be impleaded before the lupon, the plaintiff had nothing to comply with.",
+        "conclusion": "The case proceeds in court. **Bar trap:** the residence or presence of the corporation's office in the barangay makes no difference."
+      },
+      "keyPoints": [
+        "Only individuals",
+        "No complaint by or against juridical entities",
+        "No dismissal for lack of conciliation"
+      ],
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Corporations and barangay conciliation",
+        "excerpt": "Regarding the third issue, suffice it to state that being a corporation, petitioner cannot be impleaded as a party to a barangay conciliation proceeding. Section 1, Rule VI of the Katarungang Pambarangay Rules implementing the Katarungang Pambarangay Law provides: \"Section 1. Parties. - Only individuals shall be parties to these proceedings either as complainants or respondents. No complaint by or against corporations, partnerships or other juridical entities shall be filed, received or acted upon.\""
+      }
+    },
+    {
+      "id": "q-2926",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A partnership wants to collect an unpaid account from Ben, who lives in the same city. Ben moves to dismiss the court complaint because the partnership never went to the lupon. Should the motion be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Universal Robina v. Heirs of Teves, quoting the Katarungang Pambarangay Rules: only individuals shall be parties, either as complainants or respondents, and no complaint by or against partnerships or other juridical entities shall be received.",
+        "application": "The partnership is a juridical entity, so the barangay could not even have received its complaint.",
+        "conclusion": "Deny the motion. **Bar trap:** the rule covers juridical entities on both sides, as complainants and as respondents."
+      },
+      "keyPoints": [
+        "Partnership is a juridical entity",
+        "Rule covers both complainant and respondent"
+      ],
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "A partnership as complainant",
+        "excerpt": "\"Section 1. Parties. - Only individuals shall be parties to these proceedings either as complainants or respondents. No complaint by or against corporations, partnerships or other juridical entities shall be filed, received or acted upon.\""
+      }
+    },
+    {
+      "id": "q-2927",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana buys a titled lot from the owner's heirs by notarized deed but never registers it. Years later a company that did not buy the lot occupies it and says the sale is void for non-registration. Is the company correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Universal Robina v. Heirs of Teves: sale is consensual and binds the parties even if unregistered; registration merely affects third persons, and the form required by Art. 1358 of the Civil Code is for convenience. A stranger who is not an innocent purchaser for value cannot assail it.",
+        "application": "Ana stepped into the shoes of the heirs, and the company acquired nothing in the lot.",
+        "conclusion": "The sale stands against the company. **Bar trap:** non-registration is a matter of effect on third persons, not of validity."
+      },
+      "keyPoints": [
+        "Consensual contract",
+        "Registration affects third persons only",
+        "Company is not an innocent purchaser"
+      ],
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Unregistered sale of titled land",
+        "excerpt": "That the contract of sale was not registered does not affect its validity. Being consensual in nature, it is binding between the parties, the Abanto heirs and Teves. Article 1358 of the New Civil Code, which requires the embodiment of certain contracts in a public instrument, is only for convenience, and the registration of the instrument would merely affect third persons. Formalities intended for greater efficacy or convenience or to bind third persons, if not done, would not adversely affect the validity or enforceability of the contract between the contracting parties themselves."
+      }
+    },
+    {
+      "id": "q-2928",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A company claims to be an innocent purchaser of a lot. The title is in another person's name, not the seller's, and the true owner had written the company to assert ownership. May the company claim good faith? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Universal Robina v. Heirs of Teves: an innocent purchaser buys without notice of another's right or interest; a purchaser cannot close its eyes to facts that should put a reasonable person on guard.",
+        "application": "A title in another's name and an express demand by the owner are such facts.",
+        "conclusion": "The claim of good faith fails. **Bar trap:** possession of the property does not prove good faith."
+      },
+      "keyPoints": [
+        "Notice of adverse claim",
+        "Title not in the seller's name",
+        "Cannot close one's eyes"
+      ],
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Good faith of a buyer",
+        "excerpt": "Petitioner cannot likewise assert that it has no adequate notice of any adverse claim over the lot in controversy. Teves informed petitioner of his ownership and demanded that he be placed in possession thereof or, in the alternative, that he be paid the corresponding rentals. Moreover, petitioner should have been sufficiently forewarned of a probable anomaly or irregularity in the ownership of the subject lot, considering that it was registered not in the name of UPSUMCO, but in the name of Andres Abanto. A purchaser cannot close his eyes to facts which should put a reasonable man upon his guard, and then claim that he acted in good faith under the belief that there was no defect in the title of the vendor."
+      }
+    },
+    {
+      "id": "q-2929",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under the Katarungang Pambarangay Rules quoted in the case, the parties to barangay proceedings may only be",
+      "choices": {
+        "A": "individuals.",
+        "B": "individuals and corporations with offices in the barangay.",
+        "C": "any person, natural or juridical, who consents.",
+        "D": "individuals and registered partnerships."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Juridical entities are excluded as complainants and respondents. Consent or an office in the barangay does not change this.",
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Who may be a party",
+        "excerpt": "\"Section 1. Parties. - Only individuals shall be parties to these proceedings either as complainants or respondents."
+      }
+    },
+    {
+      "id": "q-2930",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In a contract to sell, as distinguished from a contract of sale,",
+      "choices": {
+        "A": "title passes upon delivery of the thing.",
+        "B": "the price need not be certain.",
+        "C": "ownership is reserved in the vendor until full payment of the price.",
+        "D": "the buyer must register before paying."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Reservation of ownership until full payment marks a contract to sell. A describes a contract of sale.",
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Contract of sale or contract to sell",
+        "excerpt": "In a contract of sale, title to the property passes to the vendee upon delivery of the thing sold; while in a contract to sell, ownership is, by agreement, reserved in the vendor and is not to pass to the vendee until full payment of the purchase price."
+      }
+    },
+    {
+      "id": "q-2931",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A single price is stated for two parcels sold in one instrument. As to either parcel, the price is",
+      "choices": {
+        "A": "uncertain, so the sale is void.",
+        "B": "certain, since it refers to the two lots as a whole.",
+        "C": "presumed to be half for each by law.",
+        "D": "to be fixed later by the court."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The amount refers to the price for the two lots together. The sale is not void for uncertainty.",
+      "caseIds": [
+        "case-0357"
+      ],
+      "source": {
+        "caseTitle": "Universal Robina Sugar Milling Corporation v. Heirs of Angel Teves",
+        "grNumber": "G.R. No. 128574",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
+        "part": "Lump price for two lots",
+        "excerpt": "The subject of the sale embodied in the “Extrajudicial Settlement of Estate of the Deceased Andres Abanto and Simultaneous Sale” consists of two parcels of land. It is clear from the said instrument that the amount of P115,000.00 refers to the price for the two lots as a whole. Thus, contrary to petitioner's claim, the price of the subject property is not uncertain."
       }
     }
   ]
