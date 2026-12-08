@@ -2746,6 +2746,21 @@
       "ruling": "Yes. The motions for reconsideration were denied with finality and the Mayor's petition was granted. The opening was a valid exercise of police power for traffic decongestion and public convenience, needing no compensation; contractual restrictions yield to it; the deeds of donation gave the public a right to use the streets; and the Orbit gate was a public nuisance the Mayor could abate, after notice.",
       "keyDoctrine": "Non-impairment of contracts is not absolute and must be reconciled with police power; a local executive may open private village streets for the common good without compensation when the act is not shown to be unjustified.",
       "sourceUrl": "https://www.digest.ph/decisions/sangalang-vs-iac-1"
+    },
+    {
+      "id": "case-0377",
+      "status": "draft",
+      "name": "Gaite v. Bismonte",
+      "grNumber": "G.R. No. 250344",
+      "year": 2021,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "facts": "The Mayor of Baao, Camarines Sur signed a 25-year lease of the public market building with a corporation, without sanggunian authorization, despite a market ordinance limiting leases to five years and requiring goodwill money. The Mayor was re-elected in May 2016.",
+      "issue": "Whether the re-election condoned the misconduct and, if not, whether the Mayor was administratively liable.",
+      "ruling": "No condonation: the re-election came after April 12, 2016. The Mayor was guilty of grave misconduct and conduct prejudicial to the best interest of the service for contracting without sanggunian authority and against the ordinance; dismissal with accessory penalties was affirmed. This is a Notice resolution.",
+      "keyDoctrine": "The local chief executive needs prior sanggunian authorization to contract; authority to represent and sign, or a committee's resolution, does not replace it.",
+      "sourceUrl": "https://www.digest.ph/decisions/gaite-v-bismonte"
     }
   ],
   "questions": [
@@ -39746,6 +39761,211 @@
         "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
         "part": "Part II, police power and the opening of the village streets",
         "excerpt": "The fact that it has led to the loss of privacy of BAVA residents is no argument against the Municipality's effort to ease vehicular traffic in Makati. Certainly, the duty of a local executive is to take care of the needs of the greater number, in many cases, at the expense of the minority."
+      }
+    },
+    {
+      "id": "q-3065",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A municipal market ordinance says the mayor \"shall represent\" the municipality in stall lease contracts and sign them, with leases not to exceed five years. A committee created under the ordinance passes a resolution allowing longer leases. Relying on both, the mayor signs a 25-year lease of the whole market building with a corporation, without any resolution of the Sangguniang Bayan. Was the mayor authorized?",
+      "suggestedAnswer": {
+        "answer": "No. The mayor had no authority to enter into the contract.",
+        "legalBasis": "Under Secs. 22(c) and 444(b)(1)(vi) of the Local Government Code, the mayor needs prior authorization from the sanggunian to enter into contracts for the municipality. Authority to represent the municipality and sign does not dispense with it, and the authorization must come from the sanggunian, not from a committee it created.",
+        "application": "The ordinance gave no express authority to enter into this contract, it capped leases at five years, and the committee could not extend that limit.",
+        "conclusion": "The mayor was not authorized. **Bar trap:** reading \"shall represent and sign\" as the sanggunian's authorization."
+      },
+      "keyPoints": [
+        "Prior sanggunian authorization is required",
+        "Power to sign is not authority to contract",
+        "A committee cannot give the authorization",
+        "The ordinance's five-year limit binds"
+      ],
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, prior sanggunian authorization for contracts of the local chief executive",
+        "excerpt": "Second, there is nothing in the provisions of subject Municipal Ordinance No. 3 which expressly authorized petitioner to enter into a lease contract. To be sure, petitioner's authority to represent the municipality and sign the contract on its behalf does not mean he could do so without prior authorization from the Sangguniang Bayan as required by Section 22 and 444 of the LGC. … As the Court of Appeals correctly held, the LGC requires prior authorization from the sanggunian concerned, not from a mere committee created by it."
+      }
+    },
+    {
+      "id": "q-3066",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "When is a separate sanggunian authorization no longer needed before the local chief executive signs a contract? May a general market code supply the authorization on that basis?",
+      "suggestedAnswer": {
+        "answer": "No separate authorization is needed if the project is already provided for in sufficient detail in the appropriation ordinance. If the project is couched in general terms, a separate approval is required. A market code that is not an appropriation ordinance cannot be the basis of that exemption.",
+        "legalBasis": "Quisumbing v. Garcia, as applied in Gaite v. Bismonte.",
+        "application": "The exemption turns on the appropriation ordinance and the detail with which it covers the project.",
+        "conclusion": "A general market code does not qualify. **Bar trap:** extending Quisumbing to any ordinance that mentions contracts."
+      },
+      "keyPoints": [
+        "Appropriation ordinance with sufficient detail: no separate authority",
+        "General terms: separate approval needed",
+        "Quisumbing v. Garcia",
+        "A non-appropriation ordinance cannot be used"
+      ],
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, prior sanggunian authorization for contracts of the local chief executive",
+        "excerpt": "First, in Quisumbing, the Court pronounced that if the project is already provided for in the appropriation ordinance in sufficient detail, then no separate authorization is necessary. On the other hand, if the project is couched in general terms, then a separate approval by the Sangguniang Bayan is required. Here, Municipal Ordinance No. 3 was not an appropriation ordinance, thus, it cannot be the basis of claiming exemption from the required authorization from the sanggunian."
+      }
+    },
+    {
+      "id": "q-3067",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A mayor committed misconduct in 2014 and was re-elected in the May 2016 elections. The complaint had been filed in 2015, before the Court abandoned the condonation doctrine. Does the re-election condone the misconduct?",
+      "suggestedAnswer": {
+        "answer": "No. The re-election does not condone it.",
+        "legalBasis": "Carpio-Morales abandoned the condonation doctrine prospectively, reckoned from April 12, 2016, when it became final. Re-elections from that date onward no longer condone previous misconduct (Madreo v. Bayron).",
+        "application": "The re-election was on May 9, 2016, after the reckoning date. That the act and the complaint came earlier does not matter.",
+        "conclusion": "There is no condonation. **Bar trap:** reckoning from the date of the misconduct or the complaint instead of the date of re-election."
+      },
+      "keyPoints": [
+        "Condonation was abandoned prospectively",
+        "Reckoned from April 12, 2016",
+        "The date of re-election controls",
+        "May 2016 re-election has no condoning effect"
+      ],
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, the condonation doctrine",
+        "excerpt": "Thus, with the abandonment of the condonation doctrine in Carpio-Morales, any re-elections of public officials from April 12, 2016, when Carpio-Morales became final and executory onward no longer have the effect of condoning the previous misconduct of the re-elected official. … Verily, petitioner here can no longer avail of the condonation doctrine because although the Complaint below was instituted on May 19, 2015, he got re-elected only on May 9, 2016, well within the prospective application of Carpio-Morales."
+      }
+    },
+    {
+      "id": "q-3068",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A mayor is found guilty of both grave misconduct and conduct prejudicial to the best interest of the service for one contract, with no mitigating circumstance. Define both offenses and state the penalty.",
+      "suggestedAnswer": {
+        "answer": "Grave misconduct is a transgression of an established and definite rule, particularly unlawful behavior or gross negligence, coupled with corruption or a willful intent to violate the law or disregard established rules. Conduct prejudicial to the best interest of the service is demeanor that tarnishes the image and integrity of the office. The penalty is dismissal with its accessory penalties.",
+        "legalBasis": "Where a respondent is guilty of two or more charges, the penalty for the most serious is imposed and the others are aggravating; with only aggravating circumstances, the maximum is imposed (Secs. 49 and 50 of the Revised Rules on Administrative Cases in the Civil Service, as applied).",
+        "application": "Grave misconduct is the more serious charge, and there is nothing in mitigation.",
+        "conclusion": "Dismissal. **Bar trap:** imposing a separate penalty for each charge."
+      },
+      "keyPoints": [
+        "Definition of grave misconduct",
+        "Definition of conduct prejudicial",
+        "Most serious charge controls; others aggravate",
+        "Dismissal with accessory penalties"
+      ],
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, grave misconduct, conduct prejudicial to the service, and the penalty",
+        "excerpt": "Grave misconduct is defined as the transgression of some established and definite rule of action, more particularly, unlawful behavior or gross Negligence by a Public Officer coupled with the elements of corruption or willful intent to violate the law or to disregard established rules. On the other hand, conduct prejudicial to the best interest of service refers to a Public Officer's demeanor of a Public Officer which tarnished the image and integrity of his/her public office. … Since grave misconduct is the more serious charge and in the absence of any mitigating circumstance, the penalty of dismissal and its accessory penalties should be imposed on petitioner."
+      }
+    },
+    {
+      "id": "q-3069",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Which provision states that no contract may be entered into by the local chief executive for the local government unit without prior authorization by the sanggunian?",
+      "choices": {
+        "A": "Sec. 16 of the Local Government Code",
+        "B": "Sec. 22(c) of the Local Government Code",
+        "C": "Sec. 412 of the Local Government Code",
+        "D": "Sec. 344 of the Local Government Code"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 22(c), on corporate powers, says so. A is the general welfare clause, C is barangay conciliation and D is the approval of vouchers.",
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, prior sanggunian authorization for contracts of the local chief executive",
+        "excerpt": "(c) Unless otherwise provided in this Code, no contract may be entered into by the local chief executive in behalf of the local government unit without prior authorization by the sanggunian concerned."
+      }
+    },
+    {
+      "id": "q-3070",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "From what date do re-elections no longer condone prior misconduct?",
+      "choices": {
+        "A": "October 31, 1959",
+        "B": "November 10, 2015",
+        "C": "May 9, 2016",
+        "D": "April 12, 2016"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** April 12, 2016 is when Carpio-Morales became final. A is when Pascual announced the doctrine. B is when Carpio-Morales was promulgated. C is an election date.",
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, the condonation doctrine",
+        "excerpt": "the Court further elucidated that the prospective application of Carpio-Morales should be reckoned from April 12, 2016"
+      }
+    },
+    {
+      "id": "q-3071",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "The MARC, a committee created by ordinance, resolves that a lease may exceed the five-year limit set by the ordinance. What is the effect on the mayor's 25-year lease?",
+      "choices": {
+        "A": "It validates the lease",
+        "B": "It validates the lease for five years only if the lessee pays goodwill money",
+        "C": "It cannot extend the limit or replace the sanggunian's authorization",
+        "D": "It amends the ordinance"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The committee's resolution is beyond its power to extend the limit, and the law requires authority from the sanggunian itself. A, B and D give a committee more than its source gave it.",
+      "caseIds": [
+        "case-0377"
+      ],
+      "source": {
+        "caseTitle": "Gaite v. Bismonte",
+        "grNumber": "G.R. No. 250344",
+        "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
+        "part": "Ruling, prior sanggunian authorization for contracts of the local chief executive",
+        "excerpt": "Verily, it is beyond the power and function of the MARC to extend the five (5)-year limit prescribed by Municipal Circular No. 3 insofar as the contract here is concerned."
       }
     }
   ]
