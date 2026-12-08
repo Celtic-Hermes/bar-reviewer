@@ -2521,6 +2521,21 @@
       "ruling": "No. She was not shown to be incompetent and could not be represented. Her non-compliance barred the ejectment case; the dismissal was affirmed.",
       "keyDoctrine": "Parties to barangay conciliation must appear in person; the exception for minors and incompetents is exclusive.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html"
+    },
+    {
+      "id": "case-0362",
+      "status": "draft",
+      "name": "Quiros v. Arjona",
+      "grNumber": "G.R. No. 158901",
+      "year": 2004,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Quiros and Villegas claimed their inheritance share from their uncle before the barangay, and he signed an agreement giving them about one hectare. It did not identify the land, and the courts could not determine which parcel to deliver when execution was sought.",
+      "issue": "May a writ of execution issue on the settlement, and is it void for failing to describe the land?",
+      "ruling": "No writ may issue because the object cannot be identified with certainty, but the settlement is a valid contract whose defect may be corrected by reformation. The petition was denied without prejudice to such an action.",
+      "keyDoctrine": "A barangay settlement is a contract; an insufficient description calls for reformation, and execution may be withheld despite finality.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html"
     }
   ],
   "questions": [
@@ -36495,6 +36510,207 @@
         "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
         "part": "Result for the lessor",
         "excerpt": "Petitioner's non-compliance with Secs. 6 and 9 of P.D. 1508 legally barred her from pursuing the ejectment case in the MTC of Manila. Having arrived at this conclusion, there is no need for Us to discuss the other issues involved. WHEREFORE, the questioned decision and resolution of the respondent Court are affirmed in toto with treble costs against petitioner."
+      }
+    },
+    {
+      "id": "q-2960",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Is it always the ministerial duty of a court to enforce a barangay amicable settlement that was not repudiated within ten days?",
+      "suggestedAnswer": {
+        "answer": "Generally yes, but not always. Execution may be suspended for special and exceptional circumstances, the imperatives of substantial justice, or facts after finality that would make execution unjust.",
+        "legalBasis": "Sec. 416, Local Government Code, as qualified in Quiros v. Arjona (2004), citing Santos v. Judge Isidro.",
+        "application": "An uncertain object that would invite error and new litigation justified refusing the writ.",
+        "conclusion": "State the rule and the exceptions. **Bar trap:** finality under Sec. 416 does not force a court to execute what cannot be identified."
+      },
+      "keyPoints": [
+        "Force of final judgment after ten days",
+        "Exceptions to execution",
+        "Uncertain object"
+      ],
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Executing an unrepudiated settlement",
+        "excerpt": "Generally, the rule is that where no repudiation was made during the 10-day period, the amicable settlement attains the status of finality and it becomes the ministerial duty of the court to implement and enforce it. However, such rule is not inflexible for it admits of certain exceptions. In Santos v. Judge Isidro, the Court observed that special and exceptional circumstances, the imperatives of substantial justice, or facts that may have transpired after the finality of judgment which would render its execution unjust, may warrant the suspension of execution of a decision that has become final and executory. In the case at bar, the ends of justice would be frustrated if a writ of execution is issued considering the uncertainty of the object of the agreement. To do so would open the possibility of error and future litigations."
+      }
+    },
+    {
+      "id": "q-2961",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In a barangay settlement, Ben agrees to give Ana \"one hectare\" from the family inheritance, without boundaries or location. Ana asks for execution; the court cannot tell which hectare is meant. Ben says the agreement is void. (a) May a writ issue? (b) Is the agreement void?",
+      "suggestedAnswer": {
+        "answer": "(a) No writ may issue yet. (b) No. The agreement is valid; the defect is correctible by reformation.",
+        "legalBasis": "Quiros v. Arjona: an amicable settlement partakes of a contract; where there is consent, a determinable object and a cause, failure to describe the property sufficiently calls for reformation, not nullification.",
+        "application": "The parties' minds met on one hectare as Ana's inheritance share.",
+        "conclusion": "Deny execution without prejudice to reformation. **Bar trap:** uncertainty in the writing is not absence of an object."
+      },
+      "keyPoints": [
+        "No writ for uncertain land",
+        "Valid contract",
+        "Remedy is reformation"
+      ],
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Land not sufficiently described",
+        "excerpt": "The inability of the municipal court to identify the exact location of the inherited property did not negate the principal object of the contract. This is an error occasioned by the failure of the parties to describe the subject property, which is correctible by reformation and does not indicate the absence of the principal object as to render the contract void. It cannot be disputed that the object is determinable as to its kind, i.e.1 hectare of land as inheritance, and can be determined without need of a new contract or agreement. Clearly, the Paknaan has all the earmarks of a valid contract."
+      }
+    },
+    {
+      "id": "q-2962",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "What are the requisites for an action for reformation of an instrument?",
+      "suggestedAnswer": {
+        "answer": "(1) A meeting of the minds of the parties; (2) the instrument does not express their true intention; and (3) the failure is due to mistake, fraud, inequitable conduct or accident.",
+        "legalBasis": "Art. 1359, Civil Code, as stated in Quiros v. Arjona.",
+        "application": "These apply to a barangay settlement as to any contract.",
+        "conclusion": "Enumerate all three. **Bar trap:** if the defect prevented a meeting of the minds, the remedy is annulment, not reformation."
+      },
+      "keyPoints": [
+        "Meeting of the minds",
+        "Instrument does not express intent",
+        "Mistake, fraud, inequitable conduct or accident"
+      ],
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Requisites of reformation",
+        "excerpt": "In order that an action for reformation of instrument as provided in Article 1359 of the Civil Code may prosper, the following requisites must concur: (1) there must have been a meeting of the minds of the parties to the contract; (2) the instrument does not express the true intention of the parties; and (3) the failure of the instrument to express the true intention of the parties is due to mistake, fraud, inequitable conduct or accident."
+      }
+    },
+    {
+      "id": "q-2963",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana and Ben settle a civil dispute in writing and no judge approves it. Months later Ben wants to relitigate. What is the effect of the compromise between them?",
+      "suggestedAnswer": {
+        "answer": "It has upon them the effect and authority of res judicata, so Ben may not simply relitigate.",
+        "legalBasis": "Art. 2037, Civil Code, as discussed in Quiros v. Arjona: this is true even without judicial approval; barangay settlements likewise gain the force of a final judgment after ten days unless repudiated or nullified.",
+        "application": "The law favors compromises.",
+        "conclusion": "State the effect and that approval is not needed. **Bar trap:** judicial approval is not a condition of its binding force between the parties."
+      },
+      "keyPoints": [
+        "Res judicata between the parties",
+        "No need for judicial approval",
+        "Policy favoring compromise"
+      ],
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Compromise without court approval",
+        "excerpt": "Pursuant to Article 2037 of the Civil Code, a compromise has upon the parties the effect and authority of res judicata, and this is true even if the compromise is not judicially approved."
+      }
+    },
+    {
+      "id": "q-2964",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "For purposes of its validity, enforcement, rescission or annulment, an amicable settlement is treated as",
+      "choices": {
+        "A": "a court order that cannot be questioned.",
+        "B": "an ordinary contract.",
+        "C": "a municipal ordinance.",
+        "D": "an administrative ruling."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It partakes of the nature of a contract and is subject to the same rules.",
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Nature of the settlement",
+        "excerpt": "Since an amicable settlement, which partakes of the nature of a contract, is subject to the same legal provisions providing for the validity, enforcement, rescission or annulment of ordinary contracts, there is a need to ascertain whether the Paknaan in question has sufficiently complied with the requisites of validity in accordance with Article 1318 of the Civil Code."
+      }
+    },
+    {
+      "id": "q-2965",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "If mistake, fraud, inequitable conduct or accident prevented a meeting of the minds, the proper remedy is",
+      "choices": {
+        "A": "reformation of the instrument.",
+        "B": "a writ of execution.",
+        "C": "specific performance.",
+        "D": "annulment of the contract."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Art. 1359 reserves reformation for cases where the minds met.",
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "Where minds never met",
+        "excerpt": "If mistake, fraud, inequitable conduct, or accident has prevented a meeting of the minds of the parties, the proper remedy is not reformation of the instrument but annulment of the contract."
+      }
+    },
+    {
+      "id": "q-2966",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In granting reformation, equity",
+      "choices": {
+        "A": "establishes and perpetuates the real contract between the parties.",
+        "B": "makes a new contract for the parties.",
+        "C": "cancels all obligations.",
+        "D": "awards damages in place of performance."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** It does not make a new contract.",
+      "caseIds": [
+        "case-0362"
+      ],
+      "source": {
+        "caseTitle": "Quiros v. Arjona",
+        "grNumber": "G.R. No. 158901",
+        "url": "https://lawphil.net/judjuris/juri2004/mar2004/gr_158901_2004.html",
+        "part": "What reformation does",
+        "excerpt": "In granting reformation, the remedy in equity is not making a new contract for the parties, but establishing and perpetuating the real contract between the parties which, under the technical rules of law, could not be enforced but for such reformation."
       }
     }
   ]
