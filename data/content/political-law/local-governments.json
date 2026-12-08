@@ -2206,6 +2206,21 @@
       "ruling": "Yes. The province had taken no action within thirty days, so the ordinance was presumed valid. The petitioners did not prove lack of publication or posting. They also had no title to the islet, and the order to remove their structures was final.",
       "keyDoctrine": "A municipal ordinance on which the sangguniang panlalawigan takes no action within thirty days is presumed valid; whoever claims the procedure was not followed must prove it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html"
+    },
+    {
+      "id": "case-0341",
+      "status": "draft",
+      "name": "Municipality of Tupi v. Faustino",
+      "grNumber": "G.R. No. 231896",
+      "year": 2019,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "facts": "Tupi, South Cotabato passed an ordinance setting speed limits on a stretch of the national highway, with fines and imprisonment, to take effect after posting. It was never published in a newspaper. A motorist fined P1,000 challenged it. The trial court voided it and ordered all collected fines refunded.",
+      "issue": "Was the ordinance valid and effective, what was the proper remedy, and whose fines should be refunded?",
+      "ruling": "The ordinance did not become effective because it was not published, and it violated R.A. No. 4136 for lack of classification, signs, certification and LTO approval. Declaratory relief was improper after enforcement, but the petition was treated as certiorari and prohibition. Only the respondent's fine is to be refunded.",
+      "keyDoctrine": "An ordinance with penal sanctions that is not published as the Local Government Code requires does not take effect; a local speed ordinance must comply with R.A. No. 4136.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html"
     }
   ],
   "questions": [
@@ -31964,6 +31979,209 @@
         "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
         "part": "Who forwards the ordinance",
         "excerpt": "(a) Within three (3) days after approval, the secretary to the Sangguniang Panlungsod or Sangguniang Bayan shall forward to the Sangguniang Panlalawigan for review"
+      }
+    },
+    {
+      "id": "q-2813",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "What are the posting and publication requirements for a municipal ordinance that carries penal sanctions, and what is the effect of failing to publish it?",
+      "suggestedAnswer": {
+        "answer": "Besides posting, the gist of an ordinance with penal sanctions must be published in a newspaper of general circulation in the province (if there is none, it is posted in all municipalities and cities of the province). Without the required publication the ordinance does not become effective or enforceable.",
+        "legalBasis": "Sections 59 and 511 of the Local Government Code, applied in Municipality of Tupi v. Faustino (2019). Publication informs the people who may be affected.",
+        "application": "Section 59 requires posting not later than five days after approval and publication of the gist of penal ordinances. Section 511 requires posting for at least three consecutive weeks and publication where a newspaper is available (except barangay ordinances), with effect on the day after publication or at the end of posting, whichever is later, unless the ordinance provides otherwise.",
+        "conclusion": "No publication, no effectivity. **Bar trap:** an ordinance's own clause saying it takes effect after posting cannot do away with publication required by law."
+      },
+      "keyPoints": [
+        "Publication in a newspaper of general circulation for penal ordinances",
+        "Posting requirement",
+        "Without it the ordinance is not effective or enforceable"
+      ],
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Publication of ordinances with penal sanctions",
+        "excerpt": "(c) The gist of all ordinances with penal sanctions shall be published in a newspaper of general circulation within the province where the local legislative body concerned belongs. In the absence of any newspaper of general circulation within the province, posting of such ordinances shall be made in all municipalities and cities of the province where the sanggunian of origin is situated. … Since Ordinance No. 688 did not comply with the publication requirement under the Local Government Code of 1991, it did not become effective, much less, enforceable."
+      }
+    },
+    {
+      "id": "q-2814",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "A town passes an ordinance setting speed limits on a national highway, with fines and jail time. It states that it takes effect fifteen days after posting in three places. It is never published, although newspapers circulate in the province. Jomar is fined P1,000 for exceeding the limit. Is the fine valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The ordinance never became effective.",
+        "legalBasis": "Municipality of Tupi v. Faustino: an ordinance with penal sanctions that was never published, with no showing that a newspaper of general circulation was unavailable in the province, did not become effective, much less enforceable. A good safety purpose does not cure the lapse.",
+        "application": "The motorists were not properly informed. Posting alone was not enough, and no ground for exemption from publication exists.",
+        "conclusion": "Jomar's fine has no legal basis. **Bar trap:** that accidents dropped after the ordinance was enforced does not make it valid."
+      },
+      "keyPoints": [
+        "Posting alone is insufficient",
+        "No proof that a newspaper was unavailable",
+        "Good intentions do not cure the defect"
+      ],
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Speed ordinance that was only posted",
+        "excerpt": "While the Local Government Code of 1991 does not require publication in all instances especially when there is no newspaper of general circulation within the province, there is no evidence here indicating at all that such newspaper of general circulation is indeed unavailable within the entire Province of South Cotabato. … Here, considering that the Ordinance was not at all published in any newspaper of either general or local circulation, the owners and drivers of all vehicles traversing along the areas covered by the Ordinance were not properly informed of the prescribed speed limits thereunder."
+      }
+    },
+    {
+      "id": "q-2815",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "What must a local government do before it can enforce an ordinance regulating vehicle speeds on its roads?",
+      "suggestedAnswer": {
+        "answer": "It must (1) classify its public highways according to R.A. No. 4136; (2) mark them with visible signs; (3) have its secretary certify to the Land Transportation Office the names, locations and limits of all through streets; and (4) have the classification and signs approved by that office. Its speed limits cannot differ from those in the law.",
+        "legalBasis": "Sections 35, 36 and 38 of R.A. No. 4136; Municipality of Tupi v. Faustino. A municipal ordinance is subordinate to statute.",
+        "application": "Section 36 forbids local authorities to fix maximum speeds other than those in the law, and the classification under Section 35 is what tells which limit applies.",
+        "conclusion": "An ordinance that skips these steps is invalid. **Bar trap:** matching the numbers in the law is not enough; the classification, signs, certification and approval are prerequisites."
+      },
+      "keyPoints": [
+        "Classify the highways",
+        "Mark them",
+        "Certify through streets",
+        "Approval by the LTO",
+        "Ordinance yields to statute"
+      ],
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Speed limits and R.A. No. 4136",
+        "excerpt": "(1) The LGU must first classify its public highways according to the categorization provided in Section 35 of RA No. 4136; (2) The public highways, after having been classified, must be specially marked. Logically, such markings must be visible to the public; (3) The secretary of the local government unit shall certify to the Land Transportation Office the names, locations and limits of all \"through streets\" designated as such by the respective local government unit's legislative body; (4) The classification of public highways and posting signs must both be approved by the Land Transportation Office. … We adhere to the hierarchy of legal rules - municipal ordinances are inferior in status and subordinate to the laws of the State. Thus, in case of conflict between an ordinance and a statute, the ordinance must be set aside."
+      }
+    },
+    {
+      "id": "q-2816",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "After being fined under an invalid ordinance, Lorna files a petition for declaratory relief with a prayer for refund of her fine and of the fines paid by all other motorists, who are not parties. (a) Is declaratory relief proper? (b) Which refunds may be ordered?",
+      "suggestedAnswer": {
+        "answer": "(a) No. The ordinance had already been enforced against her, so the proper remedy is certiorari and prohibition, although the court may treat her petition as such. (b) Only her own fine may be refunded.",
+        "legalBasis": "Municipality of Tupi v. Faustino: declaratory relief presupposes no actual breach; refund of the fine is a relief incidental to the nullification of the ordinance; persons not joined as parties and for whom the petitioner did not act cannot receive the benefit of the suit.",
+        "application": "(a) Lorna was already penalized. (b) She did not sue on behalf of the others, there is no evidence of their circumstances, and they are not parties.",
+        "conclusion": "Treat it as certiorari and prohibition, void the ordinance and refund Lorna only. **Bar trap:** \"the ordinance is void, so refund everyone\" is wrong without the others being properly before the court."
+      },
+      "keyPoints": [
+        "Declaratory relief requires no prior breach",
+        "Certiorari and prohibition",
+        "Refund only to the party"
+      ],
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Remedy after the ordinance was enforced, and refund",
+        "excerpt": "The petition for declaratory relief initiated by respondent below is not the proper remedy to challenge the validity of Municipal Ordinance No. 688, Series of 2014. For the Ordinance has already been enforced and the penalty for its violation imposed against respondent. … But the trial court erred in directing the refund of all other fees collected from other motorists under Ordinance No. 688. In the first place, respondent never made any representation that he was acting on behalf of all the other persons who were similarly penalized for violating Ordinance No. 688. In the second place, there was no evidence presented to show the personal circumstances of these persons who were similarly fined. Finally, these other persons were not joined as parties in the instant petition."
+      }
+    },
+    {
+      "id": "q-2817",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "In Municipality of Tupi v. Faustino, why did the operative fact doctrine not stop the refund of the motorist's fine?",
+      "choices": {
+        "A": "The doctrine applies only to statutes of Congress and never to ordinances.",
+        "B": "The doctrine was not raised, there was no good-faith public reliance, and refunding was not inequitable.",
+        "C": "The doctrine had been abandoned by the Court in all cases involving local governments.",
+        "D": "The municipality admitted that it had acted in bad faith when it enacted the ordinance."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The parties never argued the doctrine, the public openly challenged the ordinance, the fine could be returned, and no injustice would result. A is too broad. C is not what the Court said. D did not happen; the Court even appreciated the good intentions.",
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Operative fact doctrine",
+        "excerpt": "The operative fact doctrine does not apply here because: One. This doctrine was not raised by any party at any time the instant case was before the trial court and before us. Hence, as to this doctrine, the parties have not been heard. … Two. There was no reliance by the public in good faith upon the Municipal Ordinance. In fact, the public was upfront in challenging the validity of the Municipal Ordinance."
+      }
+    },
+    {
+      "id": "q-2818",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "Why could the refund of the P1,000 fine be granted in a petition treated as certiorari and prohibition?",
+      "choices": {
+        "A": "Because Rule 65 expressly allows damages in certiorari as it does in mandamus.",
+        "B": "Because claims for damages may always be joined with declaratory relief.",
+        "C": "Because the refund is a relief incidental to the nullification of the ordinance.",
+        "D": "Because the municipality did not object to the amount that was claimed."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Rule 65 allows incidental reliefs, and refund of money collected under an invalid measure is germane to its nullification. A is wrong: it is the mandamus provision that expressly allows damages. B reverses the general rule. D was not the reason.",
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Joinder of damages",
+        "excerpt": "An accessory or allied relief to the nullification of Ordinance No. 688 is the refund of the fine of P1,000.00 collected from respondent. The latter relief is germane to the principal relief. Where the law under which money was collected is declared unconstitutional or invalid, it follows that the collection itself is erroneous or illegal, thus, the refund of the money so collected is the incidental, accessory or allied consequence of the declaration."
+      }
+    },
+    {
+      "id": "q-2819",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Effectivity of Ordinances",
+      "prompt": "Unless it provides otherwise, an ordinance with penal sanctions takes effect, under Section 511 of the Local Government Code,",
+      "choices": {
+        "A": "immediately upon the approval of the local chief executive.",
+        "B": "five days after it is posted on the bulletin board.",
+        "C": "thirty days after it is sent to the Official Gazette.",
+        "D": "the day after publication or at the end of posting, whichever is later."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** That is Section 511(a) as quoted. A ignores both requirements. B confuses the five-day period for causing the posting. C confuses transmittal to the Official Gazette, which is for archival and reference.",
+      "caseIds": [
+        "case-0341"
+      ],
+      "source": {
+        "caseTitle": "Municipality of Tupi v. Faustino",
+        "grNumber": "G.R. No. 231896",
+        "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
+        "part": "Effectivity when both posting and publication apply",
+        "excerpt": "Unless otherwise provided therein, said ordinances shall take effect on the day following its publication, or at the end of the period of posting, whichever occurs later."
       }
     }
   ]
