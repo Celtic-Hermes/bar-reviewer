@@ -2461,6 +2461,21 @@
       "ruling": "The sale to Teves was valid, URSUMCO was not an innocent purchaser, and as a corporation it could not be a party to barangay conciliation. The petition was denied.",
       "keyDoctrine": "Only individuals may be parties to barangay conciliation; complaints by or against corporations and other juridical entities are not covered.",
       "sourceUrl": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415"
+    },
+    {
+      "id": "case-0358",
+      "status": "draft",
+      "name": "Peregrina v. Panis",
+      "grNumber": "G.R. No. L-56011",
+      "year": 1984,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "The Sanchez spouses sued their neighbors, the Peregrinas, for damages without barangay conciliation. After the Peregrinas moved to dismiss, they applied for preliminary attachment and claimed the exception for actions with provisional remedies.",
+      "issue": "Did the belated application for attachment excuse prior barangay conciliation?",
+      "ruling": "No. The application was an afterthought, and attachment was not available for unliquidated damages. The complaint was dismissed without prejudice.",
+      "keyDoctrine": "A provisional remedy sought only to circumvent barangay conciliation does not allow a party to go directly to court.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html"
     }
   ],
   "questions": [
@@ -35633,6 +35648,207 @@
         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51415",
         "part": "Lump price for two lots",
         "excerpt": "The subject of the sale embodied in the “Extrajudicial Settlement of Estate of the Deceased Andres Abanto and Simultaneous Sale” consists of two parcels of land. It is clear from the said instrument that the amount of P115,000.00 refers to the price for the two lots as a whole. Thus, contrary to petitioner's claim, the price of the subject property is not uncertain."
+      }
+    },
+    {
+      "id": "q-2932",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "What is the effect of filing in court, without barangay conciliation, a complaint that is within the authority of the lupon? To what is the requirement analogous?",
+      "suggestedAnswer": {
+        "answer": "The complaint becomes vulnerable to dismissal for lack of cause of action or prematurity. The condition is analogous to exhaustion of administrative remedies, or to the need for earnest efforts to compromise suits between family members.",
+        "legalBasis": "Peregrina v. Panis (1984), citing Morata v. Go and Vda. de Borromeo v. Pogoy.",
+        "application": "Conciliation is a condition precedent to the filing of the complaint.",
+        "conclusion": "State both the ground for dismissal and the analogies. **Bar trap:** the ground is prematurity or lack of cause of action, not lack of jurisdiction.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions."
+      },
+      "keyPoints": [
+        "Condition precedent",
+        "Prematurity or lack of cause of action",
+        "Analogy to exhaustion of remedies"
+      ],
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "Effect of skipping conciliation",
+        "excerpt": "Non-compliance with that condition precedent could affect the sufficiency of the plaintiff's cause of action and make his complaint vulnerable to dismissal on the ground of lack of cause of action or prematurity. The condition is analogous to exhaustion of administrative remedies, or the lack of earnest efforts to compromise suits between family members, lacking which the case can be dismissed."
+      }
+    },
+    {
+      "id": "q-2933",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana sues her neighbor Ben for moral damages for insults, without going to the lupon. When Ben moves to dismiss, Ana then applies for a writ of preliminary attachment and says actions coupled with a provisional remedy may go straight to court. Should the motion to dismiss be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Peregrina v. Panis: an application for attachment made as an afterthought to circumvent the law does not excuse conciliation, and a writ of attachment is not available in a suit for damages where the amount, including moral damages, is contingent or unliquidated.",
+        "application": "Ana's application came only after the objection, and the claim is unliquidated.",
+        "conclusion": "Dismiss without prejudice. **Bar trap:** merely asking for a provisional remedy does not unlock the exception.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions."
+      },
+      "keyPoints": [
+        "Afterthought to circumvent the law",
+        "No attachment for unliquidated damages",
+        "Referral required"
+      ],
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "An attachment applied for after the motion to dismiss",
+        "excerpt": "It will have to be held, therefore, that respondent Judge erred in reconsidering his previous Order of dismissal on the ground that the provisional remedy of attachment was seasonably filed. Not only was the application for that remedy merely an afterthought to circumvent the law, but also, fundamentally, a Writ of Attachment is not available in a suit for damages where the amount, including moral damages, is contingent or unliquidated. Prior referral to the Lupon for conciliation proceedings, therefore, was indubitably called for."
+      }
+    },
+    {
+      "id": "q-2934",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Neighbors in the same barangay quarrel, and one sues the other in the Court of First Instance for defamation and for disrespect of privacy and peace of mind. The defendant says barangay conciliation was required. The plaintiff answers that independent civil actions under the Civil Code are not covered. Decide.",
+      "suggestedAnswer": {
+        "answer": "The defendant is correct.",
+        "legalBasis": "Peregrina v. Panis: parties who actually reside in the same barangay, whose dispute (damages under Arts. 26 and 33 of the Civil Code) falls under none of the excepted cases, must first go to the lupon.",
+        "application": "The nature of the civil action is not among the exceptions.",
+        "conclusion": "The complaint should be dismissed without prejudice. **Bar trap:** look for the case among the listed exceptions; do not invent one.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions."
+      },
+      "keyPoints": [
+        "Same barangay",
+        "No applicable exception",
+        "Dismissal without prejudice"
+      ],
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "Actions for damages under the Civil Code",
+        "excerpt": "The parties herein fall squarely within the ambit of P.D. No. 1508. They are actual residents in the same barangay and their dispute does not fall under any of the excepted cases."
+      }
+    },
+    {
+      "id": "q-2935",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Two persons actually residing in the same barangay have a money dispute. Before which body must it first be brought, and what must exist before a court complaint may be filed?",
+      "suggestedAnswer": {
+        "answer": "Before the Lupon of that barangay. There must have been a confrontation before the Lupon chairman or pangkat with no settlement reached, as certified by the secretary and attested by the chairman, or the settlement must have been repudiated.",
+        "legalBasis": "Sections 3 and 6 of P.D. No. 1508, quoted in Peregrina v. Panis.",
+        "application": "Both the venue and the pre-condition are mandatory.",
+        "conclusion": "Answer both parts. **Bar trap:** a mere visit to the barangay captain without confrontation and certification is not what the law describes.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions."
+      },
+      "keyPoints": [
+        "Lupon of the same barangay",
+        "Confrontation and certification",
+        "Or repudiation"
+      ],
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "Venue within one barangay",
+        "excerpt": "SECTION 6. Conciliation, pre-condition to filing of complaint. — No complaint, petition, action or proceeding involving any matter within the authority of the Lupon as provided. in Section 2 hereof shall be filed or instituted in court or any other government office for adjudication unless there has been a confrontation of the parties before the Lupon Chairman or the Pangkat and no conciliation or settlement has been reached as certified by the Lupon Secretary or the Pangkat Secretary, attested by the Lupon or Pangkat Chairman, or unless the settlement has been repudiated."
+      }
+    },
+    {
+      "id": "q-2936",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Peregrina v. Panis, the complaint for damages was ordered",
+      "choices": {
+        "A": "dismissed with prejudice.",
+        "B": "dismissed without prejudice.",
+        "C": "suspended while the court tried the attachment.",
+        "D": "remanded to the Court of Appeals."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The complaint was dismissed without prejudice, so it may be refiled after conciliation. The others did not happen.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions.",
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "Dismissal ordered",
+        "excerpt": "WHEREFORE, respondent Judge's Order, dated November 17, 1980, is SET ASIDE, and the Complaint in Civil Case No. 2946-0 for damages is DISMISSED, without prejudice."
+      }
+    },
+    {
+      "id": "q-2937",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A writ of attachment is not available in a suit for damages where",
+      "choices": {
+        "A": "the parties are neighbors.",
+        "B": "the complaint is filed in a Court of First Instance.",
+        "C": "the defendant has filed a motion to dismiss.",
+        "D": "the amount, including moral damages, is contingent or unliquidated."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** An unliquidated or contingent claim does not support attachment. The other facts are not the reason.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions.",
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "Attachment and unliquidated claims",
+        "excerpt": "but also, fundamentally, a Writ of Attachment is not available in a suit for damages where the amount, including moral damages, is contingent or unliquidated."
+      }
+    },
+    {
+      "id": "q-2938",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The Court noted that the complaint neither alleged compliance with conciliation nor alleged that",
+      "choices": {
+        "A": "the dispute fell within the excepted cases.",
+        "B": "the defendants were employed.",
+        "C": "the barangay captain was a lawyer.",
+        "D": "damages had already been paid."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** A plaintiff who goes directly to court needs to be within an exception, and none was alleged.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991, and under the attachment rules then in force. Check the current provisions.",
+      "caseIds": [
+        "case-0358"
+      ],
+      "source": {
+        "caseTitle": "Peregrina v. Panis",
+        "grNumber": "G.R. No. L-56011",
+        "url": "https://lawphil.net/judjuris/juri1984/oct1984/gr_l-56011_1984.html",
+        "part": "What the complaint was silent about",
+        "excerpt": "It is not surprising then that the Complaint is silent regarding compliance with the mandatory requirement, nor does it allege that the dispute falls within the excepted cases."
       }
     }
   ]
