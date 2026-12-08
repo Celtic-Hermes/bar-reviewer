@@ -2686,6 +2686,21 @@
       "ruling": "The complaint was premature: the prayer for preliminary injunction was baseless and a ploy to avoid the barangay. Inoferio's counterclaim survived, and Cabrera's answer-in-intervention, filed before judgment, was timely. A patent over private land never becomes indefeasible. The bank was not in default but only lost the chance to present evidence; its mortgage was void since Duran had no valid title and the bank did not use extraordinary diligence. The Court cancelled the whole title, ordered reconveyance, kept the reduced moral and exemplary damages, and restored attorney's fees. This is a Notice resolution.",
       "keyDoctrine": "An action coupled with a provisional remedy is not automatically exempt from barangay conciliation: a prayer for preliminary injunction that does not show the requisites of the writ is a ploy, and the complaint is premature.",
       "sourceUrl": "https://www.digest.ph/decisions/duran-v-inoferio-sr"
+    },
+    {
+      "id": "case-0373",
+      "status": "draft",
+      "name": "Heirs of Orito v. Montesclaros",
+      "grNumber": "G.R. No. 168935",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Heirs of Gorgonio Sacro Orito sued in the Regional Trial Court to annul sales and recover two lots in Maasin, Southern Leyte, held by the Montesclaros family and later buyers. The complaint did not allege the lots' assessed value. One buyer, Tse, raised the lack of barangay conciliation.",
+      "issue": "Whether the trial court had jurisdiction, whether the action had prescribed, and whether the complaint against Tse was properly dismissed for lack of barangay conciliation.",
+      "ruling": "The petition was denied. The action was a real action and the complaint did not allege the assessed value, which later filings could not cure. The complaint against Tse was properly dismissed because it did not state that it was an excepted case, allege conciliation, or carry a certification to file action. This is a Notice resolution.",
+      "keyDoctrine": "Barangay conciliation is a precondition: a complaint that neither alleges conciliation, nor attaches the certification, nor states an exception should be dismissed.",
+      "sourceUrl": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros"
     }
   ],
   "questions": [
@@ -38829,7 +38844,7 @@
         "D": "The case must be dismissed without prejudice"
       },
       "correct": "C",
-      "explanation": "**C is correct.** The word \"default\" was removed; the effect is presentation of the plaintiff's evidence ex parte, and the defendant keeps the right to appeal. A uses the old terminology. B wrongly removes the appeal. D is the effect of nothing said in the rule for a defendant's absence.",
+      "explanation": "**C is correct.** The word \"default\" was removed; the effect is presentation of the plaintiff's evidence ex parte, and the defendant keeps the right to appeal. A uses the old terminology. B wrongly removes the appeal. D is not the effect the rule gives for a defendant's absence.",
       "caseIds": [
         "case-0372"
       ],
@@ -38866,6 +38881,211 @@
         "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
         "part": "Ruling, a patent over private land never attains indefeasibility",
         "excerpt": "The rule on incontrovertibility does not apply to the extant case simply because Duran's patent is null and void for being issued by the Director of Lands on a private land. In retrospect, before Duran was issued a title, the property in dispute had long been granted to Cabrera since 1953, removing the land beyond the Jurisdiction of the Director of Lands and effectively rendering any subsequent title issued therefrom null and void. … The passage of time did not render his title that was issued by the Director of Lands on a private land incontrovertible."
+      }
+    },
+    {
+      "id": "q-3037",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "X sues Y, who lives in the same municipality, to recover a lot. The complaint attaches no certification to file action, does not allege that the parties went to the barangay, and does not say that the case falls under any exception. Y raises the defense of failure to undergo barangay conciliation. Should the complaint against Y be dismissed? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes. The complaint should be dismissed as against Y.",
+        "legalBasis": "Sec. 412 of R.A. No. 7160 makes conciliation a precondition to filing a complaint on a matter within the lupon's authority. A complaint that (a) does not state that it is one of the excepted cases, or (b) does not allege prior conciliation, or (c) has no certification that no settlement was reached, should be dismissed.",
+        "application": "X's complaint has none of the three: no statement of an exception, no allegation of conciliation, and no certification.",
+        "conclusion": "Dismiss. **Bar trap:** assuming the plaintiff may supply an exception later. The complaint itself should show conciliation or why it is not needed."
+      },
+      "keyPoints": [
+        "Conciliation is a precondition under Sec. 412",
+        "The complaint must allege conciliation and carry the certification, or state the exception",
+        "X's complaint did neither",
+        "Dismissal is proper"
+      ],
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, dismissal of the complaint against Emiliana Tse (Katarungang Pambarangay)",
+        "excerpt": "As mentioned above, the compulsory process of arbitration is a precondition for the filing of the Complaint in court. Where the Complaint (a) did not state that it was one of excepted cases, or (b) did not allege prior availment of said conciliation process, or (c) did not have a certification that no conciliation had been reached by the parties, the case should be dismissed. Because petitioners, in their amended Complaint, did not state that it was one of the excepted cases, the dismissal of the Complaint was proper."
+      }
+    },
+    {
+      "id": "q-3038",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Enumerate the instances under Sec. 412(b) of the Local Government Code when the parties may go directly to court without barangay conciliation.",
+      "suggestedAnswer": {
+        "answer": "The parties may go directly to court: (1) where the accused is under detention; (2) where a person has otherwise been deprived of personal liberty calling for habeas corpus proceedings; (3) where actions are coupled with provisional remedies such as preliminary injunction, attachment, delivery of personal property, and support pendente lite; and (4) where the action may otherwise be barred by the statute of limitations.",
+        "legalBasis": "Sec. 412(b) of R.A. No. 7160, as quoted by the Court.",
+        "application": "These are exceptions to the precondition in Sec. 412(a). A plaintiff relying on one should say so in the complaint.",
+        "conclusion": "There are four instances. **Bar trap:** mixing these up with the Sec. 408 list of disputes the lupon has no authority over (such as where one party is the government). Sec. 412(b) is about going directly to court."
+      },
+      "keyPoints": [
+        "Accused under detention",
+        "Deprivation of liberty calling for habeas corpus",
+        "Actions coupled with provisional remedies",
+        "Action about to be barred by prescription"
+      ],
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, dismissal of the complaint against Emiliana Tse (Katarungang Pambarangay)",
+        "excerpt": "(b)Where parties may go directly to court. — The parties may go directly to court in the following instances: (1)Where the accused is under detention; (2)Where a person has otherwise been deprived of personal liberty calling for Habeas Corpus proceedings; (3)Where actions are coupled with provisional remedies such as preliminary Injunction, Attachment, delivery of personal property, and support pendente lite; and (4)Where the action may otherwise be barred by the statute of limitations."
+      }
+    },
+    {
+      "id": "q-3039",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Heirs file in the Regional Trial Court an action to annul deeds of sale of two lots and to have the lots reconveyed to them. The complaint does not allege the assessed value of the lots. After the court dismisses the case, they file a manifestation with new tax declarations showing a higher value. Does this cure the defect?",
+      "suggestedAnswer": {
+        "answer": "No. The defect is not cured, and the dismissal stands.",
+        "legalBasis": "An action whose ultimate purpose is to recover real property is a real action even if it also seeks annulment of a sale. The assessed value must be alleged in the complaint because it is jurisdictional; jurisdiction is determined by the allegations of the complaint, not by later filings or defenses.",
+        "application": "The heirs' real aim was to be declared owners and to get the lots back. Their complaint alleged no assessed value, and the manifestation came only after dismissal.",
+        "conclusion": "The court did not acquire jurisdiction. **Note:** the peso amounts in this 2013 ruling come from R.A. No. 7691; R.A. No. 11576 (2021) later raised the line between the two courts to P400,000 assessed value. **Bar trap:** treating the action as incapable of pecuniary estimation because it asks to annul a sale."
+      },
+      "keyPoints": [
+        "It is a real action despite the prayer for annulment",
+        "Assessed value must be alleged; it is jurisdictional",
+        "Jurisdiction is fixed by the allegations of the complaint",
+        "A later manifestation does not cure it"
+      ],
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, jurisdiction over the case",
+        "excerpt": "The fact that petitioners failed to allege the assessed value of the subject properties in their Complaint is fatal to its cause because this requirement is jurisdictional. It has been held that a Complaint must allege the assessed value of the real property subject of the Complaint or the interest thereon to determine which court has Jurisdiction over the action. … Thus, the fact that petitioners filed a manifestation declaring that the assessed value of said properties exceeded P20,000.00, as shown by the attached new tax declarations, does not cure the defect."
+      }
+    },
+    {
+      "id": "q-3040",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "M files a complaint to rescind a sale of a house and lot and for accounting, with the stated goal of being declared owner and getting the property back. M argues that rescission is incapable of pecuniary estimation, so the case belongs to the Regional Trial Court whatever the property is worth. Is M correct?",
+      "suggestedAnswer": {
+        "answer": "No. M's action is a real action, and the court is fixed by the assessed value of the property.",
+        "legalBasis": "An action for annulment or rescission of a sale of real property does not erase its prime objective and nature, which is to recover the property. In actions involving title to or possession of real property, jurisdiction depends on the assessed value.",
+        "application": "M's own stated goal is ownership and return of the house and lot. The annulment and accounting are closely tied to that goal.",
+        "conclusion": "M is wrong, and the complaint should allege the assessed value. **Note:** the peso amounts in this 2013 ruling come from R.A. No. 7691; R.A. No. 11576 (2021) later raised the line between the two courts to P400,000 assessed value. **Bar trap:** naming the action by its first prayer instead of its real objective."
+      },
+      "keyPoints": [
+        "Look at the ultimate purpose of the action",
+        "Rescission to recover land is a real action",
+        "Jurisdiction follows assessed value",
+        "The complaint must allege it"
+      ],
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, jurisdiction over the case",
+        "excerpt": "The fact that the action also involves the annulment of a certain deed of sale and an action for accounting which are incapable of pecuniary estimation, a closer scrutiny would reveal that the ultimate purpose of the action is for the declaration of petitioners as owners of said properties as part of their inheritance and that the same be reconveyed to them. … An action for the annulment or rescission of a sale of real property did not operate to efface the fundamental and prime objective and nature of the case, which was to recover said real property."
+      }
+    },
+    {
+      "id": "q-3041",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A complaint on a dispute within the lupon's authority does not state that it is an excepted case and has no certification to file action. What should the court do when the defendant raises this?",
+      "choices": {
+        "A": "Dismiss the complaint",
+        "B": "Proceed, because barangay conciliation is only optional",
+        "C": "Proceed, but impose a fine on the plaintiff",
+        "D": "Decide the case and require conciliation on appeal"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Conciliation is a precondition; without the allegation, the certification or a stated exception, the case should be dismissed. B contradicts Sec. 412. C and D are not remedies the Court mentioned.",
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, dismissal of the complaint against Emiliana Tse (Katarungang Pambarangay)",
+        "excerpt": "As mentioned above, the compulsory process of arbitration is a precondition for the filing of the Complaint in court. Where the Complaint (a) did not state that it was one of excepted cases, or (b) did not allege prior availment of said conciliation process, or (c) did not have a certification that no conciliation had been reached by the parties, the case should be dismissed."
+      }
+    },
+    {
+      "id": "q-3042",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Sec. 408 of the Local Government Code, which dispute is OUTSIDE the lupon's authority?",
+      "choices": {
+        "A": "A debt between two residents of the same barangay",
+        "B": "A boundary quarrel over land in one municipality",
+        "C": "A claim where one party is a public officer and the dispute relates to official functions",
+        "D": "A quarrel between neighbors over a drainage canal"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Sec. 408(b) excludes disputes where one party is a public officer or employee and the dispute relates to official functions. A, B and D are ordinary disputes between residents that fall within the lupon's authority.",
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, dismissal of the complaint against Emiliana Tse (Katarungang Pambarangay)",
+        "excerpt": "SEC. 408.Subject Matter for Amicable Settlement; Exception Therein. — The lupon of each barangay shall have authority to bring together the parties actually residing in the same city or municipality for amicable settlement of all disputes except: (a)Where one party is the government or any subdivision or instrumentality thereof; (b)Where one party is a Public Officer or employee, and the dispute relates to the performance of his official functions;"
+      }
+    },
+    {
+      "id": "q-3043",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "What determines whether a court has jurisdiction over the subject matter of a case?",
+      "choices": {
+        "A": "The defenses raised in the answer",
+        "B": "The allegations of the complaint and the character of the relief sought",
+        "C": "The documents filed with a motion for reconsideration",
+        "D": "The agreement of the parties"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Jurisdiction is conferred by law and determined by the allegations of the complaint and the relief sought. A and C are expressly irrelevant. D cannot confer what only the law gives.",
+      "caseIds": [
+        "case-0373"
+      ],
+      "source": {
+        "caseTitle": "Heirs of Orito v. Montesclaros",
+        "grNumber": "G.R. No. 168935",
+        "url": "https://www.digest.ph/decisions/heirs-of-orito-v-montesclaros",
+        "part": "Ruling, jurisdiction over the case",
+        "excerpt": "Jurisdiction over the subject matter of a case is conferred by law and is determined by the allegations in the Complaint and the character of the relief sought, whether or not, said party is entitled to all or some of the claims asserted. It does not depend upon the defenses set up in the answer, in a Motion to dismiss or in a Motion for reconsideration."
       }
     }
   ]
