@@ -2131,6 +2131,21 @@
       "ruling": "The Court had jurisdiction but dismissed the petition. \"Majority\" in the vote for Senate President means more than half and does not define who forms the minority. The Constitution, the laws and the Senate Rules did not say how a minority leader is chosen, so that is for the Senate. Petitioners showed no clear right to the post, and the Senate President did not gravely abuse his discretion.",
       "keyDoctrine": "A majority is more than half of the total. How a legislative body chooses officers for which no constitutional, legal or internal rule exists is its own internal matter; courts intervene only for a violation or grave abuse of discretion.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html"
+    },
+    {
+      "id": "case-0336",
+      "status": "draft",
+      "name": "Zamora v. Caballero",
+      "grNumber": "G.R. No. 147767",
+      "year": 2004,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "facts": "A member of the 14-member Sangguniang Panlalawigan of Compostela Valley challenged acts taken at sessions in February 2001. At the February 26 session, only seven members were present when a resignation was noted and resolutions were approved declaring a state of calamity and authorizing the governor to sign a construction contract. The trial court did not count a member said to be in the United States and found a quorum.",
+      "issue": "Was there a quorum, and were the resolutions valid?",
+      "ruling": "No. A majority of all members elected and qualified is needed, and a member on leave is still counted. The member's being abroad was not proven. Acts without a quorum are void. Resolution 05 also lacked enough votes; Resolution 07 relied on a vote cast by the acting presiding officer, who may vote only to break a tie, and it needed eight votes, a majority of all members, because it authorized a contract creating liability.",
+      "keyDoctrine": "The quorum of a sanggunian is a majority of all members elected and qualified, including those on leave. A temporary presiding officer votes only to break a tie. Authorizing a contract that creates liability needs a majority of all members.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html"
     }
   ],
   "questions": [
@@ -30885,6 +30900,207 @@
         "url": "https://lawphil.net/judjuris/juri1998/nov1998/gr_134577_1998.html",
         "part": "Second issue, nature of legislative rules",
         "excerpt": "Needless to state, legislative rules, unlike statutory laws, do not have the imprints of permanence and obligatoriness during their effectivity. In fact, they \"are subject to revocation, modification or waiver at the pleasure of the body adopting them.\" Being merely matters of procedure, their observance are of no concern to the courts, for said rules may be waived or disregarded by the legislative body at will, upon the concurrence of a majority."
+      }
+    },
+    {
+      "id": "q-2778",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "How is the quorum of a sangguniang panlalawigan computed? Is a member who has filed a leave of absence excluded from the count? Explain.",
+      "suggestedAnswer": {
+        "answer": "The quorum is a majority of all members of the sanggunian who have been elected and qualified. A member on leave is still counted.",
+        "legalBasis": "Section 53(a) of the Local Government Code; Zamora v. Caballero (2004). The words \"elected and qualified\" let a sanggunian function even before all members are proclaimed, but election and qualification are not altered by filing a leave of absence. Majority means more than half of the total.",
+        "application": "In a sanggunian of fourteen members who have all assumed office, the count stays at fourteen even if one is on leave, so eight are needed for a quorum. Those present without a quorum have the coercive power to compel the absent to attend, which answers the fear that leaves will cripple the body.",
+        "conclusion": "A member on leave is counted. **Bar trap:** subtracting the member on leave turns seven of fourteen into a false quorum. Half is not a majority."
+      },
+      "keyPoints": [
+        "Majority of all members elected and qualified",
+        "Leave of absence does not reduce the base",
+        "Majority means more than half"
+      ],
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Computation of quorum, Section 53(a) of the Local Government Code",
+        "excerpt": "\"Quorum\" is defined as that number of members of a body which, when legally assembled in their proper places, will enable the body to transact its proper business or that number which makes a lawful body and gives it power to pass upon a law or ordinance or do any valid act. \"Majority,\" when required to constitute a quorum, means the number greater than half or more than half of any total. In fine, the entire membership must be taken into account in computing the quorum of the sangguniang panlalawigan, for while the constitution merely states that \"majority of each House shall constitute a quorum,\" Section 53 of the LGC is more exacting as it requires that the \"majority of all members of the sanggunian . . . elected and qualified\" shall constitute a quorum. … The difference in the wordings of the Constitution and the LGC is not merely \"a matter of style and writing\" as respondents would argue, but is actually a matter of \"meaning and intention.\" The qualification in the LGC that the majority be based on those \"elected and qualified\" was meant to allow sanggunians to function even when not all members thereof have been proclaimed. And, while the intent of the legislature in qualifying the quorum requirement was to allow sanggunians to function even when not all members thereof have been proclaimed and have assumed office, the provision necessarily applies when, after all the members of the sanggunian have assumed office, one or some of its members file for leave. What should be important then is the concurrence of election to and qualification for the office. And election to, and qualification as member of, a local legislative body are not altered by the simple expedient of filing a leave of absence."
+      }
+    },
+    {
+      "id": "q-2779",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "The sangguniang panlalawigan of a province has twelve members, all of whom have assumed office. At a session only six are present. The presiding officer declares a quorum because one member is \"surely abroad,\" although the member's leave form says nothing about leaving the country and no proof of travel is offered. The six approve a resolution. Is it valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. There was no quorum, so the resolution is void.",
+        "legalBasis": "Section 53(a) of the Local Government Code requires a majority of all members elected and qualified. Zamora v. Caballero distinguished Avelino v. Cuenco, which concerned the Senate and the 1935 Constitution and a member shown to be out of the country, and held that a court may not take judicial notice of a disputed fact such as a member's whereabouts. Acts of only part of the sanggunian outside the law are null and void.",
+        "application": "Six of twelve is exactly half, not a majority; seven were needed. The claim that one member is abroad is unproven, and in any case the Local Government Code counts all members elected and qualified.",
+        "conclusion": "The resolution has no legal effect. **Bar trap:** do not carry the Avelino ruling on the Senate over to a sanggunian. The statute on local councils is worded more strictly than the constitutional rule on Congress."
+      },
+      "keyPoints": [
+        "Seven of twelve are needed",
+        "Unproven absence from the country cannot be judicially noticed",
+        "Acts without a quorum are void"
+      ],
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Quorum; a member allegedly abroad",
+        "excerpt": "In the instant case, there is nothing on record, save for respondents’ allegation, to show that Board Member Sotto was out of the country and to thereby conclude that she was outside the coercive power of the Sanggunian when the February 8 and 26, 2001 sessions were held. In fact it is undisputed that the leave form filed by said Board Member before the Department of Interior and Local Government (DILG) did not mention that she was going out of the country. Petitioner’s contention that the trial court cannot take judicial notice of Board Member Sotto’s whereabouts is thus well taken. On this score, the instant case is outside the application of the doctrine in Avelino. … A sanggunian is a collegial body. Legislation, which is the principal function and duty of the sanggunian, requires the participation of all its members so that they may not only represent the interests of their respective constituents but also help in the making of decisions by voting upon every question put upon the body. The acts of only a part of the Sanggunian done outside the parameters of the legal provisions aforementioned are legally infirm, highly questionable and are, more importantly, null and void. And all such acts cannot be given binding force and effect for they are considered unofficial acts done during an unauthorized session."
+      }
+    },
+    {
+      "id": "q-2780",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "Because the vice-governor is absent, board member Dino presides over a session of the sangguniang panlalawigan. A motion is approved by five members, and there is no tie. Dino then hands the chair to another member, casts a sixth vote in favor, and takes the chair again. Without that vote the motion would not have enough votes. May Dino's vote be counted? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The maneuver circumvents the rule that a presiding officer votes only to break a tie.",
+        "legalBasis": "Section 49 of the Local Government Code: the presiding officer shall vote only to break a tie, and in the regular officer's inability the members present and constituting a quorum elect a temporary presiding officer. Zamora v. Caballero: a temporary presiding officer cannot have greater power than the one whose shoes he or she steps into.",
+        "application": "Dino was acting presiding officer when the motion was voted on, and there was no tie. Leaving the chair for a moment to vote as a regular member and returning to it is an act meant to get around the prohibition.",
+        "conclusion": "The sixth vote is defective, so the motion was not approved. **Bar trap:** relinquishing the chair for the length of one vote does not restore the right to vote as a member."
+      },
+      "keyPoints": [
+        "Presiding officer votes only to break a tie",
+        "A temporary presiding officer is bound by the same limit",
+        "Stepping down momentarily to vote is a circumvention"
+      ],
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Vote of a temporary presiding officer",
+        "excerpt": "This Court is faced with an act clearly intended to circumvent an express prohibition under the law – a situation that will not be condoned. The LGC clearly limits the power of presiding officers to vote only in case of a tie, to wit: Section 49. Presiding Officer. – (a) The vice-governor shall be the presiding officer of the sangguniang panlalawigan x x x. The presiding officer shall vote only to break a tie. (b) In the event of inability of the regular presiding officer to preside at a sanggunian session, the members present and constituting a quorum shall elect from among themselves a temporary presiding officer. x x x (Italics in the original. Emphasis supplied.) While acting as presiding officer, Board Member Osorio may not, at the same time, be allowed to exercise the rights of a regular board member including that of voting even when there is no tie to break. A temporary presiding officer who merely steps into the shoes of the presiding officer could not have greater power than that possessed by the latter who can vote only in case of a tie."
+      }
+    },
+    {
+      "id": "q-2781",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A sangguniang panlalawigan has fourteen members. Nine are present. Seven vote for a resolution authorizing the governor to sign a contract for a new provincial building, which will obligate the province to pay the contractor. The governor argues that seven of nine is a clear majority. Is the governor correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The authority needs the vote of a majority of all members of the sanggunian, which here is eight.",
+        "legalBasis": "Zamora v. Caballero, applying Section 468 of the Local Government Code with Article 107 of its Implementing Rules: a resolution authorizing the governor to enter into a construction contract, which creates liability for payment, requires the majority of all members and not only of those present.",
+        "application": "There is a quorum with nine present, but a quorum only allows the body to act. For this resolution the count is taken against all fourteen members, so eight affirmative votes are required.",
+        "conclusion": "Seven votes are not enough. **Bar trap:** the presence of a quorum and the number of votes needed to pass are two separate questions."
+      },
+      "keyPoints": [
+        "Majority of all members, not only of those present",
+        "Applies because a payment liability is created",
+        "Eight of fourteen"
+      ],
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Votes needed to authorize a contract that creates liability",
+        "excerpt": "Lastly, for a resolution authorizing the governor to enter into a construction contract to be valid, the vote of the majority of all members of the Sanggunian, and not only of those present during the session, is required in accordance with Section 468 of the LGC in relation to Article 107 of its Implementing Rules. Even including the vote of Board Member Osorio, who was then the Acting Presiding Officer, Resolution No. 07 is still invalid. Applying Section 468 of the LGC and Article 107 of its Implementing Rules, there being fourteen members in the Sanggunian, the approval of eight members is required to authorize the governor to enter into the Contract with the Allado Company since it involves the creation of liability for payment on the part of the local government unit."
+      }
+    },
+    {
+      "id": "q-2782",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A sangguniang panlalawigan has fourteen members elected and qualified, one of whom is on leave. The smallest number that makes a quorum is",
+      "choices": {
+        "A": "seven, being a majority of the thirteen members who are not on leave.",
+        "B": "eight, being a majority of all fourteen members.",
+        "C": "ten, being two thirds of all fourteen members.",
+        "D": "seven, being one half of all fourteen members."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The member on leave is still elected and qualified, so the base is fourteen and more than half is eight. A was the trial court's view, which was reversed. C applies a two-thirds rule that Section 53(a) does not use. D treats one half as a majority.",
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Question of quorum raised during a session; computation",
+        "excerpt": "In fine, the entire membership must be taken into account in computing the quorum of the sangguniang panlalawigan, for while the constitution merely states that \"majority of each House shall constitute a quorum,\" Section 53 of the LGC is more exacting as it requires that the \"majority of all members of the sanggunian . . . elected and qualified\" shall constitute a quorum."
+      }
+    },
+    {
+      "id": "q-2783",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A resolution of a sangguniang panlalawigan lists thirteen members as attending, but its journal shows that only six were called to vote and gives no explanation for the others. In a case questioning the quorum, the court",
+      "choices": {
+        "A": "must accept the resolution as conclusive proof of who participated.",
+        "B": "may not look into the matter, since quorum is an internal rule of the sanggunian.",
+        "C": "may look into the proceedings in the journal, since compliance with the Local Government Code is in question.",
+        "D": "must presume that all thirteen voted for the resolution unless each of them denies it."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The issue was compliance with a law of Congress, not merely with the body's own rules, and the journal was not clear and explicit on quorum. A and B were the respondents' position, based on cases the Court found misplaced. D has no basis in the decision.",
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Courts and the journal of a sanggunian",
+        "excerpt": "In the instant case, this Court is not called upon to inquire into the Sanggunian’s compliance with its own rules. Rather, it is called upon to determine whether the Sanggunian complied with the LGC, a law enacted by Congress, and its Implementing Rules. … Clearly, this Court is constrained to look into the proceedings of the Sanggunian as recorded in the Journal and not just rely on Resolution Nos. 05 and 07 to determine who and how many participated in the consideration thereof."
+      }
+    },
+    {
+      "id": "q-2784",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Quorum",
+      "prompt": "A sanggunian without a quorum \"notes\" a member's irrevocable letter of resignation and then approves two resolutions. What is the effect?",
+      "choices": {
+        "A": "The resignation takes effect because it is irrevocable, but the resolutions are void.",
+        "B": "The resolutions stand until the presiding officer himself recalls them at a later session.",
+        "C": "All the acts are merely voidable and are cured if no member questions the quorum during the session.",
+        "D": "The member is deemed not resigned and the resolutions have no legal effect."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Without a quorum the letter was not validly noted, and the resolutions were of no legal effect. A treats the noting as unnecessary, which the Court did not do. B and C treat the acts as having some effect; the Court called such acts null and void.",
+      "caseIds": [
+        "case-0336"
+      ],
+      "source": {
+        "caseTitle": "Zamora v. Caballero",
+        "grNumber": "G.R. No. 147767",
+        "url": "https://lawphil.net/judjuris/juri2004/jan2004/gr_147767_2004.html",
+        "part": "Effect of lack of quorum",
+        "excerpt": "Board Member Sotto is then deemed not resigned because there was no quorum when her letter of irrevocable resignation was noted by the Sanggunian. For the same reason, Resolution Nos. 05 and 07 are of no legal effect."
       }
     }
   ]
