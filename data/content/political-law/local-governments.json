@@ -2761,6 +2761,21 @@
       "ruling": "No condonation: the re-election came after April 12, 2016. The Mayor was guilty of grave misconduct and conduct prejudicial to the best interest of the service for contracting without sanggunian authority and against the ordinance; dismissal with accessory penalties was affirmed. This is a Notice resolution.",
       "keyDoctrine": "The local chief executive needs prior sanggunian authorization to contract; authority to represent and sign, or a committee's resolution, does not replace it.",
       "sourceUrl": "https://www.digest.ph/decisions/gaite-v-bismonte"
+    },
+    {
+      "id": "case-0378",
+      "status": "draft",
+      "name": "Galano v. Martires",
+      "grNumber": "G.R. No. 246397",
+      "year": 2021,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "facts": "As Vice Mayor of Paoay, Ilocos Norte in 2015, Galano approved a Sangguniang Bayan member's travel and the payment of its expenses. Galano was charged in 2017, elected Mayor in 2016 and re-elected in 2019. The Ombudsman found grave misconduct; the Court of Appeals affirmed, and the Court first denied the petition.",
+      "issue": "On reconsideration: whether a 2019 DILG circular legitimized the act, and whether the 2016 and 2019 elections condoned it.",
+      "ruling": "Denied with finality. DILG Memorandum Circular No. 2019-82 is void for being ultra vires, since the Code vests the power in the mayor, and in any case could not reach back to 2015. Elections after April 12, 2016 cannot condone prior offenses. This is a Notice resolution.",
+      "keyDoctrine": "The condonation doctrine does not apply to re-elections after April 12, 2016, whatever the date of the offense; an administrative circular cannot move a power the Local Government Code gives the mayor.",
+      "sourceUrl": "https://www.digest.ph/decisions/galano-v-marites"
     }
   ],
   "questions": [
@@ -39966,6 +39981,211 @@
         "url": "https://www.digest.ph/decisions/gaite-v-bismonte",
         "part": "Ruling, prior sanggunian authorization for contracts of the local chief executive",
         "excerpt": "Verily, it is beyond the power and function of the MARC to extend the five (5)-year limit prescribed by Municipal Circular No. 3 insofar as the contract here is concerned."
+      }
+    },
+    {
+      "id": "q-3072",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "A DILG memorandum circular states that the municipal vice mayor shall approve the local travel of Sangguniang Bayan members for less than 30 days. The Local Government Code lists, among the municipal mayor's powers, authorizing official trips outside the municipality of municipal officials and employees for not more than 30 days. Is the circular valid?",
+      "suggestedAnswer": {
+        "answer": "No. The circular is void for being ultra vires insofar as it moves the power to the vice mayor.",
+        "legalBasis": "Sec. 444(b)(1)(xv) of R.A. No. 7160 vests in the municipal mayor the power to authorize such trips. A rule issued to implement a law cannot modify, reduce or enlarge it; the spring cannot rise higher than its source.",
+        "application": "The circular alters the Code and departs from E.O. No. 77, which it claims to implement.",
+        "conclusion": "The circular cannot prevail over the Code. **Note:** compare Maulana v. Pangansayan (2019), also a notice resolution, which treated the mayor's approval of travel chargeable to the sanggunian's funds as ministerial. Check with your professor how to handle the two. **Bar trap:** accepting a circular because it is newer than the statute."
+      },
+      "keyPoints": [
+        "Sec. 444(b)(1)(xv) vests the power in the mayor",
+        "Implementing rules cannot amend the law",
+        "The circular is ultra vires and void",
+        "It also departs from E.O. No. 77"
+      ],
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, DILG Memorandum Circular No. 2019-82",
+        "excerpt": "DILG MC No. 2019-82 is void Ab Initio for being Ultra Vires. For not only does it alter Section 444 (6) (1) (xv) of RA 7160, exclusively vesting in the Municipal Mayor the power to authorize official trips outside of the municipality of municipal officials and employees for a period not exceeding thirty (30) days … It is basic that a rule issued by a government agency pursuant to its quasi-Legislative Power cannot modify, reduce or enlarge the scope of the law which it seeks to implement."
+      }
+    },
+    {
+      "id": "q-3073",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "An official approved a travel in 2015 without authority. A 2019 circular calling itself \"retroactive per OP Order dated March 15, 2019\" later allowed officials in that position to approve such travel. Even assuming the circular is valid, does it erase the 2015 infraction?",
+      "suggestedAnswer": {
+        "answer": "No. It does not reach the 2015 act.",
+        "legalBasis": "The word \"retroactive\" was qualified by reference to the March 15, 2019 order: the circular could cover transactions processed from the effectivity of E.O. No. 77 onward, to avoid a gap, but could not go further back.",
+        "application": "The 2015 approval came years before March 15, 2019.",
+        "conclusion": "The infraction remains. **Bar trap:** reading \"retroactive\" as unlimited."
+      },
+      "keyPoints": [
+        "Look at the qualifying phrase",
+        "Coverage starts at the effectivity of E.O. No. 77",
+        "Purpose was to avoid a void in processing",
+        "2015 acts are not covered"
+      ],
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, DILG Memorandum Circular No. 2019-82",
+        "excerpt": "In any event, even assuming that DILG MC No. 2019-82 is not invalid, the same will·not negate petitioner's infraction. For although the said issuance bears the word retroactive, it is qualified by the phrase \"per OP Order dated March 15, 2019.\" … In any case, DILG MC No. 2019-82 cannot push further back to those transactions prior to March 15, 2019, the effectivity date of EO No. 77 which it supposedly sought to implement."
+      }
+    },
+    {
+      "id": "q-3074",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "An official committed an offense in 2015, was charged in 2017, and was elected mayor in May 2016 and again in 2019. The official says that what matters is that the offense happened before the condonation doctrine was abandoned. Rule on this.",
+      "suggestedAnswer": {
+        "answer": "The argument fails. Neither the 2016 nor the 2019 election condoned the offense.",
+        "legalBasis": "The prospective abandonment means the doctrine no longer applies to officials re-elected after it became final on April 12, 2016; it still applies to those re-elected before then, who had a vested right to rely on it (Madreo v. Bayron). All regular elections beginning May 2016 can no longer condone.",
+        "application": "Both elections came after April 12, 2016. The date of the offense does not save the official.",
+        "conclusion": "No condonation. **Bar trap:** asking when the offense was committed instead of when the re-election happened."
+      },
+      "keyPoints": [
+        "Reckoning date April 12, 2016",
+        "The date of re-election controls",
+        "Vested right only for earlier re-elections",
+        "May 2016 and 2019 elections do not condone"
+      ],
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, the condonation doctrine",
+        "excerpt": "But petitioner's election and re-election in 2016 and 2019, respectively, could not have condoned his past infractions. For the prospective application of Morales, as explained in Madreo, effectively precluded all regular elections beginning May 2016 from condoning prior administrative offenses."
+      }
+    },
+    {
+      "id": "q-3075",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "A governor was re-elected through a recall election in May 2015 and again in the May 2016 regular elections. For misconduct committed in 2013, what is the effect of each election, following the ruling in Madreo as quoted in Galano?",
+      "suggestedAnswer": {
+        "answer": "The May 2015 recall re-election condoned the 2013 misconduct; the May 2016 election had no condoning effect.",
+        "legalBasis": "A re-election before the finality of Carpio-Morales gave the official a vested right to the defense of condonation, which the later abandonment cannot take away. By May 2016 the doctrine had been abandoned.",
+        "application": "The May 2015 election, though a recall election, counts as a re-election in the doctrine's sense and came before April 12, 2016.",
+        "conclusion": "The complaint is rendered moot by the 2015 re-election, not by the 2016 one. **Bar trap:** thinking a recall election cannot condone."
+      },
+      "keyPoints": [
+        "Recall re-election in 2015 counts",
+        "Vested right acquired then",
+        "No condonation from the 2016 election",
+        "Complaint on the 2013 act is moot"
+      ],
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, the condonation doctrine",
+        "excerpt": "In view of the foregoing disquisitions, the Court rules that the doctrine of condonation is applicable to the case of Lucilo by reason of his re-election, as the term is understood in the application of the doctrine, during the recall election on 8 May 2015. … The doctrine of condonation, however, cannot be extended to Lucilo's re-election during the May 2016 elections. By then, the doctrine had already been abandoned, and his re-election no longer had the effect of condoning his previous misconduct."
+      }
+    },
+    {
+      "id": "q-3076",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "Who is given by Sec. 444(b)(1)(xv) the power to authorize official trips outside the municipality of municipal officials and employees for not more than 30 days?",
+      "choices": {
+        "A": "The municipal mayor",
+        "B": "The municipal vice mayor",
+        "C": "The sangguniang bayan",
+        "D": "The DILG regional director"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The provision is among the mayor's powers. B is what the voided circular tried to do for sanggunian members. C and D are not named. **Note:** compare Maulana v. Pangansayan (2019), also a notice resolution, which treated the mayor's approval of travel chargeable to the sanggunian's funds as ministerial. Check with your professor how to handle the two.",
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, DILG Memorandum Circular No. 2019-82",
+        "excerpt": "(xv) Authorize official trips outside of the municipality of municipal officials and employees for a period not exceeding thirty (30) days;"
+      }
+    },
+    {
+      "id": "q-3077",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "An implementing rule issued by an agency conflicts with the clear letter of the statute. Which governs?",
+      "choices": {
+        "A": "The rule, because it is more specific",
+        "B": "The rule, if it says it is retroactive",
+        "C": "The statute, because an administrative rule cannot amend it",
+        "D": "Whichever was issued later"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The clear letter of the law controls and cannot be amended by an administrative rule. A, B and D would let the rule override its source.",
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, DILG Memorandum Circular No. 2019-82",
+        "excerpt": "It is axiomatic that the clear letter of the law is controlling and cannot be amended by a mere administrative rule issued for its implementation."
+      }
+    },
+    {
+      "id": "q-3078",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Condonation Doctrine",
+      "prompt": "To whom does the condonation doctrine still apply?",
+      "choices": {
+        "A": "Officials charged before April 12, 2016",
+        "B": "Officials re-elected before its abandonment became final on April 12, 2016",
+        "C": "Officials whose offense was committed before April 12, 2016",
+        "D": "No one at all, even for past re-elections"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It still applies to those re-elected before the abandonment became final. A and C use the wrong date test. D ignores the vested right recognized in Madreo.",
+      "caseIds": [
+        "case-0378"
+      ],
+      "source": {
+        "caseTitle": "Galano v. Martires",
+        "grNumber": "G.R. No. 246397",
+        "url": "https://www.digest.ph/decisions/galano-v-marites",
+        "part": "Ruling on the motion for reconsideration, the condonation doctrine",
+        "excerpt": "Stated differently, the doctrine still applies to those officials who have been re-elected prior to its abandonment."
       }
     }
   ]
