@@ -2581,6 +2581,21 @@
       "ruling": "No. Actual residence refers to the real party in interest. The lupon had no jurisdiction, and the case was ordered reinstated.",
       "keyDoctrine": "An attorney-in-fact's residence does not bring a non-resident principal's dispute under the lupon.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html"
+    },
+    {
+      "id": "case-0366",
+      "status": "draft",
+      "name": "Pang-et v. Manacnes-Dao-as",
+      "grNumber": "G.R. No. 167261",
+      "year": 2007,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "A pending land case was referred to the lupon. The defendant spouses appeared but refused to sign an arbitration agreement; the court sent the case back and the lupon issued an award against them. Years later the plaintiff sued to enforce it.",
+      "issue": "Is the arbitration award binding on parties who refused to submit to arbitration?",
+      "ruling": "No. Only confrontation is compulsory; arbitration requires the parties' written agreement. The court was ordered to try the original case.",
+      "keyDoctrine": "A barangay arbitration award does not bind a party who never agreed in writing to abide by it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html"
     }
   ],
   "questions": [
@@ -37357,6 +37372,207 @@
         "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
         "part": "Result in Pascual",
         "excerpt": "The RTC thus erred in dismissing petitioner’s complaint. WHEREFORE, the petition is granted. The assailed February 10, 2003 Order, as well as the March 24, 2003 Order denying reconsideration of the first, of Branch 23 of the Regional Trial Court of Isabela at Roxas is SET ASIDE. Said court is accordingly directed to reinstate Civil Case No. 23-713-02 to its docket and take appropriate action thereon with dispatch."
+      }
+    },
+    {
+      "id": "q-2988",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "What exactly is compulsory under the katarungang pambarangay law: settlement, arbitration or something else?",
+      "suggestedAnswer": {
+        "answer": "Only a personal confrontation before the Lupon Chairman or the Pangkat, with a certification that no conciliation or settlement was reached, before a covered case may be filed. The parties are not compelled to settle or to submit to arbitration.",
+        "legalBasis": "Pang-et v. Manacnes-Dao-as (2007).",
+        "application": "Settlement and arbitration rest on voluntary agreement.",
+        "conclusion": "Separate attendance from agreement. **Bar trap:** compulsory conciliation is not compulsory arbitration."
+      },
+      "keyPoints": [
+        "Confrontation is compulsory",
+        "Certification",
+        "Settlement and arbitration are voluntary"
+      ],
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "What is compulsory in barangay justice",
+        "excerpt": "What is compulsory under the Katarungang Pambarangay Law is that there be a confrontation between the parties before the Lupon Chairman or the Pangkat and that a certification be issued that no conciliation or settlement has been reached, as attested to by the Lupon or Pangkat Chairman, before a case falling within the authority of the Lupon may be instituted in court or any other government office for adjudication."
+      }
+    },
+    {
+      "id": "q-2989",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A pending land case is referred to the barangay. Ben appears but refuses to sign the agreement for arbitration and insists on going to court. The pangkat nevertheless issues an arbitration award against Ben, who did not repudiate it in time. May the award be enforced against Ben? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Pang-et v. Manacnes-Dao-as: Sec. 413 binds a party to an arbitration award only if the party agreed in writing to abide by it; a contract cannot be enforced against one who is not a party to it.",
+        "application": "Ben never became privy to any submission to arbitration.",
+        "conclusion": "The award does not bind Ben, and the court case should proceed. **Bar trap:** the repudiation period presupposes an agreement that was actually made."
+      },
+      "keyPoints": [
+        "Written agreement required",
+        "No privity, no binding award",
+        "Court case resumes"
+      ],
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "Refusal to sign the agreement to arbitrate",
+        "excerpt": "As reflected in Section 413 of the Revised Katarungang Pambarangay Law, in order that a party may be bound by an arbitration award, said party must have agreed in writing that they shall abide by the arbitration award of the Lupon or the Pangkat. Like in any other contract, parties who have not signed an agreement to arbitrate will not be bound by said agreement since it is axiomatic that a contract cannot be binding upon and cannot be enforced against one who is not a party to it. In view of the fact that upon verification by the Pangkat Chairman, in order to settle the issue of whether or not they intend to submit the matter for arbitration, the spouses Manacnes refused to affix their signature or thumb mark on the Agreement for Arbitration Form, the Manacnes spouses cannot be bound by the Agreement for Arbitration and the ensuing arbitration award since they never became privy to any agreement submitting the case for arbitration by the Pangkat."
+      }
+    },
+    {
+      "id": "q-2990",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "At pre-trial, counsel for both sides agree to refer a case to the lupon. At the barangay, one side appears but will not enter into any settlement. The other says the lawyers' agreement binds that side to settle. Is this correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Pang-et v. Manacnes-Dao-as: what counsel agreed to was conciliation proceedings, not an actual settlement; appearing and confronting the other side already complies.",
+        "application": "A party may be compelled to appear but not to agree.",
+        "conclusion": "The assertion fails. **Bar trap:** referral to conciliation carries no promise of its outcome."
+      },
+      "keyPoints": [
+        "Agreement was only to conciliate",
+        "Appearance is compliance",
+        "No compulsion to settle"
+      ],
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "Counsel's agreement to refer",
+        "excerpt": "What was agreed to by the parties’ respective counsels was the remand of the case to the Lupon ng Tagapamayapa for conciliation proceedings and not the actual amicable settlement of the case. As stated earlier, the parties may only be compelled to appear before the Lupon ng Tagapamayapa for the necessary confrontation, but not to enter into any amicable settlement, or in the case at bar, to sign the Agreement for Arbitration."
+      }
+    },
+    {
+      "id": "q-2991",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Explain why voluntary submission is the key to a binding arbitration award in barangay proceedings.",
+      "suggestedAnswer": {
+        "answer": "Because the object of the law is amicable settlement through proceedings freely entered into; the award has the force of a final judgment only where the parties freely agreed to submit the dispute. Without that submission there can be no binding settlement.",
+        "legalBasis": "Pang-et v. Manacnes-Dao-as.",
+        "application": "Parties remain free to go to court when no true compromise is reached.",
+        "conclusion": "State the object, then the consequence. **Bar trap:** a court cannot order the lupon to render an award over a party's refusal."
+      },
+      "keyPoints": [
+        "Object is amicable settlement",
+        "Free submission",
+        "No award without it"
+      ],
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "Role of voluntariness",
+        "excerpt": "The key in achieving the objectives of an effective amicable settlement under the Katarungang Pambarangay Law is the free and voluntary agreement of the parties to submit the dispute for adjudication either by the Lupon or the Pangkat, whose award or decision shall be binding upon them with the force and effect of a final judgment of a court. Absent this voluntary submission by the parties to submit their dispute to arbitration under the Katarungang Pambarangay Law, there cannot be a binding settlement arrived at effectively resolving the case."
+      }
+    },
+    {
+      "id": "q-2992",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "To be bound by an arbitration award of the lupon chairman or pangkat, a party must have",
+      "choices": {
+        "A": "attended at least one hearing.",
+        "B": "agreed in writing to abide by it.",
+        "C": "been represented by counsel.",
+        "D": "failed to object orally."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 413 requires a written agreement. Attendance alone is not consent.",
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "Binding force of an award",
+        "excerpt": "in order that a party may be bound by an arbitration award, said party must have agreed in writing that they shall abide by the arbitration award of the Lupon or the Pangkat."
+      }
+    },
+    {
+      "id": "q-2993",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Pang-et, the trial court's insistence that the lupon render an award despite a party's refusal was",
+      "choices": {
+        "A": "correct, since arbitration is compulsory.",
+        "B": "correct, since counsel had agreed.",
+        "C": "harmless, since the award was in writing.",
+        "D": "contrary to the voluntary nature of barangay proceedings."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The law espouses voluntary acquiescence.",
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "The court's second remand",
+        "excerpt": "This, to our minds, is contrary to the very nature of the proceedings under the Katarungang Pambarangay Law which espouses the principle of voluntary acquiescence of the disputing parties to amicable settlement."
+      }
+    },
+    {
+      "id": "q-2994",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The Court finally ordered the trial court to",
+      "choices": {
+        "A": "proceed with the trial of the action for recovery of possession.",
+        "B": "execute the arbitration award.",
+        "C": "remand the case to the lupon a third time.",
+        "D": "dismiss the original action."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The case that had been suspended should be heard and resolved.",
+      "caseIds": [
+        "case-0366"
+      ],
+      "source": {
+        "caseTitle": "Pang-et v. Manacnes-Dao-as",
+        "grNumber": "G.R. No. 167261",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
+        "part": "Disposition",
+        "excerpt": "The Municipal Circuit Trial Court of Besao-Sagada, Mountain Province, is hereby ORDERED to proceed with the trial of Civil Case No. 83 for Recovery of Possession of Real Property, and the immediate resolution of the same with deliberate dispatch."
       }
     }
   ]
