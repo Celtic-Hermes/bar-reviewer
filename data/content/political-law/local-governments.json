@@ -2626,6 +2626,21 @@
       "ruling": "No conciliation was needed because the estate is a juridical entity, and the defense was waived. The purchase made the tenant a co-owner who could not be ejected but still owed rent for the earlier periods.",
       "keyDoctrine": "An estate, being a juridical entity, cannot be a party to barangay conciliation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html"
+    },
+    {
+      "id": "case-0369",
+      "status": "draft",
+      "name": "Malecdan v. Baldo",
+      "grNumber": "A.C. No. 12121",
+      "year": 2018,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Malecdan filed a barangay complaint against the spouses Baldo. Atty. Baldo, their relative, appeared and took part in the hearing before the punong barangay, claiming permission, over what Malecdan said were vehement objections.",
+      "issue": "Is the lawyer administratively liable for appearing before the Lupon?",
+      "ruling": "Yes. The law mandatorily bars lawyers; the appearance violated Canon 1 and Rule 1.01. He was reprimanded with a stern warning.",
+      "keyDoctrine": "A lawyer who appears for a party in barangay conciliation commits unlawful conduct subject to discipline.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html"
     }
   ],
   "questions": [
@@ -38003,6 +38018,205 @@
         "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
         "part": "Attorney's fees in ejectment",
         "excerpt": "In unlawful detainer cases, where attorney's fees are awarded, the same shall not exceed P20,000.00."
+      }
+    },
+    {
+      "id": "q-3009",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "May a lawyer appear as counsel for a party in a hearing before the punong barangay? What liability may follow?",
+      "suggestedAnswer": {
+        "answer": "No. The law bars lawyers in mandatory language, and a lawyer who appears may be disciplined for unlawful conduct.",
+        "legalBasis": "Malecdan v. Baldo (2018): appearing violated the rule on personal appearance and thus Canon 1 and Rule 1.01 of the Code of Professional Responsibility.",
+        "application": "Obeying the law is part of a lawyer's duty.",
+        "conclusion": "State the bar and the sanction. **Bar trap:** a breach need not be a crime to be unlawful conduct.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts."
+      },
+      "keyPoints": [
+        "Mandatory bar",
+        "Canon 1 and Rule 1.01",
+        "Disciplinary liability"
+      ],
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Lawyers before the Lupon",
+        "excerpt": "Here, Atty. Baldo admitted that he appeared and participated in the proceedings before the Punong Barangay in violation of Section 9 of P.D. 1508. Atty. Baldo therefore violated Rule 1.01 of the CPR in connection with Section 9 of P.D. 1508 when he appeared as counsel for spouses James and Josephine Baldo in a hearing before the Punong Barangay, Barangay Pico, Municipality of La Trinidad in Benguet."
+      }
+    },
+    {
+      "id": "q-3010",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Atty. Reyes asks the barangay officer and the other party if the lawyer may join a talk to settle a case of the lawyer's relative before the hearing proper, and sits in. The other party later complains. Is permission a defense? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Malecdan v. Baldo: the requirement of personal confrontation is couched in mandatory language, and the only exceptions, for minors and incompetents, exclude all others; the lawyer was reprimanded although he claimed permission.",
+        "application": "Neither the officer in charge nor the opponent can create an exception the law does not contain.",
+        "conclusion": "The lawyer is liable. **Bar trap:** calling it a \"dialogue stage\" does not take it outside the proceedings.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts."
+      },
+      "keyPoints": [
+        "Exceptions are exclusive",
+        "Consent does not excuse",
+        "Reprimand"
+      ],
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Permission to join the dialogue",
+        "excerpt": "To ensure compliance with the requirement of personal confrontation between the parties, and thereby, the effectiveness of the barangay conciliation proceedings as a mode of dispute resolution, the above-quoted provision is couched in mandatory language. Moreover, pursuant to the familiar maxim in statutory construction dictating that 'expressio unius est exclusio alterius', the express exceptions made regarding minors and incompetents must be construed as exclusive of all others not mentioned."
+      }
+    },
+    {
+      "id": "q-3011",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Explain \"unlawful\" conduct as the Court described it in disciplining a lawyer who appeared before the Lupon.",
+      "suggestedAnswer": {
+        "answer": "Any act or omission contrary to, prohibited or unauthorized by, in defiance of, disobedient to, or disregarding the law. It need not be criminal, though it may include criminal acts.",
+        "legalBasis": "Malecdan v. Baldo, on Rule 1.01 of Canon 1.",
+        "application": "Appearing despite a statutory prohibition falls within it.",
+        "conclusion": "Define and apply. **Bar trap:** absence of a penalty in the barangay law does not make the act lawful.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts."
+      },
+      "keyPoints": [
+        "Contrary to or disregarding law",
+        "Criminality not required"
+      ],
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "What unlawful conduct means",
+        "excerpt": "Rule 1.01, on the other hand, states the norm of conduct to be observed by all lawyers. Any act or omission that is contrary to, or prohibited or unauthorized by, or in defiance of, disobedient to, or disregards the law is unlawful. Unlawful conduct does not necessarily imply the element of criminality although the concept is broad enough to include such element."
+      }
+    },
+    {
+      "id": "q-3012",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A party asks why a lawyer-relative cannot simply help at the barangay hearing. Answer with the reason given by the Court.",
+      "suggestedAnswer": {
+        "answer": "Personal confrontation without counsel or representative generates spontaneity and a favorable disposition to amicable settlement, which helps resolve the dispute at the barangay level.",
+        "legalBasis": "Malecdan v. Baldo, quoting Ledesma v. Court of Appeals.",
+        "application": "A lawyer on one side also leaves the other at a disadvantage.",
+        "conclusion": "Give the reason. **Bar trap:** kinship does not help if the relative is a lawyer.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts."
+      },
+      "keyPoints": [
+        "Spontaneity",
+        "Disposition to settle"
+      ],
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Purpose of personal confrontation",
+        "excerpt": "\"x x x a personal confrontation between the parties without the intervention of a counsel or representative would generate spontaneity and a favorable disposition to amicable settlement on the part of the disputants. In other words, the said procedure is deemed conducive to the successful resolution of the dispute at the barangay level."
+      }
+    },
+    {
+      "id": "q-3013",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Malecdan v. Baldo, the lawyer was",
+      "choices": {
+        "A": "disbarred.",
+        "B": "suspended for one year.",
+        "C": "reprimanded with a stern warning.",
+        "D": "cleared, because the law fixes no sanction."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court upheld the IBP Board's recommended reprimand and added a warning.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts.",
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Penalty",
+        "excerpt": "WHEREFORE, the Court finds Atty. Simpson T. Baldo LIABLE for violation of Canon 1 and Rule 1.01 of the Code of Professional Responsibility and he is hereby REPRIMANDED with a stem warning that a repetition of the same or similar act would be dealt with more severely."
+      }
+    },
+    {
+      "id": "q-3014",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Canon 1 as quoted in the case requires a lawyer to",
+      "choices": {
+        "A": "uphold the Constitution, obey the laws of the land and promote respect for law and legal processes.",
+        "B": "accept every case offered.",
+        "C": "appear for relatives without fee.",
+        "D": "settle all disputes outside court."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** That is the text quoted.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts.",
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Canon violated",
+        "excerpt": "A LAWYER SHALL UPHOLD THE CONSTITUTION, OBEY THE LAWS OF THE LAND AND PROMOTE RESPECT FOR LAW AND LEGAL PROCESSES."
+      }
+    },
+    {
+      "id": "q-3015",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Which maxim supports treating the exceptions for minors and incompetents as exclusive?",
+      "choices": {
+        "A": "Ejusdem generis.",
+        "B": "Expressio unius est exclusio alterius.",
+        "C": "Ut res magis valeat quam pereat.",
+        "D": "Stare decisis."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The express mention of those exceptions excludes others.\n\n**Note:** the decision cites Sec. 9 of P.D. No. 1508 and the Code of Professional Responsibility. The Local Government Code of 1991 now contains the rule on personal appearance (Sec. 415), and lawyers' conduct rules have since changed; check the current texts.",
+      "caseIds": [
+        "case-0369"
+      ],
+      "source": {
+        "caseTitle": "Malecdan v. Baldo",
+        "grNumber": "A.C. No. 12121",
+        "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
+        "part": "Construction",
+        "excerpt": "Moreover, pursuant to the familiar maxim in statutory construction dictating that 'expressio unius est exclusio alterius', the express exceptions made regarding minors and incompetents must be construed as exclusive of all others not mentioned."
       }
     }
   ]
