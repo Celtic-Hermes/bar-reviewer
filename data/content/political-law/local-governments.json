@@ -2341,6 +2341,21 @@
       "ruling": "Salaries and personnel-related benefits of teachers appointed for extension classes are chargeable to the fund. College scholarship grants are not, since the Local Government Code omitted them; they may be charged to the General Funds.",
       "keyDoctrine": "The Special Education Fund may pay teachers appointed by the local school board for extension classes, but not college scholarships.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html"
+    },
+    {
+      "id": "case-0350",
+      "status": "draft",
+      "name": "Acebedo Optical Co. v. Court of Appeals",
+      "grNumber": "G.R. No. 100152",
+      "year": 2000,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "facts": "The Iligan City Mayor gave Acebedo, a corporation, a business permit with conditions barring it from running an optical clinic, examining patients, selling prescription glasses without an independent optometrist's prescription and advertising lenses. After a local optometrists' complaint, the mayor cancelled the permit. The Court of Appeals found the conditions beyond the mayor's authority but binding as a contract Acebedo had accepted.",
+      "issue": "Were the special conditions valid or binding on Acebedo?",
+      "ruling": "No. A mayor may impose reasonable conditions on permits, but may not use them to regulate a profession. A permit is not a contract, and estoppel cannot validate ultra vires conditions. The mayor was ordered to reissue the permit according to law.",
+      "keyDoctrine": "Business permits are a regulatory police power; conditions beyond the mayor's authority are void even if accepted.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html"
     }
   ],
   "questions": [
@@ -33912,6 +33927,208 @@
         "url": "https://lawphil.net/judjuris/juri2001/nov2001/gr_141386_2001.html",
         "part": "Meaning of extension classes",
         "excerpt": "Extension classes as referred to mean additional classes needed to accommodate all children of school age desiring to enter in public schools to acquire basic education."
+      }
+    },
+    {
+      "id": "q-2876",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "What is the nature and extent of a city mayor's power to issue business permits? May the mayor attach conditions?",
+      "suggestedAnswer": {
+        "answer": "It is essentially a regulatory power under the police power delegated through the general welfare clause. It includes power to revoke and to impose reasonable conditions, but it must be exercised according to law, with due process and equal protection, and cannot be used to regulate the practice of a profession.",
+        "legalBasis": "Acebedo Optical Co. v. Court of Appeals (2000).",
+        "application": "A lawful business may not be unreasonably interfered with under the guise of regulation, and the exercise must not contravene a statute or be oppressive or discriminatory.",
+        "conclusion": "Conditions are allowed, but only lawful and reasonable ones. **Bar trap:** \"the mayor may impose conditions\" does not end the inquiry; test the particular conditions."
+      },
+      "keyPoints": [
+        "Police power under the general welfare clause",
+        "Includes reasonable conditions",
+        "Due process and equal protection",
+        "No regulation of professions"
+      ],
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Mayor's power over business permits and its limits",
+        "excerpt": "The power or authority of the City Mayor to impose conditions or restrictions in the business permit is indisputable. What petitioner assails are the conditions imposed in its particular case which, it complains, amount to a confiscation of the business in which petitioner is engaged. … A business permit is issued primarily to regulate the conduct of business and the City Mayor cannot, through the issuance of such permit, regulate the practice of a profession, like that of optometry."
+      }
+    },
+    {
+      "id": "q-2877",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "A city mayor issues a corporation's permit for a dental supply and clinic business on condition that the licensed dentists it hires may not examine patients there; only \"independent\" dentists may. No law or ordinance says so. Is the condition valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Acebedo Optical Co. v. Court of Appeals: a business permit regulates the conduct of business; the practice of a profession is within the exclusive domain of the agency empowered by law to supervise it (the Professional Regulation Commission and the professional board). The Court found no law treating a corporation's hiring of licensed optometrists as the corporation's own practice of the profession.",
+        "application": "By the same reasoning, the mayor may require proof that the hired professionals are licensed, but may not decide how a profession is practiced.",
+        "conclusion": "The condition is ultra vires. **Bar trap:** distinguish a business permit (local) from a professional license (national board). The facts here are by analogy; whether a particular profession may be practiced through a corporation depends on its own statute."
+      },
+      "keyPoints": [
+        "Business permit versus professional license",
+        "Profession regulated by the PRC and board",
+        "Mayor may require proof of license"
+      ],
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Permit used to regulate a profession",
+        "excerpt": "Distinction must be made between the grant of a license or permit to do business and the issuance of a license to engage in the practice of a particular profession. The first is usually granted by the local authorities and the second is issued by the Board or Commission tasked to regulate the particular profession. … Such a function is within the exclusive domain of the administrative agency specifically empowered by law to supervise the profession, in this case the Professional Regulations Commission and the Board of Examiners in Optometry."
+      }
+    },
+    {
+      "id": "q-2878",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Ben accepts a business permit containing conditions that the mayor had no authority to impose, operates under it for a year, and then challenges the conditions when the mayor threatens cancellation. The mayor says Ben is estopped and that the permit is a contract. Decide.",
+      "suggestedAnswer": {
+        "answer": "Ben is not estopped.",
+        "legalBasis": "Acebedo Optical Co. v. Court of Appeals: a license or permit is not a contract but a special privilege, not vested, permanent or absolute; ultra vires acts are void, and estoppel cannot give effect to a void act.",
+        "application": "Acquiescence cannot supply authority the mayor never had.",
+        "conclusion": "The challenge may proceed and the void conditions cannot be enforced. **Bar trap:** do not call the permit a contract entered in the city's proprietary capacity; issuing permits is regulatory."
+      },
+      "keyPoints": [
+        "Permit is a privilege, not a contract",
+        "Ultra vires acts are void",
+        "Estoppel cannot validate them",
+        "Regulatory, not proprietary"
+      ],
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Estoppel and ultra vires conditions",
+        "excerpt": "It is therefore decisively clear that estoppel cannot apply in this case. The fact that petitioner acquiesced in the special conditions imposed by the City Mayor in subject business permit does not preclude it from challenging the said imposition, which is ultra vires or beyond the ambit of authority of respondent City Mayor. Ultra vires acts or acts which are clearly beyond the scope of one's authority are null and void and cannot be given any effect. The doctrine of estoppel cannot operate to give effect to an act which is otherwise null and void or ultra vires."
+      }
+    },
+    {
+      "id": "q-2879",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "In a case, the Court of Appeals rules that a mayor exceeded authority but still holds the other party bound. The mayor does not appeal. On the other party's appeal, may the mayor ask the higher court to declare that the mayor did have authority and thereby change the finding? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Acebedo Optical Co. v. Court of Appeals: a party who did not appeal may not obtain affirmative relief beyond what it obtained below; an appellee may assign errors only to maintain the judgment on other grounds, not to modify or reverse it. The finding that the conditions were ultra vires could not be put in issue by the non-appealing respondents.",
+        "application": "The mayor's argument attacks a finding the mayor let stand.",
+        "conclusion": "The finding of lack of authority stays. **Bar trap:** an appellee may support the result, not rewrite it."
+      },
+      "keyPoints": [
+        "No affirmative relief without appeal",
+        "Appellee may only maintain the judgment on other grounds"
+      ],
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Relief for a party who did not appeal",
+        "excerpt": "Thus, respondents' submission that the imposition of subject special conditions on petitioner's business permit is not ultra vires cannot prevail over the finding and ruling by the Court of Appeals from which they (respondents) did not appeal."
+      }
+    },
+    {
+      "id": "q-2880",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "A business license or permit is",
+      "choices": {
+        "A": "a contract protected by the non-impairment clause.",
+        "B": "a special privilege or permission, not vested, permanent or absolute.",
+        "C": "property that can never be revoked once granted.",
+        "D": "a proprietary undertaking of the city."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court so held. A, C and D were rejected: the permit is not a contract, is revocable and is issued in the exercise of police power.",
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Nature of a permit",
+        "excerpt": "A license is rather in the nature of a special privilege, of a permission or authority to do what is within its terms. It is not in any way vested, permanent or absolute."
+      }
+    },
+    {
+      "id": "q-2881",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "As held for optical shops in Acebedo, a corporation that hires licensed optometrists in the course of its business",
+      "choices": {
+        "A": "is itself practicing optometry and must be denied a permit.",
+        "B": "violates public policy unless the optometrists are shareholders.",
+        "C": "does not thereby practice optometry, there being no law that so provides.",
+        "D": "may operate only if the mayor himself certifies the optometrists."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** No law prohibits corporations from hiring optometrists or treats it as the corporation's practice. A, B and D have no basis.",
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Corporation hiring professionals",
+        "excerpt": "All told, there is no law that prohibits the hiring by corporations of optometrists or considers the hiring by corporations of optometrists as a practice by the corporation itself of the profession of optometry."
+      }
+    },
+    {
+      "id": "q-2882",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "The delegation of police power to local government units is embodied in",
+      "choices": {
+        "A": "the veto power of the local chief executive.",
+        "B": "the power of eminent domain.",
+        "C": "the taxing power provisions.",
+        "D": "the general welfare clause of the Local Government Code."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Court identified the general welfare clause. The others are separate powers.",
+      "caseIds": [
+        "case-0350"
+      ],
+      "source": {
+        "caseTitle": "Acebedo Optical Co. v. Court of Appeals",
+        "grNumber": "G.R. No. 100152",
+        "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
+        "part": "Source of the delegated power",
+        "excerpt": "This delegation of police power is embodied in the general welfare clause of the Local Government Code"
       }
     }
   ]
