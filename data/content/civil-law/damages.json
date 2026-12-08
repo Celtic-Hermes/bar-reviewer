@@ -931,6 +931,21 @@
       "ruling": "Yes. All the elements were present: the complaints had no basis and were meant to destroy a competitor. The Court awarded temperate, moral and exemplary damages and attorney's fees, and held the respondents solidarily liable as joint tort-feasors. This is a Notice resolution.",
       "keyDoctrine": "Mere resort to the authorities is not malicious prosecution, but a systematic use of baseless complaints to destroy a competitor is actionable, and those who take part or acquiesce are solidarily liable.",
       "sourceUrl": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp"
+    },
+    {
+      "id": "case-0385",
+      "status": "draft",
+      "name": "Spouses Cabungcal v. Spouses Oñes",
+      "grNumber": "G.R. No. 248888",
+      "year": 2023,
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "facts": "The Oñes family endured for more than three years the noise and foul-smelling chemicals from the Cabungcals' printing press next door, which operated without permits. The trial court enjoined its operation and awarded temperate damages and attorney's fees; the Court of Appeals deleted the attorney's fees.",
+      "issue": "Whether the award of temperate damages was proper.",
+      "ruling": "No: no pecuniary loss was shown. But the Oñes family's right had been violated, so the Court awarded P30,000.00 nominal damages with 6% interest from finality. This is a Notice resolution.",
+      "keyDoctrine": "Without proof of any pecuniary loss, temperate damages are improper; nominal damages may be awarded to vindicate the violated right.",
+      "sourceUrl": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones"
     }
   ],
   "questions": [
@@ -19342,6 +19357,211 @@
         "url": "https://www.digest.ph/decisions/mbc-trade-and-transport-inc-v-philippine-phosphate-fertilizer-corp",
         "part": "Ruling, liability of directors and officers as joint tort-feasors",
         "excerpt": "Under Article 2194 of the Civil Code, joint tort-feasors are solidarily liable for the resulting damage."
+      }
+    },
+    {
+      "id": "q-3121",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "For two years a neighbor's welding shop runs through the night and keeps a family awake. The court finds it a private nuisance. The family proves no money lost. The trial court awards temperate damages. Is the award correct, and what may be awarded instead?",
+      "suggestedAnswer": {
+        "answer": "The temperate damages are improper. Nominal damages may be awarded.",
+        "legalBasis": "Temperate damages require a finding that some pecuniary loss was suffered although its amount cannot be proved with certainty (Art. 2224). Nominal damages are adjudicated to vindicate or recognize a right that has been violated, not to indemnify for loss (Art. 2221).",
+        "application": "The family's right to the peaceful enjoyment of home was invaded, but nothing shows pecuniary loss.",
+        "conclusion": "Delete temperate and award nominal damages. **Bar trap:** using temperate damages as a fallback when no pecuniary loss at all is shown."
+      },
+      "keyPoints": [
+        "Temperate needs some pecuniary loss",
+        "No pecuniary loss shown",
+        "Nominal damages vindicate a violated right",
+        "Award nominal instead"
+      ],
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "There is nothing in the records of the case which would show that the Spouses Oñes suffered any pecuniary loss due to the Spouses Cabungcal's operation of their printing press business. Thus, the award of temperate or moderate damages is improper. … [Art.] 2221. Nominal damages are adjudicated in order that a right of the plaintiff, which has been violated or invaded by the defendant, may be vindicated or recognized, and not for the purpose of indemnifying the plaintiff for any loss suffered by him [or her]."
+      }
+    },
+    {
+      "id": "q-3122",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "Distinguish temperate damages from nominal damages.",
+      "suggestedAnswer": {
+        "answer": "Temperate damages are more than nominal but less than compensatory, and are recoverable when some pecuniary loss has been suffered but its amount cannot, from the nature of the case, be proved with certainty; they must be reasonable. Nominal damages are given to vindicate or recognize a violated right, not to indemnify any loss.",
+        "legalBasis": "Arts. 2221, 2224 and 2225 of the Civil Code.",
+        "application": "The key question is whether there is pecuniary loss. Injury to commercial credit or goodwill is the usual example for temperate damages.",
+        "conclusion": "Temperate compensates an uncertain loss; nominal vindicates a right. **Bar trap:** calling temperate damages a small form of nominal damages."
+      },
+      "keyPoints": [
+        "Temperate: some pecuniary loss, amount uncertain",
+        "Between nominal and compensatory",
+        "Nominal: vindication of a right",
+        "Not for indemnity"
+      ],
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "[Art.] 2224. Temperate or moderate damages, which are more than nominal but less than compensatory damages, may be recovered when the court finds that some pecuniary loss has been suffered but its amount cannot, from the nature of the case, be provided with certainty. [Art.] 2225. Temperate damages must be reasonable under the circumstances. … [Art.] 2221. Nominal damages are adjudicated in order that a right of the plaintiff, which has been violated or invaded by the defendant, may be vindicated or recognized, and not for the purpose of indemnifying the plaintiff for any loss suffered by him [or her]."
+      }
+    },
+    {
+      "id": "q-3123",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "How is the amount of nominal damages fixed? Apply your answer to a family that suffered noise and foul fumes from a neighbor's business for three years.",
+      "suggestedAnswer": {
+        "answer": "The amount should be equal or at least commensurate to the injury sustained, and may depend on special reasons in the case. In Cabungcal, P30,000.00 was held reasonable, with 6% interest per annum from finality.",
+        "legalBasis": "Cathay Pacific Airways v. Reyes, as quoted; Art. 2216 leaves assessment to the court's discretion, and the amount must be fair, reasonable and proportionate.",
+        "application": "The length of the suffering, the loss of sleep and the effect of the chemicals on the family's health were weighed.",
+        "conclusion": "A modest but proportionate sum. **Bar trap:** saying nominal damages must be a token one peso."
+      },
+      "keyPoints": [
+        "Commensurate to the injury",
+        "Special reasons may count",
+        "P30,000 for three years",
+        "6% interest from finality"
+      ],
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "In this case, the RTC found that the printing press machines, which operate even in the wee hours of the morning, are a private nuisance to the Spouses Oñes who have endured the noise emanating from the same. These printing press machines disturbed the peace and quiet of the Spouses Oñes' home and disturbed their sleep and that of their children. Moreover, the improperly disposed foul-smelling chemicals used in the printing press adversely affected the respiratory health of the Spouses Oñes and their family. Thus, considering that the Spouses Oñes suffered for a period of three years, We believe that Nominal damages in the amount of P30,000.00 is reasonable."
+      }
+    },
+    {
+      "id": "q-3124",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "A petition is captioned as a petition for review under Rule 45 but frames the issue as grave abuse of discretion by the Court of Appeals. What is wrong, and how are questions of law and of fact told apart?",
+      "suggestedAnswer": {
+        "answer": "It uses the wrong mode: grave abuse of discretion belongs to certiorari under Rule 65, while Rule 45 is an appeal on pure questions of law. A question is one of law if the court can decide it without reviewing or evaluating the evidence; otherwise it is one of fact.",
+        "legalBasis": "The distinction as restated in Cabungcal v. Oñes.",
+        "application": "The label a party gives the question does not control.",
+        "conclusion": "The petition is defective, although the Court in this case set the defect aside to decide the merits. **Bar trap:** assuming the Court always dismisses; here it resolved the merits."
+      },
+      "keyPoints": [
+        "Rule 45: appeal on questions of law",
+        "Rule 65: jurisdiction and grave abuse",
+        "Test: need to review evidence",
+        "Defect was set aside here"
+      ],
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, Rule 45 and Rule 65, and questions of law and fact",
+        "excerpt": "While the Petition is denominated as one for review on Certiorari under Rule 45 of the Rules of Court, it raised an issue that is befitting a petition for Certiorari under Rule 65 of the same Rules. … Thus, the test of whether a question is one of law or of fact is not the appellation given to such question by the party raising the same; rather, it is whether the appellate court can determine the issue raised without reviewing or evaluating the Evidence, in which case, it is a Question of Law; otherwise it is a Question of Fact."
+      }
+    },
+    {
+      "id": "q-3125",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "Under Art. 2221 of the Civil Code, nominal damages are awarded:",
+      "choices": {
+        "A": "To indemnify the plaintiff for actual loss",
+        "B": "To punish the defendant",
+        "C": "To vindicate or recognize a right of the plaintiff that was violated",
+        "D": "Only when the contract stipulates them"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Nominal damages recognize a violated right. A is the role of compensatory damages, B of exemplary damages, and D of liquidated damages.",
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "[Art.] 2221. Nominal damages are adjudicated in order that a right of the plaintiff, which has been violated or invaded by the defendant, may be vindicated or recognized, and not for the purpose of indemnifying the plaintiff for any loss suffered by him [or her]."
+      }
+    },
+    {
+      "id": "q-3126",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "What is the rule on the discretion of courts in assessing damages?",
+      "choices": {
+        "A": "The amount must be fair, reasonable and proportionate to the injury, and not palpably excessive",
+        "B": "The court is bound by whatever amount the plaintiff claims",
+        "C": "The court may fix any amount without limit",
+        "D": "Damages are fixed by statute in all cases"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The discretion is limited by proportionality and must not be so excessive as to suggest prejudice or corruption. B, C and D are wrong.",
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "This discretion is limited by the principle that the amount awarded should not be palpably excessive as to indicate that it was the result of prejudice or corruption on the part of the trial court. The amount of damages must be fair, reasonable and proportionate to the injury suffered."
+      }
+    },
+    {
+      "id": "q-3127",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Civil Law",
+      "topic": "Damages",
+      "subtopic": "Nominal Damages",
+      "prompt": "In Cabungcal, what did the Court finally award the complaining neighbors for the nuisance?",
+      "choices": {
+        "A": "P50,000.00 temperate damages",
+        "B": "P50,000.00 attorney's fees",
+        "C": "No damages at all",
+        "D": "P30,000.00 nominal damages with 6% interest from finality"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The temperate damages were deleted and nominal damages of P30,000.00 were ordered. A was deleted, B had been deleted by the Court of Appeals, and C is wrong.",
+      "caseIds": [
+        "case-0385"
+      ],
+      "source": {
+        "caseTitle": "Spouses Cabungcal v. Spouses Oñes",
+        "grNumber": "G.R. No. 248888",
+        "url": "https://www.digest.ph/decisions/spouses-cabungcal-v-spouses-ones",
+        "part": "Ruling, nominal damages in place of temperate damages",
+        "excerpt": "The Spouses Marion and Janette Cabungcal are ORDERED to pay the Spouses Rossana and Genaro Oñes, Jr. Nominal damages in the amount of P30,000.00. Interest at the rate of six (6%) percent per annum shall be imposed on the monetary award from the date of finality of this Resolution until fully paid."
       }
     }
   ]
