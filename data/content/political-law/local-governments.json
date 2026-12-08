@@ -2611,6 +2611,21 @@
       "ruling": "Yes. The pleading was in substance an action under Sec. 417; the unrepudiated settlement had the force of a final judgment; and the court had jurisdiction regardless of amount, subject to payment of docket fees.",
       "keyDoctrine": "City and municipal courts enforce barangay settlements regardless of amount, and unrepudiated defects are waived.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html"
+    },
+    {
+      "id": "case-0368",
+      "status": "draft",
+      "name": "Uy v. Estate of Vipa Fernandez",
+      "grNumber": "G.R. No. 200612",
+      "year": 2017,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "A tenant stopped paying rent after the owner's death. Her estate, through a daughter, sued for unlawful detainer without barangay conciliation. The tenant later bought the surviving husband's one-half share of the property.",
+      "issue": "Should the complaint have been dismissed for lack of conciliation, and what is the effect of the tenant's purchase?",
+      "ruling": "No conciliation was needed because the estate is a juridical entity, and the defense was waived. The purchase made the tenant a co-owner who could not be ejected but still owed rent for the earlier periods.",
+      "keyDoctrine": "An estate, being a juridical entity, cannot be a party to barangay conciliation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html"
     }
   ],
   "questions": [
@@ -37789,6 +37804,205 @@
         "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
         "part": "Finality",
         "excerpt": "Under Section 416 of the Local Government Code, the amicable settlement and arbitration award shall have the force and effect of a final judgment of a court upon the expiration of ten (10) days from the date of its execution, unless the settlement or award has been repudiated or a petition to nullify the award has been filed before the proper city or municipal court."
+      }
+    },
+    {
+      "id": "q-3002",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Is an estate required to go through barangay conciliation before suing for unlawful detainer?",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Uy v. Estate of Vipa Fernandez (2017): only individuals may be parties to barangay conciliation; complaints by or against corporations, partnerships or other juridical entities may not be received, and the estate is a juridical entity with a personality separate from its representative.",
+        "application": "The complainant was the estate, not the daughter who represented it.",
+        "conclusion": "No referral is needed. **Bar trap:** do not look at the residence of the administrator; the estate is the party.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Only individuals",
+        "Estate is a juridical entity",
+        "Separate from its representative"
+      ],
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "An estate as complainant",
+        "excerpt": "It bears stressing that only individuals may be parties to barangay conciliation proceedings either as complainants or respondents. Complaints by or against corporations, partnerships or other juridical entities may not be filed with, received or acted upon by the barangay for conciliation. The Estate of Vipa, which is the complainant below, is a juridical entity that has a personality, which is separate and distinct from that of Grace Joy. Thus, there is no necessity to bring the dispute to the barangay for conciliation prior to filing of the complaint for unlawful detainer with the MTCC."
+      }
+    },
+    {
+      "id": "q-3003",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ben is sued for unlawful detainer by a neighbor who never went to the lupon. Ben's answer says nothing about it. On appeal Ben raises it for the first time. Should the case be dismissed? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The defense is waived.",
+        "legalBasis": "Uy v. Estate of Vipa Fernandez: in cases under the Rules on Summary Procedure, affirmative and negative defenses not pleaded in the answer are deemed waived, except lack of jurisdiction over the subject matter.",
+        "application": "Lack of barangay conciliation is not lack of jurisdiction over the subject matter.",
+        "conclusion": "Ben cannot raise it now. **Bar trap:** plead non-referral at the first opportunity.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Waiver of unpleaded defenses",
+        "Only exception is subject-matter jurisdiction"
+      ],
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Defense not pleaded in the answer",
+        "excerpt": "Rafael failed to plead in the answer he filed with the MTCC that Grace Joy has no authority to represent the Estate of Vipa. Neither did he raise therein the lack of barangay conciliation between the parties herein prior to the filing of the complaint for unlawful detainer. Accordingly, the foregoing defenses are already deemed waived."
+      }
+    },
+    {
+      "id": "q-3004",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "After the wife's death, and before any liquidation of the conjugal partnership, the husband sells to a tenant his one-half undivided share in conjugal land. Is the sale void? What does the buyer acquire?",
+      "suggestedAnswer": {
+        "answer": "It is not necessarily void. The buyer becomes a co-owner of the undivided share, from the date of the sale.",
+        "legalBasis": "Uy v. Estate of Vipa Fernandez: on dissolution by death, the surviving spouse has a vested one-half undivided share, and under Art. 493 of the Civil Code a co-owner may sell the undivided share, though no definite portion may be claimed before partition.",
+        "application": "The sale is given effect as far as legally possible.",
+        "conclusion": "The buyer is a co-owner, not owner of a specific part. **Bar trap:** Art. 130 of the Family Code does not erase the survivor's power to convey an ideal share.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "Not necessarily void",
+        "Co-owner of an undivided share",
+        "No specific portion before partition"
+      ],
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Sale of an undivided conjugal share",
+        "excerpt": "Nevertheless, a co-owner could sell his undivided share; hence, Levi had the right to freely sell and dispose of his undivided interest. Thus, the sale by Levi of his one-half undivided share in the subject property was not necessarily void, for his right as a co-owner thereof was effectively transferred, making the buyer, Rafael, a co-owner of the subject property."
+      }
+    },
+    {
+      "id": "q-3005",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A tenant who stopped paying rent in 2010 buys an undivided half of the leased house in 2015, while an ejectment case is pending. May the tenant still be ejected, and what must the tenant pay?",
+      "suggestedAnswer": {
+        "answer": "The tenant can no longer be ejected, being a co-owner, but must pay the unpaid rent and reasonable compensation for the period before becoming a co-owner.",
+        "legalBasis": "Uy v. Estate of Vipa Fernandez: before the acquisition the buyer was a mere lessee obliged to pay rent; from the sale, possession is an incident of co-ownership.",
+        "application": "The date of the sale divides the two periods.",
+        "conclusion": "Answer both parts. **Bar trap:** co-ownership does not wipe out earlier arrears.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure."
+      },
+      "keyPoints": [
+        "No ejectment of a co-owner",
+        "Rent due before the sale"
+      ],
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Lessee who becomes co-owner",
+        "excerpt": "However, Rafael became a co-owner of the subject property only on December 29, 2005 – the time when Levi sold his one-half undivided share over the subject property to the former. Thus, from December 29, 2005 Rafael, as a co-owner, has the right to possess the subject property as an incident of ownership. Otherwise stated, prior to his acquisition of Levi's one-half undivided share, Rafael was a mere lessee of the subject property and is thus obliged to pay the rent for his possession thereof."
+      }
+    },
+    {
+      "id": "q-3006",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Which of the following may NOT be a complainant in barangay conciliation?",
+      "choices": {
+        "A": "A tenant who is a natural person.",
+        "B": "A neighbor suing over a debt.",
+        "C": "The estate of a deceased person.",
+        "D": "A vendor who is an individual."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The Court treated the estate as a juridical entity, which cannot be a party.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Who may be parties",
+        "excerpt": "Complaints by or against corporations, partnerships or other juridical entities may not be filed with, received or acted upon by the barangay for conciliation."
+      }
+    },
+    {
+      "id": "q-3007",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under the 1991 Revised Rules on Summary Procedure, which defense is not waived by failure to plead it in the answer?",
+      "choices": {
+        "A": "Lack of barangay conciliation.",
+        "B": "Lack of jurisdiction over the subject matter.",
+        "C": "Lack of authority of the representative.",
+        "D": "Payment."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** It is the sole exception.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Exception to waiver",
+        "excerpt": "Section 5 of the 1991 Revised Rules on Summary Procedure provides that affirmative and negative defenses not pleaded in the answer shall be deemed waived, except lack of jurisdiction over the subject matter."
+      }
+    },
+    {
+      "id": "q-3008",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In unlawful detainer cases where attorney's fees are awarded, the Court stated that they shall not exceed",
+      "choices": {
+        "A": "P5,000.00.",
+        "B": "P100,000.00.",
+        "C": "ten percent of the rent claimed.",
+        "D": "P20,000.00."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The decision states the ceiling of P20,000.00.\n\n**Note:** the case applies the 1991 Revised Rule on Summary Procedure. Check the current rules on summary and expedited procedure.",
+      "caseIds": [
+        "case-0368"
+      ],
+      "source": {
+        "caseTitle": "Uy v. Estate of Vipa Fernandez",
+        "grNumber": "G.R. No. 200612",
+        "url": "https://lawphil.net/judjuris/juri2017/apr2017/gr_200612_2017.html",
+        "part": "Attorney's fees in ejectment",
+        "excerpt": "In unlawful detainer cases, where attorney's fees are awarded, the same shall not exceed P20,000.00."
       }
     }
   ]
