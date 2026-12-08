@@ -2356,6 +2356,21 @@
       "ruling": "No. A mayor may impose reasonable conditions on permits, but may not use them to regulate a profession. A permit is not a contract, and estoppel cannot validate ultra vires conditions. The mayor was ordered to reissue the permit according to law.",
       "keyDoctrine": "Business permits are a regulatory police power; conditions beyond the mayor's authority are void even if accepted.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html"
+    },
+    {
+      "id": "case-0351",
+      "status": "draft",
+      "name": "Lim v. Court of Appeals",
+      "grNumber": "G.R. No. 111397",
+      "year": 2002,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "facts": "Manila Mayor Lim had police inspect and disrupt a night club and restaurant owned by Bistro Pigalle, refused to accept its license applications for 1993, and issued closure orders despite a court injunction. The Court of Appeals upheld the trial court's preliminary injunction.",
+      "issue": "Was the injunction against the mayor proper?",
+      "ruling": "Yes. A mayor may inspect and may suspend, revoke or refuse permits on proper grounds, but only with due process, and may not use police raids or close a business without notice and hearing. The injunction properly preserved the status quo.",
+      "keyDoctrine": "A mayor's licensing power must be exercised on legal grounds with notice and hearing; it does not include arbitrary closure.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html"
     }
   ],
   "questions": [
@@ -34129,6 +34144,206 @@
         "url": "https://lawphil.net/judjuris/juri2000/mar2000/gr_100152_2000.html",
         "part": "Source of the delegated power",
         "excerpt": "This delegation of police power is embodied in the general welfare clause of the Local Government Code"
+      }
+    },
+    {
+      "id": "q-2883",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "On what bases may a city mayor (a) suspend or revoke and (b) refuse to issue a business permit, and what must be observed?",
+      "suggestedAnswer": {
+        "answer": "(a) Suspension or revocation rests on violation of the conditions of the permit. (b) Refusal rests on non-compliance with the prerequisites for issuance. In either case the mayor must observe due process: notice and an opportunity to be heard.",
+        "legalBasis": "Section 455(b)(3)(iv) of the Local Government Code and the Manila charter, as applied in Lim v. Court of Appeals (2002).",
+        "application": "The power to issue includes the power to suspend, revoke or refuse, but only on those premises and in that manner.",
+        "conclusion": "State the ground and the notice and hearing. **Bar trap:** a general campaign against vice is not by itself a violation of a permit condition."
+      },
+      "keyPoints": [
+        "Revocation: violation of conditions",
+        "Refusal: failure to meet prerequisites",
+        "Notice and hearing"
+      ],
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Suspension, revocation and refusal of permits",
+        "excerpt": "From the language of the two laws, it is clear that the power of the mayor to issue business licenses and permits necessarily includes the corollary power to suspend, revoke or even refuse to issue the same. However, the power to suspend or revoke these licenses and permits is expressly premised on the violation of the conditions of these permits and licenses. The laws specifically refer to the \"violation of the condition(s)\" on which the licenses and permits were issued. Similarly, the power to refuse to issue such licenses and permits is premised on non-compliance with the prerequisites for the issuance of such licenses and permits. The mayor must observe due process in exercising these powers, which means that the mayor must give the applicant or licensee notice and opportunity to be heard."
+      }
+    },
+    {
+      "id": "q-2884",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "As part of a drive against illegal gambling, a mayor sends police to padlock a licensed billiard hall. No specific violation is charged, the owner is given no hearing, and next year's application is not even accepted. May a court restrain the mayor? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Lim v. Court of Appeals: a mayor has no authority to close a business without due process; no law grants power to close private establishments without notice and hearing, and any such provision would be void. Regulatory power cannot be exercised whimsically, arbitrarily or despotically. Refusing to accept an application in effect denies it without checking compliance.",
+        "application": "The owner holds property rights under the license and was given no chance to answer anything.",
+        "conclusion": "The closure should be enjoined. **Bar trap:** good motives and the presumption of good faith do not excuse the lack of due process."
+      },
+      "keyPoints": [
+        "No closure without due process",
+        "Good faith campaign is no excuse",
+        "Refusal to accept application is arbitrary"
+      ],
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Closure without charge or hearing",
+        "excerpt": "Lim has no authority to close down Bistro’s business or any business establishment in Manila without due process of law. Lim cannot take refuge under the Revised Charter of the City of Manila and the Local Government Code. There is no provision in these laws expressly or impliedly granting the mayor authority to close down private commercial establishments without notice and hearing, and even if there is, such provision would be void. The due process clause of the Constitution requires that Lim should have given Bistro an opportunity to rebut the allegations that it violated the conditions of its licenses and permits. … However, there is no excusing Lim for arbitrarily closing down, without due process of law, the business operations of Bistro."
+      }
+    },
+    {
+      "id": "q-2885",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "A city ordinance says the police shall not inspect business establishments to check licenses and permits, a task left to local government authorities. The mayor nonetheless orders policemen to raid a restaurant \"to inspect.\" Is the order valid? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Lim v. Court of Appeals: the mayor may inspect and investigate establishments for violation of permit conditions, but may not order a police raid under that guise; doing so also violated the ordinance forbidding police inspections.",
+        "application": "The power to inspect is real but must be exercised through the proper officials, such as the health officer and the treasurer.",
+        "conclusion": "The raid was beyond the mayor's authority. **Bar trap:** do not answer that the mayor has no power to inspect at all."
+      },
+      "keyPoints": [
+        "Mayor may inspect",
+        "No police raid in the guise of inspection",
+        "Ordinance reserves inspection to local authorities"
+      ],
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Inspection versus police raid",
+        "excerpt": "True, the mayor has the power to inspect and investigate private commercial establishments for any violation of the conditions of their licenses and permits. However, the mayor has no power to order a police raid on these establishments in the guise of inspecting or investigating these commercial establishments."
+      }
+    },
+    {
+      "id": "q-2886",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "What is the objective of a writ of preliminary injunction, and does granting a prohibitory one dispose of a pending case for mandamus?",
+      "suggestedAnswer": {
+        "answer": "Its sole objective is to preserve the status quo until the merits are fully heard. It does not dispose of the main case.",
+        "legalBasis": "Lim v. Court of Appeals.",
+        "application": "The injunction only stopped the disruptions while the question whether the mayor could refuse the license remained for the merits.",
+        "conclusion": "The main case continues. **Bar trap:** winning the injunction is not winning the mandamus."
+      },
+      "keyPoints": [
+        "Preserve the status quo",
+        "Main case remains"
+      ],
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Purpose of a preliminary injunction",
+        "excerpt": "The sole objective of a writ of preliminary injunction is to preserve the status quo until the merits of the case can be heard fully. It is generally availed of to prevent actual or threatened acts, until the merits of the case can be disposed of."
+      }
+    },
+    {
+      "id": "q-2887",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Bistro invoked the earlier doctrine in De la Cruz v. Paras that municipal corporations",
+      "choices": {
+        "A": "may prohibit night clubs whenever the mayor sees fit.",
+        "B": "cannot prohibit the operation of night clubs, though they may regulate them.",
+        "C": "have no power at all to regulate night clubs.",
+        "D": "may regulate night clubs only through police raids."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** That is the statement quoted in the case. The others misstate it.",
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Night clubs",
+        "excerpt": "Municipal corporations cannot prohibit the operation of nightclubs. They may be regulated, but not prevented from carrying on their business."
+      }
+    },
+    {
+      "id": "q-2888",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Under the Manila ordinance cited in Lim, inspection of business establishments for licenses and permits is the responsibility of",
+      "choices": {
+        "A": "members of the police district.",
+        "B": "the barangay tanod of the area.",
+        "C": "local government authorities and other concerned agencies, not the police.",
+        "D": "private associations of competing businesses."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The ordinance bars police inspections and leaves the task to local authorities. A is exactly what it forbids.",
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Who inspects",
+        "excerpt": "No member of the Western Police District shall conduct inspection of food and other business establishments for the purpose of enforcing sanitary rules and regulations, inspecting licenses and permits, and/or enforcing internal revenue and customs laws and regulations. This responsibility should be properly exercised by Local Government Authorities and other concerned agencies."
+      }
+    },
+    {
+      "id": "q-2889",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "What was the result in Lim v. Court of Appeals?",
+      "choices": {
+        "A": "The injunction was dissolved because the mayor's police power is absolute.",
+        "B": "The case was dismissed because night clubs have no property rights.",
+        "C": "The permit was ordered issued by the Supreme Court itself.",
+        "D": "The orders restraining the mayor's disruptions were upheld."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Court of Appeals decision sustaining the injunction was affirmed. A and B are the opposite; C did not happen because the mandamus was still pending.",
+      "caseIds": [
+        "case-0351"
+      ],
+      "source": {
+        "caseTitle": "Lim v. Court of Appeals",
+        "grNumber": "G.R. No. 111397",
+        "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
+        "part": "Result",
+        "excerpt": "WHEREFORE, the petition is denied for lack of merit. The assailed Decision of the Court of Appeals in CA-G.R. SP NO. 30381 is AFFIRMED in toto."
       }
     }
   ]
