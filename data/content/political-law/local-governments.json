@@ -2596,6 +2596,21 @@
       "ruling": "No. Only confrontation is compulsory; arbitration requires the parties' written agreement. The court was ordered to try the original case.",
       "keyDoctrine": "A barangay arbitration award does not bind a party who never agreed in writing to abide by it.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html"
+    },
+    {
+      "id": "case-0367",
+      "status": "draft",
+      "name": "Sebastian v. Lagmay-Ng",
+      "grNumber": "G.R. No. 164594",
+      "year": 2015,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Lagmay, through her mother, and Sebastian signed a barangay settlement for payment of P250,000.00. It was not repudiated or paid. About a year and a half later a motion for execution was filed in the municipal circuit trial court.",
+      "issue": "Could the municipal court enforce the settlement despite the amount, the caption and the alleged irregularities?",
+      "ruling": "Yes. The pleading was in substance an action under Sec. 417; the unrepudiated settlement had the force of a final judgment; and the court had jurisdiction regardless of amount, subject to payment of docket fees.",
+      "keyDoctrine": "City and municipal courts enforce barangay settlements regardless of amount, and unrepudiated defects are waived.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html"
     }
   ],
   "questions": [
@@ -37573,6 +37588,207 @@
         "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_167261_2007.html",
         "part": "Disposition",
         "excerpt": "The Municipal Circuit Trial Court of Besao-Sagada, Mountain Province, is hereby ORDERED to proceed with the trial of Civil Case No. 83 for Recovery of Possession of Real Property, and the immediate resolution of the same with deliberate dispatch."
+      }
+    },
+    {
+      "id": "q-2995",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Does a municipal court have jurisdiction to enforce a barangay amicable settlement for an amount above its ordinary jurisdictional limit?",
+      "suggestedAnswer": {
+        "answer": "Yes. The appropriate city or municipal court enforces the settlement regardless of the amount involved.",
+        "legalBasis": "Sec. 417, Local Government Code, as applied in Sebastian v. Lagmay-Ng (2015): the provision names those courts and makes no distinction as to amount or nature of the issue.",
+        "application": "Clear words are applied as written.",
+        "conclusion": "State the rule and its textual basis. **Bar trap:** do not apply the ordinary jurisdictional amounts to an action under Sec. 417."
+      },
+      "keyPoints": [
+        "City or municipal court",
+        "Regardless of amount",
+        "Plain meaning"
+      ],
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Court jurisdiction to enforce a settlement",
+        "excerpt": "The law, as written, unequivocally speaks of the \"appropriate city or municipal court\" as the forum for the execution of the settlement or arbitration award issued by the Lupon. Notably, in expressly conferring authority over these courts, Section 417 made no distinction with respect to the amount involved or the nature of the issue involved. Thus, there can be no question that the law’s intendment was to grant jurisdiction over the enforcement of settlement/arbitration awards to the city or municipal courts the regardless of the amount."
+      }
+    },
+    {
+      "id": "q-2996",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A year after a barangay settlement bearing Ben's signature, Ana sues to enforce it. Ben, who never repudiated it, now says the signature was forged and that no pangkat was formed. Will these defenses prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Sebastian v. Lagmay-Ng: an unrepudiated settlement has the force of a final judgment after ten days (Sec. 416); irregularities in its execution and the claim of forgery are deemed waived when not raised under the procedure of the Code.",
+        "application": "Ben let the ten-day period pass.",
+        "conclusion": "The settlement may be enforced. **Bar trap:** the defect must be raised through repudiation or a petition to nullify within the period."
+      },
+      "keyPoints": [
+        "Ten-day period",
+        "Force of final judgment",
+        "Defenses waived"
+      ],
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Claiming forgery too late",
+        "excerpt": "Furthermore, the irregularities in the kasunduan’s execution, and the claim of forgery are deemed waived since Michael never raised these defenses in accordance with the procedure prescribed under the Local Government Code."
+      }
+    },
+    {
+      "id": "q-2997",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "More than six months after a barangay settlement, Ana files in the municipal court a verified pleading captioned \"Motion for Execution\" that states the parties, their residences, the facts, a prayer, a certification against forum shopping and attaches the settlement. Ben moves to dismiss because a motion is the wrong remedy. Decide.",
+      "suggestedAnswer": {
+        "answer": "Deny the dismissal; treat the pleading as an original action, upon payment of the proper docket fees.",
+        "legalBasis": "Sebastian v. Lagmay-Ng: the allegations in the body, not the caption, determine the nature of a pleading; the motion had the requisites of an initiatory pleading under Sec. 417's second mode.",
+        "application": "Ana's pleading is in substance an action for execution.",
+        "conclusion": "It may proceed. **Bar trap:** docket fees for an action must still be paid."
+      },
+      "keyPoints": [
+        "Body controls over caption",
+        "Initiatory pleading",
+        "Proper docket fees"
+      ],
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "A motion captioned for execution",
+        "excerpt": "It is well-settled that what are controlling in determining the nature of the pleading are the allegations in the body and not the caption."
+      }
+    },
+    {
+      "id": "q-2998",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Within what periods and before whom may an unrepudiated amicable settlement be enforced?",
+      "suggestedAnswer": {
+        "answer": "By execution before the Punong Barangay (the Lupon) within six months from the settlement, on mere motion; after six months, by an action in the appropriate city or municipal trial court.",
+        "legalBasis": "Sec. 417, Local Government Code, and Sebastian v. Lagmay-Ng.",
+        "application": "The first mode is summary; the second is judicial.",
+        "conclusion": "Give both with their periods. **Bar trap:** where the obligation falls due later, check when it became demandable (see Vidal v. Escueta)."
+      },
+      "keyPoints": [
+        "Six months before the Punong Barangay",
+        "Action afterwards",
+        "Summary versus judicial"
+      ],
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Modes of enforcement and their timing",
+        "excerpt": "Under this provision, an amicable settlement or arbitration award that is not repudiated within a period of ten (10) days from the settlement may be enforced by: first, execution by the Lupon within six (6) months from the date of the settlement; or second, by an action in the appropriate city or municipal trial court if more than six (6) months from the date of settlement has already elapsed."
+      }
+    },
+    {
+      "id": "q-2999",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Failure to repudiate a barangay settlement within ten days is a waiver of the right to challenge it on the ground that consent was vitiated by",
+      "choices": {
+        "A": "fraud, violence or intimidation.",
+        "B": "lack of notarization.",
+        "C": "a change in the law.",
+        "D": "the amount being too small."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The implementing rules say so.",
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Effect of not repudiating",
+        "excerpt": "Moreover, Section 14, Rule VI of the Katarungang Pambarangay Implementing Rules states that the party’s failure to repudiate the settlement within the period of ten (10) days shall be deemed a waiver of the right to challenge the settlement on the ground that his/her consent was vitiated by fraud, violence or intimidation."
+      }
+    },
+    {
+      "id": "q-3000",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Enforcement of a settlement after the six-month period is",
+      "choices": {
+        "A": "summary, before the pangkat.",
+        "B": "administrative, before the mayor.",
+        "C": "judicial, by an action in regular form under the Rules of Court.",
+        "D": "no longer possible."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It is an action before the city or municipal trial court.",
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Nature of the second mode",
+        "excerpt": "The second mode of enforcement, on the other hand, is judicial in nature and could only be resortedto through the institution of an action in a regular form before the proper City/Municipal Trial Court. The proceedings shall be governed by the provisions of the Rules of Court."
+      }
+    },
+    {
+      "id": "q-3001",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "An amicable settlement acquires the force and effect of a final judgment",
+      "choices": {
+        "A": "only upon court approval.",
+        "B": "upon the expiration of ten days from its execution, unless repudiated or a petition to nullify is filed.",
+        "C": "six months after execution.",
+        "D": "when the obligation is fully paid."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Sec. 416.",
+      "caseIds": [
+        "case-0367"
+      ],
+      "source": {
+        "caseTitle": "Sebastian v. Lagmay-Ng",
+        "grNumber": "G.R. No. 164594",
+        "url": "https://lawphil.net/judjuris/juri2015/apr2015/gr_164594_2015.html",
+        "part": "Finality",
+        "excerpt": "Under Section 416 of the Local Government Code, the amicable settlement and arbitration award shall have the force and effect of a final judgment of a court upon the expiration of ten (10) days from the date of its execution, unless the settlement or award has been repudiated or a petition to nullify the award has been filed before the proper city or municipal court."
       }
     }
   ]
