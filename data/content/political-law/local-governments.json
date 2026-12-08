@@ -2656,6 +2656,21 @@
       "ruling": "No. Conciliation is a condition precedent but not jurisdictional and is waived if not seasonably raised. The case was reinstated.",
       "keyDoctrine": "A court may not dismiss motu proprio for non-compliance with barangay conciliation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html"
+    },
+    {
+      "id": "case-0371",
+      "status": "draft",
+      "name": "Spouses Belvis v. Spouses Erola",
+      "grNumber": "G.R. No. 239727",
+      "year": 2019,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "The Erolas let relatives occupy their titled lot until demanded. When the relatives refused to leave, the Erolas sued for unlawful detainer after barangay conciliation in which they appeared only through a representative. The occupants had made improvements over 34 years.",
+      "issue": "Was there compliance with barangay conciliation, and may the occupants invoke Article 448?",
+      "ruling": "There was substantial compliance. The occupants were not builders in good faith by themselves, but the owners' knowledge and silence made Article 448 apply through Article 453. The case was remanded.",
+      "keyDoctrine": "Barangay conciliation through a representative may in exceptional circumstances be treated as substantial compliance once its purposes have been served.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html"
     }
   ],
   "questions": [
@@ -38432,6 +38447,205 @@
         "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
         "part": "Disposition",
         "excerpt": "Hence, in order to rectify the situation, the Court finds it proper that the case be reinstated and remanded to the MCTC, which is the court of origin, for its resolution on the merits."
+      }
+    },
+    {
+      "id": "q-3023",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Landowners do not appear in person at barangay conciliation and send a representative. The other side objects in the answer. The parties fail to settle at the barangay, agree to the issuance of a certification, and again fail in court-annexed mediation and judicial dispute resolution, years into an ejectment case. Should the case now be dismissed? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Belvis v. Erola (2019): non-appearance violates Sec. 415 and the complaint was dismissible, but the purposes of the law had been sufficiently met, and the rules were relaxed for a summary case pending for six years.",
+        "application": "Every avenue for amicable settlement had been tried without success.",
+        "conclusion": "No dismissal on these facts. **Bar trap:** this is an exceptional relaxation; the rule remains that parties appear in person."
+      },
+      "keyPoints": [
+        "Personal appearance required",
+        "Purposes of the law met",
+        "Relaxation after long pendency"
+      ],
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Substantial compliance despite a representative",
+        "excerpt": "In the instant case, it is undisputed that respondents failed to personally appear during the conciliation proceedings as required by Section 415 of R.A. 7160. They were, however, represented by Maureen. Although dismissible under Section 1(j), Rule 16 of the Rules of Court, the Court finds that respondents have substantially complied with the law."
+      }
+    },
+    {
+      "id": "q-3024",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana lets her sibling stay on her titled land on condition that they leave on demand. Is the sibling a builder in good faith under Article 448 merely by building a house there?",
+      "suggestedAnswer": {
+        "answer": "No, not by that alone: one who knows the possession is tolerated and may be ended at any time does not build in the concept of owner.",
+        "legalBasis": "Belvis v. Erola: Art. 448 covers those who believe themselves owners or to have a claim of title, not mere holders.",
+        "application": "The sibling knew the land was another's.",
+        "conclusion": "State the general rule, then check the owner's conduct. **Bar trap:** the owner's knowledge and consent can change the result (Art. 453)."
+      },
+      "keyPoints": [
+        "Good faith means belief in ownership or title",
+        "Tolerance excludes it"
+      ],
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Article 448 and a possessor by tolerance",
+        "excerpt": "This Court has ruled that this provision covers only cases in which the builders, sowers or planters believe themselves to be owners of the land or, at least, to have a claim of title thereto. It does not apply when the interest is merely that of a holder, such as a mere tenant, agent or usufructuary. From these pronouncements, good faith is identified by the belief that the land is owned; or that — by some title — one has the right to build, plant, or sow thereon."
+      }
+    },
+    {
+      "id": "q-3025",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "For thirty years Ben, allowed by a relative to occupy titled land, builds permanent improvements. The owner knows and never objects, then sues for ejectment. What rules govern the improvements?",
+      "suggestedAnswer": {
+        "answer": "Both are treated as though they acted in good faith, so Art. 448 in relation to Arts. 546 and 548 applies: the owner may appropriate the improvements after indemnity, with the builder retaining the land until reimbursed for necessary and useful expenses, or may require the builder to buy the land if its value is not considerably more than the improvements.",
+        "legalBasis": "Belvis v. Erola, applying Art. 453 of the Civil Code.",
+        "application": "An act done with the owner's knowledge and without opposition is bad faith on the owner's part.",
+        "conclusion": "State Art. 453, then the options. **Bar trap:** a tolerated possessor can still benefit from Art. 448 when the owner consented to the building."
+      },
+      "keyPoints": [
+        "Art. 453: both in bad faith treated as good faith",
+        "Owner's two options",
+        "Right of retention"
+      ],
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Owner who watched and said nothing",
+        "excerpt": "Under Article 448 in relation to Articles 546 and 548, respondents as landowners have the following options: 1) they may appropriate the improvements, after payment of indemnity representing the value of the improvements introduced and the necessary, useful and luxurious expenses defrayed on the subject lots; or 2) they may oblige petitioners to pay the price of the land, if the value is not considerably more than that of the improvements and buildings. Should respondents opt to appropriate the improvements made, however, petitioners may retain the subject lot until reimbursement for the necessary and useful expenses have been made."
+      }
+    },
+    {
+      "id": "q-3026",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Does Article 448 apply to a co-owner who builds on the property owned in common?",
+      "suggestedAnswer": {
+        "answer": "Generally no. The co-owner builds on land that is also the co-owner's own, and the rules on co-ownership govern.",
+        "legalBasis": "Belvis v. Erola, citing Ignao v. IAC and Spouses del Ocampo v. Abesia; Art. 445 applies accession to what is built on the land of another.",
+        "application": "A co-owner is not a third person.",
+        "conclusion": "Say \"generally\" and give the reason. **Bar trap:** do not apply accession between co-owners as if they were strangers."
+      },
+      "keyPoints": [
+        "Not land of another",
+        "Co-ownership rules govern"
+      ],
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Co-owner who builds",
+        "excerpt": "Under Article 445 of the Civil Code rights of accession with respect to immovable property apply to \"[w]hatever' is built, planted or sown on the land of another.\" A co-owner of a parcel of land, however, builds on his own land and not that of another"
+      }
+    },
+    {
+      "id": "q-3027",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Failure to comply with barangay conciliation renders a complaint vulnerable to a motion to dismiss for",
+      "choices": {
+        "A": "lack of jurisdiction over the person.",
+        "B": "res judicata.",
+        "C": "prematurity.",
+        "D": "forum shopping."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The requirement is a pre-condition, not a jurisdictional matter.",
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Dismissal ground",
+        "excerpt": "Failure to comply with the barangay conciliation proceedings renders the complaint vulnerable to a motion to dismiss for prematurity"
+      }
+    },
+    {
+      "id": "q-3028",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The sole issue in an unlawful detainer case is",
+      "choices": {
+        "A": "ownership of the property with finality.",
+        "B": "physical or material possession, independent of any claim of ownership.",
+        "C": "the validity of the title.",
+        "D": "the amount of inheritance shares."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Any finding on ownership is only provisional.",
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Issue in unlawful detainer",
+        "excerpt": "On a final note, it bears emphasis that this is a case for unlawful detainer. Thus, \"[t]he sole issue for resolution x x x is [the] physical or material possession of the property involved, independent of any claim of ownership by any of the parties.\" The determination of the ownership of the subject lot is merely provisional and is without prejudice to the appropriate action for recovery or quieting of title."
+      }
+    },
+    {
+      "id": "q-3029",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Article 453, there is bad faith on the part of the landowner whenever the building or planting was done",
+      "choices": {
+        "A": "without a building permit.",
+        "B": "before the land was titled.",
+        "C": "by a relative.",
+        "D": "with the owner's knowledge and without opposition."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** That is the text of the article.",
+      "caseIds": [
+        "case-0371"
+      ],
+      "source": {
+        "caseTitle": "Spouses Belvis v. Spouses Erola",
+        "grNumber": "G.R. No. 239727",
+        "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
+        "part": "Landowner's bad faith",
+        "excerpt": "It is understood that there is bad faith on the part of the landowner whenever the act was done with his knowledge and without opposition on his part."
       }
     }
   ]
