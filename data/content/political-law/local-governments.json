@@ -2566,6 +2566,21 @@
       "ruling": "Yes. Section 415 bars counsel and representatives in all katarungang pambarangay proceedings, including those before the punong barangay. She was fined and warned.",
       "keyDoctrine": "A lawyer may not appear for a party in barangay conciliation, even as attorney-in-fact.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html"
+    },
+    {
+      "id": "case-0365",
+      "status": "draft",
+      "name": "Pascual v. Pascual",
+      "grNumber": "G.R. No. 157830",
+      "year": 2005,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Dante Pascual, a permanent resident of the United States, sued his sister over land in Isabela through an attorney-in-fact who lived in her barangay. The trial court dismissed for lack of barangay conciliation.",
+      "issue": "Is barangay conciliation required when the real party in interest does not reside there but the attorney-in-fact does?",
+      "ruling": "No. Actual residence refers to the real party in interest. The lupon had no jurisdiction, and the case was ordered reinstated.",
+      "keyDoctrine": "An attorney-in-fact's residence does not bring a non-resident principal's dispute under the lupon.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html"
     }
   ],
   "questions": [
@@ -37142,6 +37157,206 @@
         "url": "https://lawphil.net/judjuris/juri2005/nov2005/ac_6296_2005.html",
         "part": "Purpose undermined",
         "excerpt": "Doubtless, respondent’s conduct tended to undermine the laudable purpose of the katarungan pambarangay system."
+      }
+    },
+    {
+      "id": "q-2981",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "When is barangay conciliation not required because of where the parties reside?",
+      "suggestedAnswer": {
+        "answer": "When the parties do not actually reside in the same city or municipality, except where the barangays where they actually reside adjoin each other and they agree to submit to an appropriate lupon.",
+        "legalBasis": "Sec. 408(f), Local Government Code, and Pascual v. Pascual (2005), following Tavora v. Veloso and Vercide v. Hernandez.",
+        "application": "The test is actual residence of the parties.",
+        "conclusion": "State the rule and the exception. **Bar trap:** citizenship or the place where one owns property is not actual residence."
+      },
+      "keyPoints": [
+        "Actual residence",
+        "Different cities or municipalities excluded",
+        "Adjoining barangays with agreement"
+      ],
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Disputes outside the lupon because of residence",
+        "excerpt": "(f) Disputes involving parties who actually reside in barangays of different cities or municipalities, except where such barangay units adjoin each other and the parties thereto agree to submit their differences to amicable settlement by an appropriate lupon; and"
+      }
+    },
+    {
+      "id": "q-2982",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana, who lives abroad, authorizes Ben, a resident of the same barangay as defendant Carla, to sue Carla to recover land located there. Carla moves to dismiss for lack of barangay conciliation. Should the motion be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Pascual v. Pascual: the requirement of actual residence refers to the real party in interest, not the attorney-in-fact; since the real party does not actually reside there, the lupon has no jurisdiction and referral is not a pre-condition.",
+        "application": "Ben only represents Ana, who remains the real party in interest.",
+        "conclusion": "Deny the motion. **Bar trap:** the agent's residence is not the principal's."
+      },
+      "keyPoints": [
+        "Real party in interest is the principal",
+        "Residence of the agent is irrelevant",
+        "No pre-condition"
+      ],
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "A plaintiff abroad with a local attorney-in-fact",
+        "excerpt": "In fine, since the plaintiff-herein petitioner, the real party in interest, is not an actual resident of the barangay where the defendant-herein respondent resides, the local lupon has no jurisdiction over their dispute, hence, prior referral to it for conciliation is not a pre-condition to its filing in court."
+      }
+    },
+    {
+      "id": "q-2983",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A defendant argues that because disputes involving real property shall be brought in the barangay where the property lies, conciliation is required even if the plaintiff resides in another country. Is the argument correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Pascual v. Pascual: the venue rule in Sec. 409(c) does not give the lupon authority over parties excluded by the residence requirement of Sec. 408.",
+        "application": "Venue only chooses among lupons that have authority in the first place.",
+        "conclusion": "The argument fails. **Bar trap:** a venue provision does not enlarge the lupon's authority."
+      },
+      "keyPoints": [
+        "Authority first, venue second",
+        "Real property location does not override residence"
+      ],
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Real property venue and non-residents",
+        "excerpt": "In fine, since the plaintiff-herein petitioner, the real party in interest, is not an actual resident of the barangay where the defendant-herein respondent resides, the local lupon has no jurisdiction over their dispute"
+      }
+    },
+    {
+      "id": "q-2984",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "May a court send to the lupon a case that does not fall within the lupon's authority?",
+      "suggestedAnswer": {
+        "answer": "Yes, if it is a non-criminal case: the court may, at any time before trial, refer it on its own motion to the lupon concerned for amicable settlement.",
+        "legalBasis": "Last paragraph of Sec. 408, Local Government Code, quoted in Pascual v. Pascual.",
+        "application": "Referral is discretionary and limited to non-criminal cases.",
+        "conclusion": "State the limits: non-criminal, before trial, motu proprio. **Bar trap:** this does not turn conciliation into a pre-condition for filing."
+      },
+      "keyPoints": [
+        "Non-criminal cases",
+        "Before trial",
+        "Court's own motion"
+      ],
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Court referral of cases outside the lupon",
+        "excerpt": "The court in which non-criminal cases not falling within the authority of the lupon under this Code are filed may, at any time before trial, motu proprio refer the case to the lupon concerned for amicable settlement."
+      }
+    },
+    {
+      "id": "q-2985",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Residents of different barangays within the same city bring their dispute (not involving real property or the workplace) in the barangay where",
+      "choices": {
+        "A": "the respondent or any respondent actually resides, at the complainant's election.",
+        "B": "the complainant resides.",
+        "C": "the city hall is located.",
+        "D": "the incident was first reported to the police."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Sec. 409(b) fixes the venue at the respondent's barangay.",
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Different barangays, same city",
+        "excerpt": "(b) Those involving actual residents of different barangays within the same city or municipality shall be brought in the barangay where the respondent or any of the respondents actually resides, at the election of the complainant."
+      }
+    },
+    {
+      "id": "q-2986",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "As a rule on venue, a dispute involving real property or any interest in it is brought in the barangay where",
+      "choices": {
+        "A": "the plaintiff was born.",
+        "B": "the defendant's lawyer holds office.",
+        "C": "the property or the larger portion of it is situated.",
+        "D": "the deed was notarized."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Sec. 409(c).",
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Real property disputes",
+        "excerpt": "(c) All disputes involving real property or any interest therein shall be brought in the barangay where the real property or the larger portion thereof is situated."
+      }
+    },
+    {
+      "id": "q-2987",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "The Regional Trial Court's dismissal of the brother's complaint was",
+      "choices": {
+        "A": "affirmed for prematurity.",
+        "B": "set aside, and the case ordered reinstated.",
+        "C": "affirmed because the attorney-in-fact resided in the barangay.",
+        "D": "modified to a dismissal with prejudice."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The complaint did not require prior referral.",
+      "caseIds": [
+        "case-0365"
+      ],
+      "source": {
+        "caseTitle": "Pascual v. Pascual",
+        "grNumber": "G.R. No. 157830",
+        "url": "https://lawphil.net/judjuris/juri2005/nov2005/gr_157830_2005.html",
+        "part": "Result in Pascual",
+        "excerpt": "The RTC thus erred in dismissing petitioner’s complaint. WHEREFORE, the petition is granted. The assailed February 10, 2003 Order, as well as the March 24, 2003 Order denying reconsideration of the first, of Branch 23 of the Regional Trial Court of Isabela at Roxas is SET ASIDE. Said court is accordingly directed to reinstate Civil Case No. 23-713-02 to its docket and take appropriate action thereon with dispatch."
       }
     }
   ]
