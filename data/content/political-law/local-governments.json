@@ -2506,6 +2506,21 @@
       "ruling": "No. The receivership is a supervening event; the assets are in custodia legis and exempt from execution. The sales were void and the claim had to be filed in the liquidation. (The decision does not discuss barangay conciliation.)",
       "keyDoctrine": "A final judgment cannot be enforced by execution against a bank under receivership or liquidation.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html"
+    },
+    {
+      "id": "case-0361",
+      "status": "draft",
+      "name": "Ledesma v. Court of Appeals",
+      "grNumber": "G.R. No. 96914",
+      "year": 1992,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Ledesma sought to eject a tenant for unpaid rent. Her son, not a lawyer, handled the barangay proceedings, citing her past psychological ailments. The tenant's answer said he was never summoned by the barangay chairman. The Court of Appeals dismissed the ejectment case.",
+      "issue": "Did the lessor comply with the requirement of personal confrontation before the lupon?",
+      "ruling": "No. She was not shown to be incompetent and could not be represented. Her non-compliance barred the ejectment case; the dismissal was affirmed.",
+      "keyDoctrine": "Parties to barangay conciliation must appear in person; the exception for minors and incompetents is exclusive.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html"
     }
   ],
   "questions": [
@@ -36280,6 +36295,206 @@
         "url": "https://lawphil.net/judjuris/juri1989/oct1989/gr_73162_1989.html",
         "part": "Disposition",
         "excerpt": "The private respondent Emiliana Doblon is ordered to file her judgment claim in the liquidation proceedings in the lower court."
+      }
+    },
+    {
+      "id": "q-2953",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Why does the barangay conciliation law require the parties to appear in person, and who is excepted?",
+      "suggestedAnswer": {
+        "answer": "A personal confrontation without counsel or representative generates spontaneity and a favorable disposition to settle. Only minors and incompetents are excepted; they may be assisted by next of kin who are not lawyers.",
+        "legalBasis": "Sec. 9, P.D. No. 1508, applied in Ledesma v. Court of Appeals (1992); under the maxim expressio unius est exclusio alterius, no other exception may be added.",
+        "application": "The rule is mandatory.",
+        "conclusion": "Give the reason and the exception. **Bar trap:** being busy, ill at some other time or represented by a relative is not within the exception.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance."
+      },
+      "keyPoints": [
+        "Spontaneity and settlement",
+        "Minors and incompetents only",
+        "Exclusive exceptions"
+      ],
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Why the parties must appear in person",
+        "excerpt": ". . . a personal confrontation between the parties without the intervention of a counsel or representative would generate spontaneity and a favorable disposition to amicable settlement on the part of the disputants. In other words, the said procedure is deemed conducive to the successful resolution of the dispute at the barangay level."
+      }
+    },
+    {
+      "id": "q-2954",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana owns an apartment. Her son, who is not a lawyer, appears for her at the barangay because Ana says she has had emotional ailments in the past. Nothing shows she was unwell at the time. The barangay issues a certification, and Ana sues to eject the tenant, who objects in the answer. Will the case prosper? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Ledesma v. Court of Appeals: one not shown to be incompetent cannot be represented by counsel or even by an attorney-in-fact who is next of kin; non-compliance with the requirement of personal confrontation barred the ejectment case.",
+        "application": "A past ailment with nothing showing incapacity at the time of the proceedings is no excuse.",
+        "conclusion": "The complaint should be dismissed. **Bar trap:** a certification to file action does not cure the missing personal confrontation.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance."
+      },
+      "keyPoints": [
+        "No showing of incompetence",
+        "Representative not allowed",
+        "Complaint barred"
+      ],
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "A son appearing for his mother",
+        "excerpt": "Petitioner, not having shown that she is incompetent, cannot be represented by counsel or even by attorney-in-fact who is next of kin. … Petitioner's non-compliance with Secs. 6 and 9 of P.D. 1508 legally barred her from pursuing the ejectment case in the MTC of Manila."
+      }
+    },
+    {
+      "id": "q-2955",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A defendant's answer alleges that they were never summoned by the barangay chairman, that the certification to file action was irregularly issued and that the plaintiff has no cause of action. The plaintiff says the barangay objection was never raised below. Is the plaintiff correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Ledesma v. Court of Appeals: those allegations substantially raise non-compliance, because a party never summoned could not have appeared for the personal confrontation without which no complaint may be filed.",
+        "application": "The substance of the objection was pleaded even without citing the sections.",
+        "conclusion": "No waiver occurred. **Bar trap:** substance controls over the exact wording of the objection.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance."
+      },
+      "keyPoints": [
+        "Allegation of no summons",
+        "Substantial compliance in raising the objection",
+        "No waiver"
+      ],
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Raising the objection in the answer",
+        "excerpt": "We do not agree with petitioner that the issue of non-compliance with Sections 6 and 9 of P.D. 1508 was raised only for the first time in the Court of Appeals. When private respondent stated that he was never summoned or subpoenaed by the Barangay Chairman, he, in effect, was stating that since he was never summoned, he could not appear in person for the needed confrontation of the parties before the Lupon Chairman for conciliation and/or amicable settlement. Without the mandatory personal confrontation, no complaint could be filed with the MTC."
+      }
+    },
+    {
+      "id": "q-2956",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "May a complaint within the lupon's authority be filed in court when the respondent was never made to confront the complainant before the Lupon Chairman or the Pangkat?",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Ledesma v. Court of Appeals, applying Sec. 6 of P.D. No. 1508: no such complaint may be filed unless there has been a confrontation and no settlement is reached as certified, or the settlement is repudiated.",
+        "application": "A certification issued without confrontation does not satisfy the law.",
+        "conclusion": "State the rule. **Bar trap:** the certification attests to a confrontation; it cannot replace it.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance."
+      },
+      "keyPoints": [
+        "Confrontation is a pre-condition",
+        "Certification or repudiation"
+      ],
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Mandatory confrontation",
+        "excerpt": "Sec. 6. Conciliation pre-condition to filing of complaint. — No complaint, petition, action or proceeding involving any matter within the authority of the Lupon as provided in Section 2 hereof shall be filed or instituted in court or any other government office for adjudication unless there has been a confrontation of the parties before the Lupon Chairman or the Pangkat and no conciliation or settlement has been reached as certified by the Lupon Secretary or the Pangkat Secretary, attested by the Lupon or Pangkat Chairman, or unless the settlement has been repudiated."
+      }
+    },
+    {
+      "id": "q-2957",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In refusing to add other exceptions to personal appearance, the Court relied on",
+      "choices": {
+        "A": "ejusdem generis.",
+        "B": "expressio unius est exclusio alterius.",
+        "C": "noscitur a sociis.",
+        "D": "lex posterior derogat priori."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Expressly naming minors and incompetents excludes all others not mentioned.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance.",
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Rule of construction",
+        "excerpt": "Moreover, pursuant to the familiar maxim in statutory construction dictating that \"expressio unius est exclusio alterius\", the express exceptions made regarding minors and incompetents must be construed as exclusive of all others not mentioned."
+      }
+    },
+    {
+      "id": "q-2958",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A minor party in barangay conciliation may be assisted by",
+      "choices": {
+        "A": "any lawyer.",
+        "B": "a lawyer who is also next of kin.",
+        "C": "any friend with a written authority.",
+        "D": "next of kin who are not lawyers."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The assistance is by next of kin who are not lawyers.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance.",
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Who may assist a minor",
+        "excerpt": "Sec. 9. Appearance of parties in person. — In all proceedings provided for herein, the parties must appear in person without the assistance of counsel/representative, with the exception of minors and incompetents who may be assisted by their next of kin who are not lawyers."
+      }
+    },
+    {
+      "id": "q-2959",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Ledesma, the lessor's ejectment complaint was",
+      "choices": {
+        "A": "dismissed, the non-compliance having barred it.",
+        "B": "granted because the tenant was in arrears.",
+        "C": "remanded for trial on rentals only.",
+        "D": "granted because a certification had been issued."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The Court affirmed the dismissal. Arrears and the certification did not cure the defect.\n\n**Note:** the case was decided under P.D. No. 1508, since replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check the current provision on personal appearance.",
+      "caseIds": [
+        "case-0361"
+      ],
+      "source": {
+        "caseTitle": "Ledesma v. Court of Appeals",
+        "grNumber": "G.R. No. 96914",
+        "url": "https://lawphil.net/judjuris/juri1992/jul1992/gr_96914_1992.html",
+        "part": "Result for the lessor",
+        "excerpt": "Petitioner's non-compliance with Secs. 6 and 9 of P.D. 1508 legally barred her from pursuing the ejectment case in the MTC of Manila. Having arrived at this conclusion, there is no need for Us to discuss the other issues involved. WHEREFORE, the questioned decision and resolution of the respondent Court are affirmed in toto with treble costs against petitioner."
       }
     }
   ]
