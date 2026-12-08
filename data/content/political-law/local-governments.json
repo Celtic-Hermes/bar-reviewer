@@ -2731,6 +2731,21 @@
       "ruling": "All seven complaints were dismissed. The ban on lawyers in barangay conciliation does not apply to a lawyer who is a party; non-residence alone does not show misuse; the remarks in pleadings were relevant and absolutely privileged; and the complainant did not meet the burden of proof. This is a Notice resolution.",
       "keyDoctrine": "A lawyer who is a party may appear in barangay conciliation; the ban on counsel does not apply.",
       "sourceUrl": "https://www.digest.ph/decisions/nuyda-jr-v-joson"
+    },
+    {
+      "id": "case-0376",
+      "status": "draft",
+      "name": "Sangalang v. Intermediate Appellate Court (Resolution)",
+      "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+      "year": 1989,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "facts": "The Mayor of Makati ordered Jupiter and Orbit Streets of Bel-Air Village opened to traffic and had the gates removed. The village association, which owned the streets under donations from Ayala, challenged this. The Court also had motions to reconsider its December 22, 1988 decision in the related cases.",
+      "issue": "Whether the Mayor of Makati could validly open Jupiter and Orbit Streets to vehicular traffic.",
+      "ruling": "Yes. The motions for reconsideration were denied with finality and the Mayor's petition was granted. The opening was a valid exercise of police power for traffic decongestion and public convenience, needing no compensation; contractual restrictions yield to it; the deeds of donation gave the public a right to use the streets; and the Orbit gate was a public nuisance the Mayor could abate, after notice.",
+      "keyDoctrine": "Non-impairment of contracts is not absolute and must be reconciled with police power; a local executive may open private village streets for the common good without compensation when the act is not shown to be unjustified.",
+      "sourceUrl": "https://www.digest.ph/decisions/sangalang-vs-iac-1"
     }
   ],
   "questions": [
@@ -39526,6 +39541,211 @@
         "url": "https://www.digest.ph/decisions/nuyda-jr-v-joson",
         "part": "Ruling, preponderance of evidence and equipoise",
         "excerpt": "At best, complainant's Evidence is in equipoise to respondent's. It has been held that \"[w]hen the Evidence of the parties is in equipoise, or when there is a doubt as to where the preponderance of Evidence lies, the party with the Burden of Proof fails and the petition/Complaint must thus be denied.\""
+      }
+    },
+    {
+      "id": "q-3058",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A homeowners' association owns the streets inside its subdivision. Because the adjoining public roads are badly congested, the city mayor orders two of the village streets opened to traffic and removes the gates. The association sues, saying this is expropriation without just compensation. Rule on the claim.",
+      "suggestedAnswer": {
+        "answer": "The claim fails. There is no taking that requires just compensation; the act is an exercise of police power.",
+        "legalBasis": "Police power imposes restraints upon liberty or property to foster the common good and, unlike eminent domain, is exercised without just compensation. It may not be used arbitrarily or unreasonably, but the burden of showing that it is unjustified is on the aggrieved party.",
+        "application": "The streets were opened for traffic decongestion and public convenience. Loss of privacy of the residents does not show that the mayor acted unreasonably.",
+        "conclusion": "The opening is valid. **Bar trap:** treating every interference with private property as eminent domain. Ask whether the property is taken for use or regulated for the general welfare."
+      },
+      "keyPoints": [
+        "Police power, not eminent domain",
+        "No just compensation",
+        "Must not be arbitrary or unreasonable",
+        "The aggrieved party bears the burden"
+      ],
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, police power and the opening of the village streets",
+        "excerpt": "There is no merit in BAVA's claims that the demolition of the gates at Orbit and Jupiter Streets amounts to deprivation of property without due process of law or expropriation without just compensation. There is no taking of property involved here. The act of the Mayor now challenged is, rather, in the concept of Police power. … Unlike the power of Eminent domain, Police power is exercised without provision for just compensation: … However, it may not be done arbitrarily or unreasonably. But the burden of showing that it is unjustified lies on the aggrieved party."
+      }
+    },
+    {
+      "id": "q-3059",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Deeds of sale in a subdivision limit the lots to residential use. Years later the municipality, to protect the general welfare in an area that has become busy and commercial, reclassifies it as commercial. A lot owner who wants to enforce the restriction invokes the non-impairment clause. Will the argument prosper?",
+      "suggestedAnswer": {
+        "answer": "No. The contractual restriction yields to a valid exercise of police power.",
+        "legalBasis": "Non-impairment of contracts is constitutionally guaranteed but is not absolute; it must be reconciled with the legitimate exercise of police power, which may be corrected by the courts only if capricious, whimsical, unjust or unreasonable (Ortigas v. Feati Bank, reiterated in Sangalang).",
+        "application": "The reclassification answers changed conditions affecting health, safety and welfare. Nothing shows it is capricious or unreasonable.",
+        "conclusion": "The zoning measure prevails. **Bar trap:** saying a private contract signed earlier is immune from later police-power measures."
+      },
+      "keyPoints": [
+        "Non-impairment is not absolute",
+        "It is reconciled with police power",
+        "Courts correct only capricious or unreasonable exercise",
+        "Zoning prevails over deed restrictions here"
+      ],
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, police power and the opening of the village streets",
+        "excerpt": "it should be stressed, that while non-impairment of contracts is constitutionally guaranteed, the rule is not absolute, since it has to be reconciled with the legitimate exercise of Police power"
+      }
+    },
+    {
+      "id": "q-3060",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "A mayor demolishes, without going to court, a gate that has long closed a street to the public, after notifying the owner association that the street would be opened. The association argues (a) that the long existence of the gate legalized it and (b) that a court order was needed. Decide.",
+      "suggestedAnswer": {
+        "answer": "(a) The long existence of the gate did not legalize it. (b) No court order was needed.",
+        "legalBasis": "A gate that hinders or impairs the use of property has the character of a public nuisance. Under the Civil Code, lapse of time cannot legalize any nuisance (Art. 698), the remedies against a public nuisance include abatement without judicial proceedings (Art. 699), and summary abatement may be carried out by the mayor (Art. 701).",
+        "application": "The mayor's earlier inaction does not validate the gate, and the notice given was enough compliance with due process.",
+        "conclusion": "Both arguments fail. **Bar trap:** this does not license summary demolition of any structure; here the gate was held a public nuisance obstructing a street and notice had been given."
+      },
+      "keyPoints": [
+        "The gate was a public nuisance",
+        "Lapse of time cannot legalize a nuisance",
+        "Abatement without judicial proceedings; the mayor may do it",
+        "Notice satisfied due process"
+      ],
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, the gate as a public nuisance and the mayor's authority",
+        "excerpt": "Art. 698. Lapse of time cannot legalize any nuisance, whether public or private. … As we said, the gate in question was a nuisance, which could have been legally abated by summary means. The fact that it was accomplished summarily does not lend to it a \"show of arrogance\" because, precisely, a summary method is allowed by law."
+      }
+    },
+    {
+      "id": "q-3061",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Define police power as the Court described it in the Bel-Air street case, state its two elements, and distinguish it from eminent domain on compensation.",
+      "suggestedAnswer": {
+        "answer": "Police power is the state authority to enact legislation that may interfere with personal liberty or property in order to promote the general welfare. It consists of (1) an imposition of restraint upon liberty or property (2) in order to foster the common good. Unlike eminent domain, it is exercised without provision for just compensation.",
+        "legalBasis": "Sangalang v. Intermediate Appellate Court, quoting Philippine Association of Service Exporters v. Drilon, and Art. 436 of the Civil Code.",
+        "application": "Under Art. 436, an owner whose property is condemned or seized in the interest of health, safety or security gets no compensation unless the owner shows the act is unjustified.",
+        "conclusion": "Police power regulates for the common good without compensation. **Bar trap:** giving the definition without the two elements or the compensation contrast."
+      },
+      "keyPoints": [
+        "Definition",
+        "Restraint on liberty or property",
+        "To foster the common good",
+        "No just compensation, unlike eminent domain"
+      ],
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, police power and the opening of the village streets",
+        "excerpt": "The concept of Police power is well-established in this Jurisdiction. It has been defined as the \"state authority to enact legislation that may interfere with personal liberty or property in order to promote the general welfare.\" As defined, it consists of (1) an imposition of restraint upon liberty or property, (2) in order to foster the common good. … Unlike the power of Eminent domain, Police power is exercised without provision for just compensation:"
+      }
+    },
+    {
+      "id": "q-3062",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Which statement about a public nuisance is correct?",
+      "choices": {
+        "A": "It becomes lawful after being tolerated for many years",
+        "B": "It may be removed only by final court judgment",
+        "C": "It may be abated without judicial proceedings",
+        "D": "Only the national government may act against it"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Art. 699 lists abatement without judicial proceedings among the remedies. A contradicts Art. 698. B ignores summary abatement. D is wrong: the mayor may carry it out.",
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, the gate as a public nuisance and the mayor's authority",
+        "excerpt": "Art. 699. The remedies against a public nuisance are: (1) A prosecution under the Penal Code or any local ordinance; or (2) A civil action; or (3) Abatement, without judicial proceedings."
+      }
+    },
+    {
+      "id": "q-3063",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "Who bears the burden of showing that a seizure or regulation of property in the interest of health, safety or security is unjustified?",
+      "choices": {
+        "A": "The aggrieved owner",
+        "B": "The local government, beyond reasonable doubt",
+        "C": "Neither; the act is conclusive",
+        "D": "The court on its own motion"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The burden lies on the aggrieved party. B puts it on the wrong side. C is wrong because arbitrary or unreasonable acts may be struck down. D is not the rule.",
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, police power and the opening of the village streets",
+        "excerpt": "However, it may not be done arbitrarily or unreasonably. But the burden of showing that it is unjustified lies on the aggrieved party."
+      }
+    },
+    {
+      "id": "q-3064",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "To Enter into Contracts",
+      "prompt": "The residents say the opening of the street should be stopped because they have lost their privacy. How did the Court treat this?",
+      "choices": {
+        "A": "Privacy outweighs traffic convenience",
+        "B": "The loss of privacy requires payment of damages",
+        "C": "The streets must be reopened only at night",
+        "D": "It is no argument against the municipality's effort to ease traffic"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Court held that the duty of a local executive is to care for the needs of the greater number, often at the expense of the minority. A, B and C are not what the Court ruled.",
+      "caseIds": [
+        "case-0376"
+      ],
+      "source": {
+        "caseTitle": "Sangalang v. Intermediate Appellate Court (Resolution)",
+        "grNumber": "G.R. Nos. 60727, 71169, 74376, 76394, 78182 & 82281",
+        "url": "https://www.digest.ph/decisions/sangalang-vs-iac-1",
+        "part": "Part II, police power and the opening of the village streets",
+        "excerpt": "The fact that it has led to the loss of privacy of BAVA residents is no argument against the Municipality's effort to ease vehicular traffic in Makati. Certainly, the duty of a local executive is to take care of the needs of the greater number, in many cases, at the expense of the minority."
       }
     }
   ]
