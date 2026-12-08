@@ -2776,6 +2776,21 @@
       "ruling": "Denied with finality. DILG Memorandum Circular No. 2019-82 is void for being ultra vires, since the Code vests the power in the mayor, and in any case could not reach back to 2015. Elections after April 12, 2016 cannot condone prior offenses. This is a Notice resolution.",
       "keyDoctrine": "The condonation doctrine does not apply to re-elections after April 12, 2016, whatever the date of the offense; an administrative circular cannot move a power the Local Government Code gives the mayor.",
       "sourceUrl": "https://www.digest.ph/decisions/galano-v-marites"
+    },
+    {
+      "id": "case-0379",
+      "status": "draft",
+      "name": "Maulana v. Pangansayan",
+      "grNumber": "G.R. Nos. 243910-15",
+      "year": 2019,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "facts": "Sangguniang Bayan members and personnel received reimbursements for official travel from sanggunian funds. They were charged for allegedly not securing the municipal mayor's approval of their travel orders. The Ombudsman found liability; the Court of Appeals reversed.",
+      "issue": "Whether the Court of Appeals erred in dismissing the administrative charges.",
+      "ruling": "No. The petition was denied for procedural defects, for raising facts, and for showing no reversible error. The vice mayor has administrative control over sanggunian funds, the mayor's approval of travel orders charged to them is only ministerial, and no dishonesty or grave misconduct was shown. This is a Notice resolution. Compare Galano v. Martires (2021), which held that the power to authorize official trips outside the municipality belongs to the mayor.",
+      "keyDoctrine": "The vice mayor, as presiding officer, has administrative control of the Sangguniang Bayan's funds; the mayor's approval of travel charged to them is ministerial.",
+      "sourceUrl": "https://www.digest.ph/decisions/maulana-v-pangansayan"
     }
   ],
   "questions": [
@@ -40186,6 +40201,211 @@
         "url": "https://www.digest.ph/decisions/galano-v-marites",
         "part": "Ruling on the motion for reconsideration, the condonation doctrine",
         "excerpt": "Stated differently, the doctrine still applies to those officials who have been re-elected prior to its abandonment."
+      }
+    },
+    {
+      "id": "q-3079",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Members of a Sangguniang Bayan travel on official business chargeable to the sanggunian's own funds. The municipal mayor unjustifiably refuses to approve their travel orders, and the vice mayor approves the reimbursements. The members are charged for lack of the mayor's approval. Are they liable on that ground?",
+      "suggestedAnswer": {
+        "answer": "No. Lack of the mayor's approval, unjustifiably withheld, does not make them liable.",
+        "legalBasis": "Sec. 344 of the Local Government Code requires vouchers and payrolls to be certified and approved by the head of the department or office with administrative control of the fund. The vice mayor, as presiding officer, has administrative control over the Sangguniang Bayan's funds (Sec. 445(a)(1), with Atienza v. Villarosa). The mayor's approval of travel orders chargeable to those funds is only ministerial and may be disregarded upon unjustified refusal.",
+        "application": "The reimbursements came from sanggunian funds, which the vice mayor controls. The mayor's unjustified refusal could be disregarded.",
+        "conclusion": "No liability on that ground. **Bar trap:** assuming the mayor, as chief executive, controls every municipal fund. **Note:** compare Galano v. Martires (2021), also a notice resolution, which held that Sec. 444(b)(1)(xv) gives the mayor alone the power to authorize official trips outside the municipality. Check with your professor how to handle the two."
+      },
+      "keyPoints": [
+        "Sec. 344: approval by the one with administrative control of the fund",
+        "The vice mayor controls sanggunian funds",
+        "Mayor's approval of these travel orders is ministerial",
+        "It may be disregarded if unjustifiably refused"
+      ],
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, who has administrative control of the Sangguniang Bayan funds",
+        "excerpt": "Section 344 of the Local Government Code (LGC) states that \"[v]ouchers and payrolls shall be certified to and approved by the head of the department or office who has administrative control of the fund concerned.\" … A perusal of Section 445 (a) (1) of the LGC, in relation to our ruling in Atienza v. Villarosa, would show that it is the vice mayor who exercises administrative control over the Sangguniang Bayan's funds as presiding officer thereof. Therefore, the CA correctly relied on the Department of Interior and Local Government's legal opinions, which stated that the approval of the mayor in relation to travel orders chargeable to the Sangguniang Bayan's funds is only ministerial and may be disregarded upon the mayor's unjustified refusal to do so."
+      }
+    },
+    {
+      "id": "q-3080",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Who exercises administrative control over the funds of the Sangguniang Bayan, and why does it matter for vouchers?",
+      "suggestedAnswer": {
+        "answer": "The vice mayor, as presiding officer of the Sangguniang Bayan. It matters because vouchers and payrolls are certified to and approved by the head of the department or office with administrative control of the fund.",
+        "legalBasis": "Sec. 445(a)(1) and Sec. 344 of the Local Government Code, in relation to Atienza v. Villarosa.",
+        "application": "For expenses drawn from the sanggunian's appropriation, the approving authority is therefore the vice mayor.",
+        "conclusion": "The vice mayor approves. **Bar trap:** naming the mayor or the sanggunian secretary. **Note:** compare Galano v. Martires (2021), also a notice resolution, which held that Sec. 444(b)(1)(xv) gives the mayor alone the power to authorize official trips outside the municipality. Check with your professor how to handle the two."
+      },
+      "keyPoints": [
+        "Vice mayor",
+        "Because the vice mayor is presiding officer",
+        "Sec. 344 ties approval to administrative control",
+        "Atienza v. Villarosa"
+      ],
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, who has administrative control of the Sangguniang Bayan funds",
+        "excerpt": "A perusal of Section 445 (a) (1) of the LGC, in relation to our ruling in Atienza v. Villarosa, would show that it is the vice mayor who exercises administrative control over the Sangguniang Bayan's funds as presiding officer thereof."
+      }
+    },
+    {
+      "id": "q-3081",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "A complainant charges municipal officials with dishonesty and grave misconduct over reimbursements, but offers only conjectures that something was irregular. Define the two offenses and decide.",
+      "suggestedAnswer": {
+        "answer": "Dishonesty is the disposition to lie, cheat, deceive or defraud. Grave misconduct requires the elements of corruption, a clear intent to violate the law, or a flagrant disregard of established rules. The charges should be dismissed.",
+        "legalBasis": "The definitions applied in Maulana v. Pangansayan; allegations must be substantiated.",
+        "application": "Conjectures and suppositions show neither deceit nor corruption, intent or flagrant disregard.",
+        "conclusion": "Dismiss. **Bar trap:** treating any irregular paper as grave misconduct without the added element."
+      },
+      "keyPoints": [
+        "Definition of dishonesty",
+        "Elements that make misconduct grave",
+        "Allegations must be substantiated",
+        "Charges dismissed"
+      ],
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, dishonesty and grave misconduct",
+        "excerpt": "Dishonesty (defined as \"the disposition to lie, cheat, deceive, or defraud\") and grave misconduct (defined as the presence of the \"elements of corruption, [a] clear intent to violate the law or [a] flagrant disregard of the established rule[s]\") are absent in the present case … In fact, the appellate court even noted that petitioner \"relie[d] on mere conjectures, suppositions, and fail[ed] to substantiate his allegations."
+      }
+    },
+    {
+      "id": "q-3082",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "A party appeals to the Supreme Court under Rule 45, asking it to weigh again the evidence on whether officials ever asked for the mayor's approval. The Court of Appeals had reversed the Ombudsman. Will the Court review the evidence?",
+      "suggestedAnswer": {
+        "answer": "No. Only questions of law may be raised.",
+        "legalBasis": "In a petition for review on certiorari, the factual findings of the Court of Appeals bind the Supreme Court when supported by substantial evidence. The appellate court's reversal of the Ombudsman's factual findings does not by itself show reversible error, since the Court of Appeals is still a trier of facts.",
+        "application": "Whether approval was sought is a factual matter.",
+        "conclusion": "The petition fails on that point. **Bar trap:** assuming a reversal of the Ombudsman automatically opens the facts to the Supreme Court."
+      },
+      "keyPoints": [
+        "Rule 45 is limited to questions of law",
+        "CA findings supported by substantial evidence bind the Court",
+        "Reversal of the Ombudsman is not itself error",
+        "The CA is a trier of facts"
+      ],
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, questions of fact in a petition for review on certiorari",
+        "excerpt": "Time and again, this Court has explained that only questions of law may be raised in a petition for review on Certiorari. The factual findings of the CA bind this Court when the same are supported by Substantial Evidence."
+      }
+    },
+    {
+      "id": "q-3083",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Reimbursements are drawn from Sangguniang Bayan funds. Whose approval of the travel order is only ministerial?",
+      "choices": {
+        "A": "The vice mayor",
+        "B": "The municipal mayor",
+        "C": "The municipal treasurer",
+        "D": "The provincial governor"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The mayor's approval is ministerial and may be disregarded upon unjustified refusal, since the vice mayor controls the fund. A is the one with administrative control. C and D were not discussed. **Note:** compare Galano v. Martires (2021), also a notice resolution, which held that Sec. 444(b)(1)(xv) gives the mayor alone the power to authorize official trips outside the municipality. Check with your professor how to handle the two.",
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, who has administrative control of the Sangguniang Bayan funds",
+        "excerpt": "Therefore, the CA correctly relied on the Department of Interior and Local Government's legal opinions, which stated that the approval of the mayor in relation to travel orders chargeable to the Sangguniang Bayan's funds is only ministerial and may be disregarded upon the mayor's unjustified refusal to do so."
+      }
+    },
+    {
+      "id": "q-3084",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Which was NOT a reason the Court gave for denying the petition?",
+      "choices": {
+        "A": "Failure to state a material date",
+        "B": "Failure to attach legible duplicate originals or certified true copies",
+        "C": "Raising a factual issue",
+        "D": "Prescription of the administrative offense"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Prescription was not mentioned. A, B and C were among the stated reasons, with failure to show reversible error.",
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, questions of fact in a petition for review on certiorari",
+        "excerpt": "the Court resolves to DENY the same for: (1) failure to state a material date, i.e., when a Motion for reconsideration was filed, in violation of Sections 4 (b) and 5, Rule 45 of the Rules of Court in relation to Section 5 (d), Rule 56 of the said Rules; (2) failure to accompany the petition with clearly legible duplicate originals or certified true copies of the assailed June 18, 2018 Decision, in violation of Section 4 (d), Rule 45 of the Rules of Court in relation to Section 5, Rule 45 and Section 5, Rule 56 of the said Rules; (3) raising a factual issue"
+      }
+    },
+    {
+      "id": "q-3085",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Presiding Officer",
+      "prompt": "Under what provision must vouchers be approved by the head of the office with administrative control of the fund?",
+      "choices": {
+        "A": "Sec. 344 of the Local Government Code",
+        "B": "Sec. 455 of the Local Government Code",
+        "C": "Sec. 16 of the Local Government Code",
+        "D": "Sec. 412 of the Local Government Code"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** Sec. 344 is the provision quoted. B, C and D deal with other matters and were not the basis here.",
+      "caseIds": [
+        "case-0379"
+      ],
+      "source": {
+        "caseTitle": "Maulana v. Pangansayan",
+        "grNumber": "G.R. Nos. 243910-15",
+        "url": "https://www.digest.ph/decisions/maulana-v-pangansayan",
+        "part": "Resolution, who has administrative control of the Sangguniang Bayan funds",
+        "excerpt": "Section 344 of the Local Government Code (LGC) states that \"[v]ouchers and payrolls shall be certified to and approved by the head of the department or office who has administrative control of the fund concerned.\""
       }
     }
   ]
