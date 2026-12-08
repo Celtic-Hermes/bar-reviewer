@@ -2671,6 +2671,21 @@
       "ruling": "There was substantial compliance. The occupants were not builders in good faith by themselves, but the owners' knowledge and silence made Article 448 apply through Article 453. The case was remanded.",
       "keyDoctrine": "Barangay conciliation through a representative may in exceptional circumstances be treated as substantial compliance once its purposes have been served.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html"
+    },
+    {
+      "id": "case-0372",
+      "status": "draft",
+      "name": "Duran v. Inoferio, Sr.",
+      "grNumber": "G.R. Nos. 217608 & 217609",
+      "year": 2018,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Duran obtained a sales patent and title (OCT No. 2,262) over land that included portions Inoferio and Cabrera had bought or owned, and mortgaged it to a rural bank. Inoferio and Cabrera took the matter to the barangay; Duran did not attend and instead filed a complaint for quieting of title with a prayer for preliminary injunction against Inoferio. Inoferio counterclaimed to annul the title, and Cabrera filed an answer-in-intervention.",
+      "issue": "Whether Duran's complaint was exempt from barangay conciliation because it prayed for a preliminary injunction; also whether Cabrera intervened on time, whether the title became indefeasible, the effect of the bank's absence at pre-trial, the validity of the mortgage, and the damages.",
+      "ruling": "The complaint was premature: the prayer for preliminary injunction was baseless and a ploy to avoid the barangay. Inoferio's counterclaim survived, and Cabrera's answer-in-intervention, filed before judgment, was timely. A patent over private land never becomes indefeasible. The bank was not in default but only lost the chance to present evidence; its mortgage was void since Duran had no valid title and the bank did not use extraordinary diligence. The Court cancelled the whole title, ordered reconveyance, kept the reduced moral and exemplary damages, and restored attorney's fees. This is a Notice resolution.",
+      "keyDoctrine": "An action coupled with a provisional remedy is not automatically exempt from barangay conciliation: a prayer for preliminary injunction that does not show the requisites of the writ is a ploy, and the complaint is premature.",
+      "sourceUrl": "https://www.digest.ph/decisions/duran-v-inoferio-sr"
     }
   ],
   "questions": [
@@ -38646,6 +38661,211 @@
         "url": "https://lawphil.net/judjuris/juri2019/jul2019/gr_239727_2019.html",
         "part": "Landowner's bad faith",
         "excerpt": "It is understood that there is bad faith on the part of the landowner whenever the act was done with his knowledge and without opposition on his part."
+      }
+    },
+    {
+      "id": "q-3030",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A files in the Regional Trial Court a complaint for quieting of title against B, who lives in the same city, without first going to the barangay. The complaint carries the words \"with prayer for preliminary injunction\" but only recites general allegations. B moves to dismiss for lack of barangay conciliation, and A answers that actions coupled with a provisional remedy may go directly to court. Who is correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "B is correct. A bare prayer for preliminary injunction does not take the case out of barangay conciliation.",
+        "legalBasis": "Sec. 412 of R.A. No. 7160 makes barangay conciliation a precondition to filing in court for disputes subject to it. Administrative Circular No. 14-93 exempts actions coupled with provisional remedies such as preliminary injunction, but the exemption is not automatic: the complaint must really seek the remedy, showing (1) a clear legal right; (2) a material and substantial violation of it; and (3) an urgent and permanent necessity for the writ to prevent serious damage.",
+        "application": "A's complaint specified no act to be restrained or performed and stated no basis for extreme urgency or grave and irreparable injury. The prayer was a mere ploy to avoid the barangay, so the complaint was premature.",
+        "conclusion": "The complaint should be dismissed. **Bar trap:** reading the exemption for actions \"coupled with provisional remedies\" as satisfied by the label alone. Look for the requisites of the writ in the allegations."
+      },
+      "keyPoints": [
+        "Barangay conciliation is a precondition under Sec. 412",
+        "The exemption for provisional remedies is not automatic",
+        "The three requisites of a preliminary injunction must at least be recited",
+        "A baseless prayer is a ploy; the complaint is premature"
+      ],
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, actions coupled with provisional remedies and the Katarungang Pambarangay Law",
+        "excerpt": "It appears that the dispute falls squarely under paragraph 8 (c) of AC No. 14-93 as the present action is coupled with a provisional remedy of a preliminary Injunction. Thorough scrutiny of the present Complaint, however, reveals otherwise. A reading of the Complaint demonstrates that the prayer for preliminary Injunction is baseless — there is no actual relief for preliminary Injunction prayed for. … Not only did Duran fail to prove the presence of the elements of preliminary Injunction, worse, he failed to even recite the presence of the following requisites of a preliminary Injunction: (1) the complainant has a clear legal right; (2) such right has been violated and the invasion by the other party is material and substantial; and (3) there is an urgent and permanent necessity for the writ to prevent serious damage. … Simply put, the prayer for preliminary Injunction was but a recitation of general allegations. Indeed, it was a mere ploy to avoid going under the ambit of the Katarungang Pambarangay Law."
+      }
+    },
+    {
+      "id": "q-3031",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In a suit by C against D, D files an answer with a compulsory counterclaim to annul C's title, and E, who also claims the land, files an answer-in-intervention siding with D. The court dismisses C's complaint because C skipped barangay conciliation. (a) Does D's counterclaim fall with the complaint? (b) What happens to E's intervention?",
+      "suggestedAnswer": {
+        "answer": "(a) No. D's counterclaim survives. (b) E's answer-in-intervention also stands, because it depends on D's counterclaim, which remains.",
+        "legalBasis": "The dismissal of a complaint due to the fault of the plaintiff is without prejudice to the defendant's right to prosecute pending counterclaims. An intervention is ancillary: an intervention in aid of the plaintiff falls with the complaint, while an answer-in-intervention depends on the propriety of the defendant's counterclaim.",
+        "application": "The dismissal was caused by C's own failure to go to the barangay. D's counterclaim stays, and E, who joined D and asserted counterclaims against C, stays with it.",
+        "conclusion": "Both the counterclaim and the answer-in-intervention remain. **Bar trap:** saying that every intervention dies once the complaint is dismissed. Ask which side the intervenor joined."
+      },
+      "keyPoints": [
+        "The counterclaim survives a dismissal due to the plaintiff's fault",
+        "Intervention is ancillary, not independent",
+        "An answer-in-intervention rests on the defendant's counterclaim",
+        "Here both survive"
+      ],
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, effect of the dismissal on the counterclaim and the answer-in-intervention",
+        "excerpt": "Notwithstanding the dismissal of Duran's Complaint, however, the counterclaim of Inoferio survived. As held in Padilla v. Globe Asiatique Realty Holdings Corp., et al., the dismissal of a Complaint due to fault of the plaintiff is without prejudice to the right of the defendant to prosecute any pending counterclaims of whatever nature in the same or separate action. … To reiterate, an intervention is merely ancillary and supplemental to the original Complaint. Such that, where the right of the original plaintiff to sue the defendant had ceased to exist, no intervention could arise as there was nothing to aid or fight under the circumstances. Simply put, in case the original Complaint is dismissed, the intervention shall also be dismissed. Conversely, an answer-in-intervention, which depends on the propriety of the defendant's counterclaim, will also cease to exist upon the dismissal of the counterclaim. The propriety of the intervention and/or answer-in-intervention, besides that it must comply with the requisites of Rule 19, rests on the validity of the original Complaint or counterclaim."
+      }
+    },
+    {
+      "id": "q-3032",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A parcel was titled to F through a patent. Within the year, G sued in the barangay, but F did not cooperate and instead filed his own court case against H only, leaving G out. G filed an answer-in-intervention before judgment but more than a year after the title was issued. F argues that the intervention is time-barred because it attacks the title. Rule on F's argument.",
+      "suggestedAnswer": {
+        "answer": "F's argument fails. G's intervention was filed on time.",
+        "legalBasis": "Under Rule 19, Sec. 2, a motion to intervene may be filed at any time before rendition of judgment by the trial court. The Rules add no requirement that it also be filed within the period for an original action, and an intervention questioning a patent, being ancillary, need not be filed within the one-year period (Mago v. Court of Appeals).",
+        "application": "G intervened before judgment. Requiring the one-year period would also reward F's scheme of avoiding the barangay and leaving G out of the court case.",
+        "conclusion": "The intervention is timely. **Bar trap:** importing the one-year period for attacking a title into Rule 19."
+      },
+      "keyPoints": [
+        "Intervention may be filed before rendition of judgment",
+        "No added one-year requirement; adding one is judicial legislation",
+        "Mago: an intervention is not an initiatory pleading",
+        "Circumventing the barangay should not be rewarded"
+      ],
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, time to intervene",
+        "excerpt": "The law is clear. Nowhere in Rule 19 of the Rules of Intervention does it state that the Motion for intervention, besides that it must be filed before the rendition of judgment, should also comply with the applicable provisions as if it were an initiatory pleading. To add a provision not written in the law constitutes judicial legislation. The Court cannot enlarge or restrict statutes; it cannot arrogate unto itself the function of adding a requirement not written in the law. … In Mago, et al. v. Court of Appeals, et al. (Mago), the Court ruled that an intervenor's interest over the subject litigation is supreme over mere technicalities and that an intervention questioning the validity of a patent, as a mere ancillary and supplementary action to the original Complaint and not an original and initiatory pleading, is not required to be filed within the one-year period."
+      }
+    },
+    {
+      "id": "q-3033",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "I obtains a patent over land that was already private, and a few months later mortgages it to a rural bank, which looks only at the face of the title and neither inspects the land nor asks who occupies it. Can the bank claim to be a mortgagee in good faith? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The bank is not a mortgagee in good faith, and the mortgage is void.",
+        "legalBasis": "A mortgagor must be the absolute owner of the property, otherwise the mortgage is void. Although a mortgagee dealing with registered land generally need not look beyond the title, this does not apply to banks, which must exercise extraordinary diligence because banking is impressed with public interest.",
+        "application": "I's title was void, so I had nothing to mortgage. The bank also ignored the haste of the transaction and failed to find out who really owned the land.",
+        "conclusion": "The mortgage is void. **Bar trap:** applying the ordinary \"face of the title\" rule to a bank."
+      },
+      "keyPoints": [
+        "The mortgagor must be the absolute owner",
+        "Nemo dat quod non habet",
+        "Banks must exercise extraordinary diligence",
+        "Haste and failure to investigate negate good faith"
+      ],
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, the real estate mortgage in favor of the bank",
+        "excerpt": "In a REM contract, it is essential that the mortgagor is the absolute owner of the property to be mortgaged; otherwise, the mortgage is void. No one can give what he does not have — nemo dat quod non habet. … This rule, however, does not apply to banks dealing with properties. Banks, unlike ordinary persons and entities, are required to exercise extraordinary diligence in their dealings. This is due to the fiduciary nature of the banking business, which is impressed with public interest. It cannot simply assume that the title offered as security that is on its face free of any encumbrances or Lien, it is relieved of the responsibility of ascertaining the genuineness of the title and inspecting the properties to be mortgaged."
+      }
+    },
+    {
+      "id": "q-3034",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A complaint coupled with a prayer for preliminary injunction was filed directly in court. The prayer states no particular act to be restrained and no urgency. What is the proper treatment?",
+      "choices": {
+        "A": "It is exempt from barangay conciliation because any prayer for injunction is enough",
+        "B": "It is premature and dismissible, since the prayer was a ploy to avoid the barangay",
+        "C": "It is exempt, but only if the defendant fails to object to it",
+        "D": "It is void because injunction can never accompany a quieting of title case"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The exemption is not automatic; a baseless prayer with no requisites recited does not remove the dispute from barangay conciliation. A treats the label as enough. C adds a condition the Court did not state. D is not a rule the Court laid down.",
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, actions coupled with provisional remedies and the Katarungang Pambarangay Law",
+        "excerpt": "A reading of the Complaint demonstrates that the prayer for preliminary Injunction is baseless — there is no actual relief for preliminary Injunction prayed for. … Hence, without complying with the conditional precedent of first submitting the case to barangay conciliation, the Complaint for Quieting of Title was premature and must be dismissed."
+      }
+    },
+    {
+      "id": "q-3035",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A defendant filed an answer but did not file a pre-trial brief and did not appear at pre-trial. Which is correct?",
+      "choices": {
+        "A": "The defendant is declared in default and ceases to be a party",
+        "B": "The defendant loses both the right to present evidence and the right to appeal",
+        "C": "The plaintiff may present evidence ex parte, but the defendant remains a party who may appeal",
+        "D": "The case must be dismissed without prejudice"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The word \"default\" was removed; the effect is presentation of the plaintiff's evidence ex parte, and the defendant keeps the right to appeal. A uses the old terminology. B wrongly removes the appeal. D is the effect of nothing said in the rule for a defendant's absence.",
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, default and the failure to appear at pre-trial",
+        "excerpt": "Therefore, Rural Bank's failure to file a pre-trial brief and attend the pre-trial would neither result in its removal as a party from the case nor cause the issuance of a default order against it. Instead, Rural Bank would not be allowed to present Evidence and the judgment would only be based on the Evidence presented by the other party. … Despite losing its opportunity to present its own Evidence and controvert Evidence against it, Rural Bank, retained its Right to appeal."
+      }
+    },
+    {
+      "id": "q-3036",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "More than a year after a title was issued on a patent, it is shown that the land had already passed to private ownership before the patent was granted. What is the effect?",
+      "choices": {
+        "A": "The title is incontrovertible; only an action for damages remains",
+        "B": "The patent is voidable and must be attacked within four years",
+        "C": "The title is valid in favor of the patentee until the State sues",
+        "D": "The patent is null and void, and the lapse of a year does not make the title incontrovertible"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Director of Lands has no authority over private land, so the patent produces no legal effect and time does not cure it. A states the general one-year rule, which has this exception. B and C are not what the Court held.",
+      "caseIds": [
+        "case-0372"
+      ],
+      "source": {
+        "caseTitle": "Duran v. Inoferio, Sr.",
+        "grNumber": "G.R. Nos. 217608 & 217609",
+        "url": "https://www.digest.ph/decisions/duran-v-inoferio-sr",
+        "part": "Ruling, a patent over private land never attains indefeasibility",
+        "excerpt": "The rule on incontrovertibility does not apply to the extant case simply because Duran's patent is null and void for being issued by the Director of Lands on a private land. In retrospect, before Duran was issued a title, the property in dispute had long been granted to Cabrera since 1953, removing the land beyond the Jurisdiction of the Director of Lands and effectively rendering any subsequent title issued therefrom null and void. … The passage of time did not render his title that was issued by the Director of Lands on a private land incontrovertible."
       }
     }
   ]
