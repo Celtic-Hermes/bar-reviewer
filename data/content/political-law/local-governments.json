@@ -2221,6 +2221,21 @@
       "ruling": "The ordinance did not become effective because it was not published, and it violated R.A. No. 4136 for lack of classification, signs, certification and LTO approval. Declaratory relief was improper after enforcement, but the petition was treated as certiorari and prohibition. Only the respondent's fine is to be refunded.",
       "keyDoctrine": "An ordinance with penal sanctions that is not published as the Local Government Code requires does not take effect; a local speed ordinance must comply with R.A. No. 4136.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html"
+    },
+    {
+      "id": "case-0342",
+      "status": "draft",
+      "name": "Tayaban v. People",
+      "grNumber": "G.R. No. 150194",
+      "year": 2007,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "facts": "The mayor and councilors of Tinoc, Ifugao, saying a public market funded by the Cordillera Executive Board was being built on the wrong site, adopted a resolution to demolish the structures and tore them down the same day. The Sandiganbayan convicted them under Section 3(e) of R.A. No. 3019.",
+      "issue": "Did the officials violate Section 3(e), or was the demolition a valid act under their resolution and police power?",
+      "ruling": "They violated Section 3(e). They acted in evident bad faith and caused undue injury to the government. Neither police power, the general welfare clause nor the building permit rules justified the demolition. The conviction was affirmed, with the added penalty of perpetual disqualification.",
+      "keyDoctrine": "Local officials who destroy a project in bad faith cannot shelter behind a council resolution or police power; summary abatement is only for nuisances per se.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html"
     }
   ],
   "questions": [
@@ -32182,6 +32197,207 @@
         "url": "https://lawphil.net/judjuris/juri2019/aug2019/gr_231896_2019.html",
         "part": "Effectivity when both posting and publication apply",
         "excerpt": "Unless otherwise provided therein, said ordinances shall take effect on the day following its publication, or at the end of the period of posting, whichever occurs later."
+      }
+    },
+    {
+      "id": "q-2820",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "What are the elements of the offense under Section 3(e) of Republic Act No. 3019?",
+      "suggestedAnswer": {
+        "answer": "(1) The accused is a public officer discharging administrative or official functions, or a private person conspiring with one; (2) the prohibited act was committed in the performance of official duty in relation to the position; (3) the officer acted with manifest partiality, evident bad faith or gross inexcusable negligence; and (4) the act caused undue injury to the government or a private party, or gave a party an unwarranted benefit, advantage or preference.",
+        "legalBasis": "Section 3(e) of R.A. No. 3019 as applied in Tayaban v. People (2007).",
+        "application": "All four must be shown. In Tayaban, a mayor and councilors who demolished a half-built public market in bad faith, to the government's loss, met them.",
+        "conclusion": "All four elements are indispensable. **Bar trap:** bad judgment or mere negligence is not evident bad faith, which imports a dishonest purpose and a deliberate intent to do wrong or cause damage."
+      },
+      "keyPoints": [
+        "Public officer or conspirator",
+        "Act in relation to office",
+        "Partiality, bad faith or gross negligence",
+        "Undue injury or unwarranted benefit"
+      ],
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Elements of Section 3(e) of R.A. No. 3019",
+        "excerpt": "The following indispensable elements must be established to constitute a violation of Section 3(e) of R.A. No. 3019, as amended: 1. The accused is a public officer discharging administrative or official functions or private persons charged in conspiracy with them; 2. The public officer committed the prohibited act during the performance of his official duty in relation to his public position; 3. The public officer acted with manifest partiality, evident bad faith or gross inexcusable negligence; and 4. His action caused undue injury to the government or any private party, or gave any party any unwarranted benefit, advantage or preference to such parties. … Bad faith does not simply connote bad judgment or negligence; it imputes a dishonest purpose or some moral obliquity and conscious doing of a wrong; a breach of sworn duty through some motive or intent or ill will; it partakes of the nature of fraud. (Spiegel v. Beacon Participations, 8 NE 2nd Series, 895, 1007). It contemplates a state of mind affirmatively operating with furtive design or with some motive of self-interest or ill will for ulterior purposes. (Air France v. Carrascoso, 18 SCRA 155, 166-167). Evident bad faith connotes a manifest deliberate intent on the part of the accused to do wrong or cause damage."
+      }
+    },
+    {
+      "id": "q-2821",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "A sangguniang bayan, unhappy that a provincial agency's contractor is building a municipal gym on the \"wrong\" lot, passes a resolution to demolish what has been built. The mayor and the councilors tear down the posts that same day, without notice to the agency that owns the project or to the contractor, and with no hearing. They invoke police power and the general welfare clause. Are the defenses tenable? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The demolition cannot be justified as police power or as summary abatement of a nuisance.",
+        "legalBasis": "Tayaban v. People: police power is invalid when it contravenes the Constitution or a statute, or is against public policy, unreasonable or oppressive. Summary abatement without judicial proceedings applies to nuisances per se, which affect the immediate safety of persons and property.",
+        "application": "A partly built public structure on a disputed lot is not a nuisance per se. The officials did not first bring their concern to the project owner and destroyed the work in violation of law.",
+        "conclusion": "The defenses fail, and they may be liable under Section 3(e) of R.A. No. 3019. **Bar trap:** a council resolution does not make an unlawful act lawful, and the general welfare clause is no license to take the law into one's own hands."
+      },
+      "keyPoints": [
+        "Police power cannot contravene a statute",
+        "Summary abatement is for nuisances per se",
+        "No notice or hearing; project owner not consulted"
+      ],
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Demolition by resolution",
+        "excerpt": "The exercise of police power by the local government is valid unless it contravenes the fundamental law of the land, or an act of the legislature, or unless it is against public policy, or is unreasonable, oppressive, partial, discriminating, or in derogation of a common right. … Neither can petitioners seek cover under the general welfare clause authorizing the abatement of nuisances without judicial proceedings. This principle applies to nuisances per se, or those which affect the immediate safety of persons and property and may be summarily abated under the undefined law of necessity. Petitioners claim that the public market would pose danger to the safety and health of schoolchildren if it were built on the place being contested. However, petitioners never made known their supposed concerns either to the Governor or to the CEB. Instead, they took the law into their own hands and precipitately demolished the subject structures that were built without the benefit of any hearing or consultation with the proper authority, which in this case is the CEB."
+      }
+    },
+    {
+      "id": "q-2822",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Officials destroy the foundation works of a government building for which money has already been paid out to the contractor. The agency that owns the project neither files a complaint nor takes part in the trial. The officials argue that undue injury to the government therefore cannot be proven. Decide.",
+      "suggestedAnswer": {
+        "answer": "The argument fails.",
+        "legalBasis": "Tayaban v. People: a complaint for preliminary investigation need not be filed by the offended party unless the offense cannot be prosecuted de oficio, and the agency's absence from trial does not mean the government suffered no injury. Proof of the exact extent of damage is not essential; it is enough that the injury is substantial and not negligible.",
+        "application": "The destruction of works already paid for is clear evidence of loss, and any rebuilding would cost the government more.",
+        "conclusion": "Undue injury is proven. **Bar trap:** the injured agency's testimony is not an element of the offense."
+      },
+      "keyPoints": [
+        "Complaint may be filed by any competent person",
+        "Injury proven by the destruction of paid-for work",
+        "Exact amount of damage not essential"
+      ],
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Undue injury and its proof",
+        "excerpt": "The fact that the CEB did not initiate the filing of the instant criminal action is of no moment considering that a complaint for purposes of preliminary investigation by the fiscal need not be filed by the \"offended party\". The rule has been that, unless the subject of the complaint is one that cannot be prosecuted de oficio, the same may be filed, for preliminary investigation purposes, by any competent person. … Under prevailing jurisprudence, proof of the extent or quantum of damage is not essential, it being sufficient that the injury suffered or benefits received can be perceived to be substantial enough and not merely negligible."
+      }
+    },
+    {
+      "id": "q-2823",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "To justify tearing down a structure, a mayor says in court that it had no building permit. The council resolution ordering the demolition and the mayor's earlier letters gave only one reason: the structure was on the wrong site. What weight should be given to the permit justification? Explain.",
+      "suggestedAnswer": {
+        "answer": "It should be rejected as an afterthought.",
+        "legalBasis": "Tayaban v. People: where the resolution and the letters uniformly gave the location as the only reason, reliance on the building code and on a letter of instruction about illegal construction was merely an afterthought to justify acts done in bad faith.",
+        "application": "The contemporaneous documents show why the officials acted. A new reason raised later does not describe what moved them.",
+        "conclusion": "The permit defense does not help. **Bar trap:** look at the reasons stated when the act was done, not those assembled for trial."
+      },
+      "keyPoints": [
+        "Contemporaneous documents control",
+        "Later justification is an afterthought"
+      ],
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Afterthought justification",
+        "excerpt": "A careful reading of Resolution No. 20 reveals that petitioners’ only basis in deciding to carry out the demolition was because the supposed public market was being erected in a place other than that identified by the Sangguniang Bayan of Tinoc. … Hence, petitioners’ reliance on the provisions of P.D. No. 1096 and LOI No. 19 was merely an afterthought and as a means of justification for their acts which, in the first place, were done in bad faith."
+      }
+    },
+    {
+      "id": "q-2824",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Which fact did the Court treat as evidence of the officials' bad faith?",
+      "choices": {
+        "A": "The demolition was carried out on the same day as the resolution, without notice to the project owner or contractor.",
+        "B": "The officials had written to the contractor's laborers several times before the demolition.",
+        "C": "The resolution was adopted by the sanggunian as a collective body.",
+        "D": "The project owner later issued an order suspending the construction."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The same-day demolition without notice showed bad faith. B was offered by petitioners to show good faith and was rejected because they never took the grievance to the project owner. C and D were also petitioners' arguments and did not remove the bad faith.",
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Evidence of bad faith",
+        "excerpt": "Evidence of this is the fact that Resolution No. 20 was implemented on the same day that it was adopted without due notice of the planned demolition given to the CEB and the private contractor."
+      }
+    },
+    {
+      "id": "q-2825",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "Summary abatement of a nuisance without judicial proceedings applies to",
+      "choices": {
+        "A": "any structure that a sanggunian has declared by resolution to be in the wrong place.",
+        "B": "nuisances per se, which affect the immediate safety of persons and property.",
+        "C": "every building put up without the consent of the municipal mayor.",
+        "D": "all projects funded by the national government within the municipality."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** Summary abatement rests on necessity and is for nuisances per se. A, C and D would let local officials destroy structures on their own say-so, which the Court rejected.",
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Nuisance",
+        "excerpt": "This principle applies to nuisances per se, or those which affect the immediate safety of persons and property and may be summarily abated under the undefined law of necessity."
+      }
+    },
+    {
+      "id": "q-2826",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Other Local Legislation Cases",
+      "prompt": "The resolution in Tayaban was adopted in August 1989. Which statement is correct?",
+      "choices": {
+        "A": "The review and posting provisions of the 1991 Local Government Code governed it retroactively.",
+        "B": "No local government code was in force at the time.",
+        "C": "The Local Government Code of 1983 (B.P. Blg. 337) was the prevailing law, so those 1991 provisions did not apply.",
+        "D": "Only the National Building Code governed the sanggunian's resolutions."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The resolution came more than two years before the 1991 Code took effect. A applies a later law backward. B is false. D confuses a building law with the law on sanggunian measures.",
+      "caseIds": [
+        "case-0342"
+      ],
+      "source": {
+        "caseTitle": "Tayaban v. People",
+        "grNumber": "G.R. No. 150194",
+        "url": "https://lawphil.net/judjuris/juri2007/mar2007/gr_150194_2007.html",
+        "part": "Which Code applied",
+        "excerpt": "The Sangguniang Bayan of Tinoc enacted the questioned resolution on August 15, 1989, more than two years before the effectivity of the said Code. The prevailing law at that time was the Local Government Code of 1983 (B.P. Blg. 337)."
       }
     }
   ]
