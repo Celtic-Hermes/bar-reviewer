@@ -2281,6 +2281,21 @@
       "ruling": "Yes. The Constitution, R.A. No. 6735 and the Local Government Code cover resolutions, especially one with a lasting effect on the people like this. The proponents were also denied due process. The COMELEC resolutions were annulled.",
       "keyDoctrine": "Resolutions within the sanggunian's power may be the subject of local initiative; what matters is the measure's effect, not its form.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html"
+    },
+    {
+      "id": "case-0346",
+      "status": "draft",
+      "name": "Subic Bay Metropolitan Authority v. COMELEC",
+      "grNumber": "G.R. No. 125416",
+      "year": 1996,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "facts": "After the 1994 Garcia ruling, the COMELEC scheduled a vote on the proposal to annul and replace Morong's resolution joining the Subic Special Economic Zone, but prepared it entirely as a \"referendum.\" By then the zone's boundaries had been proclaimed. The Subic authority sued to stop it, saying the initiative sought to amend a national law.",
+      "issue": "Did the COMELEC gravely abuse its discretion, and is the proposal beyond the powers of the municipality?",
+      "ruling": "The COMELEC gravely abused its discretion by preparing a referendum for what was an initiative. The earlier Garcia case was no bar. Whether the proposal exceeded municipal power was premature before the Court; the COMELEC should first rule on it. The resolution was annulled and the matter remanded.",
+      "keyDoctrine": "Initiative is law-making by the people; referendum is their vote on what the legislative body enacted. The COMELEC supervises the process and may pass on a proposal's form, language and patent excess of power, but not rewrite its substance.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html"
     }
   ],
   "questions": [
@@ -33049,6 +33064,208 @@
         "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111230_1994.html",
         "part": "Scope of subjects",
         "excerpt": "(b) Initiative shall extend only to subjects or matters which are within the legal powers of the Sanggunians to enact."
+      }
+    },
+    {
+      "id": "q-2848",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Distinguish local initiative from local referendum.",
+      "suggestedAnswer": {
+        "answer": "Initiative is entirely the work of the electorate, who propose and enact (or amend) a measure themselves, without or against their representatives. Referendum is begun and consented to by the lawmaking body, and the voters approve or reject what it has enacted.",
+        "legalBasis": "Subic Bay Metropolitan Authority v. COMELEC (1996); Secs. 120 and 126 of the Local Government Code; R.A. No. 6735, Sec. 3.",
+        "application": "In an initiative the voters write the law, so the process and voting are more complex and need closer COMELEC supervision; in a referendum the voters simply say yes or no.",
+        "conclusion": "Who starts it and who drafts the measure make the difference. **Bar trap:** a petition by voters to repeal a council resolution, after the council failed to act favorably, is an initiative even if someone calls it a referendum."
+      },
+      "keyPoints": [
+        "Initiative is by the electorate",
+        "Referendum is on an act of the lawmaking body",
+        "Closer supervision needed for initiative"
+      ],
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Initiative versus referendum",
+        "excerpt": "In other words, while initiative is entirely the work of the electorate, referendum is begun and consented to by the law-making body. Initiative is a process of law-making by the people themselves without the participation and against the wishes of their elected representatives, while referendum consists merely of the electorate approving or rejecting what has been drawn up or enacted by a legislative body."
+      }
+    },
+    {
+      "id": "q-2849",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Voters complete the steps for an initiative to replace a municipal resolution. The COMELEC issues guidelines for a \"referendum\" only, with referendum committees, returns and ballots, never mentioning initiative. Is there grave abuse of discretion? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Subic Bay Metropolitan Authority v. COMELEC: preparing for a referendum when the process started was an initiative was grave abuse of discretion; there are statutory and conceptual demarcations between them. In an initiative the COMELEC must also see that the matter submitted is in proper form and language.",
+        "application": "The voters asked to legislate, not merely to approve or reject something the council submitted.",
+        "conclusion": "The guidelines should be annulled and the matter returned for proper proceedings. **Bar trap:** the labels matter here because each process has its own rules."
+      },
+      "keyPoints": [
+        "Initiative and referendum differ",
+        "Preparing the wrong one is grave abuse",
+        "COMELEC must check form and language"
+      ],
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Wrong exercise prepared by the COMELEC",
+        "excerpt": "To begin with, the process started by private respondents was an INITIATIVE but respondent Comelec made preparations for a REFERENDUM only."
+      }
+    },
+    {
+      "id": "q-2850",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Before the people have voted on a proposed resolution by initiative, a government corporation asks the Supreme Court to prohibit the vote because the proposal is beyond the municipality's power. Should the Court decide the question now? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The question is premature in the Court; it should first be raised before the COMELEC.",
+        "legalBasis": "Subic Bay Metropolitan Authority v. COMELEC: a proposal is not yet an approved law, courts decide actual controversies and not hypothetical ones, and the COMELEC has initiatory jurisdiction to pass upon the proposal's form and language, and even its content where it is patently and clearly outside the capacity of the local legislative body to enact.",
+        "application": "If the voters reject the proposal there would be nothing to adjudicate, and no COMELEC ruling on the question yet exists for the Court to review.",
+        "conclusion": "Prohibition should not issue on a conjecture. **Bar trap:** this does not mean an invalid proposal is untouchable. The COMELEC may rule on it, and courts may void an approved proposition."
+      },
+      "keyPoints": [
+        "Not yet an approved law",
+        "Courts decide actual controversies",
+        "COMELEC rules first",
+        "Courts may void approved propositions"
+      ],
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Attack on a proposal before the vote",
+        "excerpt": "At this point, it is merely a proposal and the writ or prohibition cannot issue upon a mere conjecture or possibility. Constitutionally speaking, courts may decide only actual controversies, not hypothetical questions or cases."
+      }
+    },
+    {
+      "id": "q-2851",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "In an initiative, may the COMELEC rewrite the substance of the proposed measure to make it better? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. It administers and supervises the process; it cannot control or change the content of the legislation.",
+        "legalBasis": "Subic Bay Metropolitan Authority v. COMELEC: the lawmaking power in initiative and referendum belongs to the people. The COMELEC may issue rules and see to proper form and language, including dividing a lengthy proposal into parts voted on separately.",
+        "application": "Its role is akin to its power over elections.",
+        "conclusion": "It may supervise form, not dictate substance. **Bar trap:** ensuring clear form and language is different from changing what the people propose."
+      },
+      "keyPoints": [
+        "Administration and supervision",
+        "Cannot change substance",
+        "May ensure proper form and language"
+      ],
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Limits of the COMELEC's power and scope of earlier ruling",
+        "excerpt": "In initiative and referendum, the Comelec exercises administration and supervision of the process itself, akin to its powers over the conduct of elections. These law-making powers belong to the people, hence the respondent Commission cannot control or change the substance or the content of legislation."
+      }
+    },
+    {
+      "id": "q-2852",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "In a local referendum as explained in Subic Bay Metropolitan Authority v. COMELEC,",
+      "choices": {
+        "A": "the voters draft a new ordinance without the sanggunian.",
+        "B": "the lawmaking body submits an enacted ordinance or resolution to the voters for approval or rejection.",
+        "C": "the local chief executive alone drafts and enacts the measure.",
+        "D": "the COMELEC drafts the measure and the voters ratify it."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** A referendum submits what the lawmaking body has enacted. A describes initiative. C and D describe neither.",
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Who starts a referendum",
+        "excerpt": "On the other hand, in a local referendum, the law-making body submits to the registered voters of its territorial jurisdiction, for approval or rejection, any ordinance or resolution which is duly enacted or approved by such law-making authority."
+      }
+    },
+    {
+      "id": "q-2853",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Why did the 1994 Garcia v. COMELEC decision not bar the 1996 petition?",
+      "choices": {
+        "A": "The earlier decision had been reversed before 1996.",
+        "B": "Final judgments never bind government corporations.",
+        "C": "The earlier case decided only whether a resolution may be the subject of initiative, a different issue.",
+        "D": "The parties in the earlier case had withdrawn their petition."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** The only issue in Garcia was whether a resolution, as distinguished from an ordinance, could be the subject of initiative. The other choices state things that did not happen or are not the law.",
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Effect of the earlier Garcia ruling",
+        "excerpt": "We disagree. The only issue resolved in the earlier Garcia case is whether a municipal resolution as contra-distinguished from an ordinance may be the proper subject of an initiative and/or referendum."
+      }
+    },
+    {
+      "id": "q-2854",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Local Initiative and Referendum",
+      "prompt": "Provisions on initiative and referendum are",
+      "choices": {
+        "A": "strictly construed against the voters because they bypass representatives.",
+        "B": "construed in favor of the sanggunian whose act is questioned.",
+        "C": "suspended whenever a national project is involved.",
+        "D": "liberally construed to facilitate the voters' exercise of the rights granted."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The Court said they are liberally construed to effectuate their purposes and not to hamper the voters. A, B and C run against that.",
+      "caseIds": [
+        "case-0346"
+      ],
+      "source": {
+        "caseTitle": "Subic Bay Metropolitan Authority v. COMELEC",
+        "grNumber": "G.R. No. 125416",
+        "url": "https://lawphil.net/judjuris/juri1996/sep1996/gr_125416_1996.html",
+        "part": "Construction of the provisions",
+        "excerpt": "Indeed we recognize that \"(p)rovisions for initiative and referendum are liberally construed to effectuate their purposes, to facilitate and not to hamper the exercise by the voters of the rights granted thereby."
       }
     }
   ]
