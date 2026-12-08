@@ -1306,6 +1306,21 @@
       "ruling": "Yes. WG&A was presumed negligent and failed to rebut the presumption: it had no procedure for vulnerable passengers, no records to show who disembarked, relied on lack of knowledge, and did not search or assist. The Court raised moral and exemplary damages to P3,000,000.00 each, kept civil indemnity, temperate damages and attorney's fees, and imposed 6% interest from finality. This is a Notice resolution.",
       "keyDoctrine": "A carrier cannot rebut the presumption of negligence by claiming not to know what befell a passenger; its extraordinary diligence continues through the voyage and includes investigating and assisting.",
       "sourceUrl": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion"
+    },
+    {
+      "id": "case-0382",
+      "status": "draft",
+      "name": "Panda Transit v. Tolentino",
+      "grNumber": "G.R. No. 260843",
+      "year": 2022,
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "facts": "A Panda Transit bus collided with a van, killing three people and seriously injuring others. The trial court held the company and its driver solidarily liable, and the Court of Appeals affirmed. The company blamed the van driver.",
+      "issue": "Whether Panda Transit was liable for damages.",
+      "ruling": "Yes. The petition had technical defects and raised questions of fact. The proximate cause was the bus driver's negligence and the bus's unroadworthiness; the company did not prove diligence in selecting and supervising its employee. The ruling was affirmed with 6% interest from finality. This is a Notice resolution.",
+      "keyDoctrine": "A carrier must keep its vehicles roadworthy; a mechanical problem does not free it, and an employer that does not prove diligence in selection and supervision is conclusively presumed negligent.",
+      "sourceUrl": "https://www.digest.ph/decisions/panda-transit-v-tolentino"
     }
   ],
   "questions": [
@@ -19454,6 +19469,211 @@
         "url": "https://www.digest.ph/decisions/wg-a-shipping-lines-inc-v-spouses-asuncion",
         "part": "Ruling, the increased award of damages",
         "excerpt": "In contracts and quasi-contracts, Exemplary damages may be granted in cases where the defendant acted in a wanton, fraudulent, reckless, oppressive, or malevolent manner. This cannot be recovered as a matter of right and is left to judicial discretion."
+      }
+    },
+    {
+      "id": "q-3100",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A bus loses control and collides with a van, killing several people. The bus company argues that the failure was mechanical and that its driver did nothing wrong. Does a mechanical problem free the company? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The company remains liable.",
+        "legalBasis": "A common carrier should ensure that its vehicles are roadworthy. Whether the accident came from a mechanical problem, from reckless driving, or both, the carrier was negligent in the conduct of its business.",
+        "application": "A mechanical defect in the bus is itself the company's failure to keep it roadworthy.",
+        "conclusion": "The defense fails. **Bar trap:** treating a mechanical breakdown as a fortuitous event without more. Here it counted against the carrier."
+      },
+      "keyPoints": [
+        "Duty to keep vehicles roadworthy",
+        "Mechanical problem is no escape",
+        "Reckless driving and unroadworthiness both count",
+        "Carrier negligent"
+      ],
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, the liability of the bus company",
+        "excerpt": "Assuming that the loss of control of petitioner's bus was due to a mechanical problem, petitioner cannot escape liability as it should have ensured that its vehicles are roadworthy. Hence, whether the accident was caused by a mechanical problem, by the reckless driving of Iluminado, or by both, it cannot be ignored that petitioner was negligent in the conduct of its business as a common carrier."
+      }
+    },
+    {
+      "id": "q-3101",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A bus driver negligently causes the death of a motorist with whom the bus company has no contract. State the presumption that arises against the company and how it may be overcome.",
+      "suggestedAnswer": {
+        "answer": "A rebuttable presumption arises that the employer was negligent. The company must prove the diligence of a good father of a family in selecting and supervising the driver; otherwise the presumption becomes conclusive, and it is liable under Arts. 2176 and 2180.",
+        "legalBasis": "Arts. 2176 and 2180 of the Civil Code, as applied in Panda Transit v. Tolentino.",
+        "application": "Without proof on both selection and supervision, the company cannot escape.",
+        "conclusion": "The company is liable absent that proof. **Bar trap:** mixing this with Art. 1759, under which that same proof does not free a carrier from liability to its own passengers."
+      },
+      "keyPoints": [
+        "Rebuttable presumption against the employer",
+        "Diligence in selection and supervision",
+        "Failure makes it conclusive",
+        "Arts. 2176 and 2180"
+      ],
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, the liability of the bus company",
+        "excerpt": "Second, when a driver causes damage to another through Negligence in the performance of duties, there arises a rebuttable presumption that the driver's employer has been negligent. To overcome such presumption, the employer must prove that he or she exercised the diligence of a bonus pater familias in the selection and supervision of the driver. Otherwise, the presumption of Negligence becomes conclusive."
+      }
+    },
+    {
+      "id": "q-3102",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "A bus company says the other driver had the last opportunity to avoid the collision. It offers no proof that the other driver was negligent. Will the argument succeed?",
+      "suggestedAnswer": {
+        "answer": "No. The company did not establish the other driver's negligence.",
+        "legalBasis": "The party blaming another driver must show that driver's negligence; here the evidence pointed to the bus driver's negligence and the bus's lack of roadworthiness as the proximate cause.",
+        "application": "A claim of last clear chance with nothing showing the other driver was at fault changes nothing.",
+        "conclusion": "The company is liable. **Bar trap:** discussing last clear chance before checking whether the other side was negligent at all."
+      },
+      "keyPoints": [
+        "No proof of the other driver's negligence",
+        "Proximate cause: bus driver and unroadworthy bus",
+        "The argument fails",
+        "Also a question of fact on Rule 45"
+      ],
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, the liability of the bus company",
+        "excerpt": "First, petitioner failed to establish that William was driving negligently when the collision happened. Contrary to its claim, Evidence shows that the Proximate Cause of the collision was Iluminado's Negligence as petitioner's driver and the road-unworthiness of petitioner's bus."
+      }
+    },
+    {
+      "id": "q-3103",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "May the Supreme Court, in a petition for review on certiorari, re-weigh whether a bus driver was negligent?",
+      "suggestedAnswer": {
+        "answer": "As a rule, no. Negligence is a question of fact.",
+        "legalBasis": "Only questions of law are reviewed under Rule 45; the Court is not a trier of facts, and the lower tribunals' factual findings are generally binding and conclusive.",
+        "application": "Deciding negligence needs an examination of facts and evidence.",
+        "conclusion": "The findings stand. **Bar trap:** calling negligence a pure question of law because a legal standard is applied."
+      },
+      "keyPoints": [
+        "Negligence is a question of fact",
+        "Rule 45 covers questions of law",
+        "The Court is not a trier of facts",
+        "Findings generally conclusive"
+      ],
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, questions of fact and procedural defects",
+        "excerpt": "Whether there was Negligence in the case requires an examination of the facts and Evidence, and thus, is a Question of Fact."
+      }
+    },
+    {
+      "id": "q-3104",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "When a driver's negligence causes damage and the employer fails to prove diligence in selection and supervision, the presumption of the employer's negligence becomes:",
+      "choices": {
+        "A": "Disputable",
+        "B": "Irrelevant",
+        "C": "Conclusive",
+        "D": "A question of law only"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** It becomes conclusive. A is its state before the employer fails to rebut it; B and D are not what the Court said.",
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, the liability of the bus company",
+        "excerpt": "Second, when a driver causes damage to another through Negligence in the performance of duties, there arises a rebuttable presumption that the driver's employer has been negligent. To overcome such presumption, the employer must prove that he or she exercised the diligence of a bonus pater familias in the selection and supervision of the driver. Otherwise, the presumption of Negligence becomes conclusive."
+      }
+    },
+    {
+      "id": "q-3105",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "Which defect did the Court notice in the bus company's petition?",
+      "choices": {
+        "A": "It was filed in the wrong division",
+        "B": "The person who signed the verification and certification against forum shopping showed no authority",
+        "C": "It was not signed by the respondents",
+        "D": "It raised only questions of law"
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The signer presented no proof of authority to sign for the corporation; a soft copy and additional attestations were also lacking. A, C and D were not noted.",
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, questions of fact and procedural defects",
+        "excerpt": "Moreover, the verification of the petition/certification against Forum Shopping was signed by a certain Alexander Beado, without proof of authority to sign for and on behalf of petitioner Corporation."
+      }
+    },
+    {
+      "id": "q-3106",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Mercantile Law",
+      "topic": "Transportation Law",
+      "subtopic": "Presumption of Negligence",
+      "prompt": "What modification did the Court make to the damages awarded?",
+      "choices": {
+        "A": "Legal interest of 6% per annum from finality until full satisfaction",
+        "B": "Deletion of all damages",
+        "C": "Doubling of moral damages",
+        "D": "Reduction because of the van driver's fault"
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The decision was affirmed with 6% interest from finality. B, C and D did not happen.",
+      "caseIds": [
+        "case-0382"
+      ],
+      "source": {
+        "caseTitle": "Panda Transit v. Tolentino",
+        "grNumber": "G.R. No. 260843",
+        "url": "https://www.digest.ph/decisions/panda-transit-v-tolentino",
+        "part": "Resolution, the liability of the bus company",
+        "excerpt": "All damages awarded shall be subject to legal interest at the rate of six percent (6%) per annum from the finality of this Resolution until its full satisfaction."
       }
     }
   ]
