@@ -2191,6 +2191,21 @@
       "ruling": "No. Because of the veto power, the mayor's approval requires judgment. The minutes, which showed the mayor attended the session, are given great weight. The petition was dismissed and the case sent to arraignment and trial.",
       "keyDoctrine": "A local chief executive's concurrence in an ordinance or resolution is not ministerial, in view of the veto power; minutes are the official record of a session.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html"
+    },
+    {
+      "id": "case-0340",
+      "status": "draft",
+      "name": "Acaac v. Azcuna",
+      "grNumber": "G.R. No. 187378",
+      "year": 2013,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "facts": "A foundation built cottages without building permits on an islet in Lopez Jaena, Misamis Occidental. The municipality passed an ordinance forbidding entry and structures in its sanctuaries. The foundation sued, saying the ordinance had no public consultation, was not published and was not approved by the sangguniang panlalawigan, where it was still with a committee.",
+      "issue": "Is the ordinance valid and enforceable?",
+      "ruling": "Yes. The province had taken no action within thirty days, so the ordinance was presumed valid. The petitioners did not prove lack of publication or posting. They also had no title to the islet, and the order to remove their structures was final.",
+      "keyDoctrine": "A municipal ordinance on which the sangguniang panlalawigan takes no action within thirty days is presumed valid; whoever claims the procedure was not followed must prove it.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html"
     }
   ],
   "questions": [
@@ -31747,6 +31762,208 @@
         "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
         "part": "Override",
         "excerpt": "The Sanggunian concerned, however, may override the veto by a two-thirds (2/3) vote of all its members thereby making the ordinance or resolution effective for all legal intents and purposes."
+      }
+    },
+    {
+      "id": "q-2806",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "Explain the review of a municipal ordinance by the sangguniang panlalawigan: when copies are forwarded, how long it has to act, and what follows if it does nothing.",
+      "suggestedAnswer": {
+        "answer": "The sanggunian secretary forwards copies within three days after approval. The sangguniang panlalawigan has thirty days after receipt to examine them, and may declare an ordinance beyond the municipal council's power invalid in whole or in part. If it takes no action within thirty days after submission, the ordinance is presumed consistent with law and therefore valid.",
+        "legalBasis": "Section 56(a) to (d) of the Local Government Code, applied in Acaac v. Azcuna (2013). The \"action\" meant in paragraph (d) is read with paragraph (c): the declaration that the ordinance is invalid in whole or in part, entered in the minutes.",
+        "application": "The province may refer the papers to the provincial attorney or prosecutor, who comments within ten days. Silence on validity past the thirty days works in favor of the ordinance.",
+        "conclusion": "Inaction for thirty days results in presumed validity. **Bar trap:** a referral to a committee is not the \"action\" that stops the presumption."
+      },
+      "keyPoints": [
+        "Forwarded within three days",
+        "Thirty days to review",
+        "No action means presumed valid",
+        "Action means declaring it invalid in whole or part"
+      ],
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Section 56, review of municipal ordinances",
+        "excerpt": "(a) Within three (3) days after approval, the secretary to the Sangguniang Panlungsod or Sangguniang Bayan shall forward to the Sangguniang Panlalawigan for review, copies of approved ordinances and the resolutions approving the local development plans and public investment programs formulated by the local development councils. (b) Within thirty (30) days after receipt of copies of such ordinances and resolutions, the Sangguniang Panlalawigan shall examine the documents or transmit them to the provincial attorney, or if there be none, to the provincial prosecutor for prompt examination. The provincial attorney or provincial prosecutor shall, within a period of ten (10) days from receipt of the documents, inform the Sangguniang Panlalawigan in writing his comments or recommendations, which may be considered by the Sangguniang Panlalawigan in making its decision. (c) If the Sangguniang Panlalawigan finds that such an ordinance or resolution is beyond the power conferred upon the Sangguniang Panlungsod or Sangguniang Bayan concerned, it shall declare such ordinance or resolution invalid in whole or in part. The Sangguniang Panlalawigan shall enter its action in the minutes and shall advise the corresponding city or municipal authorities of the action it has taken. (d) If no action has been taken by the Sangguniang Panlalawigan within thirty (30) days after submission of such an ordinance or resolution, the same shall be presumed consistent with law and therefore valid."
+      }
+    },
+    {
+      "id": "q-2807",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "A sangguniang bayan ordinance creating a fish sanctuary is sent to the sangguniang panlalawigan, which refers it to its committee on fisheries. Four months later it is still there. Resort owner Pia argues that the ordinance cannot be enforced because the province never approved it. Is Pia correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. After thirty days without a declaration of invalidity, the ordinance is deemed valid.",
+        "legalBasis": "Acaac v. Azcuna: more than thirty days having elapsed from submission, the ordinance should be deemed approved and valid under Section 56(d), even while it is still pending with a committee of the sangguniang panlalawigan.",
+        "application": "Four months have passed and the province has not declared the ordinance invalid. The pending referral does not suspend the period.",
+        "conclusion": "The ordinance may be enforced. **Bar trap:** positive approval by the province is not a condition for effect once the thirty days lapse."
+      },
+      "keyPoints": [
+        "Thirty days from submission",
+        "Pending committee referral does not matter",
+        "Deemed approved and valid"
+      ],
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Ordinance still pending in committee",
+        "excerpt": "In this case, petitioners maintain that the subject ordinance cannot be deemed approved through the mere passage of time considering that the same is still pending with the Committee on Fisheries and Aquatic Resources of the SP. It, however, bears to note that more than 30 days have already elapsed from the time the said ordinance was submitted to the latter for review by the SB; hence, it should be deemed approved and valid pursuant to Section 56 (d) above."
+      }
+    },
+    {
+      "id": "q-2808",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "Rolando sues to void a town ordinance, alleging that it was never posted and that no public hearing was held. He offers no proof. The mayor testifies that the requirements were met but presents no documents. Who prevails? Explain.",
+      "suggestedAnswer": {
+        "answer": "The ordinance is upheld.",
+        "legalBasis": "Acaac v. Azcuna, citing Figuerres v. Court of Appeals: an ordinance is presumed valid, and its legality is upheld in the absence of evidence that the prescribed procedure was not observed; the one who alleges non-compliance has the burden of proving it.",
+        "application": "Rolando's bare allegations do not overcome the presumption, even if the mayor's side has only testimony.",
+        "conclusion": "Rolando's complaint fails on this ground. **Bar trap:** do not shift the burden to the municipality just because the allegation is a negative one (\"no hearing was held\")."
+      },
+      "keyPoints": [
+        "Presumption of validity",
+        "Burden on the one alleging non-compliance",
+        "Bare allegations are not enough"
+      ],
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Burden of proving lack of publication or hearing",
+        "excerpt": "Moreover, other than their bare allegations, petitioners failed to present any evidence to show that no publication or posting of the subject ordinance was made. In contrast, Azcuna had testified that they have complied with the publication and posting requirements. While it is true that he likewise failed to submit any other evidence thereon, still, in accordance with the presumption of validity in favor of an ordinance, its constitutionality or legality should be upheld in the absence of any controverting evidence that the procedure prescribed by law was not observed in its enactment. Likewise, petitioners had the burden of proving their own allegation, which they, however, failed to do."
+      }
+    },
+    {
+      "id": "q-2809",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "An organization built cottages on a small islet that is public land, without building permits. A municipal ordinance now forbids structures there. The trial court ordered the cottages removed, and the organization did not appeal that part. May it still resist removal on appeal by attacking the ordinance? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. The removal order that was not appealed is final, and the organization showed no title to possess the place.",
+        "legalBasis": "Acaac v. Azcuna: petitioners had shown no valid title entitling them to possession, and the order directing removal of structures built without building permits, not having been appealed, was deemed final and conclusive.",
+        "application": "Whatever happens to the ordinance, the order to remove the unpermitted structures stands on its own and is already final.",
+        "conclusion": "The organization cannot resist removal. **Bar trap:** winning or losing on the ordinance does not reopen a separate part of the judgment that was never appealed."
+      },
+      "keyPoints": [
+        "No title shown",
+        "Unappealed order is final",
+        "Structures had no building permit"
+      ],
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "No title, no injunction",
+        "excerpt": "In any event, petitioners have not shown any valid title to the property in dispute to be entitled to its possession. Besides, the RTC’s order directing the removal of the structures built by petitioners on Capayas Island without building permits was not appealed. As such, the same should now be deemed as final and conclusive upon them."
+      }
+    },
+    {
+      "id": "q-2810",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "Within what period must the sangguniang panlalawigan act on a municipal ordinance before it is presumed valid?",
+      "choices": {
+        "A": "Ten days after submission",
+        "B": "Fifteen days after submission",
+        "C": "Thirty days after submission",
+        "D": "Ninety days after submission"
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Section 56(d) gives thirty days after submission. Ten days is the period for the provincial attorney or prosecutor to comment. Fifteen and ninety days are not the periods in Section 56.",
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Period of review",
+        "excerpt": "(d) If no action has been taken by the Sangguniang Panlalawigan within thirty (30) days after submission of such an ordinance or resolution, the same shall be presumed consistent with law and therefore valid."
+      }
+    },
+    {
+      "id": "q-2811",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "Under Section 56(c), the sangguniang panlalawigan declares a municipal ordinance invalid, wholly or partly, if it finds that the ordinance is",
+      "choices": {
+        "A": "unwise or not the best policy for the municipality.",
+        "B": "beyond the power conferred on the sangguniang bayan concerned.",
+        "C": "opposed by a majority of the residents affected.",
+        "D": "not endorsed by the governor of the province."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The stated ground is that the measure is beyond the power conferred on the council. A goes into wisdom, which is not the test stated. C and D are not grounds in Section 56(c).",
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Ground for declaring a municipal ordinance invalid on review",
+        "excerpt": "(c) If the Sangguniang Panlalawigan finds that such an ordinance or resolution is beyond the power conferred upon the Sangguniang Panlungsod or Sangguniang Bayan concerned, it shall declare such ordinance or resolution invalid in whole or in part."
+      }
+    },
+    {
+      "id": "q-2812",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Review of Ordinances",
+      "prompt": "Who forwards copies of an approved municipal ordinance to the sangguniang panlalawigan for review, and when?",
+      "choices": {
+        "A": "The municipal mayor, within ten days after approval.",
+        "B": "The provincial attorney, within thirty days after approval.",
+        "C": "The municipal treasurer, within fifteen days after publication.",
+        "D": "The secretary to the sangguniang bayan, within three days after approval."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Section 56(a) puts the duty on the sanggunian secretary within three days after approval. The others name the wrong officer or period.",
+      "caseIds": [
+        "case-0340"
+      ],
+      "source": {
+        "caseTitle": "Acaac v. Azcuna",
+        "grNumber": "G.R. No. 187378",
+        "url": "https://lawphil.net/judjuris/juri2013/sep2013/gr_187378_2013.html",
+        "part": "Who forwards the ordinance",
+        "excerpt": "(a) Within three (3) days after approval, the secretary to the Sangguniang Panlungsod or Sangguniang Bayan shall forward to the Sangguniang Panlalawigan for review"
       }
     }
   ]

@@ -33,7 +33,8 @@
         {"name": "Recall", "rule": null, "essay": ["q-2715", "q-2716", "q-2717", "q-2718", "q-2722", "q-2723", "q-2724", "q-2725", "q-2729", "q-2730", "q-2731", "q-2732"], "mcq": ["q-2719", "q-2720", "q-2721", "q-2726", "q-2727", "q-2728", "q-2733", "q-2734", "q-2735"], "fillblank": []},
         {"name": "Human Resources and Development", "rule": null, "essay": ["q-2736", "q-2737", "q-2738", "q-2739", "q-2743", "q-2744", "q-2745", "q-2746", "q-2750", "q-2751", "q-2752", "q-2753", "q-2757", "q-2758", "q-2759", "q-2760"], "mcq": ["q-2740", "q-2741", "q-2742", "q-2747", "q-2748", "q-2749", "q-2754", "q-2755", "q-2756", "q-2761", "q-2762", "q-2763"], "fillblank": []},
         {"name": "Quorum", "rule": null, "essay": ["q-2771", "q-2772", "q-2773", "q-2774", "q-2778", "q-2779", "q-2780", "q-2781", "q-2785", "q-2786", "q-2787", "q-2788", "q-2792", "q-2793", "q-2794", "q-2795"], "mcq": ["q-2775", "q-2776", "q-2777", "q-2782", "q-2783", "q-2784", "q-2789", "q-2790", "q-2791", "q-2796", "q-2797", "q-2798"], "fillblank": []},
-        {"name": "Veto Power of the Local Chief Executive", "rule": "G.R. No. 121215", "essay": ["q-2799", "q-2800", "q-2801", "q-2802"], "mcq": ["q-2803", "q-2804", "q-2805"], "fillblank": []}
+        {"name": "Veto Power of the Local Chief Executive", "rule": "G.R. No. 121215", "essay": ["q-2799", "q-2800", "q-2801", "q-2802"], "mcq": ["q-2803", "q-2804", "q-2805"], "fillblank": []},
+        {"name": "Review of Ordinances", "rule": "G.R. No. 187378", "essay": ["q-2806", "q-2807", "q-2808", "q-2809"], "mcq": ["q-2810", "q-2811", "q-2812"], "fillblank": []}
       ]
     },
     {
@@ -486,7 +487,8 @@
     {"id": "case-0336", "name": "Zamora v. Caballero", "grNumber": "G.R. No. 147767", "year": 2004, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Quorum", "status": "draft", "questions": ["q-2778", "q-2779", "q-2780", "q-2781", "q-2782", "q-2783", "q-2784"]},
     {"id": "case-0337", "name": "La Carlota City v. Rojo", "grNumber": "G.R. No. 181367", "year": 2012, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Quorum", "status": "draft", "questions": ["q-2785", "q-2786", "q-2787", "q-2788", "q-2789", "q-2790", "q-2791"]},
     {"id": "case-0338", "name": "Javier v. Cadiao", "grNumber": "G.R. No. 185369", "year": 2016, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Quorum", "status": "draft", "questions": ["q-2792", "q-2793", "q-2794", "q-2795", "q-2796", "q-2797", "q-2798"]},
-    {"id": "case-0339", "name": "De los Reyes v. Sandiganbayan", "grNumber": "G.R. No. 121215", "year": 1997, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Veto Power of the Local Chief Executive", "status": "draft", "questions": ["q-2799", "q-2800", "q-2801", "q-2802", "q-2803", "q-2804", "q-2805"]}
+    {"id": "case-0339", "name": "De los Reyes v. Sandiganbayan", "grNumber": "G.R. No. 121215", "year": 1997, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Veto Power of the Local Chief Executive", "status": "draft", "questions": ["q-2799", "q-2800", "q-2801", "q-2802", "q-2803", "q-2804", "q-2805"]},
+    {"id": "case-0340", "name": "Acaac v. Azcuna", "grNumber": "G.R. No. 187378", "year": 2013, "subject": "Political Law", "topic": "Local Governments", "subtopic": "Review of Ordinances", "status": "draft", "questions": ["q-2806", "q-2807", "q-2808", "q-2809", "q-2810", "q-2811", "q-2812"]}
   ],
   "rules": [
     {"id": "rule-0001", "title": "The Rule on the Writ of Amparo", "number": "A.M. No. 07-9-12-SC", "status": "draft", "subject": "Remedial Law", "topic": "Special Proceedings"},
