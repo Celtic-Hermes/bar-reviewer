@@ -2431,6 +2431,21 @@
       "ruling": "Yes. The filing was premature under Sec. 412(a) of the Local Government Code. Prescription was suspended by the barangay complaint, Uy did not waive conciliation, and the complainants could not disavow the lupon they had invoked.",
       "keyDoctrine": "Barangay conciliation is a pre-condition to filing in court; non-compliance, though not jurisdictional, warrants dismissal when seasonably raised.",
       "sourceUrl": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html"
+    },
+    {
+      "id": "case-0356",
+      "status": "draft",
+      "name": "Morata v. Go",
+      "grNumber": "G.R. No. L-62339",
+      "year": 1983,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "The Gos sued the Moratas, all residents of Cebu City, in the Court of First Instance for a sum of money and damages without barangay conciliation. The judge refused to dismiss, holding that the barangay law applied only to cases of the inferior courts.",
+      "issue": "Is barangay conciliation required for actions cognizable by the higher trial courts?",
+      "ruling": "Yes. The lupon's authority covers all disputes between residents of the same city or municipality except those excluded by law. The case had to be dismissed.",
+      "keyDoctrine": "Barangay conciliation is compulsory not only for first-level court cases but also for actions cognizable by the Regional Trial Courts.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html"
     }
   ],
   "questions": [
@@ -35204,6 +35219,205 @@
         "url": "https://lawphil.net/judjuris/juri1994/sep1994/gr_111416_1994.html",
         "part": "Objections to venue",
         "excerpt": "Objections to venue shall be raised in the mediation proceedings before the punong barangay; otherwise, the same shall be deemed waived."
+      }
+    },
+    {
+      "id": "q-2918",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Is barangay conciliation a pre-condition only for cases cognizable by the first-level courts? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. It is compulsory also for actions cognizable by the Regional Trial Courts.",
+        "legalBasis": "Morata v. Go (1983): the law gave the lupon authority over \"all\" disputes between residents of the same city or municipality, subject to stated exceptions, and made no distinction as to the court that would hear civil cases.",
+        "application": "Where the law does not distinguish, courts should not distinguish.",
+        "conclusion": "Coverage depends on the parties and subject, not on which court has jurisdiction. **Bar trap:** the limit by gravity of penalty applies to criminal offenses, not to the size of civil claims.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code."
+      },
+      "keyPoints": [
+        "Law says all disputes",
+        "No distinction by court",
+        "Compulsory even for RTC actions"
+      ],
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Does conciliation cover Regional Trial Court cases?",
+        "excerpt": "Therefore, for the guidance of the bench and the bar, We now declare that the conciliation process at the barangay level, prescribed by P.D. 1508 as a pre-condition for filing a complaint in court, is compulsory not only for cases falling under the exclusive competence of the metropolitan and municipal trial courts, but for actions cognizable by the regional trial courts as well."
+      }
+    },
+    {
+      "id": "q-2919",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana and Ben live in the same city. Ana claims a large sum from Ben and files straight in the Regional Trial Court, arguing that the amount places the case outside the barangay system. Ben moves to dismiss. Should the motion be granted? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Morata v. Go: limiting the lupon to cases of the inferior courts would let a party bloat a claim to avoid the mandatory requirement and would make the law self-defeating.",
+        "application": "The size of Ana's claim does not remove it from the lupon's authority.",
+        "conclusion": "Dismiss for failure to undergo conciliation. **Bar trap:** a high amount in the complaint is not one of the exceptions.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code."
+      },
+      "keyPoints": [
+        "Amount claimed is no exception",
+        "Law would be self-defeating"
+      ],
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Inflating the claim",
+        "excerpt": "For what would stop a party, say in an action for a sum of money or damages, as in the instant case, from bloating up his claim in order to place his case beyond the jurisdiction of the inferior court and thereby avoid the mandatory requirement of P.D. 1508?"
+      }
+    },
+    {
+      "id": "q-2920",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A lawyer argues that because the barangay law names the municipal and city courts as the forum for nullifying or executing barangay settlements, conciliation applies only to their cases. Is the lawyer correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Morata v. Go: the provisions on nullification and execution of settlements and awards deal only with that stage; they give those courts jurisdiction regardless of the amount or nature of the original dispute and do not limit the lupon's authority.",
+        "application": "The lupon's authority is fixed by the provision defining the subject matters for amicable settlement.",
+        "conclusion": "The argument confuses enforcement with coverage. **Bar trap:** read the provision on scope for scope, and the provision on execution for execution.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code."
+      },
+      "keyPoints": [
+        "Enforcement provisions do not limit scope",
+        "Jurisdiction over settlements regardless of amount"
+      ],
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Which courts enforce the settlement",
+        "excerpt": "These sections conferred upon the city and municipal courts the jurisdiction to pass upon and resolve petitions or actions for nullification or enforcement of settlement/arbitration awards issued by the Lupon, regardless of the amount involved or the nature of the original dispute. But there is nothing in the context of said sections to justify the thesis that the mandated conciliation process in other types of cases applies exclusively to said inferior courts."
+      }
+    },
+    {
+      "id": "q-2921",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "A student asks why disputants of the same city should be made to go through the barangay before suing. Give the purposes stated by the Court.",
+      "suggestedAnswer": {
+        "answer": "To avoid the animosity that protracted litigation breeds between members of the same political unit, and to discourage indiscriminate filing of cases so as to decongest court dockets and improve the quality of justice.",
+        "legalBasis": "Morata v. Go, relying also on the preamble of P.D. No. 1508.",
+        "application": "The intervention of the barangay leader and respected members settles differences before they harden.",
+        "conclusion": "Give both the community purpose and the docket purpose. **Bar trap:** decongestion applies to all trial courts, not only the lower ones.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code."
+      },
+      "keyPoints": [
+        "Community harmony",
+        "Decongest dockets",
+        "Quality of justice"
+      ],
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Purposes of barangay conciliation",
+        "excerpt": "By compelling the disputants to settle their differences through the intervention of the barangay leader and other respected members of the barangay, the animosity generated by protracted court litigations between members of the same political unit, a disruptive factor toward unity and cooperation, is avoided. It must be borne in mind that the conciliation process at the barangay level is likewise designed to discourage indiscriminate filing of cases in court in order to decongest its clogged dockets and, in the process, enhance the quality of justice dispensed by it."
+      }
+    },
+    {
+      "id": "q-2922",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In holding that the lupon's authority covers all civil disputes within its scope, the Court applied the rule that",
+      "choices": {
+        "A": "penal laws are construed in favor of the accused.",
+        "B": "where the law does not distinguish, courts should not distinguish.",
+        "C": "the specific provision always yields to the general one.",
+        "D": "a proviso enlarges the enacting clause."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The law used the word all without distinguishing among civil disputes. The other rules were not the basis.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code.",
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Statutory construction applied",
+        "excerpt": "In fact, in defining the Lupon's authority, Section 2 of said law employed the universal and comprehensive term \"all\", to which usage We should neither add nor subtract in consonance with the rudimentary precept in statutory construction that \"where the law does not distinguish, We should not distinguish."
+      }
+    },
+    {
+      "id": "q-2923",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Under Section 6 of P.D. No. 1508 as quoted in the case, which action could be filed directly in court?",
+      "choices": {
+        "A": "An action for a large sum of money between neighbors.",
+        "B": "An action for damages cognizable by the Court of First Instance.",
+        "C": "An action coupled with a provisional remedy such as attachment.",
+        "D": "An action between residents of the same city over a loan."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** Actions coupled with provisional remedies are excepted. Amount and court are not exceptions.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code.",
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "Going directly to court",
+        "excerpt": "SECTION 6. Conciliation pre-condition to filing of complaint.— No complaint, petition, action for proceeding involving any matter within the authority of the Lupon as provided in Section 2 hereof shall be filed or instituted in court or any other government office for adjudication unless there has been a confrontation of the parties before the Lupon Chairman or the Pangkat and no conciliation or settlement has been reached as certified by the Lupon Secretary or the Pangkat Secretary attested by the Lupon or Pangkat Chairman, or unless the settlement has been repudiated."
+      }
+    },
+    {
+      "id": "q-2924",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Circular No. 22, cited in Morata, directed judges to",
+      "choices": {
+        "A": "decide barangay cases within ten days.",
+        "B": "refer all criminal cases to the lupon.",
+        "C": "enforce only settlements involving real property.",
+        "D": "desist from receiving complaints in cases falling within the authority of the Lupons."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** It was addressed also to the courts of first instance, which supported the Court's reading. The others are not in the circular.\n\n**Note:** the case was decided under P.D. No. 1508, since repealed and replaced by the katarungang pambarangay provisions of the Local Government Code of 1991. Check Secs. 408 to 412 of the Code.",
+      "caseIds": [
+        "case-0356"
+      ],
+      "source": {
+        "caseTitle": "Morata v. Go",
+        "grNumber": "G.R. No. L-62339",
+        "url": "https://lawphil.net/judjuris/juri1983/oct1983/gr_l-62339_1983.html",
+        "part": "The circular of the Chief Justice",
+        "excerpt": "It is significant that the above-quoted circular embodying the directive \"to desist from receiving complaints, petitions, actions and proceedings in cases falling within the authority of said Lupons,\" has been addressed not only to judges of city and municipal courts, but also to all the judges of the courts of first instance, circuit criminal courts, juvenile and domestic courts and courts of agrarian relations, now known as regional trial courts under B.P. No. 129."
       }
     }
   ]
