@@ -2176,6 +2176,21 @@
       "ruling": "No. The case was moot, but the Court ruled for guidance: the vice-governor is counted for quorum but not in determining the required votes, because the office is impartial and votes only to break a tie. The petition was denied.",
       "keyDoctrine": "The presiding officer of a sangguniang panlalawigan counts for quorum but not for the number of votes needed to carry a matter; he or she votes only to break a tie.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2016/aug2016/gr_185369_2016.html"
+    },
+    {
+      "id": "case-0339",
+      "status": "draft",
+      "name": "De los Reyes v. Sandiganbayan",
+      "grNumber": "G.R. No. 121215",
+      "year": 1997,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "facts": "The Mayor of Mariveles, Bataan was charged with falsification for a resolution appropriating P8,500 for two employees' terminal leave, which the session minutes did not show was ever approved. The mayor argued that signing was ministerial and sought reinvestigation, which the Sandiganbayan denied.",
+      "issue": "Is the local chief executive's approval of a resolution a purely ministerial act, and did the Sandiganbayan err in proceeding with the case?",
+      "ruling": "No. Because of the veto power, the mayor's approval requires judgment. The minutes, which showed the mayor attended the session, are given great weight. The petition was dismissed and the case sent to arraignment and trial.",
+      "keyDoctrine": "A local chief executive's concurrence in an ordinance or resolution is not ministerial, in view of the veto power; minutes are the official record of a session.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html"
     }
   ],
   "questions": [
@@ -31532,6 +31547,206 @@
         "url": "https://lawphil.net/judjuris/juri2016/aug2016/gr_185369_2016.html",
         "part": "Why not count the presiding officer",
         "excerpt": "To hold that the Presiding Officer should be counted in detennining the required number of votes necessary to uphold a matter before the SP shall be counter-productive. It would admit deadlocks as ordinary incidents in the conduct of business of the SP, which in effect incapacitates the said body from addressing every issue laid before it. In the process, the SP's responsiveness, effectivity and accountability towards the affairs of the body politic would be diminished."
+      }
+    },
+    {
+      "id": "q-2799",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "Is the signature of a municipal mayor on an ordinance or resolution that directs the payment of money a purely ministerial act? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. It calls for the mayor's judgment, because the mayor may approve the measure or veto it.",
+        "legalBasis": "De los Reyes v. Sandiganbayan (1997): the veto power confers authority beyond the mechanical act of signing. The local chief executive has the discretion to sustain the measure or to veto it and return it with objections to the sanggunian, which may override by a two-thirds vote of all its members.",
+        "application": "A measure appropriating or directing the payment of money is one the mayor may veto, so signing it means the mayor has weighed it and chosen not to veto.",
+        "conclusion": "The signature is not ministerial. **Bar trap:** \"the council passed it, I only signed\" is no answer. Approval requires analysis and judgment, not just a flourish of the pen."
+      },
+      "keyPoints": [
+        "Veto power gives discretion",
+        "Vetoed measure returns to the sanggunian with objections",
+        "Override by two-thirds of all members"
+      ],
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Nature of the local chief executive's approval",
+        "excerpt": "Contrary to petitioner's belief, the grant of the veto power confers authority beyond the simple mechanical act of signing an ordinance or resolution, as a requisite to its enforceability. Such power accords the local chief executive the discretion to sustain a resolution or ordinance in the first instance or to veto it and return it with his objections to the Sanggunian, which may proceed to reconsider the same. The Sanggunian concerned, however, may override the veto by a two-thirds (2/3) vote of all its members thereby making the ordinance or resolution effective for all legal intents and purposes. It is clear, therefore, that the concurrence of a local chief executive in the enactment of an ordinance or resolution requires, not only a flourish of the pen, but the application of judgment after meticulous analysis and intelligence as well."
+      }
+    },
+    {
+      "id": "q-2800",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "Mayor Gina signs a municipal resolution paying money to two employees. The minutes of the session she attended show that the matter was never taken up or voted on. Charged with falsification, she argues that passing a resolution is legislative, that she had no duty to prepare or keep it, and that her signing was a mere formality. Should the information be dismissed on that ground? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Her approval is not a mere formality, and the matter is for trial.",
+        "legalBasis": "De los Reyes v. Sandiganbayan: the local chief executive's concurrence requires the application of judgment because of the veto power. The Court sustained the denial of reinvestigation and ordered arraignment and trial, the minutes showing that the mayor had attended the session.",
+        "application": "Having attended the session, Mayor Gina is in a position to know whether the resolution was taken up. Her signature affirmed a measure she was free, and bound, to examine.",
+        "conclusion": "The case should proceed to trial. **Bar trap:** the ruling does not say she is guilty. It says the \"ministerial act\" defense does not end the case at the start."
+      },
+      "keyPoints": [
+        "Approval requires judgment",
+        "Minutes show attendance",
+        "Defenses go to trial"
+      ],
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Mayor's defense to falsification",
+        "excerpt": "Petitioner would like to impress upon this Court that the final step in the approval of an ordinance or resolution, where the local chief executive affixes his signature, is purely a ministerial act. This view is erroneous. … In the case at bar, the minutes of the session reveal that petitioner attended the session of the Sangguniang Bayan on July 27, 1992. It is evident, therefore, that petitioner approved the subject resolution knowing fully well that \"the subject matter treated therein was neither taken up and discussed nor passed upon by the Sangguniang Bayan during the legislative session."
+      }
+    },
+    {
+      "id": "q-2801",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "Two groups of councilors disagree on whether a resolution was actually approved. The minutes of the session do not mention it. One group later submits a joint affidavit saying it was approved. Which should be given more weight? Explain.",
+      "suggestedAnswer": {
+        "answer": "The minutes.",
+        "legalBasis": "De los Reyes v. Sandiganbayan: the minutes are accorded full recognition as the official repository of what actually transpires in a proceeding; they may be corrected to reflect the true account. A joint affidavit submitted belatedly as a last minute attempt to support one side did not help.",
+        "application": "The minutes were made as the record of the session. The affidavit was prepared afterwards to support a position in a dispute.",
+        "conclusion": "The minutes prevail on this showing. **Bar trap:** if the minutes are wrong, the remedy is to have them corrected, not to replace them with later affidavits."
+      },
+      "keyPoints": [
+        "Minutes are the official repository",
+        "They may be corrected",
+        "Belated affidavits carry little weight"
+      ],
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Weight of the minutes",
+        "excerpt": "Thus, the Court accords full recognition to the minutes as the official repository of what actually transpires in every proceeding. It has happened that the minutes may be corrected to reflect the true account of a proceeding, thus giving the Court more reason to accord them great weight for such subsequent corrections, if any, are made precisely to preserve the accuracy of the records. … With regard to the joint affidavit of some members of the Sangguniang Bayan attesting to the actual passage and approval of Resolution No. 57-S-92, the Court finds the same to have been belatedly submitted as a last minute attempt to bolster petitioner's position, and, therefore, could not in any way aid the latter's cause."
+      }
+    },
+    {
+      "id": "q-2802",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "A mayor vetoes an ordinance that creates a financial liability for the municipality and returns it to the sangguniang bayan with written objections. A simple majority of those present votes to pass it again, and the treasurer is told to pay. Is the ordinance in force? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. A simple majority of those present does not override a veto.",
+        "legalBasis": "De los Reyes v. Sandiganbayan, on the veto power: the local chief executive may veto and return the measure with objections to the sanggunian, which may reconsider; the veto is overridden by a two-thirds vote of all its members, which makes the measure effective.",
+        "application": "The vote taken was only a majority of those present, short of two thirds of all members.",
+        "conclusion": "The veto stands. **Bar trap:** two thirds is counted from all the members, not merely from those who attended."
+      },
+      "keyPoints": [
+        "Veto returns the measure with objections",
+        "Two thirds of all members to override"
+      ],
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Veto and override",
+        "excerpt": "Such power accords the local chief executive the discretion to sustain a resolution or ordinance in the first instance or to veto it and return it with his objections to the Sanggunian, which may proceed to reconsider the same. The Sanggunian concerned, however, may override the veto by a two-thirds (2/3) vote of all its members thereby making the ordinance or resolution effective for all legal intents and purposes."
+      }
+    },
+    {
+      "id": "q-2803",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "Which local chief executive has no veto power under the rule quoted in De los Reyes v. Sandiganbayan?",
+      "choices": {
+        "A": "The provincial governor",
+        "B": "The city mayor",
+        "C": "The municipal mayor",
+        "D": "The punong barangay"
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The quoted rule gives the veto to the local chief executive except the punong barangay. The governor and the mayors therefore have it.",
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Who has the veto",
+        "excerpt": "The local chief executive, except the punong barangay shall have the power to veto any particular item or items of an appropriations ordinance, an ordinance or resolution adopting a local development plan and public investment program or an ordinance directing the payment of money or creating liability."
+      }
+    },
+    {
+      "id": "q-2804",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "Which of these may a local chief executive veto item by item, as quoted in De los Reyes v. Sandiganbayan?",
+      "choices": {
+        "A": "An appropriations ordinance or an ordinance directing the payment of money.",
+        "B": "Only an ordinance imposing a penalty of imprisonment.",
+        "C": "Only a resolution that expresses the sentiment of the sanggunian.",
+        "D": "Only the internal rules of procedure of the sanggunian."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The quoted rule covers particular items of an appropriations ordinance, an ordinance or resolution adopting a local development plan and public investment program, and an ordinance directing the payment of money or creating liability. B, C and D are not in that list.",
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Item veto",
+        "excerpt": "The local chief executive, except the punong barangay shall have the power to veto any particular item or items of an appropriations ordinance, an ordinance or resolution adopting a local development plan and public investment program or an ordinance directing the payment of money or creating liability."
+      }
+    },
+    {
+      "id": "q-2805",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Veto Power of the Local Chief Executive",
+      "prompt": "The vote needed for a sanggunian to override the veto of its local chief executive is",
+      "choices": {
+        "A": "a majority of the members present, there being a quorum.",
+        "B": "two thirds of all its members.",
+        "C": "a majority of all its members.",
+        "D": "a unanimous vote of those present."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The Court stated that the sanggunian may override the veto by a two-thirds vote of all its members. A, C and D state other thresholds.",
+      "caseIds": [
+        "case-0339"
+      ],
+      "source": {
+        "caseTitle": "De los Reyes v. Sandiganbayan",
+        "grNumber": "G.R. No. 121215",
+        "url": "https://lawphil.net/judjuris/juri1997/nov1997/gr_121215_1997.html",
+        "part": "Override",
+        "excerpt": "The Sanggunian concerned, however, may override the veto by a two-thirds (2/3) vote of all its members thereby making the ordinance or resolution effective for all legal intents and purposes."
       }
     }
   ]
