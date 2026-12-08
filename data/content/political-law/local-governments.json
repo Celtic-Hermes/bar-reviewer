@@ -2641,6 +2641,21 @@
       "ruling": "Yes. The law mandatorily bars lawyers; the appearance violated Canon 1 and Rule 1.01. He was reprimanded with a stern warning.",
       "keyDoctrine": "A lawyer who appears for a party in barangay conciliation commits unlawful conduct subject to discipline.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html"
+    },
+    {
+      "id": "case-0370",
+      "status": "draft",
+      "name": "Lansangan v. Caisip",
+      "grNumber": "G.R. No. 212987",
+      "year": 2018,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "facts": "Lansangan sued Caisip on a promissory note. He did not answer and was declared in default. The trial court then dismissed the complaint on its own for failure to undergo barangay conciliation, and the higher courts upheld it.",
+      "issue": "May a court dismiss a complaint on its own motion for lack of barangay conciliation?",
+      "ruling": "No. Conciliation is a condition precedent but not jurisdictional and is waived if not seasonably raised. The case was reinstated.",
+      "keyDoctrine": "A court may not dismiss motu proprio for non-compliance with barangay conciliation.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html"
     }
   ],
   "questions": [
@@ -38217,6 +38232,206 @@
         "url": "https://lawphil.net/judjuris/juri2018/jun2018/ac_12121_2018.html",
         "part": "Construction",
         "excerpt": "Moreover, pursuant to the familiar maxim in statutory construction dictating that 'expressio unius est exclusio alterius', the express exceptions made regarding minors and incompetents must be construed as exclusive of all others not mentioned."
+      }
+    },
+    {
+      "id": "q-3016",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "On what grounds may a court dismiss a claim on its own motion, even if not pleaded?",
+      "suggestedAnswer": {
+        "answer": "Lack of jurisdiction over the subject matter, litis pendentia, res judicata and prescription.",
+        "legalBasis": "Sec. 1, Rule 9, Rules of Court, as applied in Lansangan v. Caisip (2018).",
+        "application": "Other defenses not raised in a motion to dismiss or answer are deemed waived.",
+        "conclusion": "Enumerate all four. **Bar trap:** non-compliance with a condition precedent, such as barangay conciliation, is not among them.\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses."
+      },
+      "keyPoints": [
+        "Lack of subject-matter jurisdiction",
+        "Litis pendentia",
+        "Res judicata",
+        "Prescription"
+      ],
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Motu proprio dismissal grounds",
+        "excerpt": "As an exception, however, the courts may order the motu proprio dismissal of a case on the grounds of lack of jurisdiction over the subject matter, litis pendentia, res judicata, and prescription of action, pursuant to Section 1, Rule 9 of the Rules of Court"
+      }
+    },
+    {
+      "id": "q-3017",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Ana sues Ben, a neighbor in the same barangay, on a promissory note without conciliation. Ben files nothing and is declared in default. The court then dismisses the case on its own for lack of conciliation. Is the dismissal correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Lansangan v. Caisip: barangay conciliation is a condition precedent but not jurisdictional; it is waived if not seasonably raised, and a court may not dismiss on that ground on its own motion.",
+        "application": "Ben never invoked it.",
+        "conclusion": "The case should be reinstated and decided on the merits. **Bar trap:** \"mandatory\" does not mean \"jurisdictional\".\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses."
+      },
+      "keyPoints": [
+        "Condition precedent",
+        "Not jurisdictional",
+        "No motu proprio dismissal"
+      ],
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Dismissal against a defaulted defendant",
+        "excerpt": "Here, the ground of non-compliance with a condition precedent, i.e., undergoing prior barangay conciliation proceedings, was not invoked at the earliest opportunity, as in fact, respondent was declared in default for failure to file a responsive pleading despite due notice. Therefore, it was grave error for the courts a quo to order the dismissal of petitioner's complaint on said ground."
+      }
+    },
+    {
+      "id": "q-3018",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In a suit between residents of the same barangay filed without conciliation, the defendant promptly raises that fact. What is the effect, and under what ground may the complaint be dismissed?",
+      "suggestedAnswer": {
+        "answer": "The complaint is dismissible for failure to comply with a condition precedent.",
+        "legalBasis": "Lansangan v. Caisip: subject to certain exemptions, failure to undergo conciliation renders the complaint dismissible under Sec. 1(j), Rule 16.",
+        "application": "The objection must be seasonably raised.",
+        "conclusion": "Name the ground. **Bar trap:** do not plead it as lack of jurisdiction.\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses."
+      },
+      "keyPoints": [
+        "Dismissible when raised",
+        "Failure to comply with condition precedent"
+      ],
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "When the defendant does object",
+        "excerpt": "Subject to certain exemptions, a party's failure to comply with this requirement before filing a case in court would render his complaint dismissible on the ground of failure to comply with a condition precedent, pursuant to Section 1 (j), Rule 16 of the Rules of Court."
+      }
+    },
+    {
+      "id": "q-3019",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Explain the statement that barangay conciliation is not a jurisdictional requirement.",
+      "suggestedAnswer": {
+        "answer": "Non-compliance does not affect the jurisdiction the court has otherwise acquired over the subject matter or the defendant; it may make the complaint premature, but the court can adjudicate if no timely objection is made.",
+        "legalBasis": "Lansangan v. Caisip, citing Aquino v. Aure and Bañares II v. Balising.",
+        "application": "The defect is therefore waivable.",
+        "conclusion": "Give the effect on jurisdiction and on waiver. **Bar trap:** waiver results from silence in the motion to dismiss or responsive pleading.\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses."
+      },
+      "keyPoints": [
+        "Jurisdiction unaffected",
+        "Waivable"
+      ],
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Not a jurisdictional requirement",
+        "excerpt": "Notably, in Aquino v. Aure, the Court clarified that such conciliation process is not a jurisdictional requirement, such that noncompliance therewith cannot affect the jurisdiction which the court has otherwise acquired over the subject matter or over the person of the defendant, viz.:"
+      }
+    },
+    {
+      "id": "q-3020",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Non-referral to barangay conciliation, when required, may be deemed waived if",
+      "choices": {
+        "A": "the plaintiff is a lawyer.",
+        "B": "not raised seasonably in a motion to dismiss or responsive pleading.",
+        "C": "the claim is for a sum of money.",
+        "D": "the court is a municipal court."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The defect is not jurisdictional.\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses.",
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Waiver",
+        "excerpt": "Similarly, in Banares II v. Balising, it was mentioned that the non-referral of a case for barangay conciliation when so required under the law is not jurisdictional in nature, and may therefore be deemed waived if not raised seasonably in a motion to dismiss or in a responsive pleading."
+      }
+    },
+    {
+      "id": "q-3021",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "Disputes between persons actually residing in the same barangay are brought for amicable settlement before",
+      "choices": {
+        "A": "the sangguniang bayan.",
+        "B": "the lupon of the city's largest barangay.",
+        "C": "the municipal court.",
+        "D": "the lupon of that barangay."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** Sec. 409(a).\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses.",
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Same barangay",
+        "excerpt": "Under Section 409 (a) of RA 7160, \"[d]isputes between persons actually residing in the same barangay [(as in the parties in this case)] shall be brought for amicable settlement before the Zupan of said barangay."
+      }
+    },
+    {
+      "id": "q-3022",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Katarungang Pambarangay",
+      "prompt": "In Lansangan, the Supreme Court",
+      "choices": {
+        "A": "reinstated the complaint and remanded it for resolution on the merits.",
+        "B": "affirmed the dismissal.",
+        "C": "awarded the sum claimed outright.",
+        "D": "referred the case to the lupon."
+      },
+      "correct": "A",
+      "explanation": "**A is correct.** The case went back to the court of origin for decision on the merits.\n\n**Note:** the case quotes Rule 16 and Rule 9 of the Rules of Court as they stood before later amendments to the Rules of Civil Procedure. Check the current rules on motions to dismiss and affirmative defenses.",
+      "caseIds": [
+        "case-0370"
+      ],
+      "source": {
+        "caseTitle": "Lansangan v. Caisip",
+        "grNumber": "G.R. No. 212987",
+        "url": "https://lawphil.net/judjuris/juri2018/aug2018/gr_212987_2018.html",
+        "part": "Disposition",
+        "excerpt": "Hence, in order to rectify the situation, the Court finds it proper that the case be reinstated and remanded to the MCTC, which is the court of origin, for its resolution on the merits."
       }
     }
   ]
