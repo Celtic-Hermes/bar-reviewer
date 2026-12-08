@@ -2371,6 +2371,21 @@
       "ruling": "Yes. A mayor may inspect and may suspend, revoke or refuse permits on proper grounds, but only with due process, and may not use police raids or close a business without notice and hearing. The injunction properly preserved the status quo.",
       "keyDoctrine": "A mayor's licensing power must be exercised on legal grounds with notice and hearing; it does not include arbitrary closure.",
       "sourceUrl": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html"
+    },
+    {
+      "id": "case-0352",
+      "status": "draft",
+      "name": "Nazareno v. City of Dumaguete",
+      "grNumber": "G.R. No. 181559",
+      "year": 2009,
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "facts": "After losing the May 2001 election, the Dumaguete City Mayor issued 89 original and promotional appointments in June, shortly before leaving office. The Civil Service Field Office invalidated them under CSC Resolution No. 010988 against post-election mass appointments, and the Commission and Court of Appeals agreed.",
+      "issue": "Did the Commission have authority to adopt the rule and invalidate the appointments?",
+      "ruling": "Yes. The constitutional midnight-appointment ban covers only the President, but the Commission may regulate outgoing local executives' appointments. These were hurried mass appointments without proper screening or need. Accreditation to take final action did not remove the Commission's review.",
+      "keyDoctrine": "The Civil Service Commission may disapprove post-election mass appointments by outgoing local chief executives, each appointment being judged on its merits and circumstances.",
+      "sourceUrl": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html"
     }
   ],
   "questions": [
@@ -34344,6 +34359,205 @@
         "url": "https://lawphil.net/judjuris/juri2002/aug2002/gr_111397_2002.html",
         "part": "Result",
         "excerpt": "WHEREFORE, the petition is denied for lack of merit. The assailed Decision of the Court of Appeals in CA-G.R. SP NO. 30381 is AFFIRMED in toto."
+      }
+    },
+    {
+      "id": "q-2890",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Does the constitutional ban on midnight appointments apply to a city mayor? May the Civil Service Commission nevertheless restrict appointments by outgoing local chief executives?",
+      "suggestedAnswer": {
+        "answer": "The constitutional ban in Art. VII, Sec. 15 applies only to the President or Acting President. But the Commission, as central personnel agency, may validly restrict post-election appointments by outgoing local chief executives.",
+        "legalBasis": "Nazareno v. City of Dumaguete (2009), affirming De Rama v. Court of Appeals on the first point and following Quirog v. Aumentado and Sales v. Carreon on the second. P.D. No. 807 and E.O. No. 292 authorize the Commission to prescribe rules for efficient personnel administration.",
+        "application": "The reason behind the presidential ban, keeping a losing candidate from binding the incoming administration for partisan ends, applies to local executives too, and the Commission may embody it in rules.",
+        "conclusion": "Answer both halves. **Bar trap:** \"De Rama allows any last-minute local appointment\" is wrong; Commission rules still apply.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments."
+      },
+      "keyPoints": [
+        "Constitutional ban is presidential",
+        "CSC may regulate by rule",
+        "Same rationale applies"
+      ],
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Midnight appointments and local officials",
+        "excerpt": "It is true that there is no constitutional prohibition against the issuance of \"mass appointments\" by defeated local government officials prior to the expiration of their terms. Clearly, this is not the same as a \"midnight appointment,\" proscribed by the Constitution, which refers to those appointments made within two months immediately prior to the next presidential election."
+      }
+    },
+    {
+      "id": "q-2891",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "A mayor who lost re-election issues sixty promotions and new appointments within ten days after the vote. The selection board met once for all of them, kept no minutes of deliberation, and nothing shows urgency. The Commission disapproves them. Is the disapproval correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "Yes.",
+        "legalBasis": "Nazareno v. City of Dumaguete: post-election appointments by an outgoing chief executive are disapproved unless they went through regular screening before the prohibited period, the appointee is qualified, there is an immediate need to fill the vacancy, and they are not mass appointments (CSC Resolution No. 010988). Timing, number and lack of careful consideration showed hurried appointments.",
+        "application": "A single meeting without proof of deliberation and no showing of urgency fail the requisites.",
+        "conclusion": "The disapproval stands. **Bar trap:** the appointees' qualifications alone are not enough; all the requisites must concur.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments."
+      },
+      "keyPoints": [
+        "Four requisites",
+        "Single PSB meeting without minutes",
+        "No urgent need; mass appointments"
+      ],
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Bulk appointments after losing",
+        "excerpt": "Here, there was only one en banc meeting of the city PSB to consider the appointments, without any evidence that there were any deliberations on the qualifications of the petitioners, or any indication that there was an urgent need for the immediate issuance of such appointments. The absence of evidence showing careful consideration of the merits of each appointment, and the timing and the number of appointments, militate against petitioners’ cause. On the contrary, the prevailing circumstances in this case indicate that the appointments were hurriedly issued by the outgoing administration."
+      }
+    },
+    {
+      "id": "q-2892",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "After losing the election, a governor appoints one engineer to a vacant post that had to be filled at once because a dam inspection could not wait. The selection board had screened and ranked the applicant before the prohibited period, and the minutes show it. The incoming governor says all appointments by a defeated official are void. Is that correct? Explain.",
+      "suggestedAnswer": {
+        "answer": "No. Not all post-election appointments by defeated officials are invalid.",
+        "legalBasis": "Nazareno v. City of Dumaguete: CSC Resolution No. 010988 does not nullify all such appointments; each is judged on its nature, character and merit and the surrounding circumstances.",
+        "application": "The appointment passed regular screening, the appointee is qualified, there was an immediate need, and it is not part of a bulk issuance.",
+        "conclusion": "On these facts the appointment may be approved. **Bar trap:** do not turn the rule against mass appointments into a total ban.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments."
+      },
+      "keyPoints": [
+        "Each appointment judged individually",
+        "Screening, qualification, need, not in bulk"
+      ],
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "A single justified appointment",
+        "excerpt": "Indeed, not all appointments issued after the elections by defeated officials are invalid. CSC Resolution No. 010988 does not purport to nullify all \"mass appointments.\" However, it must be shown that the appointments have undergone the regular screening process, that the appointee is qualified, that there is a need to fill up the vacancy immediately, and that the appointments are not in bulk."
+      }
+    },
+    {
+      "id": "q-2893",
+      "type": "essay",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "A city has been accredited by the Civil Service Commission to \"take final action\" on its appointments. Does this remove the Commission's power to invalidate them? Explain.",
+      "suggestedAnswer": {
+        "answer": "No.",
+        "legalBasis": "Nazareno v. City of Dumaguete: the accreditation was expressly subject to civil service law, rules and regulations, with violating appointments to be invalidated; the Commission may recall even an initially approved appointment made in disregard of law.",
+        "application": "Delegated final action is not freedom from the rules.",
+        "conclusion": "The Commission keeps its authority and duty to review. **Bar trap:** \"final action\" does not mean unreviewable action.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments."
+      },
+      "keyPoints": [
+        "Accreditation subject to civil service law",
+        "CSC may recall approved appointments"
+      ],
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Accredited local government and the Commission's review",
+        "excerpt": "We find that the authority granted by CSC Resolution No. 992411 to the City Government of Dumaguete to \"take final action\" on all its appointments did not deprive the Commission of its authority and duty to review appointments. Indeed, Resolution No. 992411 states that such exercise of authority shall be \"subject to civil service law, rules and regulations\" and that appointments in violation of pertinent rules \"shall immediately be invalidated.\""
+      }
+    },
+    {
+      "id": "q-2894",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Which is a reason given for prohibiting appointments by defeated local officials after the elections?",
+      "choices": {
+        "A": "To let the outgoing official reward those who campaigned for the official.",
+        "B": "To allow the incoming administration a free hand in carrying out its policies.",
+        "C": "To keep all vacant positions unfilled for a full year.",
+        "D": "To transfer the appointing power to the sanggunian."
+      },
+      "correct": "B",
+      "explanation": "**B is correct.** The reasons are to avoid animosities, give the incoming administration a free hand and prevent patronage. A is the evil aimed at; C and D are not the rule.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments.",
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Why the rule against post-election appointments",
+        "excerpt": "After the elections, appointments by defeated candidates are prohibited, except under the circumstances mentioned in CSC Resolution No. 010988, to avoid animosities between outgoing and incoming officials, to allow the incoming administration a free hand in implementing its policies, and to ensure that appointments and promotions are not used as a tool for political patronage or as a reward for services rendered to the outgoing local officials."
+      }
+    },
+    {
+      "id": "q-2895",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Under CSC Resolution No. 010988, \"mass appointments\" are those",
+      "choices": {
+        "A": "made in any number before the campaign period.",
+        "B": "made by the sanggunian as a collegial body.",
+        "C": "issued in bulk after the elections by an outgoing local chief executive with no apparent need for immediate issuance.",
+        "D": "given to more than one person in the same family."
+      },
+      "correct": "C",
+      "explanation": "**C is correct.** That is the definition quoted. The others describe different things.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments.",
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Meaning of mass appointments",
+        "excerpt": "The term \"mass appointments\" refers to those issued in bulk or in large number after the elections by an outgoing local chief executive and there is no apparent need for their immediate issuance."
+      }
+    },
+    {
+      "id": "q-2896",
+      "type": "mcq",
+      "status": "draft",
+      "subject": "Political Law",
+      "topic": "Local Governments",
+      "subtopic": "Chief Officials and Offices",
+      "prompt": "Under the rules on appointments quoted in Nazareno, proof of Personnel Selection Board screening is",
+      "choices": {
+        "A": "the appointee's sworn statement that screening took place.",
+        "B": "the mayor's oral assurance at the flag ceremony.",
+        "C": "a resolution of the sanggunian confirming the appointee.",
+        "D": "a certification of the Board's chairman at the back of the appointment, or the minutes of its deliberation."
+      },
+      "correct": "D",
+      "explanation": "**D is correct.** The rules require the certification or a copy of the proceedings. The other forms are not accepted proof.\n\n**Note:** the case applies Civil Service Commission rules of 2001. Check the current Commission rules on appointments.",
+      "caseIds": [
+        "case-0352"
+      ],
+      "source": {
+        "caseTitle": "Nazareno v. City of Dumaguete",
+        "grNumber": "G.R. No. 181559",
+        "url": "https://lawphil.net/judjuris/juri2009/oct2009/gr_181559_2009.html",
+        "part": "Proof of screening",
+        "excerpt": "As proof thereof, a certification signed by the Chairman of the Board at the back of the appointment or alternatively, a copy of the proceedings/ minutes of the Board’s deliberation shall be submitted together with the appointment."
       }
     }
   ]
